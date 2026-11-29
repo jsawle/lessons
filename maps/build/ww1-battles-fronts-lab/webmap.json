@@ -245,8 +245,8 @@
   {
    "id": "lyredef4485348",
    "title": "Western Front",
-   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_western_front_lines_v0_4_0/FeatureServer/0",
-   "itemId": "fc8634c59e9145388546296f20ac0271",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_western_front_lines_v0_5_0/FeatureServer/0",
+   "itemId": "543dd2b1e3a347cbb303895144f4dce5",
    "layerType": "ArcGISFeatureLayer",
    "visibility": true,
    "opacity": 1,
