@@ -1,6 +1,6 @@
 {
  "format": "Superseded items 1.0",
- "note": "WWI lab data items replaced by front lines 0.6.0 and battles 0.3.0 (29 November 2026). Checked 29 Nov: none of Si_Claudius's public web maps uses them; the lab map v0.8 uses only the replacements.",
+ "note": "WWI lab data items replaced by front lines 0.6.0 and battles 0.3.0 (29 November 2026). Checked 29 Nov: none of Si_Claudius's public web maps uses them; the lab map v0.8 uses only the replacements. Deleted 29 Nov 2026 with Item delete 1.0 (all seven; checked against 604 web maps and apps in the organization).",
  "items": [
   {
    "id": "5669cf738dd24d6d9f4184e84c3516ad",
