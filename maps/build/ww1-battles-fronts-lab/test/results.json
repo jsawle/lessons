@@ -2,7 +2,7 @@
  "tool": "Map test 1.2",
  "timeZone": "America/Chicago",
  "sdk": "ArcGIS Maps SDK for JavaScript 5.2",
- "webmapFingerprint": "32c71de4834a0806a8077bca4ea7042ff3550f2a",
+ "webmapFingerprint": "78c5b747b4d6cb063a0785bc7c46e2b843a99df8",
  "results": [
   {
    "name": "aug-1914",
@@ -62,7 +62,7 @@
   },
   {
    "name": "apr-1918",
-   "question": "April 1918: the front on 10 April, the day after the German attack on the Lys began",
+   "question": "April 1918: the front on 10 April, with the German advances on the Somme and the Lys",
    "pass": true,
    "failures": [],
    "popup": null,
@@ -106,7 +106,7 @@
    "pass": true,
    "failures": [],
    "popup": null,
-   "legend": "Western Front\n\tFront line\n\n\tFurthest German advance, September 1914\nFighting this month\n\tBattle, siege or raid\n\n\tCapture or surrender\n\n\tRising against colonial rule\nFighting in earlier months\n\tFighting in an earlier month"
+   "legend": "Western Front\n\tFront line\n\n\tFurthest German advance\nFighting this month\n\tBattle, siege or raid\n\n\tCapture or surrender\n\n\tRising against colonial rule\nFighting in earlier months\n\tFighting in an earlier month"
   },
   {
    "name": "tanga-popup",
