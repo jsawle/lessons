@@ -1,10 +1,94 @@
 {
  "operationalLayers": [
   {
+   "id": "lyr38e28eec152",
+   "title": "Countries and colonies, August 1914",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_borders_1914_v0_1_0/FeatureServer/0",
+   "itemId": "7739b353a7db41768349c54e2c675457",
+   "layerType": "ArcGISFeatureLayer",
+   "visibility": true,
+   "opacity": 1,
+   "showLabels": true,
+   "layerDefinition": {
+    "drawingInfo": {
+     "renderer": {
+      "type": "simple",
+      "label": "Border in August 1914",
+      "symbol": {
+       "type": "esriSFS",
+       "style": "esriSFSSolid",
+       "color": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "outline": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+         90,
+         90,
+         90,
+         200
+        ],
+        "width": 0.8
+       }
+      }
+     },
+     "labelingInfo": [
+      {
+       "labelExpressionInfo": {
+        "expression": "$feature.Label"
+       },
+       "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         85,
+         85,
+         85,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 8,
+         "weight": "normal"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         179
+        ],
+        "haloSize": 1
+       },
+       "minScale": 0,
+       "maxScale": 0,
+       "repeatLabel": false
+      }
+     ]
+    }
+   },
+   "popupInfo": {
+    "title": "{Name1914}",
+    "popupElements": [
+     {
+      "type": "text",
+      "text": "<p><b>In August 1914:</b> {Status1914}.</p><p><b>Today:</b> {Today}.</p><p><i>Borders simplified, from CShapes 2.0 (ETH Zurich).</i></p>"
+     }
+    ],
+    "showAttachments": false,
+    "fieldInfos": []
+   }
+  },
+  {
    "id": "lyr19630839f8b",
    "title": "Fighting in earlier months",
-   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_3_0/FeatureServer/0",
-   "itemId": "3efe135048004e31a9222c5172a7b50f",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_4_0/FeatureServer/0",
+   "itemId": "fb2cd72ce28e44b0ab69c773b0149c10",
    "layerType": "ArcGISFeatureLayer",
    "visibility": true,
    "opacity": 1,
@@ -41,6 +125,7 @@
       "label": "Fighting in an earlier month"
      }
     },
+    "minScale": 0,
     "timeInfo": {
      "startTimeField": "ShowFrom",
      "timeExtent": [
@@ -55,7 +140,7 @@
     "popupElements": [
      {
       "type": "text",
-      "text": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p><i>{Theatre}. Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>"
+      "text": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p>In 1914 this was in {Where1914}. Today it is in {Today}.</p><p><i>Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>"
      }
     ],
     "showAttachments": false,
@@ -79,8 +164,8 @@
   {
    "id": "lyredef4485348",
    "title": "Western Front",
-   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_western_front_lines_v0_6_0/FeatureServer/0",
-   "itemId": "111f25c45dcb43f5bdb01e4a56f77224",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_western_front_lines_v0_7_0/FeatureServer/0",
+   "itemId": "f5c1568deb1c4249ba645b0c70947a9b",
    "layerType": "ArcGISFeatureLayer",
    "visibility": true,
    "opacity": 1,
@@ -174,7 +259,7 @@
     "popupElements": [
      {
       "type": "text",
-      "text": "<p><b>Shown on the map: {expression/when}</b></p><p>{Description}</p><p><i>{AccuracyNote}</i></p><p>Source: <a href='{SourceUrl}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source}</a></p>"
+      "text": "<p><b>Shown on the map: {expression/when}</b></p><p>{Summary}</p><p><b>About this line:</b> {Description} <i>{AccuracyNote}</i></p><p>Source: <a href='{SourceUrl}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source}</a></p>"
      }
     ],
     "showAttachments": false,
@@ -192,8 +277,8 @@
   {
    "id": "lyr58ad8cfc663",
    "title": "Fighting this month",
-   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_3_0/FeatureServer/0",
-   "itemId": "3efe135048004e31a9222c5172a7b50f",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_4_0/FeatureServer/0",
+   "itemId": "fb2cd72ce28e44b0ab69c773b0149c10",
    "layerType": "ArcGISFeatureLayer",
    "visibility": true,
    "opacity": 1,
@@ -320,6 +405,7 @@
       }
      ]
     },
+    "minScale": 0,
     "timeInfo": {
      "startTimeField": "ShowFrom",
      "timeExtent": [
@@ -334,7 +420,7 @@
     "popupElements": [
      {
       "type": "text",
-      "text": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p><i>{Theatre}. Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>"
+      "text": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p>In 1914 this was in {Where1914}. Today it is in {Today}.</p><p><i>Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>"
      }
     ],
     "showAttachments": false,
@@ -385,7 +471,7 @@
   "latestWkid": 3857
  },
  "authoringApp": "Map builder",
- "authoringAppVersion": "1.10",
+ "authoringAppVersion": "1.11",
  "version": "2.38",
  "initialState": {
   "viewpoint": {
@@ -479,6 +565,108 @@
      "latestWkid": 3857
     }
    }
+  },
+  {
+   "name": "September 1914: the Marne",
+   "extent": {
+    "xmin": 55659.7,
+    "ymin": 5942074.1,
+    "xmax": 946215.7,
+    "ymax": 6764043.4,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   },
+   "timeExtent": [
+    -1745366400000,
+    -1745366400000
+   ]
+  },
+  {
+   "name": "November 1914: Tanga, East Africa",
+   "extent": {
+    "xmin": 2894306.8,
+    "ymin": -2273030.9,
+    "xmax": 4786738.1,
+    "ymax": 111325.1,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   },
+   "timeExtent": [
+    -1740096000000,
+    -1740096000000
+   ]
+  },
+  {
+   "name": "July 1916: the Somme and Verdun",
+   "extent": {
+    "xmin": 55659.7,
+    "ymin": 5942074.1,
+    "xmax": 946215.7,
+    "ymax": 6764043.4,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   },
+   "timeExtent": [
+    -1687564800000,
+    -1687564800000
+   ]
+  },
+  {
+   "name": "April 1918: German spring attacks",
+   "extent": {
+    "xmin": 55659.7,
+    "ymin": 5942074.1,
+    "xmax": 946215.7,
+    "ymax": 6764043.4,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   },
+   "timeExtent": [
+    -1632355200000,
+    -1632355200000
+   ]
+  },
+  {
+   "name": "August 1918: the Allies push back",
+   "extent": {
+    "xmin": 55659.7,
+    "ymin": 5942074.1,
+    "xmax": 946215.7,
+    "ymax": 6764043.4,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   },
+   "timeExtent": [
+    -1621814400000,
+    -1621814400000
+   ]
+  },
+  {
+   "name": "11 November 1918: the Armistice",
+   "extent": {
+    "xmin": -2449028.8,
+    "ymin": -4300621.4,
+    "xmax": 6233891.5,
+    "ymax": 7558415.7,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   },
+   "timeExtent": [
+    -1613865600000,
+    -1613865600000
+   ]
   }
  ],
  "widgets": {
