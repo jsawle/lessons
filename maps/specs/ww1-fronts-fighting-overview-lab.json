@@ -1,0 +1,868 @@
+{
+ "format": "Map spec 1.0",
+ "id": "ww1-fronts-fighting-overview-lab",
+ "version": "0.1.0",
+ "why": "LAB map. The same First World War data as the time-slider lab map, all at once, with colour standing for when: four stages of the Western Front and every fighting coloured by year. For comparing and for printing; the time-slider map is for watching the change. Not for MapMaker until the checks in maps/data/ww1/SOURCES.md and the persona review are done.",
+ "basemap": {
+  "title": "Modern Antique",
+  "layers": [
+   {
+    "type": "tile",
+    "title": "World Hillshade",
+    "itemId": "1b243539f4514b6ba35e7d995890db1d",
+    "url": "https://services.arcgisonline.com/arcgis/rest/services/Elevation/World_Hillshade/MapServer"
+   },
+   {
+    "type": "vectorTile",
+    "title": "Modern Antique (no Labels)",
+    "itemId": "545f2e839f624600bbb092c3ad998bb8",
+    "blendMode": "multiply",
+    "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/545f2e839f624600bbb092c3ad998bb8/resources/styles/root.json"
+   }
+  ],
+  "why": "The same basemap as the other GIS for Schools maps. No reference label layer: countries are named from the data, so today's country names don't sit on the borders of 1914 to 1947."
+ },
+ "view": {
+  "extent": [
+   -22.0,
+   -36.0,
+   56.0,
+   56.0
+  ]
+ },
+ "bookmarks": [
+  {
+   "name": "Europe and Africa",
+   "extent": [
+    -22.0,
+    -36.0,
+    56.0,
+    56.0
+   ]
+  },
+  {
+   "name": "The Western Front",
+   "extent": [
+    0.5,
+    47.0,
+    8.5,
+    51.8
+   ]
+  },
+  {
+   "name": "Togoland and Kamerun",
+   "extent": [
+    -2.0,
+    1.0,
+    17.0,
+    13.0
+   ]
+  },
+  {
+   "name": "German South West Africa",
+   "extent": [
+    10.0,
+    -30.0,
+    22.0,
+    -16.0
+   ]
+  },
+  {
+   "name": "East and Central Africa",
+   "extent": [
+    26.0,
+    -20.0,
+    43.0,
+    1.0
+   ]
+  },
+  {
+   "name": "North and West Africa",
+   "extent": [
+    -12.0,
+    5.0,
+    36.0,
+    36.0
+   ]
+  }
+ ],
+ "publish": {
+  "org": "HNLEA4GfnbCFQZGa",
+  "orgLabel": "GIS for Schools",
+  "folder": "Map builds"
+ },
+ "item": {
+  "title": "LAB: First World War fronts and fighting by date, Western Front and Africa, 1914 to 1918 v0.1",
+  "snippet": "Test map: the Western Front at four stages of the First World War and the fighting on the Western Front and across Africa, coloured by year. Draft.",
+  "description": "<p><b>Test map.</b> The First World War on the Western Front and in Africa on one map (other fronts, such as the Eastern Front, Italy, Gallipoli and the Middle East, are not on it yet): where the Western Front ran at four stages, and where fighting happened on the Western Front and across Africa (Togoland, Kamerun, German South West Africa, East and Central Africa, North Africa, and risings against colonial rule), each coloured by when.</p><p><b>Colour is the date</b>, for both the lines and the fighting: 1914 blue, 1915 sky blue, 1916 gold, 1917 grey, 1918 red, and black for the Armistice of 11 November 1918. You don't need to tell the colours apart: the legend lists them in date order, every line has its date written along it, and every pop-up gives the dates.</p><p><b>Solid lines</b> are the front line. <b>Dashed lines</b> show how far the German armies got in September 1914 and in spring 1918; they were never held as a front.</p><p><b>Where the front didn't move</b> (from Reims to Switzerland for most of the war), the lines lie on top of each other. The earliest is widest and underneath, so its colour shows as an edge round the later ones. Turn layers off to see one stage at a time.</p><p><b>Fighting:</b> circles are battles, sieges, raids and captures; diamonds are risings against colonial rule. Each is one point, placed where the pop-up says (a battle fought over a wide area is shown at one place), coloured by the year it began. Where two events happened at the same place, such as the two battles of the Aisne in 1914 and 1917, the later one sits on top: zoom in or click to see both. Names are shown when you zoom to a region, where there is room.</p><p><b>Accuracy:</b> the lines are traced from maps made in 1918 and are good to within a few kilometres at Europe or region scale, not for close-up maps of villages. Each pop-up says what its line leaves out.</p><p><b>See the change month by month</b> in the companion time-slider map: LAB: First World War fighting, Western Front and Africa, 1914 to 1918.</p><p><b>Sources:</b> fighting: National Army Museum, American Battle Monuments Commission, The National Archives (UK), 1914-1918-online, London Gazette despatches and others named in each record. Front lines: The Western Theatre of the European War, 1918 edition (Société Editrice Géographique, Paris), Harry S. Truman Library &amp; Museum, M1236; Length of front occupied by Belgian, French, British and American forces, 1918, G-3, GHQ, American Expeditionary Forces (Truman Library, M559); Order of Battle on Western Front, 11 A.M., Nov. 11, 1918, G-3, GHQ, AEF (Library of Congress). Place positions: GeoNames.</p><p><i>Map version 0.1.0 (29 November 2026), lab draft.</i></p>",
+  "tags": [
+   "First World War",
+   "World War I",
+   "Western Front",
+   "Africa",
+   "battles",
+   "front lines",
+   "world history",
+   "lab"
+  ],
+  "credits": "Battles: National Army Museum; American Battle Monuments Commission; The National Archives (UK); 1914-1918-online; London Gazette; others named in each record. Front lines: Société Editrice Géographique, Paris, 1918, via Harry S. Truman Library & Museum (M1236, M549); G-3, GHQ, AEF, 1918 (Truman Library, M550 to M571); G-3, GHQ, American Expeditionary Forces (Library of Congress). Positions: GeoNames (CC BY 4.0); Esri.",
+  "license": "Facts from the sources named; front lines traced from a 1918 map (Truman Library) and a US government map (public domain in the US); positions from GeoNames, CC BY 4.0. Text written for this map is original."
+ },
+ "layers": [
+  {
+   "title": "Risings against colonial rule",
+   "source": {
+    "itemId": "3efe135048004e31a9222c5172a7b50f",
+    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_3_0/FeatureServer/0"
+   },
+   "visible": true,
+   "symbol": {
+    "type": "raw",
+    "renderer": {
+     "type": "uniqueValue",
+     "valueExpression": "var d = $feature.StartDate; var t = TypeOf(d);\nif (t == 'Date' || t == 'DateOnly') { return Text(Year(d)); }\nreturn Left(d, 4);",
+     "valueExpressionTitle": "Year it began",
+     "uniqueValueInfos": [
+      {
+       "value": "1915",
+       "label": "1915",
+       "symbol": {
+        "type": "esriSMS",
+        "style": "esriSMSDiamond",
+        "color": [
+         86,
+         180,
+         233,
+         255
+        ],
+        "size": 14,
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          38,
+          38,
+          38,
+          255
+         ],
+         "width": 1
+        }
+       }
+      },
+      {
+       "value": "1916",
+       "label": "1916",
+       "symbol": {
+        "type": "esriSMS",
+        "style": "esriSMSDiamond",
+        "color": [
+         230,
+         171,
+         2,
+         255
+        ],
+        "size": 14,
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          38,
+          38,
+          38,
+          255
+         ],
+         "width": 1
+        }
+       }
+      },
+      {
+       "value": "1918",
+       "label": "1918",
+       "symbol": {
+        "type": "esriSMS",
+        "style": "esriSMSDiamond",
+        "color": [
+         204,
+         51,
+         17,
+         255
+        ],
+        "size": 14,
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          38,
+          38,
+          38,
+          255
+         ],
+         "width": 1
+        }
+       }
+      }
+     ]
+    },
+    "why": "Diamonds, as on the time-slider map, so risings against colonial rule stand apart from wars between empires; coloured by the year each began."
+   },
+   "popup": {
+    "title": "{Name}",
+    "html": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p><i>{Theatre}. Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>",
+    "expressions": {
+     "when": {
+      "title": "When",
+      "arcade": "function fmt(d) {\n  if (IsEmpty(d)) { return ''; }\n  var t = TypeOf(d);\n  if (t == 'Date') { return Text(ToUTC(d), 'D MMMM Y'); }\n  if (t == 'DateOnly') { return Text(d, 'D MMMM Y'); }\n  var p = Split(d, '-');\n  var m = ['January','February','March','April','May','June','July','August','September','October','November','December'];\n  return Text(Number(p[2])) + ' ' + m[Number(p[1]) - 1] + ' ' + p[0];\n}\nfunction monthOf(d) {\n  var s = fmt(d); var parts = Split(s, ' ');\n  return parts[0] + ' ' + parts[2];\n}\nvar a = $feature.StartDate; var b = $feature.EndDate;\nif ($feature.DatePrecision == 'month') { var ma = monthOf(a); var mb = monthOf(b); return IIf(ma == mb, ma, ma + ' to ' + mb); }\nif ($feature.DatePrecision == 'approximate') { return 'About ' + fmt(a) + ' to ' + fmt(b); }\nvar fa = fmt(a); var fb = fmt(b);\nreturn IIf(fa == fb, fa, fa + ' to ' + fb);"
+     },
+     "src2": {
+      "title": "Second source",
+      "arcade": "return IIf(IsEmpty($feature.Source2), '', '; ' + $feature.Source2);"
+     }
+    }
+   },
+   "labels": {
+    "expression": "$feature.Name",
+    "placement": "left",
+    "color": "#1A1A1A",
+    "font": {
+     "size": 9,
+     "weight": "bold"
+    },
+    "halo": {
+     "color": "#FFFFFFE6",
+     "size": 1.5
+    },
+    "why": "Names each fighting next to its symbol when zoomed to a region (not at the whole-map view, where 62 names would cover the map). Where names would overlap, ArcGIS hides some; the pop-up still names each.",
+    "minScale": 25000000
+   },
+   "filter": "Kind = 'Rising against colonial rule'"
+  },
+  {
+   "title": "Battles, sieges, raids and captures",
+   "source": {
+    "itemId": "3efe135048004e31a9222c5172a7b50f",
+    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_3_0/FeatureServer/0"
+   },
+   "visible": true,
+   "symbol": {
+    "type": "raw",
+    "renderer": {
+     "type": "uniqueValue",
+     "valueExpression": "var d = $feature.StartDate; var t = TypeOf(d);\nif (t == 'Date' || t == 'DateOnly') { return Text(Year(d)); }\nreturn Left(d, 4);",
+     "valueExpressionTitle": "Year it began",
+     "uniqueValueInfos": [
+      {
+       "value": "1914",
+       "label": "1914",
+       "symbol": {
+        "type": "esriSMS",
+        "style": "esriSMSCircle",
+        "color": [
+         31,
+         95,
+         168,
+         255
+        ],
+        "size": 11,
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          38,
+          38,
+          38,
+          255
+         ],
+         "width": 1
+        }
+       }
+      },
+      {
+       "value": "1915",
+       "label": "1915",
+       "symbol": {
+        "type": "esriSMS",
+        "style": "esriSMSCircle",
+        "color": [
+         86,
+         180,
+         233,
+         255
+        ],
+        "size": 11,
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          38,
+          38,
+          38,
+          255
+         ],
+         "width": 1
+        }
+       }
+      },
+      {
+       "value": "1916",
+       "label": "1916",
+       "symbol": {
+        "type": "esriSMS",
+        "style": "esriSMSCircle",
+        "color": [
+         230,
+         171,
+         2,
+         255
+        ],
+        "size": 11,
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          38,
+          38,
+          38,
+          255
+         ],
+         "width": 1
+        }
+       }
+      },
+      {
+       "value": "1917",
+       "label": "1917",
+       "symbol": {
+        "type": "esriSMS",
+        "style": "esriSMSCircle",
+        "color": [
+         77,
+         77,
+         77,
+         255
+        ],
+        "size": 11,
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          38,
+          38,
+          38,
+          255
+         ],
+         "width": 1
+        }
+       }
+      },
+      {
+       "value": "1918",
+       "label": "1918",
+       "symbol": {
+        "type": "esriSMS",
+        "style": "esriSMSCircle",
+        "color": [
+         204,
+         51,
+         17,
+         255
+        ],
+        "size": 11,
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          38,
+          38,
+          38,
+          255
+         ],
+         "width": 1
+        }
+       }
+      }
+     ]
+    },
+    "why": "Circles, one colour per year (blue 1914, sky blue 1915, gold 1916, grey 1917, red 1918), the same colours as the lines where the years match. A dark outline keeps the light colours visible. The year is in the legend and each pop-up, so colour is not the only clue."
+   },
+   "popup": {
+    "title": "{Name}",
+    "html": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p><i>{Theatre}. Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>",
+    "expressions": {
+     "when": {
+      "title": "When",
+      "arcade": "function fmt(d) {\n  if (IsEmpty(d)) { return ''; }\n  var t = TypeOf(d);\n  if (t == 'Date') { return Text(ToUTC(d), 'D MMMM Y'); }\n  if (t == 'DateOnly') { return Text(d, 'D MMMM Y'); }\n  var p = Split(d, '-');\n  var m = ['January','February','March','April','May','June','July','August','September','October','November','December'];\n  return Text(Number(p[2])) + ' ' + m[Number(p[1]) - 1] + ' ' + p[0];\n}\nfunction monthOf(d) {\n  var s = fmt(d); var parts = Split(s, ' ');\n  return parts[0] + ' ' + parts[2];\n}\nvar a = $feature.StartDate; var b = $feature.EndDate;\nif ($feature.DatePrecision == 'month') { var ma = monthOf(a); var mb = monthOf(b); return IIf(ma == mb, ma, ma + ' to ' + mb); }\nif ($feature.DatePrecision == 'approximate') { return 'About ' + fmt(a) + ' to ' + fmt(b); }\nvar fa = fmt(a); var fb = fmt(b);\nreturn IIf(fa == fb, fa, fa + ' to ' + fb);"
+     },
+     "src2": {
+      "title": "Second source",
+      "arcade": "return IIf(IsEmpty($feature.Source2), '', '; ' + $feature.Source2);"
+     }
+    }
+   },
+   "labels": {
+    "expression": "$feature.Name",
+    "placement": "left",
+    "color": "#1A1A1A",
+    "font": {
+     "size": 9,
+     "weight": "bold"
+    },
+    "halo": {
+     "color": "#FFFFFFE6",
+     "size": 1.5
+    },
+    "why": "Names each fighting next to its symbol when zoomed to a region (not at the whole-map view, where 62 names would cover the map). Where names would overlap, ArcGIS hides some; the pop-up still names each.",
+    "minScale": 25000000
+   },
+   "filter": "Kind <> 'Rising against colonial rule'"
+  },
+  {
+   "title": "Western Front",
+   "source": {
+    "itemId": "111f25c45dcb43f5bdb01e4a56f77224",
+    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_western_front_lines_v0_6_0/FeatureServer/0"
+   },
+   "visible": true,
+   "filter": "LineId IN ('WFL_1914_09', 'WFL_1914_1917', 'WFL_1917_1918', 'WFL_1918_SOMME', 'WFL_1918_LYS', 'WFL_1918_06_28', 'WFL_1918_11_11')",
+   "orderBy": [
+    {
+     "field": "LineDate",
+     "order": "descending"
+    }
+   ],
+   "symbol": {
+    "type": "raw",
+    "renderer": {
+     "type": "uniqueValue",
+     "valueExpression": "var id = $feature.LineId;\nreturn IIf(id == 'WFL_1918_SOMME' || id == 'WFL_1918_LYS', 'SPRING', id);",
+     "valueExpressionTitle": "Date and kind of line",
+     "uniqueValueInfos": [
+      {
+       "value": "WFL_1914_09",
+       "label": "Furthest German advance, September 1914",
+       "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDash",
+        "color": [
+         31,
+         95,
+         168,
+         255
+        ],
+        "width": 3
+       }
+      },
+      {
+       "value": "WFL_1914_1917",
+       "label": "Front line, late 1914 to March 1917",
+       "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+         31,
+         95,
+         168,
+         255
+        ],
+        "width": 8
+       }
+      },
+      {
+       "value": "WFL_1917_1918",
+       "label": "Front line, March 1917 to March 1918",
+       "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+         77,
+         77,
+         77,
+         255
+        ],
+        "width": 5
+       }
+      },
+      {
+       "value": "SPRING",
+       "label": "Furthest German advance, March and April 1918",
+       "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDash",
+        "color": [
+         204,
+         51,
+         17,
+         255
+        ],
+        "width": 3
+       }
+      },
+      {
+       "value": "WFL_1918_06_28",
+       "label": "Front line, 28 June 1918",
+       "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+         204,
+         51,
+         17,
+         255
+        ],
+        "width": 3
+       }
+      },
+      {
+       "value": "WFL_1918_11_11",
+       "label": "Front line at 11 a.m., 11 November 1918",
+       "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+         26,
+         26,
+         26,
+         255
+        ],
+        "width": 2
+       }
+      }
+     ]
+    },
+    "why": "Colour is the date (blue 1914, grey 1917, red 1918, black the Armistice) and matches the fighting where the years match; solid is a front line, dashed a furthest advance that was never held. One layer, so the legend reads in date order. Later lines draw on top and are narrower, so where the front didn't move the earlier colours show as edges. Colours checked to stay apart under red-green and blue-yellow colour vision deficiency."
+   },
+   "labels": [
+    {
+     "expression": "'Furthest German advance, Sept 1914'",
+     "where": "LineId = 'WFL_1914_09'",
+     "placement": "line-below",
+     "color": "#1F5FA8",
+     "font": {
+      "size": 9,
+      "weight": "bold"
+     },
+     "halo": {
+      "color": "#FFFFFFE6",
+      "size": 1.5
+     },
+     "minScale": 15000000,
+     "why": "Every line is named along its length, in its own colour, so no line depends on colour alone. Names are drawn even where they meet other labels, and are set below, on or above their line so that the names of lines lying on top of each other stack rather than cover each other.",
+     "overlap": true
+    },
+    {
+     "expression": "'Front, 1914 to 1917'",
+     "where": "LineId = 'WFL_1914_1917'",
+     "placement": "line-below",
+     "color": "#1F5FA8",
+     "font": {
+      "size": 9,
+      "weight": "bold"
+     },
+     "halo": {
+      "color": "#FFFFFFE6",
+      "size": 1.5
+     },
+     "minScale": 15000000,
+     "overlap": true
+    },
+    {
+     "expression": "'Front, 1917 to 1918'",
+     "where": "LineId = 'WFL_1917_1918'",
+     "placement": "line",
+     "color": "#4D4D4D",
+     "font": {
+      "size": 9,
+      "weight": "bold"
+     },
+     "halo": {
+      "color": "#FFFFFFE6",
+      "size": 1.5
+     },
+     "minScale": 15000000,
+     "overlap": true
+    },
+    {
+     "expression": "'German advance, March 1918'",
+     "where": "LineId = 'WFL_1918_SOMME'",
+     "placement": "line",
+     "color": "#CC3311",
+     "font": {
+      "size": 9,
+      "weight": "bold"
+     },
+     "halo": {
+      "color": "#FFFFFFE6",
+      "size": 1.5
+     },
+     "minScale": 15000000,
+     "overlap": true
+    },
+    {
+     "expression": "'German advance, April 1918'",
+     "where": "LineId = 'WFL_1918_LYS'",
+     "placement": "line",
+     "color": "#CC3311",
+     "font": {
+      "size": 9,
+      "weight": "bold"
+     },
+     "halo": {
+      "color": "#FFFFFFE6",
+      "size": 1.5
+     },
+     "minScale": 15000000,
+     "overlap": true
+    },
+    {
+     "expression": "'Front, 28 June 1918'",
+     "where": "LineId = 'WFL_1918_06_28'",
+     "placement": "line-center",
+     "color": "#CC3311",
+     "font": {
+      "size": 9,
+      "weight": "bold"
+     },
+     "halo": {
+      "color": "#FFFFFFE6",
+      "size": 1.5
+     },
+     "minScale": 15000000,
+     "overlap": true
+    },
+    {
+     "expression": "'Armistice, 11 Nov 1918'",
+     "where": "LineId = 'WFL_1918_11_11'",
+     "placement": "line",
+     "color": "#1A1A1A",
+     "font": {
+      "size": 9,
+      "weight": "bold"
+     },
+     "halo": {
+      "color": "#FFFFFFE6",
+      "size": 1.5
+     },
+     "minScale": 15000000,
+     "overlap": true
+    }
+   ],
+   "popup": {
+    "title": "{Name}",
+    "html": "<p><b>{expression/when}</b></p><p>{Description}</p><p><i>{AccuracyNote}</i></p><p>Source: <a href='{SourceUrl}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source}</a></p>",
+    "expressions": {
+     "when": {
+      "title": "Dates",
+      "arcade": "function fmt(d) {\n  if (IsEmpty(d)) { return ''; }\n  var t = TypeOf(d);\n  if (t == 'Date') { return Text(ToUTC(d), 'D MMMM Y'); }\n  if (t == 'DateOnly') { return Text(d, 'D MMMM Y'); }\n  var p = Split(d, '-');\n  var m = ['January','February','March','April','May','June','July','August','September','October','November','December'];\n  return Text(Number(p[2])) + ' ' + m[Number(p[1]) - 1] + ' ' + p[0];\n}\nvar fa = fmt($feature.ShowFrom); var fb = fmt($feature.ShowTo);\nvar fl = fmt($feature.LineDate);\nif ($feature.Kind == 'Furthest advance') { return 'Reached by ' + fl; }\nvar id = $feature.LineId;\nif (id == 'WFL_1914_1917' || id == 'WFL_1917_1918') { return 'Front from ' + fa + ' to ' + fb; }\nreturn 'Front on ' + fl;"
+     }
+    }
+   }
+  }
+ ],
+ "checks": [
+  {
+   "name": "whole-map",
+   "question": "The opening view: Europe and Africa",
+   "do": {
+    "bookmark": "Europe and Africa"
+   },
+   "expect": {
+    "namesHave": {
+     "Battles, sieges, raids and captures": [
+      "Battle of Tanga",
+      "Battle of the Somme"
+     ]
+    }
+   }
+  },
+  {
+   "name": "western-front",
+   "question": "The Western Front: all four stages and the fighting",
+   "do": {
+    "bookmark": "The Western Front"
+   },
+   "expect": {
+    "namesHave": {
+     "Western Front": [
+      "Western Front, late 1914 to March 1917",
+      "Furthest German advance, September 1914",
+      "Western Front, March 1917 to March 1918",
+      "Western Front, 28 June 1918",
+      "Furthest German advance on the Somme, March to April 1918",
+      "Furthest German advance on the Lys, April 1918",
+      "Western Front at the Armistice"
+     ],
+     "Battles, sieges, raids and captures": [
+      "Battle of the Somme",
+      "Battle of Verdun"
+     ]
+    },
+    "namesLack": {
+     "Western Front": [
+      "Western Front, 10 June 1918",
+      "Western Front, 30 July 1918"
+     ]
+    },
+    "legendHas": [
+     "Year it began",
+     "1914",
+     "1918",
+     "Furthest German advance, September 1914",
+     "Front line, 28 June 1918",
+     "Front line at 11 a.m., 11 November 1918",
+     "Risings against colonial rule"
+    ]
+   }
+  },
+  {
+   "name": "east-africa",
+   "question": "East and Central Africa: fighting from 1914 to after the Armistice",
+   "do": {
+    "bookmark": "East and Central Africa"
+   },
+   "expect": {
+    "namesHave": {
+     "Battles, sieges, raids and captures": [
+      "Battle of Tanga"
+     ],
+     "Risings against colonial rule": [
+      "Chilembwe Rising"
+     ]
+    }
+   }
+  },
+  {
+   "name": "tanga-popup",
+   "question": "Open the Battle of Tanga",
+   "do": {
+    "bookmark": "East and Central Africa",
+    "open": {
+     "layer": "Battles, sieges, raids and captures",
+     "where": "BattleId='AF18'"
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "Battle of Tanga",
+     "3 November 1914 to 5 November 1914",
+     "Source: National Army Museum"
+    ]
+   }
+  },
+  {
+   "name": "line-popup",
+   "question": "Open the Lys advance",
+   "do": {
+    "bookmark": "The Western Front",
+    "open": {
+     "layer": "Western Front",
+     "where": "LineId='WFL_1918_LYS'"
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "Furthest German advance on the Lys, April 1918",
+     "Reached by 27 April 1918",
+     "Source: The Western Theatre of the European War"
+    ]
+   }
+  },
+  {
+   "name": "stalemate-popup",
+   "question": "Open the 1914 to 1917 front",
+   "do": {
+    "bookmark": "The Western Front",
+    "open": {
+     "layer": "Western Front",
+     "where": "LineId='WFL_1914_1917'"
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "Western Front, late 1914 to March 1917",
+     "Front from 14 September 1914 to 15 March 1917"
+    ]
+   }
+  },
+  {
+   "name": "june-popup",
+   "question": "Open the 28 June 1918 front",
+   "do": {
+    "bookmark": "The Western Front",
+    "open": {
+     "layer": "Western Front",
+     "where": "LineId='WFL_1918_06_28'"
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "Western Front, 28 June 1918",
+     "Front on 28 June 1918"
+    ]
+   }
+  },
+  {
+   "name": "togoland-kamerun",
+   "question": "Togoland and Kamerun",
+   "do": {
+    "bookmark": "Togoland and Kamerun"
+   },
+   "expect": {
+    "namesHave": {
+     "Battles, sieges, raids and captures": [
+      "Action at Chra (Khra)"
+     ]
+    }
+   }
+  },
+  {
+   "name": "south-west-africa",
+   "question": "German South West Africa",
+   "do": {
+    "bookmark": "German South West Africa"
+   },
+   "expect": {
+    "namesHave": {
+     "Battles, sieges, raids and captures": [
+      "Battle of Sandfontein"
+     ]
+    }
+   }
+  },
+  {
+   "name": "north-west-africa",
+   "question": "North and West Africa",
+   "do": {
+    "bookmark": "North and West Africa"
+   },
+   "expect": {
+    "namesHave": {
+     "Battles, sieges, raids and captures": [
+      "Battle of El Herri"
+     ],
+     "Risings against colonial rule": [
+      "Volta-Bani War"
+     ]
+    }
+   }
+  },
+  {
+   "name": "rising-popup",
+   "question": "Open the Chilembwe Rising",
+   "do": {
+    "bookmark": "East and Central Africa",
+    "open": {
+     "layer": "Risings against colonial rule",
+     "where": "BattleId='AF21'"
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "Chilembwe Rising"
+    ]
+   }
+  }
+ ],
+ "test": {
+  "sdk": "5.2",
+  "why": "The SDK the Atlas app uses; same as the time-slider lab map."
+ }
+}

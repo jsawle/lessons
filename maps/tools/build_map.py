@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Map builder 1.9: turns a map spec (maps/specs/<id>.json, Map spec 1.0) into the web map ArcGIS Online stores.
+"""Map builder 1.10: turns a map spec (maps/specs/<id>.json, Map spec 1.0) into the web map ArcGIS Online stores.
 
 Reads only public ArcGIS Online content; signs in to nothing. For each spec it:
   - checks the spec against its lesson (layer names, which layers start off, bookmarks),
@@ -22,13 +22,17 @@ can't point at one version's item and another version's service.
 
 Left labels (1.9): a point label may have placement "left" (left of the point, centred on it vertically).
 
+Drawing order (1.10): a layer's "orderBy": [{"field": name, "order": "ascending" | "descending"}] sets which of its
+features draw on top (stored as layerDefinition.orderBy, as Map Viewer's "Sort drawing order" stores it). Line labels
+may also be placed "line-below" or "line-center", so names of lines that lie on top of each other can stack.
+
 Usage, from the repo root:  python3 maps/tools/build_map.py maps/specs/<id>.json [more specs...]
 Exit code 1 if any spec has errors (nothing is written for that spec).
 """
 import copy, datetime, hashlib, json, math, re, sys, urllib.parse, urllib.request
 from pathlib import Path
 
-VERSION = "1.9"
+VERSION = "1.10"
 SPEC_FORMAT = "Map spec 1.0"
 PORTAL = "https://www.arcgis.com/sharing/rest"
 ROOT = Path(__file__).resolve().parents[2]
@@ -38,7 +42,8 @@ SHAPES = {"circle": "esriSMSCircle", "square": "esriSMSSquare", "diamond": "esri
 PLACEMENT = {"above": "esriServerPointLabelPlacementAboveCenter", "below": "esriServerPointLabelPlacementBelowCenter",
              "center": "esriServerPointLabelPlacementCenterCenter", "right": "esriServerPointLabelPlacementCenterRight",
              "left": "esriServerPointLabelPlacementCenterLeft",
-             "polygon": "esriServerPolygonPlacementAlwaysHorizontal", "line": "esriServerLinePlacementAboveAlong"}
+             "polygon": "esriServerPolygonPlacementAlwaysHorizontal", "line": "esriServerLinePlacementAboveAlong",
+             "line-below": "esriServerLinePlacementBelowAlong", "line-center": "esriServerLinePlacementCenterAlong"}
 STRIPPED_TAGS = ["small"]  # removed by ArcGIS Online's HTML sanitizer (seen 26 Nov 2026)
 SQL_WORDS = {"AND", "OR", "NOT", "IN", "IS", "NULL", "LIKE", "BETWEEN", "TRUE", "FALSE", "DATE", "TIMESTAMP", "UPPER", "LOWER", "CAST", "AS", "INT", "FLOAT", "CHAR", "VARCHAR"}
 
@@ -242,6 +247,11 @@ def build(spec_path):
         if lyr.get("labels"):
             ld["drawingInfo"]["labelingInfo"] = labels(lyr["labels"]); layer["showLabels"] = True
         if lyr.get("filter"): ld["definitionExpression"] = lyr["filter"]
+        if lyr.get("orderBy"):
+            for o in lyr["orderBy"]:
+                if o.get("field") not in have: errors.append(f"{lyr['title']!r}: orderBy uses field {o.get('field')!r}, which the layer doesn't have")
+                if o.get("order") not in ("ascending", "descending"): errors.append(f"{lyr['title']!r}: orderBy order must be ascending or descending")
+            ld["orderBy"] = lyr["orderBy"]
         vr = lyr.get("visibleRange") or {}
         # A key that is present is written even when it is 0, so a spec can lift a scale limit set on the service itself.
         if "minScale" in vr: ld["minScale"] = vr["minScale"]

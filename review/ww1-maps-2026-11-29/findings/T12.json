@@ -1,0 +1,146 @@
+[
+  {
+    "map": "both",
+    "where": "Map A view aug-1914 and armistice (bookmark \"Europe and Africa\"); Map B view whole-map",
+    "what": "The \"Europe and Africa\" bookmark opens on a near-world view, but the only fighting is in northern France/Belgium and Africa. Eastern Europe, Italy, the Balkans, Gallipoli, Mesopotamia/Palestine, East Asia and the Pacific are empty. Apart from the Ottoman attack on the Suez Canal, there is no Eastern Front, Ottoman front or Asian theatre. The title says \"Western Front and Africa\", but nothing on the map itself says so.",
+    "why": "My students will read an empty map as \"nothing happened there\". A world-scale view with the Western Front and Africa filled in and Russia, the Ottoman Empire and Asia left blank tells a 'world war' story that leaves out half the war. I teach the war as global. I'd have to put a second map next to this one every time.",
+    "severity": "slows it down",
+    "suggest": "Either add the other theatres (Eastern Front, Italy, Gallipoli, Middle East, Tsingtao) or open the bookmark at Europe-Africa scale only, and put a short on-map text or legend heading: \"This map shows the Western Front and Africa only\".",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Basemap in all views, especially Map B togoland-kamerun, east-africa, south-west-africa; Map A aug-1914",
+    "what": "The basemap is modern physical terrain with faint modern country lines. Nothing shows the borders of 1914: no Togoland, Kamerun, German South West Africa, German East Africa, Belgian Congo, Nyasaland or Portuguese Angola and Mozambique, and no Alsace-Lorraine as German. In togoland-kamerun, Lake Volta (a 1960s reservoir) sits next to \"Surrender of Kamina wireless station\" as if it were there in 1914.",
+    "why": "This is my first check: does the map show the world as it was, or modern geography laid over the past? Pop-ups say \"Belgian capture of Tabora\" and \"German occupation of Kasama\", but students can't see whose colony Tabora or Kasama was, or why a Belgian or German force was there. Without 1914 colonial borders the African campaigns read as random dots.",
+    "severity": "slows it down",
+    "suggest": "Add a 1914 colonial/empire boundaries layer (on by default in the Africa bookmarks) labelled with the 1914 names. Also consider a basemap without modern reservoirs and borders, or at least a note that the background shows today's geography.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "A",
+    "where": "Views jul-1916 and jul-1916-front (time slider 1916-07-11)",
+    "what": "July 1916 shows only \"Battle of the Somme\" as fighting this month. There is no large symbol or label at Verdun, though Verdun ran February to December 1916. Map B has an unlabelled gold (1916) dot at Verdun, and in Map A apr-1918 a grey dot appears in the same spot once the front has moved. So the Verdun symbol seems to be drawn underneath the thick front line. The same happens to the First Battle of the Aisne: it is a large dot in sep-1914, disappears under the front in nov-1914 and jan-1915, and reappears as a grey dot in jul-1917 after the line moves.",
+    "why": "July 1916 is the month students should see the Somme AND Verdun going on at once. That is the point about attrition. As it stands the map teaches that only the British battle mattered, and the most important French battle of the war never visibly appears on Map A.",
+    "severity": "slows it down",
+    "suggest": "Draw the fighting layers above the front-line layer, or offset the symbols, so no battle point is hidden by a line. Check every month for points hidden under lines.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "A",
+    "where": "Views apr-1918 and oct-1918 (\"Fighting this month\")",
+    "what": "In apr-1918 the only large red circle (near St Quentin) has no label. In oct-1918 the large red circle on the front near the Argonne/Verdun area also has no label; it collides with the \"Western Front, 10 October 1918\" label. In aug-1914 one of the two red circles near Mons is also unlabelled. The item description says each one is \"labelled with its name\".",
+    "why": "April 1918 (the German spring offensive) and October 1918 are the two months I'd most want students to stop on, and the map doesn't tell them what they are looking at without a click.",
+    "severity": "slows it down",
+    "suggest": "Force labels for \"Fighting this month\" (allow overlap or move the front-line label), or shorten front-line labels so battle names win.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "A",
+    "where": "Views apr-1918, may-1918, jun-1918, oct-1918 (Western Front line)",
+    "what": "From April to June 1918 the solid front line stops in Picardy, near Albert and Montdidier. North of that are only the dashed Somme advance (April) or two tiny Lys fragments with a long label floating over the coast (May, June). In oct-1918 the front stops near Cambrai, and in apr-1918 it also stops well short of Switzerland. The British and Belgian sector simply disappears. The pop-ups explain this, but the map view does not.",
+    "why": "A student moving the slider will see the front 'shrink' and conclude the war ended in the north or that the British left. That is the opposite of what happened in the Hundred Days. I can't count on students clicking every line to read the caveat.",
+    "severity": "slows it down",
+    "suggest": "Where a source map stops short, carry the last known line on in a lighter grey dashed style labelled \"front not shown on this date's source map\", or add a visible note in the legend. Place the Lys label next to its line.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "A",
+    "where": "Views may-1918 and jun-1918",
+    "what": "Between the 10 May and 10 June front lines the front jumps south to the Marne at Château-Thierry, but no battle on the map explains it. I see no large or grey symbol for the German Aisne offensive of 27 May 1918 (Third Battle of the Aisne). Instead May shows only \"Battle of Cantigny\" and June only \"Battle of Belleau Wood\", both small American actions. In oct-1918 I see no British, Canadian or Australian Hundred Days battle as fighting this month.",
+    "why": "For 1918 the battle set reads US-centred: Cantigny, Belleau Wood, St Mihiel, Meuse-Argonne. Meanwhile the large German, French and British actions that moved the line are missing or hard to find. Students should be able to explain why the line moved from the battles shown.",
+    "severity": "slows it down",
+    "suggest": "Check the 1918 battle list against the line changes. Add the Aisne (27 May to 6 June), the Matz (9 to 13 June, already named in the 28 June pop-up), the Lys (April) if missing, and a British/Commonwealth Hundred Days battle (e.g. Hindenburg Line, late September).",
+    "needsLiveMap": true
+  },
+  {
+    "map": "both",
+    "where": "Map A aug-1914 (red circle in northern Kamerun); Map B togoland-kamerun and north-west-africa (\"First attack on Garua\")",
+    "what": "Map A shows a large red 'fighting this month' circle at Garua in August 1914, but Map B colours \"First attack on Garua\" sky blue, which the legend says is 1915. The two maps disagree on the year. As I understand it, the first British attack on Garua was at the end of August 1914, and the 1915 action was the later siege.",
+    "why": "Accuracy of dates is the first thing I check. If two maps from the same data disagree, I can't trust either in front of students.",
+    "severity": "slows it down",
+    "suggest": "Check the StartDate of First attack on Garua and the Map B year rule. If a 1915 siege of Garua is a separate record, label it separately.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "B",
+    "where": "View western-front: labels \"First Battle of the Aisne\", \"Battle of Mons\"; view east-africa and tanga-popup: label \"Battle of Tanga\"",
+    "what": "Several labels sit next to the wrong-coloured dot. \"First Battle of the Aisne\" is placed beside a brown (1917) dot, so the 1914 point seems hidden under a 1917 one. \"Battle of Mons\" starts right at a sky-blue (1915) dot while its dark-blue dot is at the other end. In east-africa, \"Battle of Tanga\" sits on a gold (1916) dot while the dark-blue Tanga dots are to its right. Verdun (gold dot near the eastern bend) and the First Marne (dark-blue dot beside Belleau Wood) are unlabelled.",
+    "why": "On Map B colour is the date, so a student will read the year from the nearest dot. They'll say the First Aisne was in 1917 and Tanga in 1916. Verdun and the Marne are the two battles I'd most want labelled.",
+    "severity": "slows it down",
+    "suggest": "Offset points that share a place, put labels on a fixed side of their own symbol, and give priority labels to Verdun and First Marne.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "B",
+    "where": "View western-front (legend panel); description \"The legend lists them in order\"",
+    "what": "The open legend covers the right third of the Western Front view (Verdun to the Swiss border), and the \"1914 to March 1917\" group is pushed below the fold. Lines are listed newest-first (Armistice, spring 1918, 1917-18, 1914-17) while the year swatches are listed oldest-first. Dark blue (1914) and sky blue (1915) are hard to tell apart on small dots, e.g. Battle of Mons and Battle of Neuve Chapelle.",
+    "why": "Reading the legend is the whole task on Map B. If students have to scroll it, cover the map with it, and reverse the order halfway down, the 'change over time' message gets muddled.",
+    "severity": "minor",
+    "suggest": "List the line groups oldest-first to match the years. Use a more distinct 1915 colour, or add the year as text in the label (\"Battle of Mons, 1914\"). Have the Western Front bookmark leave room for the legend.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "B",
+    "where": "Views east-africa, north-west-africa, rising-popup (Chilembwe Rising, Volta-Bani War, Siege of Agadez (Kaocen revolt))",
+    "what": "On Map B every event is the same circle. The risings against colonial rule look exactly like battles between empires. Map A has a separate diamond for risings.",
+    "why": "African resistance to colonial rule during the war is one of the most valuable things in this data for a global course, and Map B hides it. I'd want students to see that some fighting in Africa was Africans against the empires, not only empire against empire.",
+    "severity": "minor",
+    "suggest": "Keep Map A's shapes on Map B (circle, square, diamond), with colour still for the year.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Pop-up \"Battle of Tanga\" (Map A tanga-popup, Map B tanga-popup)",
+    "what": "\"Fought between Britain, India and Germany.\" The German force at Tanga was mostly African askari of the Schutztruppe, and the British side was the Indian Army. The date \"November 3, 1914 to November 5, 1914\" may also be a day short: I usually see Tanga dated 2 to 5 November 1914.",
+    "why": "Naming only 'Germany' erases the African soldiers who did most of the fighting. That is the very point I'd use this map to make about the war in Africa. Dates need to match what students find in other sources.",
+    "severity": "minor",
+    "suggest": "E.g. \"Fought between the British Indian Army and German colonial forces (Schutztruppe, mostly African askari)\". Check the start date against the named sources. Apply the same check to other Africa records.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "All pop-ups (tanga-popup, front-popup, line-popup, stalemate-popup, june-popup, rising-popup)",
+    "what": "\"Lab note: verified\" shows to the reader at the bottom of the battle pop-ups. Every pop-up is cut off and needs scrolling (the Source line is half hidden). A blank white box appears below each pop-up and covers the map.",
+    "why": "Students will ask what 'lab note' means. The white box hides the very area they clicked. Small things, but they make it look unfinished in front of a class.",
+    "severity": "minor",
+    "suggest": "Remove the lab note from the public pop-up. Check the white box in the live viewer; it may be a capture artefact.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "A",
+    "where": "All Map A views (time slider)",
+    "what": "No time slider or current date is visible in any captured view. The only clue to the month is the date in the front-line label, and in the Africa and world views there is no line, so there is no date at all. Stepping one month at a time from August 1914 to November 1918 is about 51 steps.",
+    "why": "In a 90-minute block I can't have students click through 51 months, and screenshots or projected views need the date on screen. I'd want to jump to the turning points.",
+    "severity": "slows it down",
+    "suggest": "Make sure the slider and current date show on screen. Add bookmarks for key months (Aug 1914, Sep 1914, Jul 1916, Apr 1917, Mar-Apr 1918, Aug 1918, Nov 1918) so a class can jump.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "both",
+    "where": "Item pages (descriptions) of Map A and Map B",
+    "what": "Neither item page says which unit or standard the maps serve, or suggests a question for students. The descriptions explain the data well but don't offer any use.",
+    "why": "Each resource has to earn its block. I'd decide faster if the page named the unit (WWI causes, course and global impact) and gave one or two optional questions that use the evidence.",
+    "severity": "minor",
+    "suggest": "Add a short \"Possible uses\" line with a few optional, evidence-based questions, e.g. \"Compare the front in 1916 and 1918: what changed and what didn't?\" or \"Why did fighting in East Africa continue after 11 November 1918?\"",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Map A armistice (\"German occupation of Kasama\"); Map B east-africa, north-west-africa, rising-popup",
+    "what": "Africa is covered seriously: 39 of 62 points, with Togoland, Kamerun, South West Africa, East Africa, the Belgian capture of Tabora, Portuguese Naulila, the Senussi and Darfur, and risings (Chilembwe, Volta-Bani, Kaocen) with proper scholarly sources (McCracken for Chilembwe). The Armistice view showing Kasama occupied after 11 November is excellent.",
+    "why": "This is exactly the 'not just Europe' material my textbook lacks. The Kasama point alone makes a great discussion: the war did not end everywhere at 11 a.m.",
+    "severity": "works",
+    "suggest": "Keep this, and build the global framing on it.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Front-line pop-ups (front-popup, stalemate-popup, line-popup, june-popup); Map A jan-1915 to jul-1917 vs apr-1918 to oct-1918; Map B western-front",
+    "what": "The front lines come from named 1918 maps, and each pop-up says what the line leaves out and how far it can be trusted (e.g. \"Near Ypres the source map shows only the later line\"). The slider shows the long stalemate clearly, then the 1918 movement. Map B's stacked lines from Reims to Switzerland make the stalemate visible at a glance.",
+    "why": "This is real evidence work: students can ask where a line came from and how reliable it is, not just look up a fact. It also shows change over time rather than one textbook snapshot. The wording is technical (catalogue numbers, \"median of about 4 km\"), but I can work with that.",
+    "severity": "works",
+    "suggest": "Consider a one-sentence plain-language opener on each front pop-up for 9th-10th graders, keeping the detail below it.",
+    "needsLiveMap": false
+  }
+]

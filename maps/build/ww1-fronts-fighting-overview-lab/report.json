@@ -1,0 +1,80 @@
+{
+ "tool": "Map builder 1.10",
+ "spec": "maps/specs/ww1-fronts-fighting-overview-lab.json",
+ "specId": "ww1-fronts-fighting-overview-lab",
+ "specVersion": "0.1.0",
+ "built": "2026-11-29T21:26:46Z",
+ "webmapFingerprint": "f3fac7bfbdc2b768459b78c9123c2f97972c8dc2",
+ "itemFingerprint": "d625aeea488df8411807e1e7086f342ab2b1df44",
+ "checked": [
+  "basemap is public and not CARTO",
+  "every source layer is readable and every field the spec uses exists"
+ ],
+ "warnings": [],
+ "tested": {
+  "tool": "Map test 1.2",
+  "sdk": "5.2",
+  "when": "2026-11-29T21:29:28Z",
+  "timeZone": "America/Chicago",
+  "webmapFingerprint": "f3fac7bfbdc2b768459b78c9123c2f97972c8dc2",
+  "pass": true,
+  "checks": [
+   {
+    "name": "whole-map",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "western-front",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "east-africa",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "tanga-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "line-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "stalemate-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "june-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "togoland-kamerun",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "south-west-africa",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "north-west-africa",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "rising-popup",
+    "pass": true,
+    "failures": []
+   }
+  ],
+  "checker": null
+ }
+}

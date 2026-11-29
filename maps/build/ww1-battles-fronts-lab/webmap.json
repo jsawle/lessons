@@ -55,7 +55,7 @@
     "popupElements": [
      {
       "type": "text",
-      "text": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p><i>{Theatre}. Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p><p>Lab note: {DateCheck}</p>"
+      "text": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p><i>{Theatre}. Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>"
      }
     ],
     "showAttachments": false,
@@ -65,173 +65,7 @@
       "name": "when",
       "title": "When",
       "returnType": "string",
-      "expression": "function fmt(d) {\n  if (IsEmpty(d)) { return ''; }\n  var t = TypeOf(d);\n  if (t == 'Date') { return Text(ToUTC(d), 'MMMM D, Y'); }\n  if (t == 'DateOnly') { return Text(d, 'MMMM D, Y'); }\n  var p = Split(d, '-');\n  var m = ['January','February','March','April','May','June','July','August','September','October','November','December'];\n  return m[Number(p[1]) - 1] + ' ' + Text(Number(p[2])) + ', ' + p[0];\n}\nfunction monthOf(d) {\n  var s = fmt(d); var parts = Split(s, ' ');\n  return parts[0] + ' ' + parts[2];\n}\nvar a = $feature.StartDate; var b = $feature.EndDate;\nif ($feature.DatePrecision == 'month') { var ma = monthOf(a); var mb = monthOf(b); return IIf(ma == mb, ma, ma + ' to ' + mb); }\nif ($feature.DatePrecision == 'approximate') { return 'About ' + fmt(a) + ' to ' + fmt(b); }\nvar fa = fmt(a); var fb = fmt(b);\nreturn IIf(fa == fb, fa, fa + ' to ' + fb);"
-     },
-     {
-      "name": "src2",
-      "title": "Second source",
-      "returnType": "string",
-      "expression": "return IIf(IsEmpty($feature.Source2), '', '; ' + $feature.Source2);"
-     }
-    ]
-   }
-  },
-  {
-   "id": "lyr58ad8cfc663",
-   "title": "Fighting this month",
-   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_3_0/FeatureServer/0",
-   "itemId": "3efe135048004e31a9222c5172a7b50f",
-   "layerType": "ArcGISFeatureLayer",
-   "visibility": true,
-   "opacity": 1,
-   "showLabels": true,
-   "timeAnimation": true,
-   "layerDefinition": {
-    "drawingInfo": {
-     "renderer": {
-      "type": "uniqueValue",
-      "field1": "Kind",
-      "uniqueValueInfos": [
-       {
-        "value": "Battle, siege or raid",
-        "label": "Battle, siege or raid",
-        "symbol": {
-         "type": "esriSMS",
-         "style": "esriSMSCircle",
-         "color": [
-          178,
-          24,
-          43,
-          255
-         ],
-         "size": 12,
-         "outline": {
-          "type": "esriSLS",
-          "style": "esriSLSSolid",
-          "color": [
-           255,
-           255,
-           255,
-           255
-          ],
-          "width": 1.25
-         }
-        }
-       },
-       {
-        "value": "Capture or surrender",
-        "label": "Capture or surrender",
-        "symbol": {
-         "type": "esriSMS",
-         "style": "esriSMSSquare",
-         "color": [
-          33,
-          102,
-          172,
-          255
-         ],
-         "size": 11,
-         "outline": {
-          "type": "esriSLS",
-          "style": "esriSLSSolid",
-          "color": [
-           255,
-           255,
-           255,
-           255
-          ],
-          "width": 1.25
-         }
-        }
-       },
-       {
-        "value": "Rising against colonial rule",
-        "label": "Rising against colonial rule",
-        "symbol": {
-         "type": "esriSMS",
-         "style": "esriSMSDiamond",
-         "color": [
-          118,
-          42,
-          131,
-          255
-         ],
-         "size": 14,
-         "outline": {
-          "type": "esriSLS",
-          "style": "esriSLSSolid",
-          "color": [
-           255,
-           255,
-           255,
-           255
-          ],
-          "width": 1.25
-         }
-        }
-       }
-      ]
-     },
-     "labelingInfo": [
-      {
-       "labelExpressionInfo": {
-        "expression": "$feature.Name"
-       },
-       "labelPlacement": "esriServerPointLabelPlacementCenterLeft",
-       "symbol": {
-        "type": "esriTS",
-        "color": [
-         26,
-         26,
-         26,
-         255
-        ],
-        "font": {
-         "family": "Noto Sans",
-         "size": 9,
-         "weight": "bold"
-        },
-        "horizontalAlignment": "center",
-        "verticalAlignment": "baseline",
-        "haloColor": [
-         255,
-         255,
-         255,
-         230
-        ],
-        "haloSize": 1.5
-       },
-       "minScale": 0,
-       "maxScale": 0,
-       "repeatLabel": false
-      }
-     ]
-    },
-    "timeInfo": {
-     "startTimeField": "ShowFrom",
-     "timeExtent": [
-      -1748044800000,
-      -1613865600000
-     ],
-     "endTimeField": "ShowTo"
-    }
-   },
-   "popupInfo": {
-    "title": "{Name}",
-    "popupElements": [
-     {
-      "type": "text",
-      "text": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p><i>{Theatre}. Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p><p>Lab note: {DateCheck}</p>"
-     }
-    ],
-    "showAttachments": false,
-    "fieldInfos": [],
-    "expressionInfos": [
-     {
-      "name": "when",
-      "title": "When",
-      "returnType": "string",
-      "expression": "function fmt(d) {\n  if (IsEmpty(d)) { return ''; }\n  var t = TypeOf(d);\n  if (t == 'Date') { return Text(ToUTC(d), 'MMMM D, Y'); }\n  if (t == 'DateOnly') { return Text(d, 'MMMM D, Y'); }\n  var p = Split(d, '-');\n  var m = ['January','February','March','April','May','June','July','August','September','October','November','December'];\n  return m[Number(p[1]) - 1] + ' ' + Text(Number(p[2])) + ', ' + p[0];\n}\nfunction monthOf(d) {\n  var s = fmt(d); var parts = Split(s, ' ');\n  return parts[0] + ' ' + parts[2];\n}\nvar a = $feature.StartDate; var b = $feature.EndDate;\nif ($feature.DatePrecision == 'month') { var ma = monthOf(a); var mb = monthOf(b); return IIf(ma == mb, ma, ma + ' to ' + mb); }\nif ($feature.DatePrecision == 'approximate') { return 'About ' + fmt(a) + ' to ' + fmt(b); }\nvar fa = fmt(a); var fb = fmt(b);\nreturn IIf(fa == fb, fa, fa + ' to ' + fb);"
+      "expression": "function fmt(d) {\n  if (IsEmpty(d)) { return ''; }\n  var t = TypeOf(d);\n  if (t == 'Date') { return Text(ToUTC(d), 'D MMMM Y'); }\n  if (t == 'DateOnly') { return Text(d, 'D MMMM Y'); }\n  var p = Split(d, '-');\n  var m = ['January','February','March','April','May','June','July','August','September','October','November','December'];\n  return Text(Number(p[2])) + ' ' + m[Number(p[1]) - 1] + ' ' + p[0];\n}\nfunction monthOf(d) {\n  var s = fmt(d); var parts = Split(s, ' ');\n  return parts[0] + ' ' + parts[2];\n}\nvar a = $feature.StartDate; var b = $feature.EndDate;\nif ($feature.DatePrecision == 'month') { var ma = monthOf(a); var mb = monthOf(b); return IIf(ma == mb, ma, ma + ' to ' + mb); }\nif ($feature.DatePrecision == 'approximate') { return 'About ' + fmt(a) + ' to ' + fmt(b); }\nvar fa = fmt(a); var fb = fmt(b);\nreturn IIf(fa == fb, fa, fa + ' to ' + fb);"
      },
      {
       "name": "src2",
@@ -321,7 +155,8 @@
        },
        "minScale": 0,
        "maxScale": 0,
-       "repeatLabel": false
+       "repeatLabel": false,
+       "deconflictionStrategy": "none"
       }
      ]
     },
@@ -349,7 +184,173 @@
       "name": "when",
       "title": "When shown",
       "returnType": "string",
-      "expression": "function fmt(d) {\n  if (IsEmpty(d)) { return ''; }\n  var t = TypeOf(d);\n  if (t == 'Date') { return Text(ToUTC(d), 'MMMM D, Y'); }\n  if (t == 'DateOnly') { return Text(d, 'MMMM D, Y'); }\n  var p = Split(d, '-');\n  var m = ['January','February','March','April','May','June','July','August','September','October','November','December'];\n  return m[Number(p[1]) - 1] + ' ' + Text(Number(p[2])) + ', ' + p[0];\n}\nvar fa = fmt($feature.ShowFrom); var fb = fmt($feature.ShowTo);\nreturn IIf(fa == fb, fa, fa + ' to ' + fb);"
+      "expression": "function fmt(d) {\n  if (IsEmpty(d)) { return ''; }\n  var t = TypeOf(d);\n  if (t == 'Date') { return Text(ToUTC(d), 'D MMMM Y'); }\n  if (t == 'DateOnly') { return Text(d, 'D MMMM Y'); }\n  var p = Split(d, '-');\n  var m = ['January','February','March','April','May','June','July','August','September','October','November','December'];\n  return Text(Number(p[2])) + ' ' + m[Number(p[1]) - 1] + ' ' + p[0];\n}\nvar fa = fmt($feature.ShowFrom); var fb = fmt($feature.ShowTo);\nreturn IIf(fa == fb, fa, fa + ' to ' + fb);"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lyr58ad8cfc663",
+   "title": "Fighting this month",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_3_0/FeatureServer/0",
+   "itemId": "3efe135048004e31a9222c5172a7b50f",
+   "layerType": "ArcGISFeatureLayer",
+   "visibility": true,
+   "opacity": 1,
+   "showLabels": true,
+   "timeAnimation": true,
+   "layerDefinition": {
+    "drawingInfo": {
+     "renderer": {
+      "type": "uniqueValue",
+      "field1": "Kind",
+      "uniqueValueInfos": [
+       {
+        "value": "Battle, siege or raid",
+        "label": "Battle, siege or raid",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSCircle",
+         "color": [
+          178,
+          24,
+          43,
+          255
+         ],
+         "size": 12,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           255,
+           255,
+           255,
+           255
+          ],
+          "width": 2
+         }
+        }
+       },
+       {
+        "value": "Capture or surrender",
+        "label": "Capture or surrender",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSSquare",
+         "color": [
+          33,
+          102,
+          172,
+          255
+         ],
+         "size": 11,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           255,
+           255,
+           255,
+           255
+          ],
+          "width": 2
+         }
+        }
+       },
+       {
+        "value": "Rising against colonial rule",
+        "label": "Rising against colonial rule",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSDiamond",
+         "color": [
+          118,
+          42,
+          131,
+          255
+         ],
+         "size": 14,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           255,
+           255,
+           255,
+           255
+          ],
+          "width": 2
+         }
+        }
+       }
+      ]
+     },
+     "labelingInfo": [
+      {
+       "labelExpressionInfo": {
+        "expression": "$feature.Name"
+       },
+       "labelPlacement": "esriServerPointLabelPlacementCenterLeft",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         26,
+         26,
+         26,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "bold"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 0,
+       "maxScale": 0,
+       "repeatLabel": false
+      }
+     ]
+    },
+    "timeInfo": {
+     "startTimeField": "ShowFrom",
+     "timeExtent": [
+      -1748044800000,
+      -1613865600000
+     ],
+     "endTimeField": "ShowTo"
+    }
+   },
+   "popupInfo": {
+    "title": "{Name}",
+    "popupElements": [
+     {
+      "type": "text",
+      "text": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p><i>{Theatre}. Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>"
+     }
+    ],
+    "showAttachments": false,
+    "fieldInfos": [],
+    "expressionInfos": [
+     {
+      "name": "when",
+      "title": "When",
+      "returnType": "string",
+      "expression": "function fmt(d) {\n  if (IsEmpty(d)) { return ''; }\n  var t = TypeOf(d);\n  if (t == 'Date') { return Text(ToUTC(d), 'D MMMM Y'); }\n  if (t == 'DateOnly') { return Text(d, 'D MMMM Y'); }\n  var p = Split(d, '-');\n  var m = ['January','February','March','April','May','June','July','August','September','October','November','December'];\n  return Text(Number(p[2])) + ' ' + m[Number(p[1]) - 1] + ' ' + p[0];\n}\nfunction monthOf(d) {\n  var s = fmt(d); var parts = Split(s, ' ');\n  return parts[0] + ' ' + parts[2];\n}\nvar a = $feature.StartDate; var b = $feature.EndDate;\nif ($feature.DatePrecision == 'month') { var ma = monthOf(a); var mb = monthOf(b); return IIf(ma == mb, ma, ma + ' to ' + mb); }\nif ($feature.DatePrecision == 'approximate') { return 'About ' + fmt(a) + ' to ' + fmt(b); }\nvar fa = fmt(a); var fb = fmt(b);\nreturn IIf(fa == fb, fa, fa + ' to ' + fb);"
+     },
+     {
+      "name": "src2",
+      "title": "Second source",
+      "returnType": "string",
+      "expression": "return IIf(IsEmpty($feature.Source2), '', '; ' + $feature.Source2);"
      }
     ]
    }
@@ -384,7 +385,7 @@
   "latestWkid": 3857
  },
  "authoringApp": "Map builder",
- "authoringAppVersion": "1.9",
+ "authoringAppVersion": "1.10",
  "version": "2.38",
  "initialState": {
   "viewpoint": {

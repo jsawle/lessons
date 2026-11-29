@@ -1,0 +1,101 @@
+[
+  {
+    "map": "B",
+    "where": "View western-front: legend 'March 1917 to March 1918 / Front line, March 1917 to March 1918' (brown) and 'German offensives, spring 1918 / Front line, 28 June 1918' (raspberry); also the 'Furthest German advance, March and April 1918' dashed line",
+    "what": "In the colour-blind copy the brown 1917 front and the raspberry June 1918 front both come out as muddy olive/grey-brown, about the same darkness. Both are solid and thick, and they run side by side and on top of each other from the Somme to the Aisne and then down to Switzerland. Neither line has a label on the map in this view; only the black 'Armistice, 11 Nov 1918' line does, even though the description says 'each line is labelled with its date'. The raspberry dashed 1918 advance near Arras also turns grey and could be either year.",
+    "why": "I can't tell which front is 1917 and which is June 1918 just by looking, and that's the main point of the lines on this map. If the teacher says 'look at the pink line', I can't find it. The only way is to click each line and read the pop-up.",
+    "severity": "stops the use",
+    "suggest": "Put a date label along every front line at this zoom, as Map A does ('Western Front, March 1917 to March 1918', 'Front, 28 June 1918'). Also make 1917 and 1918 differ by more than hue: for example a very dark 1917 line against a light/bright 1918 line, a double or cased line for one of them, or a different width.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "B",
+    "where": "Legend 'Year the fighting began' 1917 (brown) vs 1918 (raspberry); views whole-map, western-front, east-africa, togoland-kamerun, north-west-africa",
+    "what": "In the colour-blind copies, 1917 dots look dark olive and 1918 dots look mid grey-brown. In the legend the two swatches are next to each other and I can just about see a difference. On the map they're small dots with dark outlines and the difference mostly goes. Examples: Battle of Arras (1917) vs Battle of Amiens and Battle of Cantigny (1918) in western-front; Battle of Mahiwa and Action at Ngomano (1917) vs German attack on Abercorn, German occupation of Kasama and Battle of Namacurra (1918) in east-africa. In whole-map the cluster on the Western Front is just a dark blob. 1914 (dark blue), 1915 (light blue) and 1916 (gold) are fine because they differ in lightness or are yellow.",
+    "why": "'Colour is the date' is how this map works, and the last two years look the same to me. On a Chromebook screen in a bright classroom it would be worse. I'd have to click every brown-ish dot to read its date.",
+    "severity": "slows it down",
+    "suggest": "Pick a 1918 colour that is clearly lighter or brighter than 1917 for red-green colour-blind viewers (e.g. a light pink/orange against a dark brown), or use a single dark-to-light (or blue-to-yellow) sequence for the five years so each year has its own lightness. Adding the year to every label ('Battle of Amiens, 1918') would also fix it without colour.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "B",
+    "where": "Item page, Description: 'Blue is 1914, brown 1917 and raspberry 1918 ... 1915 is sky blue and 1916 gold'",
+    "what": "The description explains the years by colour names. 'Brown' and 'raspberry' are the two I can't tell apart, and 'blue' vs 'sky blue' is only a lightness difference.",
+    "why": "If a worksheet or a teacher uses these words ('find the raspberry dots'), I'm stuck. Colour names are what people around me use, and they don't work for me.",
+    "severity": "minor",
+    "suggest": "Describe the key as darkest = 1914 to lightest = 1918 (or whatever order is chosen), and say that labels and pop-ups give the year. Don't rely on colour words in any sheet written for this map.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "A",
+    "where": "Views may-1918 (Battle of Cantigny), jun-1918 (Battle of Belleau Wood), jul-1917 (Third Battle of Ypres), oct-1918 (unlabelled circle on the front), armistice (Meuse-Argonne Offensive)",
+    "what": "The 'Battle, siege or raid' circle is red and the front line is dark red. When the battle sits on the front line, which happens a lot, the circle nearly disappears into the line. In the colour-blind copies both turn the same olive-brown, and Cantigny, Belleau Wood and Passchendaele look like small bumps on the line rather than separate symbols.",
+    "why": "I'd miss which battles are happening this month. The battles are exactly what the slider is meant to show, and they're always right on the front.",
+    "severity": "slows it down",
+    "suggest": "Give the current-month circles a thick white outline/halo, or make the front line a different lightness (e.g. black or dark grey) so the battle symbols are a different colour family from the line.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "A",
+    "where": "Views apr-1918 (big circle north of the front, no label), oct-1918 (circle under the 'Western Front, 10 October 1918' label), aug-1914 (second Mons circle and the circle in Kamerun have no label)",
+    "what": "The description says the large 'fighting this month' symbols are 'each labelled with its name', but in these views some aren't. In oct-1918 the line label runs right through the battle circle.",
+    "why": "For me the name next to a symbol is the backup when colour lets me down. With no label I have to click, and I'm not sure which of the touching symbols I clicked.",
+    "severity": "slows it down",
+    "suggest": "Make every current-month symbol show its label (allow overlap for that layer, or put the front-line label lower in the drawing order) and keep line labels off the battle symbols.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "both",
+    "where": "Map A legend 'Battle, siege or raid' (red circle), 'Capture or surrender' (blue square) vs Map B legend '1914' (dark blue circle), '1918' (raspberry circle)",
+    "what": "The same colours mean different things on the two maps. Red/dark red in Map A means 'this month' and the front line, while raspberry in Map B means 1918. Blue in Map A is a capture, and blue in Map B is 1914. Map B also draws captures and risings as circles (e.g. Surrender of Kamina wireless station, Chilembwe Rising), where Map A uses squares and diamonds.",
+    "why": "Moving between the two maps, I'd carry over 'blue = capture' and get it wrong. And I can already only half-trust the reds. The shapes are what I rely on, and Map B drops them.",
+    "severity": "minor",
+    "suggest": "Keep Map A's shapes (circle, square, diamond) in Map B so the type is still readable when colour shows the year, and avoid reusing Map A's red and blue for unrelated meanings if possible.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "B",
+    "where": "View western-front: legend panel",
+    "what": "The legend panel stops after 'March 1917 to March 1918 / Front line, March 1917 to March 1918', with blank white space below. The '1914 to March 1917' section (the wide blue front line and the blue dashed 'Furthest German advance, September 1914') isn't visible, though it's in the legend text.",
+    "why": "The blue lines are the ones I can read most easily, and their key is hidden. I'd guess what they are.",
+    "severity": "slows it down",
+    "suggest": "Check the legend scrolls or fits on a 1200x800 Chromebook screen, and maybe put the 1914 section higher, or shorten the entries so all sections fit.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "both",
+    "where": "All pop-up views: Map A tanga-popup, front-popup; Map B tanga-popup, line-popup, stalemate-popup, june-popup, rising-popup",
+    "what": "Every pop-up has a big empty white box under it that covers the map, and the pop-up text is cut off at the bottom ('Lab note: verified' and 'Good at Europe or region scale...' only half show; in Map A front-popup the cut-off text overlaps the front-line label). The cyan highlight on the clicked feature is pale and close to the light-blue 1915 dots; in the colour-blind copy it's hard to see what got selected (e.g. Map B line-popup by Battle of Neuve Chapelle).",
+    "why": "Pop-ups are my way of checking the year and type when colour fails, so they need to be easy to use. The white box hides the dots I'm trying to compare.",
+    "severity": "slows it down",
+    "suggest": "Fix the empty white panel and let the pop-up size to its text or dock it to the side. Use a dark or thicker selection outline rather than cyan.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "B",
+    "where": "View east-africa: label 'Battle of Tanga'",
+    "what": "The 'Battle of Tanga' label sits over a gold (1916) dot, while Tanga's own dark-blue 1914 dot is to the right with a light-blue dot on top of it. Several dots have no label (Togoland-kamerun: the 1918 dot east of Kamina and a 1916 dot south-east of Duala).",
+    "why": "If I'm told 'Tanga was in 1914, find it', the nearest dot to the word is the wrong year. When I can't trust colour, the labels have to be next to the right dot.",
+    "severity": "minor",
+    "suggest": "Place labels so they touch their own symbol, and label every fighting point at regional bookmarks.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "A",
+    "where": "View armistice: legend 'Western Front' (solid 'Front line', dashed 'Furthest German advance'), 'Fighting this month' (circle, square, diamond), 'Fighting in earlier months' (small grey dot)",
+    "what": "This legend works for me. Battle, capture and rising use different shapes, so even though the blue square and purple diamond both look blue in the colour-blind copy (German occupation of Kasama is clearly a square), I can tell them apart. 'This month' vs 'earlier' is big and coloured vs small and grey, which is a size and lightness difference, not red/green. The front line vs the furthest advance is solid vs dashed.",
+    "why": "None of the meanings in Map A depend only on colour. That's what I need.",
+    "severity": "works",
+    "suggest": "Keep this approach and copy it into Map B.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Map A front lines (e.g. 'Western Front, late 1914 to March 1917', 'Western Front, 10 May 1918'); Map B 'Armistice, 11 Nov 1918' line; all pop-up date lines",
+    "what": "In Map A each front line has its name and date written along it, and the black Armistice line in Map B has one too. Every pop-up starts with the dates in words ('November 3, 1914 to November 5, 1914').",
+    "why": "Words on the line and dates in the pop-up mean I don't need to read colour at all. Where this is done, I can use the map like anyone else.",
+    "severity": "works",
+    "suggest": "Do the same for every line and point in Map B.",
+    "needsLiveMap": false
+  }
+]

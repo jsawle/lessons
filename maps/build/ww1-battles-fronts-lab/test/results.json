@@ -2,7 +2,7 @@
  "tool": "Map test 1.2",
  "timeZone": "America/Chicago",
  "sdk": "ArcGIS Maps SDK for JavaScript 5.2",
- "webmapFingerprint": "78c5b747b4d6cb063a0785bc7c46e2b843a99df8",
+ "webmapFingerprint": "6d94734fba75787032323bb7db371ad1897f9972",
  "results": [
   {
    "name": "aug-1914",
@@ -106,14 +106,14 @@
    "pass": true,
    "failures": [],
    "popup": null,
-   "legend": "Western Front\n\tFront line\n\n\tFurthest German advance\nFighting this month\n\tBattle, siege or raid\n\n\tCapture or surrender\n\n\tRising against colonial rule\nFighting in earlier months\n\tFighting in an earlier month"
+   "legend": "Fighting this month\n\tBattle, siege or raid\n\n\tCapture or surrender\n\n\tRising against colonial rule\nWestern Front\n\tFront line\n\n\tFurthest German advance\nFighting in earlier months\n\tFighting in an earlier month"
   },
   {
    "name": "tanga-popup",
    "question": "Open the Battle of Tanga",
    "pass": true,
    "failures": [],
-   "popup": "Battle of Tanga\n\nNovember 3, 1914 to November 5, 1914\n\nBritish-Indian amphibious landing at the port of Tanga is defeated by a much smaller German force.\n\nFought between Britain, India and Germany.\n\nAfrica — East and Central Africa. Shown at: Tanga.\n\nSource: National Army Museum, First World War timeline data (ww1.nam.ac.uk); 1914-1918-online — Tanga, Battle of\n\nLab note: verified",
+   "popup": "Battle of Tanga\n\n3 November 1914 to 5 November 1914\n\nBritish-Indian amphibious landing at the port of Tanga is defeated by a much smaller German force.\n\nFought between Britain, India and Germany.\n\nAfrica — East and Central Africa. Shown at: Tanga.\n\nSource: National Army Museum, First World War timeline data (ww1.nam.ac.uk); 1914-1918-online — Tanga, Battle of",
    "legend": null
   },
   {
@@ -121,7 +121,7 @@
    "question": "Open the 1917 to 1918 front",
    "pass": true,
    "failures": [],
-   "popup": "Western Front, March 1917 to March 1918\n\nShown on the map: March 16, 1917 to March 20, 1918\n\nThe front after the German withdrawal to the Hindenburg Line (16 March to early April 1917), as the source map shows it in February 1918, before the German spring offensive of 21 March 1918. The 1917 battles of Arras, Messines, Passchendaele and Cambrai moved parts of it by up to about 10 km, so for spring to December 1917 it is approximate. A US Army map of the front on 21 March 1918 (Truman Library M549) agrees with it to within about 3 km.\n\nGood at Europe or region scale; not for village-level zoom.\n\nSource: The Western Theatre of the European War, 1918 edition, by Prof. B. Barrecchia, published by the Société Editrice Géographique, Paris (scale 1:500,000). Harry S. Truman Library & Museum, M1236",
+   "popup": "Western Front, March 1917 to March 1918\n\nShown on the map: 16 March 1917 to 20 March 1918\n\nThe front after the German withdrawal to the Hindenburg Line (16 March to early April 1917), as the source map shows it in February 1918, before the German spring offensive of 21 March 1918. The 1917 battles of Arras, Messines, Passchendaele and Cambrai moved parts of it by up to about 10 km, so for spring to December 1917 it is approximate. A US Army map of the front on 21 March 1918 (Truman Library M549) agrees with it to within about 3 km.\n\nGood at Europe or region scale; not for village-level zoom.\n\nSource: The Western Theatre of the European War, 1918 edition, by Prof. B. Barrecchia, published by the Société Editrice Géographique, Paris (scale 1:500,000). Harry S. Truman Library & Museum, M1236",
    "legend": null
   }
  ]

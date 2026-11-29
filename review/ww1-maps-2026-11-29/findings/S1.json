@@ -1,0 +1,155 @@
+[
+  {
+    "map": "A",
+    "where": "All Map A views (aug-1914 to armistice)",
+    "what": "I can't see a time slider in any of the pictures. The item page says to 'move the time slider a month at a time', but all I see is the + / - buttons and the legend button. I don't know where to click to change the month, or which month I'm on.",
+    "why": "The whole map depends on the slider. If I can't find it, I'm stuck on one month and have to ask for help, which is the first thing I'd give up on.",
+    "severity": "stops the use",
+    "suggest": "Make sure the slider shows on screen when the map opens, with the current month written big next to it (for example 'November 1914'). If it's hidden behind a button, add a short line at the top saying where to find it.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "both",
+    "where": "Basemap in every view (aug-1914, sep-1914, whole-map, western-front, togoland-kamerun, east-africa)",
+    "what": "The map has no country names and no city names. I can see the battles, but I can't tell which country is France or Belgium, or where Germany is. In Africa the pop-ups and description say Togoland, Kamerun, German South West Africa and Nyasaland, and none of those names are on the map.",
+    "why": "If I don't know where France is, the Western Front is just a squiggly red line. I can't answer 'which countries was the fighting in?' without opening another map or asking.",
+    "severity": "slows it down",
+    "suggest": "Use a basemap with country names, or add a few labels: France, Belgium, Germany, the English Channel, and the old colony names with today's country names beside them (for example 'Kamerun (now Cameroon)').",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Every pop-up picture (Map A tanga-popup, front-popup; Map B tanga-popup, line-popup, stalemate-popup, june-popup, rising-popup)",
+    "what": "Under each pop-up there's a big empty white box covering the map. The pop-up text is cut off at the bottom: 'Lab note: verified' is half hidden, and in the line pop-ups the 'Good at Europe or region scale...' and Source lines get chopped.",
+    "why": "It looks broken. I'd think the page hadn't loaded, and I wouldn't know I'm supposed to scroll inside the pop-up.",
+    "severity": "slows it down",
+    "suggest": "Check on a Chromebook whether the white box shows in the live map. Make the pop-up short enough to fit without scrolling, or put the most important line first so the cut-off part doesn't matter.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "both",
+    "where": "Front-line pop-ups: Map A front-popup ('Western Front, March 1917 to March 1918'); Map B stalemate-popup, line-popup, june-popup",
+    "what": "Each one is a long block of small text (about 60 to 80 words). Words that stopped me: 'withdrawal', 'Hindenburg Line', 'approximate', 'median', 'source map', 'annotations', 'offensive', 'amphibious' (in Tanga). Sentences like 'Shown from 9 April to 19 July because none of the front-line maps used for that time reach this far north; the first that does (20 July) is shown after it' I had to read three times and still didn't get.",
+    "why": "When the text is this long I stop reading and close it. The part I need (where the front was and when) is buried in information about the old maps that I don't need.",
+    "severity": "slows it down",
+    "suggest": "Start with one short sentence I can read, for example 'Where the armies faced each other from March 1917 to March 1918.' Then add 'What changed: ...' in one line. Move the notes about the source maps and their accuracy down to a smaller 'About this line' part at the end.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Battle pop-ups: Tanga (both maps), Chilembwe Rising (Map B)",
+    "what": "The top of these is good: the name, the dates, then one sentence about what happened. But then there's 'Africa — East and Central Africa. Shown at: Tanga.', a long Source line with a link, and 'Lab note: verified'. I don't know what 'Lab note' or 'verified' means. 'Fought between Followers of John Chilembwe and Britain (Nyasaland government)' is hard to read.",
+    "why": "I can use the first two lines, but the rest is clutter, and I'll wonder if I'm meant to write down the source or the lab note.",
+    "severity": "minor",
+    "suggest": "Keep the date line and the 'what happened' sentence. Take 'Lab note' out of what students see. Shorten 'Fought between' to plain words (for example 'Who fought: John Chilembwe's followers against the British').",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Dates in pop-ups (front-popup, stalemate-popup, line-popup, june-popup)",
+    "what": "The heading line says 'March 16, 1917' but the paragraph underneath says '16 March 1917'. 'Western Front, 28 June 1918' is the title and 'Front on June 28, 1918' is the line under it. The two ways of writing dates are mixed in the same pop-up.",
+    "why": "I have to think about whether these are different dates. It's one more thing that slows me down.",
+    "severity": "minor",
+    "suggest": "Write every date the same way, the US way I'm used to (June 28, 1918).",
+    "needsLiveMap": false
+  },
+  {
+    "map": "A",
+    "where": "Views aug-1914, apr-1918, oct-1918; Map B togoland-kamerun and east-africa",
+    "what": "Some big symbols have no name next to them. In aug-1914 there's a second red dot next to 'Battle of Mons' and a red dot in central Africa with no label. In apr-1918 the big red dot in the middle has no name. In oct-1918 the red dot is under the line label, and that label is squashed ('WesternFront,10 October 1918'). In Map B togoland-kamerun a raspberry dot and a gold dot have no names, and in east-africa the gold dots near Longido and Tanga have no names either.",
+    "why": "The description says each one is labelled, so I'd think I missed something. In April 1918 the only battle that month has no name, so I can't say what happened without clicking.",
+    "severity": "slows it down",
+    "suggest": "Make sure the big 'this month' symbols always show their name, even if a grey dot or a line label has to give way. Move the front-line label so it doesn't sit on top of a battle.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "A",
+    "where": "View aug-1918 (slider on 11 August 1918), line label 'Western Front, 30 July 1918'",
+    "what": "The slider is on August, but the line says 30 July. In may-1918 and jun-1918 the line says 10 May and 10 June, which is close. In August the label shows a different month.",
+    "why": "If my question is 'where was the front in August 1918?' I'd write July because that's what the map says, and I'd be confused about which one is right.",
+    "severity": "slows it down",
+    "suggest": "Use the line from the same month the slider shows, or change the label to say 'front line closest to this date: 30 July 1918'.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "A",
+    "where": "Views jan-1915 (and other quiet months), sep-1914",
+    "what": "In jan-1915 the Western Front view only has the red line and a few grey dots. There's nothing big or labelled. In sep-1914 there's only a dashed 'Furthest German advance' line and no solid front line, and the First Battle of the Aisne dot is north of the dashed line.",
+    "why": "On a quiet month I'd think the map hadn't loaded or I'd done it wrong. In September 1914 I don't understand why the battle is on the 'wrong' side of the line, or where the front actually was.",
+    "severity": "minor",
+    "suggest": "When a month has no new fighting in view, something on screen could say 'No big battles here this month', or the lesson could warn about it. For September 1914, a short label like 'Germans pushed back from here' on the dashed line would help.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "A",
+    "where": "Time slider, item page 'Time slider' paragraph",
+    "what": "From August 1914 to November 1918 one month at a time is about 52 clicks. The description also says it 'lands on the 11th of each month' and 'a battle at the end of a month appears from that month's first step', which I don't understand.",
+    "why": "On a slow school Chromebook, clicking through 52 months and waiting each time could take most of a lesson, before I've written anything.",
+    "severity": "slows it down",
+    "suggest": "Give a short list of months worth stopping on (or bookmarks for them), so I don't have to step through every month. Cut the 'lands on the 11th' detail from what students read.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "B",
+    "where": "View western-front and its legend",
+    "what": "There are five or six coloured lines on top of each other (thick blue, brown, raspberry, black, dashed blue, dashed raspberry), plus lots of dots and labels. Labels like 'Battle of Mons', 'First Battle of the Aisne' and 'Meuse-Argonne Offensive' sit right on the lines. The legend covers the right third of the map and hides where the lines go towards Switzerland. The last legend section ('1914 to March 1917', with the blue line) is cut off, so I have to scroll to find out what the thick blue line is.",
+    "why": "The thick blue line is the first thing I see, and its meaning isn't on screen. It's too much at once. I'd give up trying to work out which line is which.",
+    "severity": "slows it down",
+    "suggest": "Open with just one or two lines on, and say 'turn on the next line' as a step. Put the legend in time order (1914 first, at the top) so the blue line's meaning shows without scrolling. Keep labels off the lines.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "B",
+    "where": "Legend headings: 'German offensives, spring 1918' containing 'Front line, 28 June 1918'; 'Fighting, by the year it began' / 'Year the fighting began'",
+    "what": "June isn't spring, so I don't get why the 28 June line is under 'spring 1918'. The fighting section has two headings that say almost the same thing.",
+    "why": "When the legend doesn't match what I'd expect, I stop trusting what I've worked out.",
+    "severity": "minor",
+    "suggest": "Rename it to 'German attacks, March to June 1918', and keep just one heading for the fighting ('Year the fighting started').",
+    "needsLiveMap": false
+  },
+  {
+    "map": "B",
+    "where": "View whole-map (bookmark 'Europe and Africa')",
+    "what": "All the Western Front dots are squashed into one small blob in France, but the Africa dots are spread out and easy to see. From this view it looks like most of the fighting was in Africa.",
+    "why": "If a question asks 'where did most fighting happen?', I'd answer Africa from this picture, and I think that's the wrong lesson.",
+    "severity": "slows it down",
+    "suggest": "Add a note or label in the Europe blob (for example 'Western Front: zoom in, lots of battles here'), or open the map on the Western Front first.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Item pages: titles and descriptions",
+    "what": "The titles start with 'LAB:' and end with 'v0.8' / 'v0.1', and they're very long. The descriptions are big paragraphs with old book and archive names ('Société Editrice Géographique', 'G-3, GHQ', 'M1236'). Nothing tells me what to look for or what I'm supposed to find out.",
+    "why": "I won't read the description. With no question to answer, I don't know what to write or how much, so I'd just click around.",
+    "severity": "slows it down",
+    "suggest": "Add 2 or 3 short 'Things to find' lines at the top of the description (for example 'Find where the front line was in 1916', 'Find one battle in Africa'). Move the sources to the end. The lesson can handle the rest, but the map should say what it's for in one line.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Words used across legends, labels and pop-ups",
+    "what": "Words I didn't know or got stuck on: 'siege', 'rising against colonial rule', 'Armistice', 'offensive', 'Hindenburg Line', 'amphibious', 'Kamerun', 'Togoland', 'Nyasaland', 'occupation', 'Action at...'.",
+    "why": "Some of these are in the legend, so I need them to understand the map at all, not just the extra details.",
+    "severity": "slows it down",
+    "suggest": "Add a short word list to the lesson, or explain in the legend itself (for example 'Rising against colonial rule (people fighting the country that ruled them)', 'Armistice (the end of the fighting)').",
+    "needsLiveMap": false
+  },
+  {
+    "map": "A",
+    "where": "Single-month views such as jul-1916-front ('Battle of the Somme'), may-1918 ('Battle of Cantigny'), aug-1918 (Amiens, Second Marne), and the armistice legend",
+    "what": "When it works, it's really clear. One or two big red dots with bold black names, one red front line with its name on it, and grey dots for old fighting. The Map A legend is short and uses plain words ('Fighting this month', 'Fighting in an earlier month'), and the shapes (circle, square, diamond) mean I don't just have to rely on colour.",
+    "why": "I can look at this and say 'in July 1916 there was the Battle of the Somme, here' without reading anything long. That's the kind of map I can actually finish a task with.",
+    "severity": "works",
+    "suggest": "Keep this simple look. Use it as the model for the other views and pop-ups.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "B",
+    "where": "Views south-west-africa, north-west-africa, east-africa",
+    "what": "The Africa bookmarks are easy to read. The dots are spread out, nearly all have names, and I can see at a glance which battles were early (blue) and which were later (gold, brown, raspberry). The first two lines of the Tanga and Chilembwe pop-ups are short and say what happened.",
+    "why": "I can find a battle, click it and get a quick answer, which I could do on my own.",
+    "severity": "works",
+    "suggest": "Keep these bookmarks and the short first lines of the battle pop-ups.",
+    "needsLiveMap": false
+  }
+]

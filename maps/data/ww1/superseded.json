@@ -1,0 +1,41 @@
+{
+ "format": "Superseded items 1.0",
+ "note": "WWI lab data items replaced by front lines 0.6.0 and battles 0.3.0 (29 November 2026). Checked 29 Nov: none of Si_Claudius's public web maps uses them; the lab map v0.8 uses only the replacements.",
+ "items": [
+  {
+   "id": "5669cf738dd24d6d9f4184e84c3516ad",
+   "title": "LAB: Western Front lines, First World War (data for lessons) v0.1",
+   "replacedBy": "111f25c45dcb43f5bdb01e4a56f77224"
+  },
+  {
+   "id": "7d675f82ed0b40418cf023ba021cdb2b",
+   "title": "LAB: Western Front lines, First World War (data for lessons) v0.2",
+   "replacedBy": "111f25c45dcb43f5bdb01e4a56f77224"
+  },
+  {
+   "id": "6f328de685ac4b40ab6b987c9c568898",
+   "title": "LAB: Western Front lines, First World War (data for lessons) v0.3",
+   "replacedBy": "111f25c45dcb43f5bdb01e4a56f77224"
+  },
+  {
+   "id": "fc8634c59e9145388546296f20ac0271",
+   "title": "LAB: Western Front lines, First World War (data for lessons) v0.4",
+   "replacedBy": "111f25c45dcb43f5bdb01e4a56f77224"
+  },
+  {
+   "id": "543dd2b1e3a347cbb303895144f4dce5",
+   "title": "LAB: Western Front lines, First World War (data for lessons) v0.5",
+   "replacedBy": "111f25c45dcb43f5bdb01e4a56f77224"
+  },
+  {
+   "id": "6599fa5ceb624192bfb255f1175f2b8a",
+   "title": "LAB: First World War battles, Western Front and Africa (data for lessons) v0.1",
+   "replacedBy": "3efe135048004e31a9222c5172a7b50f"
+  },
+  {
+   "id": "e8555557277a43d7aacb09f0dfcfe668",
+   "title": "LAB: First World War battles, Western Front and Africa (data for lessons) v0.2",
+   "replacedBy": "3efe135048004e31a9222c5172a7b50f"
+  }
+ ]
+}
