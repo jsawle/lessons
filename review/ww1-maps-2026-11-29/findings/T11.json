@@ -1,0 +1,191 @@
+[
+  {
+    "map": "both",
+    "where": "Basemap in every view (Map A aug-1914, armistice; Map B whole-map, togoland-kamerun, south-west-africa, east-africa, north-west-africa)",
+    "what": "No place names on the basemap at any scale I was shown: no country names, no towns, no 1914 colonial borders. In togoland-kamerun I cannot tell Togoland from the Gold Coast or Nigeria, and in south-west-africa nothing says this is today's Namibia or where the Union of South Africa border is.",
+    "why": "My learners need to know where they are on the map before the battles mean anything. The Africa part of the war is about colonies, and without the colonies (or today's countries) shown, I would have to draw them on the board myself. In South Africa the link to German South West Africa / Namibia is the hook for my class, and the map does not show it.",
+    "severity": "slows it down",
+    "suggest": "Use a basemap with country and town labels, or add a reference layer of 1914 colonial boundaries with names (German South West Africa, Kamerun, Togoland, German East Africa, Nyasaland, Union of South Africa) that can be switched on beside today's countries.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "both",
+    "where": "Pop-ups: tanga-popup (both maps), rising-popup, front-popup, stalemate-popup, june-popup, line-popup",
+    "what": "Dates in the bold line of the pop-up are US style ('November 3, 1914 to November 5, 1914', 'Shown on the map: March 16, 1917 to March 20, 1918', 'Front on June 28, 1918') while the text underneath and the legend use day-month ('16 March 1917', '28 June 1918', 'Armistice, 11 November 1918'). The june-popup says 'Western Front, 28 June 1918' and 'Front on June 28, 1918' one line apart.",
+    "why": "We write dates day-month-year. Having both formats in one pop-up looks careless to learners and teaches them nothing; it also tells me straight away that this was made for the US.",
+    "severity": "slows it down",
+    "suggest": "Show dates day-month-year (3 November 1914), or at least one format throughout. If the viewer forces the US format for date fields, put the dates in a text field written as '3 to 5 November 1914'.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Pop-ups: 'Africa — East and Central Africa. Shown at: Tanga.' (tanga-popup); 'Shown at: Magomero.' (rising-popup)",
+    "what": "Pop-ups give a region and a 1914 place name but not the present-day country. 'Nyasaland', 'Kamerun', 'German South West Africa' and 'Togoland' are used without saying they are now Malawi, Cameroon, Namibia, Togo/Ghana. Tanga does not say Tanzania.",
+    "why": "My learners know Namibia, Tanzania and Malawi; they do not know Nyasaland. A one-line link to today's country would let them connect this to their own region and would save me a lookup for every point.",
+    "severity": "slows it down",
+    "suggest": "Add 'today in: Tanzania' (or similar) to every Africa pop-up line, e.g. 'Shown at: Magomero (Nyasaland, now Malawi).'",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Map B whole-map and south-west-africa; Map A armistice",
+    "what": "There is no point inside South Africa itself. The 1914 rebellion in South Africa against joining the war is not shown, and the pop-ups I could read name 'Britain, India and Germany' (Tanga) but I could not see whether the German South West Africa pop-ups say that it was the Union of South Africa's forces who fought there. On the Western Front the Somme point is there but nothing names Delville Wood.",
+    "why": "For a South African class these are the first things learners look for. If South Africa's part is in the pop-ups that is fine, but I could not tell from what I was shown. The same goes for Jamaica's teachers looking for the British West Indies Regiment (which served in East Africa).",
+    "severity": "minor",
+    "suggest": "Check that the German South West Africa pop-ups name the Union of South Africa (and African soldiers on each side, e.g. askari, King's African Rifles) in 'Fought between'. Consider adding the 1914 rebellion in South Africa and mentioning Delville Wood in the Somme pop-up, as options a teacher can use.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "both",
+    "where": "Pop-up frame in tanga-popup (A and B), front-popup, line-popup, stalemate-popup, june-popup, rising-popup",
+    "what": "Every pop-up has a large blank white rectangle underneath it, covering the map below the point. The pop-up text itself is cut off and needs scrolling ('Lab note: verified' and the source are half hidden).",
+    "why": "On a projector the white block hides half the map I am trying to talk about. If it is the viewer still loading on a slow connection, my school will see it every time.",
+    "severity": "slows it down",
+    "suggest": "Check the live map on a slow connection and a small screen; if it is a real rendering gap, fix it, and make pop-ups shorter so the key facts show without scrolling (dates, what happened, who fought, today's country).",
+    "needsLiveMap": true
+  },
+  {
+    "map": "both",
+    "where": "Pop-up line 'Lab note: verified' (tanga-popup, rising-popup)",
+    "what": "An internal checking note is shown to whoever clicks.",
+    "why": "Learners will ask what it means; it adds a line to every pop-up for no classroom use.",
+    "severity": "minor",
+    "suggest": "Hide the lab note field from the pop-up in the release version.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "A",
+    "where": "Time slider, all Map A views (aug-1914 to armistice)",
+    "what": "None of the Map A pictures shows the time slider itself, so I cannot see how it looks, where it sits, or how many clicks it takes to go from August 1914 to November 1918 (about 52 steps).",
+    "why": "The slider is the whole point of Map A. On our connection every step may redraw the map; if each step takes several seconds, a lesson walking through four years will stall. I also need to know it works on learners' phones.",
+    "severity": "slows it down",
+    "suggest": "Test the slider on a throttled connection and on a phone; show it in the review pictures. Consider a few bookmarks or a short list of 'key months' so a teacher can jump straight to them instead of stepping month by month.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "A",
+    "where": "Views apr-1918 (large red circle west of the front, no label), oct-1918 (red circle on the front line, no label), aug-1914 (red circle in northern Kamerun, no label)",
+    "what": "Some large 'Fighting this month' symbols have no name, even though the description says each is labelled. In oct-1918 the 'Western Front, 10 October 1918' line label runs straight through the battle symbol.",
+    "why": "In the month view the large symbol is what I want learners to name. An unlabelled dot means clicking it, which on our connection and on phones is slow and fiddly.",
+    "severity": "slows it down",
+    "suggest": "Give 'this month' labels priority over line labels and grey dots so they always draw; move line labels away from battle symbols.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "A",
+    "where": "Views apr-1918, may-1918, jun-1918 (Western Front lines)",
+    "what": "In April 1918 the front line stops in northern France and does not reach the sea or Switzerland. In may-1918 and jun-1918 the 'Furthest German advance on the Lys, April 1918' appears only as two tiny dashes far from its long label.",
+    "why": "Learners will read a line that stops as 'the front ended here'. The explanation is only in the pop-up, which they may not open. The two dashes with a long label look like a mistake.",
+    "severity": "slows it down",
+    "suggest": "Add a short note in the legend ('Some 1918 lines stop where their source maps stop') or draw the missing parts as a faint 'not mapped' line. Show the Lys line whole or place its label next to it.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "A",
+    "where": "Views aug-1914 and armistice (bookmark 'Europe and Africa')",
+    "what": "At this scale the Western Front is a tiny squiggle and labels sit on top of each other ('Meuse-Argonne Offensive' over the front line; two Mons circles touching; two blue Kasama squares stacked).",
+    "why": "This is the view that would go on my projector first. Most of the screen is ocean, the Americas and Asia, none of which have any data.",
+    "severity": "minor",
+    "suggest": "Tighten the 'Europe and Africa' bookmark to just Europe and Africa so the points and the front are bigger.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "B",
+    "where": "Legend in view western-front",
+    "what": "The open legend covers about a quarter of the map at 1200 px wide, cuts across the front lines in the south, and still does not fit: the '1914 to March 1917' entries are below the panel edge. Line groups run newest to oldest (Armistice first) while the fighting years run oldest to newest. The heading 'Fighting, by the year it began' is repeated as 'Year the fighting began'.",
+    "why": "On a learner's phone this legend will cover the whole map. With the order reversed, learners will misread which colour is which stage of the front.",
+    "severity": "slows it down",
+    "suggest": "Shorten the legend: put all lines in one group in date order (Sept 1914, 1914 to 1917, 1917 to 1918, spring 1918, 28 June 1918, Armistice), drop the repeated heading, and test on a phone-sized screen.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "B",
+    "where": "Map B fighting points (whole-map, east-africa, togoland-kamerun) and legend 'Fighting, by the year it began'",
+    "what": "All fighting is shown as circles; only colour tells the year. 1914 dark blue and 1915 sky blue are close, and so are 1917 brown and 1916 gold when small. Map A's shapes for battles, captures and risings are gone, so the Chilembwe Rising looks the same as a battle.",
+    "why": "Our projectors wash colours out and our classrooms are bright. Some learners are colour-blind. Risings against colonial rule are one of the most useful things here for an African class, and in Map B you cannot see them.",
+    "severity": "slows it down",
+    "suggest": "Keep Map A's shapes (circle, square, diamond) in Map B and use colour only for year; check the five year colours on a projector.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "B",
+    "where": "Views togoland-kamerun (pink circle east of Kamina, gold circle east of Duala), south-west-africa (circle between Trekkopjes and Gibeon), east-africa (gold circles by Longido and Tanga, dark blue near Kasama)",
+    "what": "Several points have no label at the bookmark scale, and in togoland-kamerun two dark blue circles sit on top of each other at Kamina.",
+    "why": "These bookmarks are exactly the regional views I would use; unlabelled points mean learners have to click, which is slow for us.",
+    "severity": "minor",
+    "suggest": "Allow labels to move or shorten long names so every point in a regional bookmark is named; offset stacked points.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "B",
+    "where": "View western-front (lines)",
+    "what": "Thick overlapping lines from Reims to Switzerland make a stripe of blue, brown, raspberry and black with a cyan outline when selected; the dashed 1914 advance line and the solid lines are hard to tell apart where they cross labels like 'First Battle of the Aisne' and 'Meuse-Argonne Offensive'.",
+    "why": "It is a lot to take in on one screen for learners working in their second or third language. I would probably switch layers off one by one, which the description suggests, but that is several clicks each time and slow on our connection.",
+    "severity": "minor",
+    "suggest": "Add bookmarks or a short note for 'one stage at a time', or keep Map B to the four stages and leave the 1918 detail to Map A.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "both",
+    "where": "Pop-ups front-popup, line-popup, stalemate-popup, june-popup",
+    "what": "Line pop-ups are long and technical: 'a median of about 4 km', 'Truman Library M549', 'scale 1:500,000', 'US Army annotations on a French base map'.",
+    "why": "Good for me as a teacher, but too much for many of my learners, for whom English is not the home language. It would also be a lot to translate.",
+    "severity": "minor",
+    "suggest": "Put a one-sentence plain summary first ('Where the front was from March 1917 to March 1918'), then the accuracy and source details below or in a separate field.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "data",
+    "where": "Data layer item pages (Summary, Description, fields named StartDate, EndDate, ShowFrom, ShowTo, Source1, Source2)",
+    "what": "All text (names, summaries, pop-up wording, legend headings) is English only. It is not clear whether names and summaries are kept in separate fields so they could be translated, or whether the viewer's own text (Zoom to, dates) follows the user's language.",
+    "why": "A national programme may want Afrikaans, isiZulu or Portuguese (for Mozambique and Angola schools), or a Jamaican version with local examples. If the text is in clean separate fields, a distributor can add translated columns.",
+    "severity": "minor",
+    "suggest": "Keep name, summary, 'fought between' and 'today's country' as separate plain-text fields and say on the item page that they can be copied and translated; avoid wording baked into the pop-up template.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Item pages and opening the maps",
+    "what": "Nothing in the packet says whether the maps and layers are public or need a sign-in, and the titles start 'LAB' / 'Test map'.",
+    "why": "Many of my learners cannot get an ArcGIS account. If a sign-in screen appears, I cannot use it in class.",
+    "severity": "minor",
+    "suggest": "Confirm both maps and both layers open without signing in, and say so on the item page.",
+    "needsLiveMap": true
+  },
+  {
+    "map": "both",
+    "where": "Whole lesson use on a slow or dropping connection",
+    "what": "Both maps depend on the live viewer for everything: slider steps, pop-ups and the relief basemap.",
+    "why": "When our internet drops in the middle of a lesson, I have nothing. One third of schools in my situation do not have a reliable connection at all.",
+    "severity": "slows it down",
+    "suggest": "As an option, offer a small set of printable images or a PDF of key views (Sept 1914, 1916, spring 1918, Armistice, and each Africa bookmark) with the legend, that a teacher can download in advance.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Coverage of Africa: Map B whole-map, east-africa, north-west-africa, togoland-kamerun, south-west-africa; Map A description",
+    "what": "39 of the 62 points are in Africa, with separate bookmarks for East and Central Africa, Togoland and Kamerun, German South West Africa and North and West Africa, and risings against colonial rule (Chilembwe, Volta-Bani, Kaocen) are included.",
+    "why": "This is the first First World War map I have seen that does not treat Africa as a footnote. I can match it to our curriculum's African focus, and the Chilembwe Rising pop-up is exactly the kind of story my learners respond to.",
+    "severity": "works",
+    "suggest": "Keep this; it is the main reason I would use these maps.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "both",
+    "where": "Pop-ups and item page Description (distances), item pages (Sources)",
+    "what": "Distances are in kilometres throughout ('up to about 10 km', 'within about 3 km'), there are no miles, US states or US standards, and every pop-up names its source.",
+    "why": "Metric works for my class without conversion, and named sources let me teach learners to ask where the information comes from.",
+    "severity": "works",
+    "suggest": "Keep metric and named sources.",
+    "needsLiveMap": false
+  },
+  {
+    "map": "A",
+    "where": "Views sep-1914 to oct-1918 (bookmark 'The Western Front')",
+    "what": "Stepping month by month the front moves clearly: the September 1914 dashed advance, the long fixed line to 1917, the step back to the Hindenburg Line, the 1918 bulges and the retreat in October. Grey dots for earlier months build up nicely.",
+    "why": "It shows stalemate and then movement better than any textbook map I have, and needs no explanation from me.",
+    "severity": "works",
+    "suggest": "Keep; a few 'jump to' months would make it easier on a slow connection.",
+    "needsLiveMap": false
+  }
+]

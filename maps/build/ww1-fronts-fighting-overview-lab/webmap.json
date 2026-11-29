@@ -1,0 +1,876 @@
+{
+ "operationalLayers": [
+  {
+   "id": "lyrbf3aba363f0",
+   "title": "Western Front",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_western_front_lines_v0_6_0/FeatureServer/0",
+   "itemId": "111f25c45dcb43f5bdb01e4a56f77224",
+   "layerType": "ArcGISFeatureLayer",
+   "visibility": true,
+   "opacity": 1,
+   "showLabels": true,
+   "layerDefinition": {
+    "drawingInfo": {
+     "renderer": {
+      "type": "uniqueValue",
+      "valueExpression": "var id = $feature.LineId;\nreturn IIf(id == 'WFL_1918_SOMME' || id == 'WFL_1918_LYS', 'SPRING', id);",
+      "valueExpressionTitle": "Date and kind of line",
+      "uniqueValueInfos": [
+       {
+        "value": "WFL_1914_09",
+        "label": "Furthest German advance, September 1914",
+        "symbol": {
+         "type": "esriSLS",
+         "style": "esriSLSDash",
+         "color": [
+          31,
+          95,
+          168,
+          255
+         ],
+         "width": 3
+        }
+       },
+       {
+        "value": "WFL_1914_1917",
+        "label": "Front line, late 1914 to March 1917",
+        "symbol": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          31,
+          95,
+          168,
+          255
+         ],
+         "width": 8
+        }
+       },
+       {
+        "value": "WFL_1917_1918",
+        "label": "Front line, March 1917 to March 1918",
+        "symbol": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          77,
+          77,
+          77,
+          255
+         ],
+         "width": 5
+        }
+       },
+       {
+        "value": "SPRING",
+        "label": "Furthest German advance, March and April 1918",
+        "symbol": {
+         "type": "esriSLS",
+         "style": "esriSLSDash",
+         "color": [
+          204,
+          51,
+          17,
+          255
+         ],
+         "width": 3
+        }
+       },
+       {
+        "value": "WFL_1918_06_28",
+        "label": "Front line, 28 June 1918",
+        "symbol": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          204,
+          51,
+          17,
+          255
+         ],
+         "width": 3
+        }
+       },
+       {
+        "value": "WFL_1918_11_11",
+        "label": "Front line at 11 a.m., 11 November 1918",
+        "symbol": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          26,
+          26,
+          26,
+          255
+         ],
+         "width": 2
+        }
+       }
+      ]
+     },
+     "labelingInfo": [
+      {
+       "labelExpressionInfo": {
+        "expression": "'Furthest German advance, Sept 1914'"
+       },
+       "labelPlacement": "esriServerLinePlacementBelowAlong",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         31,
+         95,
+         168,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "bold"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 15000000,
+       "maxScale": 0,
+       "repeatLabel": false,
+       "where": "LineId = 'WFL_1914_09'",
+       "deconflictionStrategy": "none"
+      },
+      {
+       "labelExpressionInfo": {
+        "expression": "'Front, 1914 to 1917'"
+       },
+       "labelPlacement": "esriServerLinePlacementBelowAlong",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         31,
+         95,
+         168,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "bold"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 15000000,
+       "maxScale": 0,
+       "repeatLabel": false,
+       "where": "LineId = 'WFL_1914_1917'",
+       "deconflictionStrategy": "none"
+      },
+      {
+       "labelExpressionInfo": {
+        "expression": "'Front, 1917 to 1918'"
+       },
+       "labelPlacement": "esriServerLinePlacementAboveAlong",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         77,
+         77,
+         77,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "bold"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 15000000,
+       "maxScale": 0,
+       "repeatLabel": false,
+       "where": "LineId = 'WFL_1917_1918'",
+       "deconflictionStrategy": "none"
+      },
+      {
+       "labelExpressionInfo": {
+        "expression": "'German advance, March 1918'"
+       },
+       "labelPlacement": "esriServerLinePlacementAboveAlong",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         204,
+         51,
+         17,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "bold"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 15000000,
+       "maxScale": 0,
+       "repeatLabel": false,
+       "where": "LineId = 'WFL_1918_SOMME'",
+       "deconflictionStrategy": "none"
+      },
+      {
+       "labelExpressionInfo": {
+        "expression": "'German advance, April 1918'"
+       },
+       "labelPlacement": "esriServerLinePlacementAboveAlong",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         204,
+         51,
+         17,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "bold"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 15000000,
+       "maxScale": 0,
+       "repeatLabel": false,
+       "where": "LineId = 'WFL_1918_LYS'",
+       "deconflictionStrategy": "none"
+      },
+      {
+       "labelExpressionInfo": {
+        "expression": "'Front, 28 June 1918'"
+       },
+       "labelPlacement": "esriServerLinePlacementCenterAlong",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         204,
+         51,
+         17,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "bold"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 15000000,
+       "maxScale": 0,
+       "repeatLabel": false,
+       "where": "LineId = 'WFL_1918_06_28'",
+       "deconflictionStrategy": "none"
+      },
+      {
+       "labelExpressionInfo": {
+        "expression": "'Armistice, 11 Nov 1918'"
+       },
+       "labelPlacement": "esriServerLinePlacementAboveAlong",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         26,
+         26,
+         26,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "bold"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 15000000,
+       "maxScale": 0,
+       "repeatLabel": false,
+       "where": "LineId = 'WFL_1918_11_11'",
+       "deconflictionStrategy": "none"
+      }
+     ]
+    },
+    "definitionExpression": "LineId IN ('WFL_1914_09', 'WFL_1914_1917', 'WFL_1917_1918', 'WFL_1918_SOMME', 'WFL_1918_LYS', 'WFL_1918_06_28', 'WFL_1918_11_11')",
+    "orderBy": [
+     {
+      "field": "LineDate",
+      "order": "descending"
+     }
+    ]
+   },
+   "popupInfo": {
+    "title": "{Name}",
+    "popupElements": [
+     {
+      "type": "text",
+      "text": "<p><b>{expression/when}</b></p><p>{Description}</p><p><i>{AccuracyNote}</i></p><p>Source: <a href='{SourceUrl}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source}</a></p>"
+     }
+    ],
+    "showAttachments": false,
+    "fieldInfos": [],
+    "expressionInfos": [
+     {
+      "name": "when",
+      "title": "Dates",
+      "returnType": "string",
+      "expression": "function fmt(d) {\n  if (IsEmpty(d)) { return ''; }\n  var t = TypeOf(d);\n  if (t == 'Date') { return Text(ToUTC(d), 'D MMMM Y'); }\n  if (t == 'DateOnly') { return Text(d, 'D MMMM Y'); }\n  var p = Split(d, '-');\n  var m = ['January','February','March','April','May','June','July','August','September','October','November','December'];\n  return Text(Number(p[2])) + ' ' + m[Number(p[1]) - 1] + ' ' + p[0];\n}\nvar fa = fmt($feature.ShowFrom); var fb = fmt($feature.ShowTo);\nvar fl = fmt($feature.LineDate);\nif ($feature.Kind == 'Furthest advance') { return 'Reached by ' + fl; }\nvar id = $feature.LineId;\nif (id == 'WFL_1914_1917' || id == 'WFL_1917_1918') { return 'Front from ' + fa + ' to ' + fb; }\nreturn 'Front on ' + fl;"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lyr1603f2b72aa",
+   "title": "Battles, sieges, raids and captures",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_3_0/FeatureServer/0",
+   "itemId": "3efe135048004e31a9222c5172a7b50f",
+   "layerType": "ArcGISFeatureLayer",
+   "visibility": true,
+   "opacity": 1,
+   "showLabels": true,
+   "layerDefinition": {
+    "drawingInfo": {
+     "renderer": {
+      "type": "uniqueValue",
+      "valueExpression": "var d = $feature.StartDate; var t = TypeOf(d);\nif (t == 'Date' || t == 'DateOnly') { return Text(Year(d)); }\nreturn Left(d, 4);",
+      "valueExpressionTitle": "Year it began",
+      "uniqueValueInfos": [
+       {
+        "value": "1914",
+        "label": "1914",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSCircle",
+         "color": [
+          31,
+          95,
+          168,
+          255
+         ],
+         "size": 11,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           38,
+           38,
+           38,
+           255
+          ],
+          "width": 1
+         }
+        }
+       },
+       {
+        "value": "1915",
+        "label": "1915",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSCircle",
+         "color": [
+          86,
+          180,
+          233,
+          255
+         ],
+         "size": 11,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           38,
+           38,
+           38,
+           255
+          ],
+          "width": 1
+         }
+        }
+       },
+       {
+        "value": "1916",
+        "label": "1916",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSCircle",
+         "color": [
+          230,
+          171,
+          2,
+          255
+         ],
+         "size": 11,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           38,
+           38,
+           38,
+           255
+          ],
+          "width": 1
+         }
+        }
+       },
+       {
+        "value": "1917",
+        "label": "1917",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSCircle",
+         "color": [
+          77,
+          77,
+          77,
+          255
+         ],
+         "size": 11,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           38,
+           38,
+           38,
+           255
+          ],
+          "width": 1
+         }
+        }
+       },
+       {
+        "value": "1918",
+        "label": "1918",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSCircle",
+         "color": [
+          204,
+          51,
+          17,
+          255
+         ],
+         "size": 11,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           38,
+           38,
+           38,
+           255
+          ],
+          "width": 1
+         }
+        }
+       }
+      ]
+     },
+     "labelingInfo": [
+      {
+       "labelExpressionInfo": {
+        "expression": "$feature.Name"
+       },
+       "labelPlacement": "esriServerPointLabelPlacementCenterLeft",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         26,
+         26,
+         26,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "bold"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 25000000,
+       "maxScale": 0,
+       "repeatLabel": false
+      }
+     ]
+    },
+    "definitionExpression": "Kind <> 'Rising against colonial rule'"
+   },
+   "popupInfo": {
+    "title": "{Name}",
+    "popupElements": [
+     {
+      "type": "text",
+      "text": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p><i>{Theatre}. Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>"
+     }
+    ],
+    "showAttachments": false,
+    "fieldInfos": [],
+    "expressionInfos": [
+     {
+      "name": "when",
+      "title": "When",
+      "returnType": "string",
+      "expression": "function fmt(d) {\n  if (IsEmpty(d)) { return ''; }\n  var t = TypeOf(d);\n  if (t == 'Date') { return Text(ToUTC(d), 'D MMMM Y'); }\n  if (t == 'DateOnly') { return Text(d, 'D MMMM Y'); }\n  var p = Split(d, '-');\n  var m = ['January','February','March','April','May','June','July','August','September','October','November','December'];\n  return Text(Number(p[2])) + ' ' + m[Number(p[1]) - 1] + ' ' + p[0];\n}\nfunction monthOf(d) {\n  var s = fmt(d); var parts = Split(s, ' ');\n  return parts[0] + ' ' + parts[2];\n}\nvar a = $feature.StartDate; var b = $feature.EndDate;\nif ($feature.DatePrecision == 'month') { var ma = monthOf(a); var mb = monthOf(b); return IIf(ma == mb, ma, ma + ' to ' + mb); }\nif ($feature.DatePrecision == 'approximate') { return 'About ' + fmt(a) + ' to ' + fmt(b); }\nvar fa = fmt(a); var fb = fmt(b);\nreturn IIf(fa == fb, fa, fa + ' to ' + fb);"
+     },
+     {
+      "name": "src2",
+      "title": "Second source",
+      "returnType": "string",
+      "expression": "return IIf(IsEmpty($feature.Source2), '', '; ' + $feature.Source2);"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lyre56c9be52af",
+   "title": "Risings against colonial rule",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_3_0/FeatureServer/0",
+   "itemId": "3efe135048004e31a9222c5172a7b50f",
+   "layerType": "ArcGISFeatureLayer",
+   "visibility": true,
+   "opacity": 1,
+   "showLabels": true,
+   "layerDefinition": {
+    "drawingInfo": {
+     "renderer": {
+      "type": "uniqueValue",
+      "valueExpression": "var d = $feature.StartDate; var t = TypeOf(d);\nif (t == 'Date' || t == 'DateOnly') { return Text(Year(d)); }\nreturn Left(d, 4);",
+      "valueExpressionTitle": "Year it began",
+      "uniqueValueInfos": [
+       {
+        "value": "1915",
+        "label": "1915",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSDiamond",
+         "color": [
+          86,
+          180,
+          233,
+          255
+         ],
+         "size": 14,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           38,
+           38,
+           38,
+           255
+          ],
+          "width": 1
+         }
+        }
+       },
+       {
+        "value": "1916",
+        "label": "1916",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSDiamond",
+         "color": [
+          230,
+          171,
+          2,
+          255
+         ],
+         "size": 14,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           38,
+           38,
+           38,
+           255
+          ],
+          "width": 1
+         }
+        }
+       },
+       {
+        "value": "1918",
+        "label": "1918",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSDiamond",
+         "color": [
+          204,
+          51,
+          17,
+          255
+         ],
+         "size": 14,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           38,
+           38,
+           38,
+           255
+          ],
+          "width": 1
+         }
+        }
+       }
+      ]
+     },
+     "labelingInfo": [
+      {
+       "labelExpressionInfo": {
+        "expression": "$feature.Name"
+       },
+       "labelPlacement": "esriServerPointLabelPlacementCenterLeft",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         26,
+         26,
+         26,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "bold"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 25000000,
+       "maxScale": 0,
+       "repeatLabel": false
+      }
+     ]
+    },
+    "definitionExpression": "Kind = 'Rising against colonial rule'"
+   },
+   "popupInfo": {
+    "title": "{Name}",
+    "popupElements": [
+     {
+      "type": "text",
+      "text": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p><i>{Theatre}. Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>"
+     }
+    ],
+    "showAttachments": false,
+    "fieldInfos": [],
+    "expressionInfos": [
+     {
+      "name": "when",
+      "title": "When",
+      "returnType": "string",
+      "expression": "function fmt(d) {\n  if (IsEmpty(d)) { return ''; }\n  var t = TypeOf(d);\n  if (t == 'Date') { return Text(ToUTC(d), 'D MMMM Y'); }\n  if (t == 'DateOnly') { return Text(d, 'D MMMM Y'); }\n  var p = Split(d, '-');\n  var m = ['January','February','March','April','May','June','July','August','September','October','November','December'];\n  return Text(Number(p[2])) + ' ' + m[Number(p[1]) - 1] + ' ' + p[0];\n}\nfunction monthOf(d) {\n  var s = fmt(d); var parts = Split(s, ' ');\n  return parts[0] + ' ' + parts[2];\n}\nvar a = $feature.StartDate; var b = $feature.EndDate;\nif ($feature.DatePrecision == 'month') { var ma = monthOf(a); var mb = monthOf(b); return IIf(ma == mb, ma, ma + ' to ' + mb); }\nif ($feature.DatePrecision == 'approximate') { return 'About ' + fmt(a) + ' to ' + fmt(b); }\nvar fa = fmt(a); var fb = fmt(b);\nreturn IIf(fa == fb, fa, fa + ' to ' + fb);"
+     },
+     {
+      "name": "src2",
+      "title": "Second source",
+      "returnType": "string",
+      "expression": "return IIf(IsEmpty($feature.Source2), '', '; ' + $feature.Source2);"
+     }
+    ]
+   }
+  }
+ ],
+ "baseMap": {
+  "title": "Modern Antique",
+  "baseMapLayers": [
+   {
+    "id": "basec527aa8b",
+    "title": "World Hillshade",
+    "opacity": 1,
+    "visibility": true,
+    "layerType": "ArcGISTiledMapServiceLayer",
+    "url": "https://services.arcgisonline.com/arcgis/rest/services/Elevation/World_Hillshade/MapServer",
+    "itemId": "1b243539f4514b6ba35e7d995890db1d"
+   },
+   {
+    "id": "base6e149572",
+    "title": "Modern Antique (no Labels)",
+    "opacity": 1,
+    "visibility": true,
+    "layerType": "VectorTileLayer",
+    "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/545f2e839f624600bbb092c3ad998bb8/resources/styles/root.json",
+    "itemId": "545f2e839f624600bbb092c3ad998bb8",
+    "blendMode": "multiply"
+   }
+  ]
+ },
+ "spatialReference": {
+  "wkid": 102100,
+  "latestWkid": 3857
+ },
+ "authoringApp": "Map builder",
+ "authoringAppVersion": "1.10",
+ "version": "2.31",
+ "initialState": {
+  "viewpoint": {
+   "targetGeometry": {
+    "xmin": -2449028.8,
+    "ymin": -4300621.4,
+    "xmax": 6233891.5,
+    "ymax": 7558415.7,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  }
+ },
+ "bookmarks": [
+  {
+   "name": "Europe and Africa",
+   "extent": {
+    "xmin": -2449028.8,
+    "ymin": -4300621.4,
+    "xmax": 6233891.5,
+    "ymax": 7558415.7,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "The Western Front",
+   "extent": {
+    "xmin": 55659.7,
+    "ymin": 5942074.1,
+    "xmax": 946215.7,
+    "ymax": 6764043.4,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "Togoland and Kamerun",
+   "extent": {
+    "xmin": -222639.0,
+    "ymin": 111325.1,
+    "xmax": 1892431.3,
+    "ymax": 1459732.3,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "German South West Africa",
+   "extent": {
+    "xmin": 1113194.9,
+    "ymin": -3503549.8,
+    "xmax": 2449028.8,
+    "ymax": -1804722.8,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "East and Central Africa",
+   "extent": {
+    "xmin": 2894306.8,
+    "ymin": -2273030.9,
+    "xmax": 4786738.1,
+    "ymax": 111325.1,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "North and West Africa",
+   "extent": {
+    "xmin": -1335833.9,
+    "ymin": 557305.3,
+    "xmax": 4007501.7,
+    "ymax": 4300621.4,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  }
+ ]
+}
