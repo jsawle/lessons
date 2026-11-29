@@ -1,10 +1,10 @@
 {
  "format": "Data publish 1.0",
  "id": "ww1-western-front-lines",
- "version": "0.6.0",
- "file": "maps/data/build/ww1/ww1-western-front-lines-v0_6_0.geojson",
+ "version": "0.7.0",
+ "file": "maps/data/build/ww1/ww1-western-front-lines-v0_7_0.geojson",
  "expectFeatures": 26,
- "note": "LAB layer (pilot). Built by maps/data/ww1/build.py (1.2) from western-front-lines.json. 0.3.0 added eight dated lines of June to October 1918 traced from the Truman Library series 'Length of front occupied by Belgian, French, British and American forces' (M557, M559, M560, M561, M562, M564, M566, M571; trace_truman_1918.py 1.0). 0.4.0 adds 20 September, 30 September, 10 October and 20 October 1918 (M567 to M570; trace_truman_1918.py 1.1). 0.5.0 adds eight more: 30 March to 30 May 1918 and 20 June 1918 (M550 to M556, M558; trace_truman_1918.py 1.2). Still missing: 21 to 29 March 1918. 0.6.0 adds the furthest German advances of spring 1918 on the Somme and the Lys (dashed red lines on M1236; trace_m1236.py 1.1), which the April front-line maps leave out.",
+ "note": "LAB layer (pilot). Built by maps/data/ww1/build.py (1.2) from western-front-lines.json. 0.3.0 added eight dated lines of June to October 1918 traced from the Truman Library series 'Length of front occupied by Belgian, French, British and American forces' (M557, M559, M560, M561, M562, M564, M566, M571; trace_truman_1918.py 1.0). 0.4.0 adds 20 September, 30 September, 10 October and 20 October 1918 (M567 to M570; trace_truman_1918.py 1.1). 0.5.0 adds eight more: 30 March to 30 May 1918 and 20 June 1918 (M550 to M556, M558; trace_truman_1918.py 1.2). Still missing: 21 to 29 March 1918. 0.6.0 adds the furthest German advances of spring 1918 on the Somme and the Lys (dashed red lines on M1236; trace_m1236.py 1.1), which the April front-line maps leave out. 0.7.0 (WWI data builder 1.3): a short Summary for students on every line.",
  "checks": [
   {
    "name": "Armistice line dated 11 November 1918",
@@ -142,12 +142,21 @@
     "ShowFrom": "1918-04-09",
     "ShowTo": "1918-07-19"
    }
+  },
+  {
+   "name": "Armistice line has a student summary",
+   "where": {
+    "LineId": "WFL_1918_11_11"
+   },
+   "expect": {
+    "Summary": "Where the front was when the fighting stopped, at 11 a.m. on 11 November 1918."
+   }
   }
  ],
  "item": {
-  "title": "LAB: Western Front lines, First World War (data for lessons) v0.6",
+  "title": "LAB: Western Front lines, First World War (data for lessons) v0.7",
   "snippet": "Test layer: dated Western Front lines traced from public-domain maps, for the time slider: September 1914, 1914 to 1917, 1917 to 1918, twenty dates from March to October 1918, the German advances of spring 1918, and the Armistice. Draft.",
-  "description": "<p><b>Test layer.</b> Western Front lines, each with the dates it shows: the furthest German advance in September 1914 (before the Battle of the Marne), the front from late 1914 to March 1917, the front from March 1917 (after the German withdrawal to the Hindenburg Line) to March 1918, the front on twenty dates, about ten days apart, from 30 March to 30 October 1918, and the front at 11 a.m. on 11 November 1918. Dashed lines show how far the German attacks of spring 1918 got on the Somme (March to April) and the Lys (April), where the 1918 front-line maps don't reach.</p><p><b>For the time slider:</b> use ShowFrom as the start field and ShowTo as the end field. Kind tells front lines from the furthest-advance line. Each line's Description says what it shows and what it leaves out: several of the 1918 source maps stop before the sea or the Swiss border.</p><p><b>How they were made:</b> traced from the lines on the source maps and placed on the ground using towns. Usually within about 2 to 4 km of the source maps' lines (AccuracyKm), so they suit maps of Europe or a region, not close-up maps of villages. A US Army map of the front on 21 March 1918 agrees with the March 1917 to March 1918 line to within about 3 km, and where the front did not move in 1918 the 1918 lines agree with it to within about 2 km.</p><p><b>Sources:</b> The Western Theatre of the European War, 1918 edition, by B. Barrecchia, Société Editrice Géographique, Paris (Harry S. Truman Library &amp; Museum, M1236). Length of front occupied by Belgian, French, British and American forces, March to October 1918, Map Room, G-3, GHQ, American Expeditionary Forces (Truman Library, M550 to M562, M564, M566 to M571). Order of Battle on Western Front, 11 A.M., Nov. 11, 1918, G-3, GHQ, AEF (Library of Congress). Checked against front lines as of March 21, 1918, G-3, GHQ, AEF (Truman Library, M549).</p><p><i>Data version 0.6 (29 November 2026), lab draft.</i></p>",
+  "description": "<p><b>Test layer.</b> Western Front lines, each with the dates it shows: the furthest German advance in September 1914 (before the Battle of the Marne), the front from late 1914 to March 1917, the front from March 1917 (after the German withdrawal to the Hindenburg Line) to March 1918, the front on twenty dates, about ten days apart, from 30 March to 30 October 1918, and the front at 11 a.m. on 11 November 1918. Dashed lines show how far the German attacks of spring 1918 got on the Somme (March to April) and the Lys (April), where the 1918 front-line maps don't reach.</p><p><b>For the time slider:</b> use ShowFrom as the start field and ShowTo as the end field. Kind tells front lines from the furthest-advance line. Each line's Description says what it shows and what it leaves out: several of the 1918 source maps stop before the sea or the Swiss border.</p><p><b>How they were made:</b> traced from the lines on the source maps and placed on the ground using towns. Usually within about 2 to 4 km of the source maps' lines (AccuracyKm), so they suit maps of Europe or a region, not close-up maps of villages. A US Army map of the front on 21 March 1918 agrees with the March 1917 to March 1918 line to within about 3 km, and where the front did not move in 1918 the 1918 lines agree with it to within about 2 km.</p><p><b>Sources:</b> The Western Theatre of the European War, 1918 edition, by B. Barrecchia, Société Editrice Géographique, Paris (Harry S. Truman Library &amp; Museum, M1236). Length of front occupied by Belgian, French, British and American forces, March to October 1918, Map Room, G-3, GHQ, American Expeditionary Forces (Truman Library, M550 to M562, M564, M566 to M571). Order of Battle on Western Front, 11 A.M., Nov. 11, 1918, G-3, GHQ, AEF (Library of Congress). Checked against front lines as of March 21, 1918, G-3, GHQ, AEF (Truman Library, M549).</p><p><i>Data version 0.7 (29 November 2026), lab draft.</i></p>",
   "tags": [
    "Armistice",
    "First World War",
