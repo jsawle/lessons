@@ -1,0 +1,64 @@
+{
+ "format": "Data publish 1.0",
+ "id": "ww1-borders-1914",
+ "version": "0.1.0",
+ "file": "maps/data/build/ww1/ww1-borders-1914-v0_1_0.geojson",
+ "expectFeatures": 76,
+ "note": "LAB layer. Built by maps/data/ww1/borders_1914.py (1.0) from CShapes 2.0 and borders-1914.json. Not kept in the repository: run the builder first. Same licence position as the Europe borders layers (maps/data/europe-borders/LICENCE.md): not for MapMaker until ETH Zurich confirms permission.",
+ "checks": [
+  {
+   "name": "German South West Africa named as in 1914",
+   "where": {
+    "SourceName": "Namibia"
+   },
+   "expect": {
+    "Name1914": "German South West Africa",
+    "RuledBy": "German",
+    "Today": "Namibia"
+   }
+  },
+  {
+   "name": "Gold Coast is British",
+   "where": {
+    "Name1914": "Gold Coast"
+   },
+   "expect": {
+    "RuledBy": "British",
+    "Today": "Ghana"
+   }
+  },
+  {
+   "name": "Ottoman Empire independent",
+   "where": {
+    "Name1914": "Ottoman Empire"
+   },
+   "expect": {
+    "RuledBy": ""
+   }
+  }
+ ],
+ "item": {
+  "title": "LAB: Countries and colonies, August 1914, Europe, Africa and the Middle East (data for lessons) v0.1",
+  "snippet": "Test layer: the borders of countries and colonies in Europe, Africa and the Middle East on 4 August 1914, named as they were then, with who ruled each and the countries there today. Draft.",
+  "description": "<p><b>Test layer.</b> Countries and colonies in Europe, Africa and the Middle East on 4 August 1914, the day Britain joined the First World War: 76 areas, each with its name at the time (for example Gold Coast, Kamerun, Nyasaland), who ruled it, its status, and the countries there today.</p><p><b>For:</b> the First World War lab maps, so that places named in the pop-ups can be found on the map.</p><p><b>Limits:</b> borders are simplified for drawing at Europe or Africa scale. Some borders in Africa were not settled on the ground in 1914. The smallest states (Andorra, Monaco, San Marino, Liechtenstein) are not included. Names, rulers and today's countries were written for this layer and have not yet been checked by a historian.</p><p><b>Source:</b> borders from CShapes 2.0: Schvitz, Girardin, Ruegger, Weidmann, Cederman and Gleditsch (2022), Mapping the International System, 1886-2019, Journal of Conflict Resolution 66(1); ETH Zurich.</p><p><i>Data version 0.1 (29 November 2026), lab draft.</i></p>",
+  "tags": [
+   "First World War",
+   "World War I",
+   "1914",
+   "borders",
+   "colonies",
+   "Africa",
+   "Europe",
+   "world history",
+   "lab",
+   "licence pending"
+  ],
+  "credits": "Borders: CShapes 2.0, Schvitz, Girardin, Ruegger, Weidmann, Cederman and Gleditsch (2022), Journal of Conflict Resolution 66(1); ETH Zurich.",
+  "license": "Boundaries from CShapes 2.0 (ETH Zurich), licence CC BY-NC-SA 4.0: credit the source, non-commercial use only, and share anything made from it under the same licence. Written permission to use it in MapMaker has not been confirmed. See maps/data/europe-borders/LICENCE.md."
+ },
+ "publish": {
+  "org": "HNLEA4GfnbCFQZGa",
+  "orgLabel": "GIS for Schools",
+  "folder": "Map data"
+ }
+}

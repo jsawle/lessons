@@ -1,0 +1,475 @@
+{
+ "format": "WWI borders 1914 names 1.0",
+ "date": "1914-08-04",
+ "why": "The day Britain joined the war, so every country and colony is as it was at the start of the war in Africa.",
+ "extent": [
+  -23,
+  -37,
+  57,
+  57
+ ],
+ "simplifyDegrees": 0.02,
+ "source": {
+  "title": "CShapes 2.0 (ETH Zurich): Schvitz, Girardin, Ruegger, Weidmann, Cederman and Gleditsch (2022), Mapping the International System, 1886-2019, Journal of Conflict Resolution 66(1)",
+  "licence": "CC BY-NC-SA 4.0 (see maps/data/europe-borders/LICENCE.md)"
+ },
+ "namesSource": "Names in 1914, who ruled each place and today's countries were written for this layer (not taken from CShapes, which uses today's names). Not yet checked by a historian: see SOURCES.md.",
+ "units": {
+  "United Kingdom": {
+   "name": "United Kingdom",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "United Kingdom and Ireland"
+  },
+  "Netherlands": {
+   "name": "Netherlands",
+   "ruler": null,
+   "status": "Independent country (neutral in the war)",
+   "today": "Netherlands"
+  },
+  "Belgium": {
+   "name": "Belgium",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Belgium"
+  },
+  "Luxembourg": {
+   "name": "Luxembourg",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Luxembourg"
+  },
+  "France": {
+   "name": "France",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "France"
+  },
+  "Switzerland": {
+   "name": "Switzerland",
+   "ruler": null,
+   "status": "Independent country (neutral in the war)",
+   "today": "Switzerland"
+  },
+  "Spain": {
+   "name": "Spain",
+   "ruler": null,
+   "status": "Independent country (neutral in the war)",
+   "today": "Spain"
+  },
+  "Portugal": {
+   "name": "Portugal",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Portugal"
+  },
+  "Germany (Prussia)": {
+   "name": "German Empire",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Germany, and parts of Poland, France, Denmark, Belgium and Lithuania"
+  },
+  "Austria-Hungary": {
+   "name": "Austria-Hungary",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Austria, Hungary, Czechia, Slovakia, Slovenia, Croatia, Bosnia and Herzegovina, and parts of Poland, Ukraine, Romania, Italy and Serbia"
+  },
+  "Italy/Sardinia": {
+   "name": "Italy",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Italy"
+  },
+  "Malta": {
+   "name": "Malta",
+   "ruler": "British",
+   "status": "British colony",
+   "today": "Malta"
+  },
+  "Albania": {
+   "name": "Albania",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Albania"
+  },
+  "Serbia": {
+   "name": "Serbia",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Serbia, Kosovo and North Macedonia"
+  },
+  "Montenegro": {
+   "name": "Montenegro",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Montenegro"
+  },
+  "Greece": {
+   "name": "Greece",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Greece"
+  },
+  "Bulgaria": {
+   "name": "Bulgaria",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Bulgaria"
+  },
+  "Rumania": {
+   "name": "Romania",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Romania"
+  },
+  "Russia (Soviet Union)": {
+   "name": "Russian Empire",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Russia, and other countries including Ukraine, Belarus, Poland, Finland and the Baltic states"
+  },
+  "Sweden": {
+   "name": "Sweden",
+   "ruler": null,
+   "status": "Independent country (neutral in the war)",
+   "today": "Sweden"
+  },
+  "Denmark": {
+   "name": "Denmark",
+   "ruler": null,
+   "status": "Independent country (neutral in the war)",
+   "today": "Denmark"
+  },
+  "Guinea-Bissau": {
+   "name": "Portuguese Guinea",
+   "ruler": "Portuguese",
+   "status": "Portuguese colony",
+   "today": "Guinea-Bissau"
+  },
+  "Equatorial Guinea": {
+   "name": "Spanish Guinea",
+   "ruler": "Spanish",
+   "status": "Spanish colony",
+   "today": "Equatorial Guinea"
+  },
+  "Gambia": {
+   "name": "Gambia",
+   "ruler": "British",
+   "status": "British colony and protectorate",
+   "today": "The Gambia"
+  },
+  "Mali": {
+   "name": "Upper Senegal and Niger",
+   "ruler": "French",
+   "status": "French colony, part of French West Africa",
+   "today": "Mali and Burkina Faso"
+  },
+  "Senegal": {
+   "name": "Senegal",
+   "ruler": "French",
+   "status": "French colony, part of French West Africa",
+   "today": "Senegal"
+  },
+  "Benin": {
+   "name": "Dahomey",
+   "ruler": "French",
+   "status": "French colony, part of French West Africa",
+   "today": "Benin"
+  },
+  "Mauritania": {
+   "name": "Mauritania",
+   "ruler": "French",
+   "status": "French territory, part of French West Africa",
+   "today": "Mauritania"
+  },
+  "Niger": {
+   "name": "Military Territory of Niger",
+   "ruler": "French",
+   "status": "French military territory, part of French West Africa",
+   "today": "Niger"
+  },
+  "Cote D'Ivoire": {
+   "name": "Ivory Coast",
+   "ruler": "French",
+   "status": "French colony, part of French West Africa",
+   "today": "Côte d'Ivoire"
+  },
+  "Guinea": {
+   "name": "French Guinea",
+   "ruler": "French",
+   "status": "French colony, part of French West Africa",
+   "today": "Guinea"
+  },
+  "Liberia": {
+   "name": "Liberia",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Liberia"
+  },
+  "Sierra Leone": {
+   "name": "Sierra Leone",
+   "ruler": "British",
+   "status": "British colony and protectorate",
+   "today": "Sierra Leone"
+  },
+  "Ghana": {
+   "name": "Gold Coast",
+   "ruler": "British",
+   "status": "British colony",
+   "today": "Ghana"
+  },
+  "German Togoland": {
+   "name": "Togoland",
+   "ruler": "German",
+   "status": "German colony",
+   "today": "Togo, and part of Ghana"
+  },
+  "Kamerun": {
+   "name": "Kamerun",
+   "ruler": "German",
+   "status": "German colony",
+   "today": "Cameroon, and parts of Nigeria, Chad, the Central African Republic, Gabon and the Republic of the Congo"
+  },
+  "Nigeria": {
+   "name": "Nigeria",
+   "ruler": "British",
+   "status": "British colony and protectorate",
+   "today": "Nigeria"
+  },
+  "Gabon": {
+   "name": "Gabon",
+   "ruler": "French",
+   "status": "French colony, part of French Equatorial Africa",
+   "today": "Gabon"
+  },
+  "Central African Republic": {
+   "name": "Ubangi-Shari",
+   "ruler": "French",
+   "status": "French colony, part of French Equatorial Africa",
+   "today": "Central African Republic"
+  },
+  "Chad": {
+   "name": "Chad",
+   "ruler": "French",
+   "status": "French military territory, part of French Equatorial Africa",
+   "today": "Chad"
+  },
+  "Congo": {
+   "name": "Middle Congo",
+   "ruler": "French",
+   "status": "French colony, part of French Equatorial Africa",
+   "today": "Republic of the Congo"
+  },
+  "Congo, Democratic Republic of (Zaire)": {
+   "name": "Belgian Congo",
+   "ruler": "Belgian",
+   "status": "Belgian colony",
+   "today": "Democratic Republic of the Congo"
+  },
+  "Uganda": {
+   "name": "Uganda",
+   "ruler": "British",
+   "status": "British protectorate",
+   "today": "Uganda"
+  },
+  "Kenya": {
+   "name": "British East Africa",
+   "ruler": "British",
+   "status": "British protectorate (East Africa Protectorate)",
+   "today": "Kenya"
+  },
+  "Tanzania (Tanganyika)": {
+   "name": "German East Africa",
+   "ruler": "German",
+   "status": "German colony",
+   "today": "Tanzania (mainland), Rwanda and Burundi"
+  },
+  "Zanzibar": {
+   "name": "Zanzibar",
+   "ruler": "British",
+   "status": "British protectorate",
+   "today": "Tanzania (Zanzibar)"
+  },
+  "British Somaliland (Somaliland Republic)": {
+   "name": "British Somaliland",
+   "ruler": "British",
+   "status": "British protectorate",
+   "today": "Somalia (Somaliland)"
+  },
+  "Djibouti": {
+   "name": "French Somaliland",
+   "ruler": "French",
+   "status": "French colony",
+   "today": "Djibouti"
+  },
+  "Ethiopia": {
+   "name": "Ethiopia",
+   "ruler": null,
+   "status": "Independent country (also called Abyssinia)",
+   "today": "Ethiopia"
+  },
+  "Eritrea": {
+   "name": "Eritrea",
+   "ruler": "Italian",
+   "status": "Italian colony",
+   "today": "Eritrea"
+  },
+  "Angola": {
+   "name": "Angola",
+   "ruler": "Portuguese",
+   "status": "Portuguese colony",
+   "today": "Angola"
+  },
+  "Mozambique": {
+   "name": "Mozambique",
+   "ruler": "Portuguese",
+   "status": "Portuguese colony (Portuguese East Africa)",
+   "today": "Mozambique"
+  },
+  "Zambia": {
+   "name": "Northern Rhodesia",
+   "ruler": "British",
+   "status": "Run by the British South Africa Company",
+   "today": "Zambia"
+  },
+  "Zimbabwe (Rhodesia)": {
+   "name": "Southern Rhodesia",
+   "ruler": "British",
+   "status": "Run by the British South Africa Company",
+   "today": "Zimbabwe"
+  },
+  "Malawi": {
+   "name": "Nyasaland",
+   "ruler": "British",
+   "status": "British protectorate",
+   "today": "Malawi"
+  },
+  "South Africa": {
+   "name": "Union of South Africa",
+   "ruler": null,
+   "status": "Self-governing dominion of the British Empire",
+   "today": "South Africa"
+  },
+  "Namibia": {
+   "name": "German South West Africa",
+   "ruler": "German",
+   "status": "German colony",
+   "today": "Namibia"
+  },
+  "Lesotho": {
+   "name": "Basutoland",
+   "ruler": "British",
+   "status": "British colony",
+   "today": "Lesotho"
+  },
+  "Botswana": {
+   "name": "Bechuanaland",
+   "ruler": "British",
+   "status": "British protectorate",
+   "today": "Botswana"
+  },
+  "Swaziland (Eswatini)": {
+   "name": "Swaziland",
+   "ruler": "British",
+   "status": "British protectorate",
+   "today": "Eswatini"
+  },
+  "Madagascar (Malagasy)": {
+   "name": "Madagascar",
+   "ruler": "French",
+   "status": "French colony",
+   "today": "Madagascar"
+  },
+  "Reunion": {
+   "name": "Réunion",
+   "ruler": "French",
+   "status": "French colony",
+   "today": "Réunion (part of France)"
+  },
+  "Morocco": {
+   "name": "Morocco",
+   "ruler": "French",
+   "status": "French protectorate",
+   "today": "Morocco"
+  },
+  "Spanish Morocco": {
+   "name": "Spanish Morocco",
+   "ruler": "Spanish",
+   "status": "Spanish protectorate",
+   "today": "Morocco"
+  },
+  "Spanish West Africa": {
+   "name": "Río de Oro",
+   "ruler": "Spanish",
+   "status": "Spanish territory",
+   "today": "Western Sahara (disputed)"
+  },
+  "Algeria": {
+   "name": "Algeria",
+   "ruler": "French",
+   "status": "Ruled by France as part of France",
+   "today": "Algeria"
+  },
+  "Tunisia": {
+   "name": "Tunisia",
+   "ruler": "French",
+   "status": "French protectorate",
+   "today": "Tunisia"
+  },
+  "Libya": {
+   "name": "Libya",
+   "ruler": "Italian",
+   "status": "Italian colony (Italy held mainly the coast)",
+   "today": "Libya"
+  },
+  "Sudan": {
+   "name": "Anglo-Egyptian Sudan",
+   "ruler": "British",
+   "status": "Ruled by Britain, jointly with Egypt in name",
+   "today": "Sudan and South Sudan"
+  },
+  "Iran (Persia)": {
+   "name": "Persia",
+   "ruler": null,
+   "status": "Independent country (neutral in the war)",
+   "today": "Iran"
+  },
+  "Turkey (Ottoman Empire)": {
+   "name": "Ottoman Empire",
+   "ruler": null,
+   "status": "Independent country",
+   "today": "Turkey, Syria, Lebanon, Israel, Palestine, Jordan, Iraq, and parts of Saudi Arabia and Yemen"
+  },
+  "Egypt": {
+   "name": "Egypt",
+   "ruler": "British",
+   "status": "Occupied by Britain; Ottoman in name until December 1914, then a British protectorate",
+   "today": "Egypt"
+  },
+  "United Arab Emirates": {
+   "name": "Trucial States",
+   "ruler": "British",
+   "status": "British protectorate",
+   "today": "United Arab Emirates"
+  },
+  "Oman": {
+   "name": "Muscat and Oman",
+   "ruler": null,
+   "status": "Independent country under British influence",
+   "today": "Oman"
+  },
+  "Italian Somaliland": {
+   "name": "Italian Somaliland",
+   "ruler": "Italian",
+   "status": "Italian colony",
+   "today": "Somalia"
+  },
+  "Cape Verde": {
+   "name": "Cape Verde",
+   "ruler": "Portuguese",
+   "status": "Portuguese colony",
+   "today": "Cabo Verde"
+  }
+ }
+}

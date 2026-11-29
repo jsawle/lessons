@@ -559,7 +559,8 @@
      6.9921,
      47.52607
     ]
-   ]
+   ],
+   "summary": "The furthest the German armies got in 1914, a few days before the Battle of the Marne pushed them back."
   },
   {
    "id": "WFL_1914_1917",
@@ -1199,7 +1200,8 @@
      7.16595,
      47.51386
     ]
-   ]
+   ],
+   "summary": "Where the two sides dug trenches after the Marne. This line hardly moved for over two years."
   },
   {
    "id": "WFL_1917_1918",
@@ -1782,7 +1784,8 @@
      7.16595,
      47.51386
     ]
-   ]
+   ],
+   "summary": "In March 1917 the Germans pulled back to a new, stronger line, the Hindenburg Line. This is the front after that."
   },
   {
    "id": "WFL_1918_SOMME",
@@ -1901,7 +1904,8 @@
     "medianKm": 2.2,
     "p90Km": 4.1,
     "maxKm": 4.4
-   }
+   },
+   "summary": "How far the first German attack of spring 1918 got, close to the city of Amiens."
   },
   {
    "id": "WFL_1918_LYS",
@@ -1993,7 +1997,8 @@
     "p90Km": 9.6,
     "maxKm": 12.1,
     "where": "the front moved a little between April and July, so this is a check of position, not of accuracy alone"
-   }
+   },
+   "summary": "How far the second German attack of spring 1918 got, in Flanders."
   },
   {
    "id": "WFL_1918_03_30",
@@ -2325,7 +2330,8 @@
      6.45483,
      48.72792
     ]
-   ]
+   ],
+   "summary": "The front nine days into the big German attack of spring 1918."
   },
   {
    "id": "WFL_1918_04_10",
@@ -2693,7 +2699,8 @@
      7.09246,
      48.29397
     ]
-   ]
+   ],
+   "summary": "The front as the German attack in Flanders began. Part of the line is missing here."
   },
   {
    "id": "WFL_1918_04_20",
@@ -3037,7 +3044,8 @@
      7.02467,
      48.35115
     ]
-   ]
+   ],
+   "summary": "The front while the German attack in Flanders went on. Part of the line is missing here."
   },
   {
    "id": "WFL_1918_04_30",
@@ -3413,7 +3421,8 @@
      7.09991,
      48.28203
     ]
-   ]
+   ],
+   "summary": "The front after the German attacks of March and April had ended. Part of the line is missing here."
   },
   {
    "id": "WFL_1918_05_10",
@@ -3785,7 +3794,8 @@
      7.18637,
      47.86781
     ]
-   ]
+   ],
+   "summary": "The front in a quieter spell between the German attacks."
   },
   {
    "id": "WFL_1918_05_20",
@@ -4177,7 +4187,8 @@
      7.12612,
      48.12633
     ]
-   ]
+   ],
+   "summary": "The front a week before the next German attack."
   },
   {
    "id": "WFL_1918_05_30",
@@ -4597,7 +4608,8 @@
      7.23092,
      47.48935
     ]
-   ]
+   ],
+   "summary": "The front three days into a new German attack, which pushed south to the river Marne."
   },
   {
    "id": "WFL_1918_06_10",
@@ -5073,7 +5085,8 @@
      7.21937,
      47.48645
     ]
-   ]
+   ],
+   "summary": "The front after the German attack reached the Marne."
   },
   {
    "id": "WFL_1918_06_20",
@@ -5505,7 +5518,8 @@
      7.21838,
      47.48958
     ]
-   ]
+   ],
+   "summary": "The front after another German attack, between Montdidier and Noyon."
   },
   {
    "id": "WFL_1918_06_28",
@@ -5977,7 +5991,8 @@
      7.21258,
      47.49801
     ]
-   ]
+   ],
+   "summary": "The front near the furthest the Germans got in 1918, before the Allies fought back."
   },
   {
    "id": "WFL_1918_07_10",
@@ -6301,7 +6316,8 @@
      7.21419,
      47.48781
     ]
-   ]
+   ],
+   "summary": "The front just before the last German attack of the war."
   },
   {
    "id": "WFL_1918_07_20",
@@ -6825,7 +6841,8 @@
      7.17275,
      47.87361
     ]
-   ]
+   ],
+   "summary": "The front two days after the Allies began to fight back."
   },
   {
    "id": "WFL_1918_07_30",
@@ -7560,7 +7577,8 @@
      2147,
      2097
     ]
-   }
+   },
+   "summary": "The front as the Germans were pushed back from the Marne."
   },
   {
    "id": "WFL_1918_08_20",
@@ -8052,7 +8070,8 @@
      7.18814,
      47.6644
     ]
-   ]
+   ],
+   "summary": "The front after the Allied attack at Amiens. The Germans are now going back."
   },
   {
    "id": "WFL_1918_09_10",
@@ -8416,7 +8435,8 @@
      7.20135,
      47.51046
     ]
-   ]
+   ],
+   "summary": "The front two days before American troops attacked at St Mihiel."
   },
   {
    "id": "WFL_1918_09_20",
@@ -8756,7 +8776,8 @@
      7.21807,
      47.53455
     ]
-   ]
+   ],
+   "summary": "The front after the American attack at St Mihiel."
   },
   {
    "id": "WFL_1918_09_30",
@@ -9108,7 +9129,8 @@
      7.18722,
      47.87306
     ]
-   ]
+   ],
+   "summary": "The front as the Allies broke through the Hindenburg Line."
   },
   {
    "id": "WFL_1918_10_10",
@@ -9472,7 +9494,8 @@
      7.22613,
      47.59771
     ]
-   ]
+   ],
+   "summary": "The front as the Allies kept advancing."
   },
   {
    "id": "WFL_1918_10_20",
@@ -9816,7 +9839,8 @@
      7.21118,
      47.59748
     ]
-   ]
+   ],
+   "summary": "The front as the Allies kept advancing, three weeks before the end of the war."
   },
   {
    "id": "WFL_1918_10_30",
@@ -10164,7 +10188,8 @@
      6.48535,
      48.73144
     ]
-   ]
+   ],
+   "summary": "The front twelve days before the end of the war."
   },
   {
    "id": "WFL_1918_11_11",
@@ -10767,7 +10792,8 @@
      47.5327
     ]
    ],
-   "kind": "Front line"
+   "kind": "Front line",
+   "summary": "Where the front was when the fighting stopped, at 11 a.m. on 11 November 1918."
   }
  ]
 }

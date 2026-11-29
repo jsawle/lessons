@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""WWI data builder 1.2: writes the WWI pilot layers that Data publish puts into ArcGIS Online.
+"""WWI data builder 1.3: writes the WWI pilot layers that Data publish puts into ArcGIS Online.
 
   - ww1-battles: one point per battle or other fighting (Western Front and Africa), from battles.json
   - ww1-western-front-lines: dated Western Front lines, from western-front-lines.json (traced by trace_armistice.py)
@@ -11,6 +11,10 @@ EndDate keep the real dates. Kind groups the event types for the legend.
 
 Lines (1.2): each line has a Kind (Front line, Furthest advance) for the legend, and lines that share a date window are refused.
 
+Plain words and places (1.3): each line has a short Summary for students (the longer Description says what the line
+leaves out), and each battle has Where1914 (the 1914 country or colony it lies in, from the WWI borders 1914 layer) and
+Today (the country there now).
+
 Nothing is downloaded: the facts files hold everything. Checks each record (dates in order, coordinates inside the
 theatre, sources named) and refuses to build if any fails.
 
@@ -20,7 +24,7 @@ Writes maps/data/build/ww1/<id>-v<version>.geojson and a .built.json record next
 import datetime, hashlib, json, re, sys
 from pathlib import Path
 
-VERSION = "1.2"
+VERSION = "1.3"
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -79,6 +83,9 @@ def battles(problems):
                  "Place": b["place"], "LocationBasis": b["locBasis"], "LocationPrecision": b["locPrecision"],
                  "DateCheck": b["dateCheck"], "Source1": s1.get("title", ""), "Source1Url": s1.get("url", ""),
                  "Source2": s2.get("title", ""), "Source2Url": s2.get("url", ""), "DataVersion": s["version"]}
+        for k, f in (("where1914", "Where1914"), ("today", "Today")):  # 1.3
+            if not b.get(k): problems.append(f"{bid}: no {k}")
+            props[f] = b.get(k, "")
         feats.append({"type": "Feature", "properties": props, "geometry": {"type": "Point", "coordinates": [b["lon"], b["lat"]]}})
     if len({f["properties"]["BattleId"] for f in feats}) != len(feats): problems.append("a battle id appears twice")
     return s, feats
@@ -92,9 +99,10 @@ def lines(problems):
         if len(c) < 10: problems.append(f"{ln['id']}: too few points")
         if not all(1.0 <= x <= 8.5 and 47.0 <= y <= 51.6 for x, y in c): problems.append(f"{ln['id']}: point outside the Western Front")
         if ln["showFrom"] > ln["showTo"]: problems.append(f"{ln['id']}: dates out of order")
+        if not ln.get("summary"): problems.append(f"{ln['id']}: no summary")  # 1.3
         if ln.get("kind") not in ("Front line", "Furthest advance"): problems.append(f"{ln['id']}: kind must be 'Front line' or 'Furthest advance'")
         props = {"LineId": ln["id"], "Name": ln["name"], "Kind": ln.get("kind", ""), "LineDate": ln["lineDate"], "ShowFrom": ln["showFrom"], "ShowTo": ln["showTo"],
-                 "Description": ln["description"], "Source": ln["source"]["title"] + ". " + ln["source"]["holder"],
+                 "Summary": ln.get("summary", ""), "Description": ln["description"], "Source": ln["source"]["title"] + ". " + ln["source"]["holder"],
                  "SourceUrl": ln["source"]["url"], "SourceRights": ln["source"]["rights"],
                  "AccuracyKm": ln["accuracy"]["rmsKm"], "AccuracyNote": ln["accuracy"]["note"], "DataVersion": s["version"]}
         feats.append({"type": "Feature", "properties": props, "geometry": {"type": "LineString", "coordinates": c}})

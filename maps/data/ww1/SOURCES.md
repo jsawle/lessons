@@ -1,6 +1,6 @@
 # WWI data: sources, licences and open checks
 
-## Battles (`battles.json`, data 0.3.0)
+## Battles (`battles.json`, data 0.4.0)
 
 - **Facts** (dates, sides, places) come from the sources named in each record: National Army Museum, American Battle Monuments Commission (US federal), The National Archives (UK), 1914-1918-online, London Gazette despatches, newspapers of the time (Papers Past), Western Front Association, SA Military History Society and published research. The full list with links is under `sources` in `battles.json`.
 - **Summaries** are written for this layer; nothing is copied from a source.
@@ -22,7 +22,19 @@ Settled 29 Nov 2026 (data 0.3.0):
 - AF10 Naulila, 18 December 1914: 1914-1918-online (Warfare 1914-1918, Portugal) and Luís Barroso, Relações Internacionais 47 (2015), a peer-reviewed article.
 - AF36 El Herri, 13 November 1914: Le Matin (Morocco, 2001) gives the day with times of the march and attack; Historical Reflections 46(3) (2020) gives November 1914. The day rests on the newspaper account, which matches the annual 13 November commemoration it reports.
 
-## Western Front lines (`western-front-lines.json`, data 0.6.0)
+### Changes in data 0.4.0 (29 Nov 2026, from the persona review)
+
+- Three 1918 battles added: the Lys (9-29 April; NAM, 1914-1918-online, Government of Canada battle honours), the Third Battle of the Aisne (27 May - 6 June; NAM, Western Front Association), St Quentin Canal (29 September - 10 October; NAM, ABMC). Plotted at Estaires, Fismes and Bellicourt (GeoNames); each is a representative point for a battle over a wide front.
+- East Africa: the German side is now "Germany (Schutztruppe, mostly African askari soldiers)"; Tanga names Indian Expeditionary Force B and the askari (NAM; 1914-1918-online).
+- Where1914 and Today: each point's 1914 country or colony comes from the WWI borders 1914 layer by position; one exception set by hand: AF24 Latema Nek falls just inside Kenya on the simplified border but was in German East Africa (now Tanzania). Today names the one country a point is in now where the 1914 area is split today (Togoland points are in Togo, Kamerun points in Cameroon, German East Africa points in Tanzania, Dédougou in Burkina Faso).
+
+## Countries and colonies, August 1914 (`borders-1914.json`, layer ww1-borders-1914 0.1.0)
+
+- **Borders:** CShapes 2.0 (ETH Zurich), the same source as the Europe borders layers, on 4 August 1914; licence CC BY-NC-SA 4.0. Same position as those layers (`maps/data/europe-borders/LICENCE.md`): permission for MapMaker not confirmed, so lab use only.
+- **Names in 1914, who ruled each place, today's countries:** written for this layer (CShapes uses today's names), from general knowledge of the period; not yet checked by a historian. Simplified to about 2 km for drawing.
+- `borders_1914.py` 1.0 builds it; it refuses an area without an entry and an entry without an area.
+
+## Western Front lines (`western-front-lines.json`, data 0.7.0)
 
 | Line | Shows (time slider) | Source | Rights | Accuracy |
 |---|---|---|---|---|

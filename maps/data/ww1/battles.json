@@ -1,5 +1,5 @@
 {
- "about": "WWI battles and other fighting, Western Front and Africa. Facts (dates, sides, places) from the sources listed; summaries are our own words. Coordinates from GeoNames (CC BY 4.0). No Wikipedia, Wikidata or Britannica.",
+ "about": "WWI battles and other fighting, Western Front and Africa. Facts (dates, sides, places) from the sources listed; summaries are our own words. Coordinates from GeoNames (CC BY 4.0). No Wikipedia, Wikidata or Britannica. Where1914 and Today (0.4.0): the 1914 area each point lies in, from the WWI borders 1914 layer (CShapes 2.0 borders, names written for this layer), and the country there today.",
  "sources": {
   "NAM": {
    "title": "National Army Museum, First World War timeline data (ww1.nam.ac.uk)",
@@ -168,6 +168,38 @@
   "HRRH_HERRI": {
    "title": "'The Battle of El Herri in Morocco', Historical Reflections / Réflexions Historiques 46(3), 2020 (doi:10.3167/hrrh.2020.460302)",
    "url": "https://doi.org/10.3167/hrrh.2020.460302"
+  },
+  "NAM_LYS": {
+   "title": "National Army Museum, First World War timeline: Battle of Estaires, 9-11 April 1918",
+   "url": "https://ww1.nam.ac.uk/?p=353"
+  },
+  "EF1418_LYS": {
+   "title": "Filipe Ribeiro de Meneses, 'Lys, Battle of the', 1914-1918-online. International Encyclopedia of the First World War (2019)",
+   "url": "https://encyclopedia.1914-1918-online.net/article/lys-battle-of-the/"
+  },
+  "CA_LYS": {
+   "title": "Government of Canada, Battle honours: Lys, 9-29 April 1918",
+   "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/lys.html"
+  },
+  "NAM_AISNE3": {
+   "title": "National Army Museum, First World War timeline: Third Battle of the Aisne, 27 May - 6 June 1918",
+   "url": "https://ww1.nam.ac.uk/timeline/third-battle-aisne/"
+  },
+  "WFA_AISNE3": {
+   "title": "Western Front Association, 'Not Again': the German offensive on the Aisne, 27 May 1918",
+   "url": "https://www.westernfrontassociation.com/world-war-i-articles/2009/november/not-again-the-german-offensive-on-the-aisne-27-may-1918/"
+  },
+  "NAM_SQC": {
+   "title": "National Army Museum, First World War timeline: Battle of St Quentin Canal, 29 September - 10 October 1918",
+   "url": "https://ww1.nam.ac.uk/timeline/battle-st-quentin-canal/"
+  },
+  "ABMC_BELLICOURT": {
+   "title": "American Battle Monuments Commission, Bellicourt American Monument",
+   "url": "https://abmc.gov/Bellicourt"
+  },
+  "EF1418_TANGA_IMG": {
+   "title": "1914-1918-online. International Encyclopedia of the First World War: Tanga, Battle of",
+   "url": "https://encyclopedia.1914-1918-online.net/article/tanga-battle-of/"
   }
  },
  "battles": [
@@ -191,7 +223,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Belgium",
+   "today": "Belgium"
   },
   {
    "id": "WF02",
@@ -213,7 +247,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Belgium",
+   "today": "Belgium"
   },
   {
    "id": "WF03",
@@ -236,7 +272,9 @@
     "NAM",
     "ABMC_S1"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF04",
@@ -259,7 +297,9 @@
     "NAM",
     "ABMC_S1"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF05",
@@ -281,7 +321,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Belgium",
+   "today": "Belgium"
   },
   {
    "id": "WF06",
@@ -303,7 +345,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF07",
@@ -325,7 +369,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Belgium",
+   "today": "Belgium"
   },
   {
    "id": "WF08",
@@ -347,7 +393,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF09",
@@ -369,7 +417,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF10",
@@ -391,7 +441,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF11",
@@ -413,7 +465,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF12",
@@ -435,7 +489,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF13",
@@ -457,7 +513,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF14",
@@ -479,7 +537,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Belgium",
+   "today": "Belgium"
   },
   {
    "id": "WF15",
@@ -501,7 +561,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Belgium",
+   "today": "Belgium"
   },
   {
    "id": "WF16",
@@ -523,7 +585,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF17",
@@ -546,7 +610,9 @@
     "NAM",
     "ABMC_S1"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF18",
@@ -568,7 +634,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF19",
@@ -590,7 +658,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF20",
@@ -612,7 +682,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF21",
@@ -634,7 +706,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF22",
@@ -657,7 +731,9 @@
     "ABMC_SM",
     "ABMC_MONTSEC"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "WF23",
@@ -680,7 +756,9 @@
     "NAM",
     "ABMC_MONTSEC"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "France",
+   "today": "France"
   },
   {
    "id": "AF01",
@@ -702,7 +780,9 @@
    "sources": [
     "TNA_TOGO"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Togoland (German colony)",
+   "today": "Togo"
   },
   {
    "id": "AF02",
@@ -725,7 +805,9 @@
     "TNA_TOGO",
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Togoland (German colony)",
+   "today": "Togo"
   },
   {
    "id": "AF03",
@@ -748,7 +830,9 @@
     "PP_TDN_1914",
     "TNA_NIG"
    ],
-   "dateCheck": "partly verified (start date from 1914 report; end date from secondary literature)"
+   "dateCheck": "partly verified (start date from 1914 report; end date from secondary literature)",
+   "where1914": "Kamerun (German colony)",
+   "today": "Cameroon"
   },
   {
    "id": "AF04",
@@ -770,7 +854,9 @@
    "sources": [
     "PP_TDN_1914"
    ],
-   "dateCheck": "verified (contemporary report)"
+   "dateCheck": "verified (contemporary report)",
+   "where1914": "Kamerun (German colony)",
+   "today": "Cameroon"
   },
   {
    "id": "AF05",
@@ -793,7 +879,9 @@
     "NAVAL_DUALA",
     "AFTWF_KAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Kamerun (German colony)",
+   "today": "Cameroon"
   },
   {
    "id": "AF06",
@@ -815,7 +903,9 @@
    "sources": [
     "SPECT_GARUA"
    ],
-   "dateCheck": "partly verified (surrender reported 1915; day from secondary literature)"
+   "dateCheck": "partly verified (surrender reported 1915; day from secondary literature)",
+   "where1914": "Kamerun (German colony)",
+   "today": "Cameroon"
   },
   {
    "id": "AF07",
@@ -837,7 +927,9 @@
    "sources": [
     "PP_DOM_1916"
    ],
-   "dateCheck": "verified (contemporary report)"
+   "dateCheck": "verified (contemporary report)",
+   "where1914": "Kamerun (German colony)",
+   "today": "Cameroon"
   },
   {
    "id": "AF08",
@@ -860,7 +952,9 @@
     "NAM",
     "TNA_NIG"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Kamerun (German colony)",
+   "today": "Cameroon"
   },
   {
    "id": "AF09",
@@ -882,7 +976,9 @@
    "sources": [
     "NAM_SWA"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "German South West Africa (German colony)",
+   "today": "Namibia"
   },
   {
    "id": "AF10",
@@ -906,7 +1002,9 @@
     "BARROSO_NAULILA",
     "HISTORIA_NAULILA"
    ],
-   "dateCheck": "verified (18 December 1914 in 1914-1918-online and in Barroso 2015, a peer-reviewed article)"
+   "dateCheck": "verified (18 December 1914 in 1914-1918-online and in Barroso 2015, a peer-reviewed article)",
+   "where1914": "Angola (Portuguese colony)",
+   "today": "Angola"
   },
   {
    "id": "AF11",
@@ -928,7 +1026,9 @@
    "sources": [
     "SAMHS_TREK"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "German South West Africa (German colony)",
+   "today": "Namibia"
   },
   {
    "id": "AF12",
@@ -950,7 +1050,9 @@
    "sources": [
     "NAM_SWA"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "German South West Africa (German colony)",
+   "today": "Namibia"
   },
   {
    "id": "AF13",
@@ -972,7 +1074,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "German South West Africa (German colony)",
+   "today": "Namibia"
   },
   {
    "id": "AF14",
@@ -994,7 +1098,9 @@
    "sources": [
     "NAM_SWA"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "German South West Africa (German colony)",
+   "today": "Namibia"
   },
   {
    "id": "AF15",
@@ -1016,7 +1122,9 @@
    "sources": [
     "NAM_SWA"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "German South West Africa (German colony)",
+   "today": "Namibia"
   },
   {
    "id": "AF16",
@@ -1027,7 +1135,7 @@
    "start": "1914-09-05",
    "end": "1914-09-05",
    "precision": "day",
-   "sideA": "Germany",
+   "sideA": "Germany (Schutztruppe, mostly African askari soldiers)",
    "sideB": "Britain (Northern Rhodesia), Belgium",
    "summary": "German attack on the British border post is repulsed.",
    "place": "Mbala (Abercorn)",
@@ -1038,7 +1146,9 @@
    "sources": [
     "EO_ABERCORN"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Northern Rhodesia (British, run by the British South Africa Company)",
+   "today": "Zambia"
   },
   {
    "id": "AF17",
@@ -1049,7 +1159,7 @@
    "start": "1914-09-09",
    "end": "1914-09-09",
    "precision": "day",
-   "sideA": "Germany",
+   "sideA": "Germany (Schutztruppe, mostly African askari soldiers)",
    "sideB": "Britain (Nyasaland)",
    "summary": "German attack on the lakeside town in Nyasaland is repulsed.",
    "place": "Karonga",
@@ -1060,7 +1170,9 @@
    "sources": [
     "EO_ABERCORN"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Nyasaland (British protectorate)",
+   "today": "Malawi"
   },
   {
    "id": "AF18",
@@ -1071,9 +1183,9 @@
    "start": "1914-11-03",
    "end": "1914-11-05",
    "precision": "day",
-   "sideA": "Britain, India",
-   "sideB": "Germany",
-   "summary": "British-Indian amphibious landing at the port of Tanga is defeated by a much smaller German force.",
+   "sideA": "Britain (Indian Expeditionary Force B: mostly Indian soldiers, with British troops)",
+   "sideB": "Germany (Schutztruppe: mostly African askari soldiers, with German officers and settler volunteers)",
+   "summary": "British and Indian troops landing at the port of Tanga are defeated by a much smaller German force, most of whom were African askari soldiers.",
    "place": "Tanga",
    "lat": -5.06893,
    "lon": 39.09875,
@@ -1081,9 +1193,11 @@
    "locPrecision": "town",
    "sources": [
     "NAM",
-    "EO_TANGA"
+    "EF1418_TANGA_IMG"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "German East Africa (German colony)",
+   "today": "Tanzania"
   },
   {
    "id": "AF19",
@@ -1095,7 +1209,7 @@
    "end": "1914-11-03",
    "precision": "day",
    "sideA": "Britain",
-   "sideB": "Germany",
+   "sideB": "Germany (Schutztruppe, mostly African askari soldiers)",
    "summary": "British advance near Kilimanjaro, timed with the Tanga landing, is repulsed.",
    "place": "Longido",
    "lat": -2.73319,
@@ -1106,7 +1220,9 @@
     "NAM",
     "EO_TANGA"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "German East Africa (German colony)",
+   "today": "Tanzania"
   },
   {
    "id": "AF20",
@@ -1117,7 +1233,7 @@
    "start": "1915-01-18",
    "end": "1915-01-19",
    "precision": "day",
-   "sideA": "Germany",
+   "sideA": "Germany (Schutztruppe, mostly African askari soldiers)",
    "sideB": "Britain, India",
    "summary": "German force retakes the border post of Jassin from British-Indian troops.",
    "place": "Yasini (Jassin)",
@@ -1129,7 +1245,9 @@
     "EO_SA_GEA",
     "PP_DOM_1915"
    ],
-   "dateCheck": "partly verified (January 1915 confirmed; days from secondary literature)"
+   "dateCheck": "partly verified (January 1915 confirmed; days from secondary literature)",
+   "where1914": "German East Africa (German colony)",
+   "today": "Tanzania"
   },
   {
    "id": "AF21",
@@ -1152,7 +1270,9 @@
     "CAMB_CHIL",
     "UCA_NYASA"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Nyasaland (British protectorate)",
+   "today": "Malawi"
   },
   {
    "id": "AF22",
@@ -1164,7 +1284,7 @@
    "end": "1915-06-23",
    "precision": "day",
    "sideA": "Britain",
-   "sideB": "Germany",
+   "sideB": "Germany (Schutztruppe, mostly African askari soldiers)",
    "summary": "British amphibious raid across Lake Victoria on the German wireless station at Bukoba.",
    "place": "Bukoba",
    "lat": -1.33167,
@@ -1174,7 +1294,9 @@
    "sources": [
     "GUT_BUKOBA"
    ],
-   "dateCheck": "partly verified (event confirmed; days from secondary literature)"
+   "dateCheck": "partly verified (event confirmed; days from secondary literature)",
+   "where1914": "German East Africa (German colony)",
+   "today": "Tanzania"
   },
   {
    "id": "AF23",
@@ -1186,7 +1308,7 @@
    "end": "1916-02-12",
    "precision": "day",
    "sideA": "Britain, South Africa",
-   "sideB": "Germany",
+   "sideB": "Germany (Schutztruppe, mostly African askari soldiers)",
    "summary": "South African troops' first battle in East Africa; the attack is repulsed.",
    "place": "Salaita (hill)",
    "lat": -3.3881,
@@ -1196,7 +1318,9 @@
    "sources": [
     "EO_SA_GEA"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "British East Africa (British protectorate)",
+   "today": "Kenya"
   },
   {
    "id": "AF24",
@@ -1208,7 +1332,7 @@
    "end": "1916-03-12",
    "precision": "day",
    "sideA": "Britain, South Africa",
-   "sideB": "Germany",
+   "sideB": "Germany (Schutztruppe, mostly African askari soldiers)",
    "summary": "British force takes the gap between the Latema and Reata hills.",
    "place": "Latema (hill)",
    "lat": -3.4036,
@@ -1218,7 +1342,9 @@
    "sources": [
     "WFA_LATEMA"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "German East Africa (German colony)",
+   "today": "Tanzania"
   },
   {
    "id": "AF25",
@@ -1229,7 +1355,7 @@
    "start": "1916-05-07",
    "end": "1916-06-30",
    "precision": "approximate",
-   "sideA": "Germany",
+   "sideA": "Germany (Schutztruppe, mostly African askari soldiers)",
    "sideB": "South Africa",
    "summary": "German forces counter-attack the South African division holding Kondoa Irangi; fighting continues into June.",
    "place": "Kondoa (Kondoa Irangi)",
@@ -1240,7 +1366,9 @@
    "sources": [
     "GAZ_KONDOA"
    ],
-   "dateCheck": "partly verified (despatch gives early May to June; no single battle date)"
+   "dateCheck": "partly verified (despatch gives early May to June; no single battle date)",
+   "where1914": "German East Africa (German colony)",
+   "today": "Tanzania"
   },
   {
    "id": "AF26",
@@ -1252,7 +1380,7 @@
    "end": "1916-09-19",
    "precision": "day",
    "sideA": "Belgium (Force Publique)",
-   "sideB": "Germany",
+   "sideB": "Germany (Schutztruppe, mostly African askari soldiers)",
    "summary": "Belgian-Congolese troops take Tabora, the largest town in the interior of German East Africa.",
    "place": "Tabora",
    "lat": -5.01622,
@@ -1262,7 +1390,9 @@
    "sources": [
     "EO_EA"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "German East Africa (German colony)",
+   "today": "Tanzania"
   },
   {
    "id": "AF27",
@@ -1274,7 +1404,7 @@
    "end": "1917-01-31",
    "precision": "month",
    "sideA": "Britain",
-   "sideB": "Germany",
+   "sideB": "Germany (Schutztruppe, mostly African askari soldiers)",
    "summary": "Prolonged fighting around Kibata, inland from Kilwa.",
    "place": "Kibata",
    "lat": -8.4667,
@@ -1284,7 +1414,9 @@
    "sources": [
     "GLA_KIBATA"
    ],
-   "dateCheck": "partly verified (month-level only)"
+   "dateCheck": "partly verified (month-level only)",
+   "where1914": "German East Africa (German colony)",
+   "today": "Tanzania"
   },
   {
    "id": "AF28",
@@ -1295,7 +1427,7 @@
    "start": "1917-10-15",
    "end": "1917-10-18",
    "precision": "day",
-   "sideA": "Germany",
+   "sideA": "Germany (Schutztruppe, mostly African askari soldiers)",
    "sideB": "Britain, Nigeria, King's African Rifles",
    "summary": "German victory at high cost; afterwards the German force retreats into Portuguese East Africa.",
    "place": "Mahiwa",
@@ -1307,7 +1439,9 @@
     "NAM",
     "NAM_EA_TN"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "German East Africa (German colony)",
+   "today": "Tanzania"
   },
   {
    "id": "AF29",
@@ -1318,7 +1452,7 @@
    "start": "1917-11-25",
    "end": "1917-11-25",
    "precision": "day",
-   "sideA": "Germany",
+   "sideA": "Germany (Schutztruppe, mostly African askari soldiers)",
    "sideB": "Portugal",
    "summary": "Portuguese garrison fails to stop the German crossing of the Rovuma into Portuguese East Africa.",
    "place": "Negomano (Ngomano)",
@@ -1329,7 +1463,9 @@
    "sources": [
     "GAZ_NGOMANO"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Mozambique (Portuguese colony)",
+   "today": "Mozambique"
   },
   {
    "id": "AF30",
@@ -1340,7 +1476,7 @@
    "start": "1918-07-01",
    "end": "1918-07-03",
    "precision": "day",
-   "sideA": "Germany",
+   "sideA": "Germany (Schutztruppe, mostly African askari soldiers)",
    "sideB": "Portugal, Britain",
    "summary": "German column overruns a Portuguese-British garrison in Mozambique.",
    "place": "Namacurra",
@@ -1351,7 +1487,9 @@
    "sources": [
     "HISTCOM_AFR"
    ],
-   "dateCheck": "partly verified (July 1918 confirmed; days from secondary literature)"
+   "dateCheck": "partly verified (July 1918 confirmed; days from secondary literature)",
+   "where1914": "Mozambique (Portuguese colony)",
+   "today": "Mozambique"
   },
   {
    "id": "AF31",
@@ -1362,7 +1500,7 @@
    "start": "1918-11-09",
    "end": "1918-11-13",
    "precision": "day",
-   "sideA": "Germany",
+   "sideA": "Germany (Schutztruppe, mostly African askari soldiers)",
    "sideB": "Britain (Northern Rhodesia)",
    "summary": "German column enters Northern Rhodesia and takes Kasama; fighting continues after the European armistice.",
    "place": "Kasama",
@@ -1374,7 +1512,9 @@
     "WFA_NOV1918",
     "NAM_EA_TN"
    ],
-   "dateCheck": "sources differ: WFA gives 9 Nov, NAM teachers' notes 13 Nov 1918"
+   "dateCheck": "sources differ: WFA gives 9 Nov, NAM teachers' notes 13 Nov 1918",
+   "where1914": "Northern Rhodesia (British, run by the British South Africa Company)",
+   "today": "Zambia"
   },
   {
    "id": "AF32",
@@ -1386,7 +1526,7 @@
    "end": "1918-11-25",
    "precision": "day",
    "sideA": "Britain",
-   "sideB": "Germany",
+   "sideB": "Germany (Schutztruppe, mostly African askari soldiers)",
    "summary": "Lettow-Vorbeck's force formally surrenders, two weeks after the Armistice in Europe.",
    "place": "Mbala (Abercorn)",
    "lat": -8.84024,
@@ -1397,7 +1537,9 @@
     "EO_EA",
     "NAM_LV"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Northern Rhodesia (British, run by the British South Africa Company)",
+   "today": "Zambia"
   },
   {
    "id": "AF33",
@@ -1419,7 +1561,9 @@
    "sources": [
     "NAM"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Egypt (under British control; a British protectorate from December 1914)",
+   "today": "Egypt"
   },
   {
    "id": "AF34",
@@ -1442,7 +1586,9 @@
     "NAM_SEN",
     "WFA_AGAGIA"
    ],
-   "dateCheck": "verified"
+   "dateCheck": "verified",
+   "where1914": "Egypt (under British control; a British protectorate from December 1914)",
+   "today": "Egypt"
   },
   {
    "id": "AF35",
@@ -1465,7 +1611,9 @@
     "GAZ_DARFUR",
     "NAM"
    ],
-   "dateCheck": "partly verified (despatch confirms the battle before 23 May)"
+   "dateCheck": "partly verified (despatch confirms the battle before 23 May)",
+   "where1914": "Anglo-Egyptian Sudan (ruled by Britain)",
+   "today": "Sudan"
   },
   {
    "id": "AF36",
@@ -1488,7 +1636,9 @@
     "LEMATIN_HERRI",
     "HRRH_HERRI"
    ],
-   "dateCheck": "verified (13 November 1914 with times of day in Le Matin, Morocco, 2001; November 1914 in Historical Reflections 2020)"
+   "dateCheck": "verified (13 November 1914 with times of day in Le Matin, Morocco, 2001; November 1914 in Historical Reflections 2020)",
+   "where1914": "Morocco (French protectorate)",
+   "today": "Morocco"
   },
   {
    "id": "AF37",
@@ -1510,7 +1660,9 @@
    "sources": [
     "AH_VOLTA"
    ],
-   "dateCheck": "partly verified (end-1916 confirmed; Nov 1915 start from secondary literature)"
+   "dateCheck": "partly verified (end-1916 confirmed; Nov 1915 start from secondary literature)",
+   "where1914": "Upper Senegal and Niger (French colony)",
+   "today": "Burkina Faso"
   },
   {
    "id": "AF38",
@@ -1533,7 +1685,9 @@
     "CORE_AGADEZ",
     "PQ_AGADEZ"
    ],
-   "dateCheck": "partly verified (start 13 Dec per Salifou; some sources give 17 Dec)"
+   "dateCheck": "partly verified (start 13 Dec per Salifou; some sources give 17 Dec)",
+   "where1914": "Military Territory of Niger (French military territory)",
+   "today": "Niger"
   },
   {
    "id": "AF39",
@@ -1555,7 +1709,85 @@
    "sources": [
     "TNA_NIG"
    ],
-   "dateCheck": "partly verified (month-level)"
+   "dateCheck": "partly verified (month-level)",
+   "where1914": "Nigeria (British colony and protectorate)",
+   "today": "Nigeria"
+  },
+  {
+   "id": "WF24",
+   "name": "Battle of the Lys",
+   "theatre": "Western Front",
+   "campaign": "German offensives 1918",
+   "type": "offensive",
+   "start": "1918-04-09",
+   "end": "1918-04-29",
+   "precision": "day",
+   "sideA": "Germany",
+   "sideB": "Britain, Portugal, France",
+   "summary": "Second German attack of spring 1918, in Flanders. It broke through British and Portuguese lines near Estaires but was stopped short of the Channel ports.",
+   "place": "Estaires",
+   "lat": 50.64583,
+   "lon": 2.72778,
+   "locBasis": "GeoNames 3019578 (town, where the first day's advance reached the Lys)",
+   "locPrecision": "representative",
+   "sources": [
+    "NAM_LYS",
+    "EF1418_LYS",
+    "CA_LYS"
+   ],
+   "dateCheck": "verified (9-29 April 1918, Canadian battle honours; first phase 9-11 April, NAM)",
+   "where1914": "France",
+   "today": "France"
+  },
+  {
+   "id": "WF25",
+   "name": "Third Battle of the Aisne",
+   "theatre": "Western Front",
+   "campaign": "German offensives 1918",
+   "type": "offensive",
+   "start": "1918-05-27",
+   "end": "1918-06-06",
+   "precision": "day",
+   "sideA": "Germany",
+   "sideB": "France, Britain",
+   "summary": "Third German attack of spring 1918. It broke through on the Chemin des Dames ridge and reached the Marne at Château-Thierry within days.",
+   "place": "Fismes",
+   "lat": 49.30778,
+   "lon": 3.68611,
+   "locBasis": "GeoNames 3018453 (town on the line of the German advance; the attack began on the Chemin des Dames ridge, about 15 km north)",
+   "locPrecision": "representative",
+   "sources": [
+    "NAM_AISNE3",
+    "WFA_AISNE3"
+   ],
+   "dateCheck": "verified (27 May - 6 June 1918, NAM)",
+   "where1914": "France",
+   "today": "France"
+  },
+  {
+   "id": "WF26",
+   "name": "Battle of St Quentin Canal",
+   "theatre": "Western Front",
+   "campaign": "Hundred Days 1918",
+   "type": "offensive",
+   "start": "1918-09-29",
+   "end": "1918-10-10",
+   "precision": "day",
+   "sideA": "Britain, Australia, United States",
+   "sideB": "Germany",
+   "summary": "British, Australian and American troops broke through the Hindenburg Line where it ran along the St Quentin Canal.",
+   "place": "Bellicourt",
+   "lat": 49.961895,
+   "lon": 3.235416,
+   "locBasis": "GeoNames 3033621 (village above the canal tunnel)",
+   "locPrecision": "representative",
+   "sources": [
+    "NAM_SQC",
+    "ABMC_BELLICOURT"
+   ],
+   "dateCheck": "verified (29 September - 10 October 1918, NAM)",
+   "where1914": "France",
+   "today": "France"
   }
  ]
 }
