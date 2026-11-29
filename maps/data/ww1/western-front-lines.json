@@ -1785,6 +1785,217 @@
    ]
   },
   {
+   "id": "WFL_1918_SOMME",
+   "name": "Furthest German advance on the Somme, March to April 1918",
+   "kind": "Furthest advance",
+   "lineDate": "1918-04-06",
+   "showFrom": "1918-03-21",
+   "showTo": "1918-05-09",
+   "description": "How far the German spring offensive that began on 21 March 1918 got by early April (the US Army dates the battle 21 March to 6 April): from near Arras, west past Albert to within about 15 km of Amiens, then south to Montdidier. Shown from 21 March to 9 May because the front-line maps used for 10 April to 30 April start at Montdidier and leave this bulge out.",
+   "source": {
+    "title": "The Western Theatre of the European War, 1918 edition, by Prof. B. Barrecchia, published by the Société Editrice Géographique, Paris (scale 1:500,000)",
+    "holder": "Harry S. Truman Library & Museum, M1236",
+    "url": "https://www.trumanlibrary.gov/maps/m1236-map-front-line-movement-and-areas-allied-occupation",
+    "image": "https://www.trumanlibrary.gov/sites/default/files/maps/M1236.jpg",
+    "rights": "Public domain (Truman Library: unrestricted); published 1918, out of copyright in the US"
+   },
+   "sourceLine": "dashed red: \"March 1918\"",
+   "method": "trace_m1236.py 1.1: the line's ink colour masked on the 3036 x 3401 px image of M1236, followed by a least-cost path through closely spaced waypoints set on the dashes, georeferenced with a 2nd-order polynomial from 23 town control points, simplified to 500 m (ETRS89-LAEA).",
+   "accuracy": {
+    "rmsKm": 2.5,
+    "worstLeaveOneOutKm": 7.1,
+    "note": "Good at Europe or region scale; not for village-level zoom."
+   },
+   "coordinates": [
+    [
+     2.90058,
+     50.3996
+    ],
+    [
+     2.90548,
+     50.3035
+    ],
+    [
+     2.91367,
+     50.29784
+    ],
+    [
+     2.90307,
+     50.29517
+    ],
+    [
+     2.89967,
+     50.26179
+    ],
+    [
+     2.85132,
+     50.20799
+    ],
+    [
+     2.83876,
+     50.11056
+    ],
+    [
+     2.73106,
+     50.0503
+    ],
+    [
+     2.72989,
+     50.02521
+    ],
+    [
+     2.63476,
+     49.9675
+    ],
+    [
+     2.63359,
+     49.94379
+    ],
+    [
+     2.60304,
+     49.92033
+    ],
+    [
+     2.58221,
+     49.84233
+    ],
+    [
+     2.56918,
+     49.83406
+    ],
+    [
+     2.56738,
+     49.80055
+    ],
+    [
+     2.55433,
+     49.79228
+    ],
+    [
+     2.5458,
+     49.75183
+    ],
+    [
+     2.55412,
+     49.75037
+    ],
+    [
+     2.55344,
+     49.70146
+    ],
+    [
+     2.56353,
+     49.69439
+    ],
+    [
+     2.56108,
+     49.65247
+    ],
+    [
+     2.60171,
+     49.62975
+    ]
+   ],
+   "check": {
+    "against": "WFL_1918_03_30 (Truman M550, US Army front line of 30 March 1918), where both run south of Albert",
+    "medianKm": 2.2,
+    "p90Km": 4.1,
+    "maxKm": 4.4
+   }
+  },
+  {
+   "id": "WFL_1918_LYS",
+   "name": "Furthest German advance on the Lys, April 1918",
+   "kind": "Furthest advance",
+   "lineDate": "1918-04-27",
+   "showFrom": "1918-04-09",
+   "showTo": "1918-07-19",
+   "description": "How far the German attack in Flanders that began on 9 April 1918 got (the US Army dates the battle 9 to 27 April): from near Messines, west past Bailleul and Merville, and back to the old front at La Bassée. Shown from 9 April to 19 July because none of the front-line maps used for that time reach this far north; the first that does (20 July) is shown after it. On 20 July the front there was a median of about 4 km from this line.",
+   "source": {
+    "title": "The Western Theatre of the European War, 1918 edition, by Prof. B. Barrecchia, published by the Société Editrice Géographique, Paris (scale 1:500,000)",
+    "holder": "Harry S. Truman Library & Museum, M1236",
+    "url": "https://www.trumanlibrary.gov/maps/m1236-map-front-line-movement-and-areas-allied-occupation",
+    "image": "https://www.trumanlibrary.gov/sites/default/files/maps/M1236.jpg",
+    "rights": "Public domain (Truman Library: unrestricted); published 1918, out of copyright in the US"
+   },
+   "sourceLine": "dashed red, labelled 1918",
+   "method": "trace_m1236.py 1.1: the line's ink colour masked on the 3036 x 3401 px image of M1236, followed by a least-cost path through closely spaced waypoints set on the dashes, georeferenced with a 2nd-order polynomial from 23 town control points, simplified to 500 m (ETRS89-LAEA).",
+   "accuracy": {
+    "rmsKm": 2.5,
+    "worstLeaveOneOutKm": 7.1,
+    "note": "Good at Europe or region scale; not for village-level zoom."
+   },
+   "coordinates": [
+    [
+     2.99329,
+     50.77657
+    ],
+    [
+     2.94474,
+     50.76465
+    ],
+    [
+     2.89854,
+     50.7638
+    ],
+    [
+     2.88576,
+     50.75561
+    ],
+    [
+     2.81646,
+     50.7536
+    ],
+    [
+     2.75537,
+     50.74314
+    ],
+    [
+     2.71261,
+     50.71025
+    ],
+    [
+     2.67975,
+     50.65639
+    ],
+    [
+     2.64121,
+     50.62758
+    ],
+    [
+     2.62575,
+     50.59992
+    ],
+    [
+     2.63365,
+     50.58317
+    ],
+    [
+     2.74428,
+     50.564
+    ],
+    [
+     2.76895,
+     50.54707
+    ],
+    [
+     2.79202,
+     50.54683
+    ],
+    [
+     2.82714,
+     50.52838
+    ]
+   ],
+   "check": {
+    "against": "WFL_1918_07_20 (Truman M561, US Army front line of 20 July 1918, the first in the series to reach Flanders)",
+    "medianKm": 4.2,
+    "p90Km": 9.6,
+    "maxKm": 12.1,
+    "where": "the front moved a little between April and July, so this is a check of position, not of accuracy alone"
+   }
+  },
+  {
    "id": "WFL_1918_03_30",
    "name": "Western Front, 30 March 1918",
    "kind": "Front line",
