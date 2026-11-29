@@ -152,6 +152,22 @@
   "TIMEG_HERRI": {
    "title": "time.graphics event — Battle of El Herri",
    "url": "https://time.graphics/event/835402"
+  },
+  "EF1418_PORTUGAL": {
+   "title": "1914-1918-online. International Encyclopedia of the First World War — Warfare 1914-1918 (Portugal)",
+   "url": "https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-portugal/"
+  },
+  "BARROSO_NAULILA": {
+   "title": "Luís Barroso, 'A Primeira Guerra Mundial em Angola: o ataque preemptivo a Naulila', Relações Internacionais 47 (September 2015), pp. 127-148",
+   "url": "https://repositorio.iscte-iul.pt/bitstream/10071/10771/4/Naulila%20Barroso%20R_I.pdf"
+  },
+  "LEMATIN_HERRI": {
+   "title": "Le Matin (Morocco), 'La bataille d'El Herri' (2001)",
+   "url": "https://lematin.ma/journal/2001/La-bataille-d-El-Herri/8524/amp"
+  },
+  "HRRH_HERRI": {
+   "title": "'The Battle of El Herri in Morocco', Historical Reflections / Réflexions Historiques 46(3), 2020 (doi:10.3167/hrrh.2020.460302)",
+   "url": "https://doi.org/10.3167/hrrh.2020.460302"
   }
  },
  "battles": [
@@ -886,9 +902,11 @@
    "locBasis": "GeoNames 3346998 (town)",
    "locPrecision": "site",
    "sources": [
+    "EF1418_PORTUGAL",
+    "BARROSO_NAULILA",
     "HISTORIA_NAULILA"
    ],
-   "dateCheck": "NOT YET VERIFIED — date only found in Wikipedia; check before publishing"
+   "dateCheck": "verified (18 December 1914 in 1914-1918-online and in Barroso 2015, a peer-reviewed article)"
   },
   {
    "id": "AF11",
@@ -1460,16 +1478,17 @@
    "precision": "day",
    "sideA": "Zaian Confederation",
    "sideB": "France",
-   "summary": "French column attacking a Zaian camp near Khénifra suffers heavy losses.",
+   "summary": "French column from Khénifra attacks the Zaian camp at El Herri; the Zaian counter-attack destroys much of the column.",
    "place": "El Heri (El Herri)",
    "lat": 32.8581,
    "lon": -5.6239,
    "locBasis": "GeoNames populated place",
    "locPrecision": "site",
    "sources": [
-    "TIMEG_HERRI"
+    "LEMATIN_HERRI",
+    "HRRH_HERRI"
    ],
-   "dateCheck": "NOT YET VERIFIED from a strong source — check before publishing"
+   "dateCheck": "verified (13 November 1914 with times of day in Le Matin, Morocco, 2001; November 1914 in Historical Reflections 2020)"
   },
   {
    "id": "AF37",

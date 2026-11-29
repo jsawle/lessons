@@ -1,6 +1,6 @@
 # WWI data: sources, licences and open checks
 
-## Battles (`battles.json`, data 0.1.0)
+## Battles (`battles.json`, data 0.3.0)
 
 - **Facts** (dates, sides, places) come from the sources named in each record: National Army Museum, American Battle Monuments Commission (US federal), The National Archives (UK), 1914-1918-online, London Gazette despatches, newspapers of the time (Papers Past), Western Front Association, SA Military History Society and published research. The full list with links is under `sources` in `battles.json`.
 - **Summaries** are written for this layer; nothing is copied from a source.
@@ -11,8 +11,6 @@
 
 | Record | Issue |
 |---|---|
-| AF10 Naulila (18 Dec 1914) | Date found only in Wikipedia. Confirm from a better source or drop |
-| AF36 El Herri (13 Nov 1914) | Date only from a weak site. Confirm or drop |
 | AF31 Kasama | Sources differ: WFA gives 9 Nov 1918, NAM teachers' notes give 13 Nov. The record spans both |
 | AF03, AF06, AF20, AF22, AF25, AF27, AF30, AF35, AF37, AF38, AF39 | Event confirmed; exact days from secondary literature, or month-level only (see `DateCheck`) |
 | AF15 Khorab, AF34 Agagia, AF35 Beringia | Place not in GeoNames; plotted at the nearest gazetteer town (see `LocationBasis`) |
@@ -20,13 +18,19 @@
 
 Left out: the attack on Namema (June 1916), because its location couldn't be confirmed.
 
-## Western Front lines (`western-front-lines.json`, data 0.5.0)
+Settled 29 Nov 2026 (data 0.3.0):
+- AF10 Naulila, 18 December 1914: 1914-1918-online (Warfare 1914-1918, Portugal) and Luís Barroso, Relações Internacionais 47 (2015), a peer-reviewed article.
+- AF36 El Herri, 13 November 1914: Le Matin (Morocco, 2001) gives the day with times of the march and attack; Historical Reflections 46(3) (2020) gives November 1914. The day rests on the newspaper account, which matches the annual 13 November commemoration it reports.
+
+## Western Front lines (`western-front-lines.json`, data 0.6.0)
 
 | Line | Shows (time slider) | Source | Rights | Accuracy |
 |---|---|---|---|---|
 | WFL_1914_09, furthest German advance | 5 to 13 Sep 1914 | Truman Library M1236, solid red ("Extreme limit of the German invasion in 1914") | Public domain (Truman: unrestricted; 1918 publication) | Control-point RMS 2.5 km; worst leave-one-out 7.1 km |
 | WFL_1914_1917, front late 1914 to March 1917 | 14 Sep 1914 to 15 Mar 1917 | M1236, dashed blue (after the Marne) from Lens to the Aisne, solid blue elsewhere | as above | as above |
 | WFL_1917_1918, front March 1917 to March 1918 | 16 Mar 1917 to 20 Mar 1918 | M1236, solid blue ("Front line, February 1918") | as above | as above; checked against Truman M549 (G-3, GHQ, AEF, front on 21 Mar 1918): median 3.2 km, 90% within 5.4 km |
+| WFL_1918_SOMME, furthest German advance on the Somme (dashed) | 21 Mar to 9 May 1918 | M1236, dashed red ("March 1918"); M608 (Map Room 63, GHQ, AEF, May 1920) dates the battle 21 Mar to 6 Apr | Public domain (as M1236) | as M1236; south of Albert, median 2.2 km (90% within 4.1 km) from the 30 March front on M550 |
+| WFL_1918_LYS, furthest German advance on the Lys (dashed) | 9 Apr to 19 Jul 1918 | M1236, dashed red, labelled 1918; M608 dates the battle 9 to 27 Apr | Public domain (as M1236) | as M1236; median 4.2 km (90% within 9.6, max 12.1 km) from the 20 July front on M561, the first map in that series to reach Flanders. Near Hazebrouck M561 puts the front up to about 12 km further west; the true line is probably between the two |
 | WFL_1918_03_30, front on 30 March 1918 | 30 Mar to 9 Apr 1918 | Truman M550, "Length of front occupied by Belgian, French, British and American forces", March 30, 1918, Map Room, G-3, GHQ, AEF (US annotations on a French base map, 1:600,000) | Public domain (Truman: "can be used freely"; US Army 1918 on a pre-1929 French map) | Control-point RMS 1.8 km (29 towns on M562); worst leave-one-out 5.5 km; each map matched to M562 by SIFT, RMS under 0.71 px |
 | WFL_1918_04_10 | 10 to 19 Apr 1918 | M551, April 10, 1918 | as above | as above |
 | WFL_1918_04_20 | 20 to 29 Apr 1918 | M552, April 20, 1918 | as above | as above |
@@ -61,7 +65,7 @@ Known limits:
 - 1918 series coverage: M550 starts near Albert and stops in Lorraine east of Nancy; M551 to M553 start near Montdidier, so the Somme bulge and the Lys (April 1918) are not shown; M554 to M556 and M558 start near Albert; M557 and M559 stop near Albert and M560 just west of Château-Thierry (the front north of there is missing); M566 and M567 stop west of Cambrai, M568 at Cambrai, M569 just north of Cambrai and M570 south-west of Valenciennes; M561, M564 and M568 stop in the Vosges short of the Swiss border; M571 stops east of the Moselle. M561, M562 and M564 start near Diksmuide, so only the last stretch to the sea is missing. Each line's Description says so.
 - 1918 series check: where the front did not move between February and September 1918 (Champagne, Lorraine, Vosges), each line is within a median 1.4 to 2.0 km of WFL_1917_1918 (90% within 2.7 to 4.7 km; max 6.4 km). M567 to M571 are within a median 0.9 to 2.4 km of the Armistice line in the Woëvre, where the front did not move after 16 September.
 - 1918 series: the front line is the black ink; the coloured bands show which army held each sector (not used).
-- Not yet traced: 21 to 29 March 1918 (the first days of the German spring offensive). M608 and M1236 have the furthest German advances of 1918 if a line is wanted for the Somme bulge and the Lys, which M551 to M553 leave out.
+- The Somme bulge and the Lys, which M551 to M553 leave out, are covered by the two dashed furthest-advance lines from M1236 (`trace_m1236.py` 1.1). Each shows its final limit for the whole of its window, including the days before the Germans reached it.
 - M552 has a separate scrap of line in its top-left corner (British sector near Albert); the trace starts at the main line (`trace_truman_1918.py` 1.2 start hint).
 
-`trace_armistice.py` (1.0), `trace_m1236.py` (1.0) and `trace_truman_1918.py` (1.2) re-trace the lines from the source images and reproduce the stored coordinates. The 1918 series images: https://www.trumanlibrary.gov/sites/default/files/maps/M557.jpg (and M550 to M562, M564, M566 to M571); their record pages are not on the Truman site.
+`trace_armistice.py` (1.0), `trace_m1236.py` (1.1) and `trace_truman_1918.py` (1.2) re-trace the lines from the source images and reproduce the stored coordinates. The 1918 series images: https://www.trumanlibrary.gov/sites/default/files/maps/M557.jpg (and M550 to M562, M564, M566 to M571); their record pages are not on the Truman site.
