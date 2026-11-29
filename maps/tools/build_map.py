@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Map builder 1.10: turns a map spec (maps/specs/<id>.json, Map spec 1.0) into the web map ArcGIS Online stores.
+"""Map builder 1.11: turns a map spec (maps/specs/<id>.json, Map spec 1.0) into the web map ArcGIS Online stores.
 
 Reads only public ArcGIS Online content; signs in to nothing. For each spec it:
   - checks the spec against its lesson (layer names, which layers start off, bookmarks),
@@ -26,13 +26,16 @@ Drawing order (1.10): a layer's "orderBy": [{"field": name, "order": "ascending"
 features draw on top (stored as layerDefinition.orderBy, as Map Viewer's "Sort drawing order" stores it). Line labels
 may also be placed "line-below" or "line-center", so names of lines that lie on top of each other can stack.
 
+Bookmark time (1.11): a bookmark may have "time": "YYYY-MM-DD", stored as the bookmark's timeExtent, so choosing it
+moves the time slider to that day as well as the map to its extent (in viewers that apply bookmark time).
+
 Usage, from the repo root:  python3 maps/tools/build_map.py maps/specs/<id>.json [more specs...]
 Exit code 1 if any spec has errors (nothing is written for that spec).
 """
 import copy, datetime, hashlib, json, math, re, sys, urllib.parse, urllib.request
 from pathlib import Path
 
-VERSION = "1.10"
+VERSION = "1.11"
 SPEC_FORMAT = "Map spec 1.0"
 PORTAL = "https://www.arcgis.com/sharing/rest"
 ROOT = Path(__file__).resolve().parents[2]
@@ -286,7 +289,10 @@ def build(spec_path):
     webmap = {"operationalLayers": op, "baseMap": base, "spatialReference": {"wkid": 102100, "latestWkid": 3857},
               "authoringApp": "Map builder", "authoringAppVersion": VERSION, "version": "2.31",
               "initialState": {"viewpoint": {"targetGeometry": mercator(spec["view"]["extent"])}},
-              "bookmarks": [{"name": b["name"], "extent": mercator(b["extent"])} for b in spec.get("bookmarks", [])]}
+              "bookmarks": [dict({"name": b["name"], "extent": mercator(b["extent"])}, **({"timeExtent": [ms(b["time"]), ms(b["time"])]} if b.get("time") else {}))
+                            for b in spec.get("bookmarks", [])]}
+    for b in spec.get("bookmarks", []):
+        if b.get("time") and not spec.get("time"): errors.append(f"bookmark {b['name']!r} has a time but the map has no time slider")
     if spec.get("time"):
         t = spec["time"]; step = t.get("step", {"interval": 1, "units": "years"})
         if step["units"] not in TIME_UNITS: errors.append(f"time step units {step['units']!r}")
