@@ -1,0 +1,32 @@
+{
+ "format": "Group share 1.0",
+ "group": {
+  "title": "MapMaker World War 1 and 2",
+  "snippet": "Maps for teaching the First and Second World Wars in MapMaker: borders before and after the wars, the Western Front, fighting in Africa, and historic maps.",
+  "tags": [
+   "MapMaker",
+   "world history",
+   "First World War",
+   "Second World War"
+  ],
+  "access": "org",
+  "why": "Organisation only for now: the CShapes borders in several of these maps are CC BY-NC-SA and ETH's permission is still pending. The items are public already, so the MapMaker links work for anyone; change to public once ETH replies."
+ },
+ "fromGroups": [
+  {
+   "id": "6c95d6f9af124a4b8ed702eacb51b1f2",
+   "title": "World War 1 and 2 content"
+  }
+ ],
+ "alsoItems": [
+  {
+   "id": "7f2606600450480d87a34d1ac6b26b74",
+   "title": "LAB: First World War fighting, Western Front and Africa, 1914 to 1918"
+  },
+  {
+   "id": "c3a661fa52a24cd189ebc7d0227815c7",
+   "title": "LAB: First World War fronts and fighting by date, Western Front and Africa, 1914 to 1918"
+  }
+ ],
+ "mapmakerApp": "https://www.arcgis.com/apps/instant/atlas/index.html?appid=0cd1cdee853c413a84bfe4b9a6931f0d"
+}
