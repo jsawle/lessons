@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Map test 1.1</title>
+<html lang="en"><head><meta charset="utf-8"><title>Map test 1.3</title>
 <link rel="stylesheet" href="https://js.arcgis.com/__SDK__/esri/themes/light/main.css">
 <style>html,body,#view{margin:0;width:100%;height:100%}</style>
 __SDKSCRIPT__</head>
@@ -19,7 +19,7 @@ function ([WebMap, MapView, Legend, Expand, reactiveUtils, Point]) {
   const byTitle = (t) => map.allLayers.find((l) => l.title === t);
   H.legend = async (on) => { legend.expanded = !!on; await new Promise((r) => setTimeout(r, 800)); };
   H.closePopup = () => { try { if (typeof view.closePopup === "function") view.closePopup(); else if (view.popup && typeof view.popup.close === "function") view.popup.close(); } catch (e) {} };
-  H.bookmark = async (name) => { const b = map.bookmarks.find((x) => x.name === name); if (!b) throw new Error("no bookmark " + name); await view.goTo(b.viewpoint); await settle(); };
+  H.bookmark = async (name) => { const b = map.bookmarks.find((x) => x.name === name); if (!b) throw new Error("no bookmark " + name); await view.goTo(b.viewpoint); if (b.timeExtent) view.timeExtent = b.timeExtent; await settle(b.timeExtent ? 2500 : 1800); };  // 1.3: a bookmark's time, as Map Viewer applies it
   H.visible = async (title, on) => { const l = byTitle(title); if (!l) throw new Error("no layer " + title); l.visible = on; if (on) { let p = l.parent; while (p && p.declaredClass !== "esri.WebMap") { p.visible = true; p = p.parent; } } await settle(); };
   H.goTo = async (x, y, scale) => { await view.goTo({ target: new Point({ x, y, spatialReference: { wkid: 4326 } }), scale }); await settle(); };
   H.home = async () => { await view.goTo(map.initialViewProperties.viewpoint); await settle(); };

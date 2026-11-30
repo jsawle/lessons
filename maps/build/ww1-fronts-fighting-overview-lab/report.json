@@ -1,22 +1,22 @@
 {
- "tool": "Map builder 1.10",
+ "tool": "Map builder 1.11",
  "spec": "maps/specs/ww1-fronts-fighting-overview-lab.json",
  "specId": "ww1-fronts-fighting-overview-lab",
- "specVersion": "0.1.0",
- "built": "2026-11-29T21:26:46Z",
- "webmapFingerprint": "f3fac7bfbdc2b768459b78c9123c2f97972c8dc2",
- "itemFingerprint": "d625aeea488df8411807e1e7086f342ab2b1df44",
+ "specVersion": "0.2.0",
+ "built": "2026-11-29T22:17:45Z",
+ "webmapFingerprint": "de857c5dc249c9a2cd5b70c8c9685b78b52bfbeb",
+ "itemFingerprint": "1cabdb96aa9d175e9315485a836bd7079d55fbc9",
  "checked": [
   "basemap is public and not CARTO",
   "every source layer is readable and every field the spec uses exists"
  ],
  "warnings": [],
  "tested": {
-  "tool": "Map test 1.2",
+  "tool": "Map test 1.3",
   "sdk": "5.2",
-  "when": "2026-11-29T21:29:28Z",
+  "when": "2026-11-29T22:29:34Z",
   "timeZone": "America/Chicago",
-  "webmapFingerprint": "f3fac7bfbdc2b768459b78c9123c2f97972c8dc2",
+  "webmapFingerprint": "de857c5dc249c9a2cd5b70c8c9685b78b52bfbeb",
   "pass": true,
   "checks": [
    {
@@ -71,6 +71,11 @@
    },
    {
     "name": "rising-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "togo-borders",
     "pass": true,
     "failures": []
    }

@@ -1,8 +1,8 @@
 {
- "tool": "Map test 1.2",
+ "tool": "Map test 1.3",
  "timeZone": "America/Chicago",
  "sdk": "ArcGIS Maps SDK for JavaScript 5.2",
- "webmapFingerprint": "f3fac7bfbdc2b768459b78c9123c2f97972c8dc2",
+ "webmapFingerprint": "de857c5dc249c9a2cd5b70c8c9685b78b52bfbeb",
  "results": [
   {
    "name": "whole-map",
@@ -18,7 +18,7 @@
    "pass": true,
    "failures": [],
    "popup": null,
-   "legend": "Risings against colonial rule\nYear it began\n\t1915\n\n\t1916\n\n\t1918\nBattles, sieges, raids and captures\nYear it began\n\t1914\n\n\t1915\n\n\t1916\n\n\t1917\n\n\t1918\nWestern Front\nDate and kind of line\n\tFurthest German advance, September 1914\n\n\tFront line, late 1914 to March 1917\n\n\tFront line, March 1917 to March 1918\n\n\tFurthest German advance, March and April 1918\n\n\tFront line, 28 June 1918\n\n\tFront line at 11 a.m., 11 November 1918"
+   "legend": "Risings against colonial rule\nYear it began\n\t1915\n\n\t1916\n\n\t1918\nBattles, sieges, raids and captures\nYear it began\n\t1914\n\n\t1915\n\n\t1916\n\n\t1917\n\n\t1918\nWestern Front\nDate and kind of line\n\tFurthest German advance, September 1914\n\n\tFront line, late 1914 to March 1917\n\n\tFront line, March 1917 to March 1918\n\n\tFurthest German advance, March and April 1918\n\n\tFront line, 28 June 1918\n\n\tFront line at 11 a.m., 11 November 1918\nCountries and colonies, August 1914\n\tBorder in August 1914"
   },
   {
    "name": "east-africa",
@@ -33,7 +33,7 @@
    "question": "Open the Battle of Tanga",
    "pass": true,
    "failures": [],
-   "popup": "Battle of Tanga\n\n3 November 1914 to 5 November 1914\n\nBritish-Indian amphibious landing at the port of Tanga is defeated by a much smaller German force.\n\nFought between Britain, India and Germany.\n\nAfrica — East and Central Africa. Shown at: Tanga.\n\nSource: National Army Museum, First World War timeline data (ww1.nam.ac.uk); 1914-1918-online — Tanga, Battle of",
+   "popup": "Battle of Tanga\n\n3 November 1914 to 5 November 1914\n\nBritish and Indian troops landing at the port of Tanga are defeated by a much smaller German force, most of whom were African askari soldiers.\n\nFought between Britain (Indian Expeditionary Force B: mostly Indian soldiers, with British troops) and Germany (Schutztruppe: mostly African askari soldiers, with German officers and settler volunteers).\n\nIn 1914 this was in German East Africa (German colony). Today it is in Tanzania.\n\nShown at: Tanga.\n\nSource: National Army Museum, First World War timeline data (ww1.nam.ac.uk); 1914-1918-online. International Encyclopedia of the First World War: Tanga, Battle of",
    "legend": null
   },
   {
@@ -41,7 +41,7 @@
    "question": "Open the Lys advance",
    "pass": true,
    "failures": [],
-   "popup": "Furthest German advance on the Lys, April 1918\n\nReached by 27 April 1918\n\nHow far the German attack in Flanders that began on 9 April 1918 got (the US Army dates the battle 9 to 27 April): from near Messines, west past Bailleul and Merville, and back to the old front at La Bassée. Shown from 9 April to 19 July because none of the front-line maps used for that time reach this far north; the first that does (20 July) is shown after it. On 20 July the front there was a median of about 4 km from this line.\n\nGood at Europe or region scale; not for village-level zoom.\n\nSource: The Western Theatre of the European War, 1918 edition, by Prof. B. Barrecchia, published by the Société Editrice Géographique, Paris (scale 1:500,000). Harry S. Truman Library & Museum, M1236",
+   "popup": "Furthest German advance on the Lys, April 1918\n\nReached by 27 April 1918\n\nHow far the second German attack of spring 1918 got, in Flanders.\n\nAbout this line: How far the German attack in Flanders that began on 9 April 1918 got (the US Army dates the battle 9 to 27 April): from near Messines, west past Bailleul and Merville, and back to the old front at La Bassée. Shown from 9 April to 19 July because none of the front-line maps used for that time reach this far north; the first that does (20 July) is shown after it. On 20 July the front there was a median of about 4 km from this line. Good at Europe or region scale; not for village-level zoom.\n\nSource: The Western Theatre of the European War, 1918 edition, by Prof. B. Barrecchia, published by the Société Editrice Géographique, Paris (scale 1:500,000). Harry S. Truman Library & Museum, M1236",
    "legend": null
   },
   {
@@ -49,7 +49,7 @@
    "question": "Open the 1914 to 1917 front",
    "pass": true,
    "failures": [],
-   "popup": "Western Front, late 1914 to March 1917\n\nFront from 14 September 1914 to 15 March 1917\n\nThe front after the First Battle of the Marne, which changed little until the German withdrawal to the Hindenburg Line began on 16 March 1917. Its northern part formed during the race to the sea (September to November 1914). Battles at Ypres, Verdun and the Somme moved parts of it by a few kilometres. Near Ypres the source map shows only the later line, so this line runs further east of Ypres there than the front of 1915 and 1916.\n\nGood at Europe or region scale; not for village-level zoom.\n\nSource: The Western Theatre of the European War, 1918 edition, by Prof. B. Barrecchia, published by the Société Editrice Géographique, Paris (scale 1:500,000). Harry S. Truman Library & Museum, M1236",
+   "popup": "Western Front, late 1914 to March 1917\n\nFront from 14 September 1914 to 15 March 1917\n\nWhere the two sides dug trenches after the Marne. This line hardly moved for over two years.\n\nAbout this line: The front after the First Battle of the Marne, which changed little until the German withdrawal to the Hindenburg Line began on 16 March 1917. Its northern part formed during the race to the sea (September to November 1914). Battles at Ypres, Verdun and the Somme moved parts of it by a few kilometres. Near Ypres the source map shows only the later line, so this line runs further east of Ypres there than the front of 1915 and 1916. Good at Europe or region scale; not for village-level zoom.\n\nSource: The Western Theatre of the European War, 1918 edition, by Prof. B. Barrecchia, published by the Société Editrice Géographique, Paris (scale 1:500,000). Harry S. Truman Library & Museum, M1236",
    "legend": null
   },
   {
@@ -57,7 +57,7 @@
    "question": "Open the 28 June 1918 front",
    "pass": true,
    "failures": [],
-   "popup": "Western Front, 28 June 1918\n\nFront on 28 June 1918\n\nThe front on 28 June 1918, after the German attack between Montdidier and Noyon (9 to 13 June). The source map stops near Albert, so the front from there north to the sea, held by British and Belgian forces, is not shown.\n\nGood at Europe or region scale; not for village-level zoom.\n\nSource: Length of front occupied by Belgian, French, British and American forces, June 28, 1918 (US Army annotations on a French base map, 1:600,000). Map Room, G-3, General Headquarters, American Expeditionary Forces. Harry S. Truman Library & Museum, M559",
+   "popup": "Western Front, 28 June 1918\n\nFront on 28 June 1918\n\nThe front near the furthest the Germans got in 1918, before the Allies fought back.\n\nAbout this line: The front on 28 June 1918, after the German attack between Montdidier and Noyon (9 to 13 June). The source map stops near Albert, so the front from there north to the sea, held by British and Belgian forces, is not shown. Good at Europe or region scale; not for village-level zoom.\n\nSource: Length of front occupied by Belgian, French, British and American forces, June 28, 1918 (US Army annotations on a French base map, 1:600,000). Map Room, G-3, General Headquarters, American Expeditionary Forces. Harry S. Truman Library & Museum, M559",
    "legend": null
   },
   {
@@ -89,7 +89,15 @@
    "question": "Open the Chilembwe Rising",
    "pass": true,
    "failures": [],
-   "popup": "Chilembwe Rising\n\n23 January 1915 to 3 February 1915\n\nRising against British colonial rule in Nyasaland begins with an attack on the Magomero estate; Chilembwe is killed on 3 February.\n\nFought between Followers of John Chilembwe and Britain (Nyasaland government).\n\nAfrica — East and Central Africa. Shown at: Magomero.\n\nSource: McCracken, A History of Malawi, ch. 5 The Chilembwe Rising (Cambridge); Univ. of Central Arkansas DADM project — British Nyasaland",
+   "popup": "Chilembwe Rising\n\n23 January 1915 to 3 February 1915\n\nRising against British colonial rule in Nyasaland begins with an attack on the Magomero estate; Chilembwe is killed on 3 February.\n\nFought between Followers of John Chilembwe and Britain (Nyasaland government).\n\nIn 1914 this was in Nyasaland (British protectorate). Today it is in Malawi.\n\nShown at: Magomero.\n\nSource: McCracken, A History of Malawi, ch. 5 The Chilembwe Rising (Cambridge); Univ. of Central Arkansas DADM project — British Nyasaland",
+   "legend": null
+  },
+  {
+   "name": "togo-borders",
+   "question": "Togoland and Kamerun with 1914 names",
+   "pass": true,
+   "failures": [],
+   "popup": null,
    "legend": null
   }
  ]

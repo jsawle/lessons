@@ -1,4 +1,4 @@
-// Map test 1.2: draws a built web map (maps/build/<id>/webmap.json) with the ArcGIS Maps SDK for JavaScript (4.34, or
+// Map test 1.3: draws a built web map (maps/build/<id>/webmap.json) with the ArcGIS Maps SDK for JavaScript (4.34, or
 // the version in the spec's "test": {"sdk"} or --sdk; time fields set in the map need 5.2) in
 // headless Chromium, set to US Central time, follows the spec's checks (bookmarks, layers on and off, zoom, clicks)
 // and tests what a student would see: pop-up text, legend text, which layers draw. Optionally runs the MapMaker Web
@@ -14,7 +14,7 @@ import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import { chromium } from "playwright";
 
-const VERSION = "1.2";
+const VERSION = "1.3";
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, "..", "..");
 const args = process.argv.slice(2);
@@ -27,6 +27,7 @@ const report = JSON.parse(readFileSync(join(buildDir, "report.json"), "utf8"));
 const webmap = JSON.parse(readFileSync(join(buildDir, "webmap.json"), "utf8"));
 const item = JSON.parse(readFileSync(join(buildDir, "item.json"), "utf8"));
 const spec = JSON.parse(readFileSync(join(root, report.spec), "utf8"));
+// Bookmarks (1.3): a bookmark with a time also sets the view to that day (test_map.html), as Map Viewer does.
 // Layers the spec gives time fields (1.2): only these must come back time-aware; a layer without time (today's countries, say) is checked by name only.
 const timed = new Set((spec.layers || []).filter((l) => l.time).map((l) => l.title));
 const fp = createHash("sha1").update(readFileSync(join(buildDir, "webmap.json"))).digest("hex");

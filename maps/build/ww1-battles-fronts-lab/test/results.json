@@ -1,8 +1,8 @@
 {
- "tool": "Map test 1.2",
+ "tool": "Map test 1.3",
  "timeZone": "America/Chicago",
  "sdk": "ArcGIS Maps SDK for JavaScript 5.2",
- "webmapFingerprint": "6d94734fba75787032323bb7db371ad1897f9972",
+ "webmapFingerprint": "de36bfa1305ff82f2129e7ae5e99f2e45fc89022",
  "results": [
   {
    "name": "aug-1914",
@@ -106,14 +106,14 @@
    "pass": true,
    "failures": [],
    "popup": null,
-   "legend": "Fighting this month\n\tBattle, siege or raid\n\n\tCapture or surrender\n\n\tRising against colonial rule\nWestern Front\n\tFront line\n\n\tFurthest German advance\nFighting in earlier months\n\tFighting in an earlier month"
+   "legend": "Fighting this month\n\tBattle, siege or raid\n\n\tCapture or surrender\n\n\tRising against colonial rule\nWestern Front\n\tFront line\n\n\tFurthest German advance\nFighting in earlier months\n\tFighting in an earlier month\nCountries and colonies, August 1914\n\tBorder in August 1914"
   },
   {
    "name": "tanga-popup",
    "question": "Open the Battle of Tanga",
    "pass": true,
    "failures": [],
-   "popup": "Battle of Tanga\n\n3 November 1914 to 5 November 1914\n\nBritish-Indian amphibious landing at the port of Tanga is defeated by a much smaller German force.\n\nFought between Britain, India and Germany.\n\nAfrica — East and Central Africa. Shown at: Tanga.\n\nSource: National Army Museum, First World War timeline data (ww1.nam.ac.uk); 1914-1918-online — Tanga, Battle of",
+   "popup": "Battle of Tanga\n\n3 November 1914 to 5 November 1914\n\nBritish and Indian troops landing at the port of Tanga are defeated by a much smaller German force, most of whom were African askari soldiers.\n\nFought between Britain (Indian Expeditionary Force B: mostly Indian soldiers, with British troops) and Germany (Schutztruppe: mostly African askari soldiers, with German officers and settler volunteers).\n\nIn 1914 this was in German East Africa (German colony). Today it is in Tanzania.\n\nShown at: Tanga.\n\nSource: National Army Museum, First World War timeline data (ww1.nam.ac.uk); 1914-1918-online. International Encyclopedia of the First World War: Tanga, Battle of",
    "legend": null
   },
   {
@@ -121,7 +121,31 @@
    "question": "Open the 1917 to 1918 front",
    "pass": true,
    "failures": [],
-   "popup": "Western Front, March 1917 to March 1918\n\nShown on the map: 16 March 1917 to 20 March 1918\n\nThe front after the German withdrawal to the Hindenburg Line (16 March to early April 1917), as the source map shows it in February 1918, before the German spring offensive of 21 March 1918. The 1917 battles of Arras, Messines, Passchendaele and Cambrai moved parts of it by up to about 10 km, so for spring to December 1917 it is approximate. A US Army map of the front on 21 March 1918 (Truman Library M549) agrees with it to within about 3 km.\n\nGood at Europe or region scale; not for village-level zoom.\n\nSource: The Western Theatre of the European War, 1918 edition, by Prof. B. Barrecchia, published by the Société Editrice Géographique, Paris (scale 1:500,000). Harry S. Truman Library & Museum, M1236",
+   "popup": "Western Front, March 1917 to March 1918\n\nShown on the map: 16 March 1917 to 20 March 1918\n\nIn March 1917 the Germans pulled back to a new, stronger line, the Hindenburg Line. This is the front after that.\n\nAbout this line: The front after the German withdrawal to the Hindenburg Line (16 March to early April 1917), as the source map shows it in February 1918, before the German spring offensive of 21 March 1918. The 1917 battles of Arras, Messines, Passchendaele and Cambrai moved parts of it by up to about 10 km, so for spring to December 1917 it is approximate. A US Army map of the front on 21 March 1918 (Truman Library M549) agrees with it to within about 3 km. Good at Europe or region scale; not for village-level zoom.\n\nSource: The Western Theatre of the European War, 1918 edition, by Prof. B. Barrecchia, published by the Société Editrice Géographique, Paris (scale 1:500,000). Harry S. Truman Library & Museum, M1236",
+   "legend": null
+  },
+  {
+   "name": "bookmark-somme",
+   "question": "The 'July 1916' bookmark moves the map and the slider",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": null
+  },
+  {
+   "name": "bookmark-aisne-1918",
+   "question": "June 1918: the German attack on the Aisne",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": null
+  },
+  {
+   "name": "borders-popup",
+   "question": "Click German East Africa",
+   "pass": true,
+   "failures": [],
+   "popup": "German East Africa\n\nIn August 1914: German colony.\n\nToday: Tanzania (mainland), Rwanda and Burundi.\n\nBorders simplified, from CShapes 2.0 (ETH Zurich).",
    "legend": null
   }
  ]

@@ -1,7 +1,7 @@
 {
  "format": "Map spec 1.0",
  "id": "ww1-fronts-fighting-overview-lab",
- "version": "0.1.0",
+ "version": "0.2.0",
  "why": "LAB map. The same First World War data as the time-slider lab map, all at once, with colour standing for when: four stages of the Western Front and every fighting coloured by year. For comparing and for printing; the time-slider map is for watching the change. Not for MapMaker until the checks in maps/data/ww1/SOURCES.md and the persona review are done.",
  "basemap": {
   "title": "Modern Antique",
@@ -92,9 +92,9 @@
   "folder": "Map builds"
  },
  "item": {
-  "title": "LAB: First World War fronts and fighting by date, Western Front and Africa, 1914 to 1918 v0.1",
+  "title": "LAB: First World War fronts and fighting by date, Western Front and Africa, 1914 to 1918 v0.2",
   "snippet": "Test map: the Western Front at four stages of the First World War and the fighting on the Western Front and across Africa, coloured by year. Draft.",
-  "description": "<p><b>Test map.</b> The First World War on the Western Front and in Africa on one map (other fronts, such as the Eastern Front, Italy, Gallipoli and the Middle East, are not on it yet): where the Western Front ran at four stages, and where fighting happened on the Western Front and across Africa (Togoland, Kamerun, German South West Africa, East and Central Africa, North Africa, and risings against colonial rule), each coloured by when.</p><p><b>Colour is the date</b>, for both the lines and the fighting: 1914 blue, 1915 sky blue, 1916 gold, 1917 grey, 1918 red, and black for the Armistice of 11 November 1918. You don't need to tell the colours apart: the legend lists them in date order, every line has its date written along it, and every pop-up gives the dates.</p><p><b>Solid lines</b> are the front line. <b>Dashed lines</b> show how far the German armies got in September 1914 and in spring 1918; they were never held as a front.</p><p><b>Where the front didn't move</b> (from Reims to Switzerland for most of the war), the lines lie on top of each other. The earliest is widest and underneath, so its colour shows as an edge round the later ones. Turn layers off to see one stage at a time.</p><p><b>Fighting:</b> circles are battles, sieges, raids and captures; diamonds are risings against colonial rule. Each is one point, placed where the pop-up says (a battle fought over a wide area is shown at one place), coloured by the year it began. Where two events happened at the same place, such as the two battles of the Aisne in 1914 and 1917, the later one sits on top: zoom in or click to see both. Names are shown when you zoom to a region, where there is room.</p><p><b>Accuracy:</b> the lines are traced from maps made in 1918 and are good to within a few kilometres at Europe or region scale, not for close-up maps of villages. Each pop-up says what its line leaves out.</p><p><b>See the change month by month</b> in the companion time-slider map: LAB: First World War fighting, Western Front and Africa, 1914 to 1918.</p><p><b>Sources:</b> fighting: National Army Museum, American Battle Monuments Commission, The National Archives (UK), 1914-1918-online, London Gazette despatches and others named in each record. Front lines: The Western Theatre of the European War, 1918 edition (Société Editrice Géographique, Paris), Harry S. Truman Library &amp; Museum, M1236; Length of front occupied by Belgian, French, British and American forces, 1918, G-3, GHQ, American Expeditionary Forces (Truman Library, M559); Order of Battle on Western Front, 11 A.M., Nov. 11, 1918, G-3, GHQ, AEF (Library of Congress). Place positions: GeoNames.</p><p><i>Map version 0.1.0 (29 November 2026), lab draft.</i></p>",
+  "description": "<p><b>Test map.</b> The First World War on the Western Front and in Africa on one map (other fronts, such as the Eastern Front, Italy, Gallipoli and the Middle East, are not on it yet): where the Western Front ran at four stages, and where fighting happened on the Western Front and across Africa (Togoland, Kamerun, German South West Africa, East and Central Africa, North Africa, and risings against colonial rule), each coloured by when.</p><p><b>Colour is the date</b>, for both the lines and the fighting: 1914 blue, 1915 sky blue, 1916 gold, 1917 grey, 1918 red, and black for the Armistice of 11 November 1918. You don't need to tell the colours apart: the legend lists them in date order, every line has its date written along it, and every pop-up gives the dates.</p><p><b>Solid lines</b> are the front line. <b>Dashed lines</b> show how far the German armies got in September 1914 and in spring 1918; they were never held as a front.</p><p><b>Where the front didn't move</b> (from Reims to Switzerland for most of the war), the lines lie on top of each other. The earliest is widest and underneath, so its colour shows as an edge round the later ones. Turn layers off to see one stage at a time.</p><p><b>Fighting:</b> circles are battles, sieges, raids and captures; diamonds are risings against colonial rule. Each is one point, placed where the pop-up says (a battle fought over a wide area is shown at one place), coloured by the year it began. Where two events happened at the same place, such as the two battles of the Aisne in 1914 and 1917, the later one sits on top: zoom in or click to see both. Names are shown when you zoom to a region, where there is room.</p><p><b>Places:</b> thin grey lines and grey names show the countries and colonies of August 1914. Each fighting's pop-up also names the country there today.</p><p><b>Questions students could explore:</b> Where did the Western Front move most, and when? Why was there fighting in Africa, so far from Europe, and which European empires ruled the places where it happened? What changed in 1918 that had not changed in the years before?</p><p><b>Accuracy:</b> the lines are traced from maps made in 1918 and are good to within a few kilometres at Europe or region scale, not for close-up maps of villages. Each pop-up says what its line leaves out.</p><p><b>See the change month by month</b> in the companion time-slider map: LAB: First World War fighting, Western Front and Africa, 1914 to 1918.</p><p><b>Sources:</b> fighting: National Army Museum, American Battle Monuments Commission, The National Archives (UK), 1914-1918-online, London Gazette despatches and others named in each record. Front lines: The Western Theatre of the European War, 1918 edition (Société Editrice Géographique, Paris), Harry S. Truman Library &amp; Museum, M1236; Length of front occupied by Belgian, French, British and American forces, 1918, G-3, GHQ, American Expeditionary Forces (Truman Library, M559); Order of Battle on Western Front, 11 A.M., Nov. 11, 1918, G-3, GHQ, AEF (Library of Congress). Place positions: GeoNames. 1914 borders: CShapes 2.0 (ETH Zurich).</p><p><i>Map version 0.2.0 (29 November 2026), lab draft.</i></p>",
   "tags": [
    "First World War",
    "World War I",
@@ -105,15 +105,15 @@
    "world history",
    "lab"
   ],
-  "credits": "Battles: National Army Museum; American Battle Monuments Commission; The National Archives (UK); 1914-1918-online; London Gazette; others named in each record. Front lines: Société Editrice Géographique, Paris, 1918, via Harry S. Truman Library & Museum (M1236, M549); G-3, GHQ, AEF, 1918 (Truman Library, M550 to M571); G-3, GHQ, American Expeditionary Forces (Library of Congress). Positions: GeoNames (CC BY 4.0); Esri.",
-  "license": "Facts from the sources named; front lines traced from a 1918 map (Truman Library) and a US government map (public domain in the US); positions from GeoNames, CC BY 4.0. Text written for this map is original."
+  "credits": "Battles: National Army Museum; American Battle Monuments Commission; The National Archives (UK); 1914-1918-online; London Gazette; others named in each record. Front lines: Société Editrice Géographique, Paris, 1918, via Harry S. Truman Library & Museum (M1236, M549); G-3, GHQ, AEF, 1918 (Truman Library, M550 to M571); G-3, GHQ, American Expeditionary Forces (Library of Congress). Positions: GeoNames (CC BY 4.0); Esri.; 1914 borders: CShapes 2.0, Schvitz et al. (2022), ETH Zurich",
+  "license": "Facts from the sources named; front lines traced from a 1918 map (Truman Library) and a US government map (public domain in the US); positions from GeoNames, CC BY 4.0. Text written for this map is original. 1914 borders from CShapes 2.0 (ETH Zurich), CC BY-NC-SA 4.0; permission for MapMaker not yet confirmed."
  },
  "layers": [
   {
    "title": "Risings against colonial rule",
    "source": {
-    "itemId": "3efe135048004e31a9222c5172a7b50f",
-    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_3_0/FeatureServer/0"
+    "itemId": "fb2cd72ce28e44b0ab69c773b0149c10",
+    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_4_0/FeatureServer/0"
    },
    "visible": true,
    "symbol": {
@@ -207,7 +207,7 @@
    },
    "popup": {
     "title": "{Name}",
-    "html": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p><i>{Theatre}. Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>",
+    "html": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p>In 1914 this was in {Where1914}. Today it is in {Today}.</p><p><i>Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>",
     "expressions": {
      "when": {
       "title": "When",
@@ -234,13 +234,17 @@
     "why": "Names each fighting next to its symbol when zoomed to a region (not at the whole-map view, where 62 names would cover the map). Where names would overlap, ArcGIS hides some; the pop-up still names each.",
     "minScale": 25000000
    },
-   "filter": "Kind = 'Rising against colonial rule'"
+   "filter": "Kind = 'Rising against colonial rule'",
+   "visibleRange": {
+    "minScale": 0,
+    "why": "ArcGIS Online set a 1:71.8 million limit on the service when it was published (from the data's extent), which hid every point at the whole-map view; 0 lifts it."
+   }
   },
   {
    "title": "Battles, sieges, raids and captures",
    "source": {
-    "itemId": "3efe135048004e31a9222c5172a7b50f",
-    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_3_0/FeatureServer/0"
+    "itemId": "fb2cd72ce28e44b0ab69c773b0149c10",
+    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_4_0/FeatureServer/0"
    },
    "visible": true,
    "symbol": {
@@ -386,7 +390,7 @@
    },
    "popup": {
     "title": "{Name}",
-    "html": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p><i>{Theatre}. Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>",
+    "html": "<p><b>{expression/when}</b></p><p>{Summary}</p><p>Fought between {SideA} and {SideB}.</p><p>In 1914 this was in {Where1914}. Today it is in {Today}.</p><p><i>Shown at: {Place}.</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/src2}</p>",
     "expressions": {
      "when": {
       "title": "When",
@@ -413,13 +417,17 @@
     "why": "Names each fighting next to its symbol when zoomed to a region (not at the whole-map view, where 62 names would cover the map). Where names would overlap, ArcGIS hides some; the pop-up still names each.",
     "minScale": 25000000
    },
-   "filter": "Kind <> 'Rising against colonial rule'"
+   "filter": "Kind <> 'Rising against colonial rule'",
+   "visibleRange": {
+    "minScale": 0,
+    "why": "ArcGIS Online set a 1:71.8 million limit on the service when it was published (from the data's extent), which hid every point at the whole-map view; 0 lifts it."
+   }
   },
   {
    "title": "Western Front",
    "source": {
-    "itemId": "111f25c45dcb43f5bdb01e4a56f77224",
-    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_western_front_lines_v0_6_0/FeatureServer/0"
+    "itemId": "f5c1568deb1c4249ba645b0c70947a9b",
+    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_western_front_lines_v0_7_0/FeatureServer/0"
    },
    "visible": true,
    "filter": "LineId IN ('WFL_1914_09', 'WFL_1914_1917', 'WFL_1917_1918', 'WFL_1918_SOMME', 'WFL_1918_LYS', 'WFL_1918_06_28', 'WFL_1918_11_11')",
@@ -647,13 +655,68 @@
    ],
    "popup": {
     "title": "{Name}",
-    "html": "<p><b>{expression/when}</b></p><p>{Description}</p><p><i>{AccuracyNote}</i></p><p>Source: <a href='{SourceUrl}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source}</a></p>",
+    "html": "<p><b>{expression/when}</b></p><p>{Summary}</p><p><b>About this line:</b> {Description} <i>{AccuracyNote}</i></p><p>Source: <a href='{SourceUrl}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source}</a></p>",
     "expressions": {
      "when": {
       "title": "Dates",
       "arcade": "function fmt(d) {\n  if (IsEmpty(d)) { return ''; }\n  var t = TypeOf(d);\n  if (t == 'Date') { return Text(ToUTC(d), 'D MMMM Y'); }\n  if (t == 'DateOnly') { return Text(d, 'D MMMM Y'); }\n  var p = Split(d, '-');\n  var m = ['January','February','March','April','May','June','July','August','September','October','November','December'];\n  return Text(Number(p[2])) + ' ' + m[Number(p[1]) - 1] + ' ' + p[0];\n}\nvar fa = fmt($feature.ShowFrom); var fb = fmt($feature.ShowTo);\nvar fl = fmt($feature.LineDate);\nif ($feature.Kind == 'Furthest advance') { return 'Reached by ' + fl; }\nvar id = $feature.LineId;\nif (id == 'WFL_1914_1917' || id == 'WFL_1917_1918') { return 'Front from ' + fa + ' to ' + fb; }\nreturn 'Front on ' + fl;"
      }
     }
+   }
+  },
+  {
+   "title": "Countries and colonies, August 1914",
+   "source": {
+    "itemId": "7739b353a7db41768349c54e2c675457",
+    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_borders_1914_v0_1_0/FeatureServer/0"
+   },
+   "visible": true,
+   "symbol": {
+    "type": "raw",
+    "renderer": {
+     "type": "simple",
+     "label": "Border in August 1914",
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        90,
+        90,
+        90,
+        200
+       ],
+       "width": 0.8
+      }
+     }
+    },
+    "why": "Thin grey borders, no fill, so the 1914 countries and colonies can be found without hiding the fighting or competing with its colours. Who ruled each colony is in its name label, not in colour."
+   },
+   "labels": {
+    "expression": "$feature.Label",
+    "placement": "polygon",
+    "color": "#555555",
+    "font": {
+     "size": 8,
+     "weight": "normal"
+    },
+    "halo": {
+     "color": "#FFFFFFB3",
+     "size": 1
+    },
+    "why": "Names as they were in 1914, with the ruling country in brackets for colonies (for example 'Kamerun (German)'). Grey and small, under everything else."
+   },
+   "popup": {
+    "title": "{Name1914}",
+    "html": "<p><b>In August 1914:</b> {Status1914}.</p><p><b>Today:</b> {Today}.</p><p><i>Borders simplified, from CShapes 2.0 (ETH Zurich).</i></p>"
    }
   }
  ],
@@ -692,7 +755,10 @@
      ],
      "Battles, sieges, raids and captures": [
       "Battle of the Somme",
-      "Battle of Verdun"
+      "Battle of Verdun",
+      "Third Battle of the Aisne",
+      "Battle of the Lys",
+      "Battle of St Quentin Canal"
      ]
     },
     "namesLack": {
@@ -743,7 +809,7 @@
     "popupHas": [
      "Battle of Tanga",
      "3 November 1914 to 5 November 1914",
-     "Source: National Army Museum"
+     "Today it is in Tanzania"
     ]
    }
   },
@@ -761,7 +827,7 @@
     "popupHas": [
      "Furthest German advance on the Lys, April 1918",
      "Reached by 27 April 1918",
-     "Source: The Western Theatre of the European War"
+     "How far the second German attack of spring 1918 got"
     ]
    }
   },
@@ -858,6 +924,25 @@
     "popupHas": [
      "Chilembwe Rising"
     ]
+   }
+  },
+  {
+   "name": "togo-borders",
+   "question": "Togoland and Kamerun with 1914 names",
+   "do": {
+    "bookmark": "Togoland and Kamerun"
+   },
+   "expect": {
+    "nameField": {
+     "Countries and colonies, August 1914": "Name1914"
+    },
+    "namesHave": {
+     "Countries and colonies, August 1914": [
+      "Togoland",
+      "Kamerun",
+      "Gold Coast"
+     ]
+    }
    }
   }
  ],
