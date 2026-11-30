@@ -351,8 +351,8 @@
   {
    "id": "lyr40e1b24eb5a",
    "title": "Routes: soldiers, workers and supplies (simplified)",
-   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_mobilization_routes_v0_1_0/FeatureServer/0",
-   "itemId": "68c02e7a4fec4bb5b085c49712236ed5",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_mobilization_routes_v0_2_0/FeatureServer/0",
+   "itemId": "04d8773348ba48c0b88b894cbe4f1f00",
    "layerType": "ArcGISFeatureLayer",
    "visibility": true,
    "opacity": 1,
@@ -447,8 +447,8 @@
   {
    "id": "lyr8767eab2f2a",
    "title": "Places in the war",
-   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_mobilization_places_v0_1_0/FeatureServer/0",
-   "itemId": "da4a22f29a4b408fb5f371c98a6a1e26",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_mobilization_places_v0_2_0/FeatureServer/0",
+   "itemId": "73f2eb6a2ef548c99cd2204a2d3410d6",
    "layerType": "ArcGISFeatureLayer",
    "visibility": true,
    "opacity": 1,
@@ -580,7 +580,7 @@
        "minScale": 60000000,
        "maxScale": 0,
        "repeatLabel": false,
-       "where": "PlaceId NOT IN ('P10','P19','P20')"
+       "where": "PlaceId NOT IN ('P10','P19','P20','P32')"
       },
       {
        "labelExpressionInfo": {
@@ -614,6 +614,39 @@
        "maxScale": 0,
        "repeatLabel": false,
        "where": "PlaceId IN ('P10','P19','P20')"
+      },
+      {
+       "labelExpressionInfo": {
+        "expression": "$feature.Label"
+       },
+       "labelPlacement": "esriServerPointLabelPlacementBelowCenter",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         26,
+         26,
+         26,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "bold"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 60000000,
+       "maxScale": 0,
+       "repeatLabel": false,
+       "where": "PlaceId IN ('P32')"
       }
      ]
     },

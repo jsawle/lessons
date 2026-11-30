@@ -2,7 +2,7 @@
  "tool": "Map test 1.3",
  "timeZone": "America/Chicago",
  "sdk": "ArcGIS Maps SDK for JavaScript 5.2",
- "webmapFingerprint": "f97b39db0894d03d8ea9bafa3495334e05444d92",
+ "webmapFingerprint": "6bc21b71265c4506b9112576a6ba326414cd1272",
  "results": [
   {
    "name": "world",
@@ -114,6 +114,46 @@
    "pass": true,
    "failures": [],
    "popup": null,
+   "legend": null
+  },
+  {
+   "name": "south-africa",
+   "question": "Africa: South Africa's stories",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": null
+  },
+  {
+   "name": "mendi-popup",
+   "question": "Open the SS Mendi",
+   "pass": true,
+   "failures": [],
+   "popup": "The sinking of the SS Mendi\n\nSupporting the war: 21 February 1917\n\nThe troopship Mendi, carrying over 800 men of the South African Native Labour Corps to France, sank in fog after another ship hit it. More than 600 men of the Corps died. Most have no known grave and are named on the Hollybrook Memorial in Southampton.\n\nEmpires involved: British Empire (South Africa)\n\nIn 1914: English Channel, off the Isle of Wight. Today: United Kingdom (sea).\n\nWhere the point is: Approximate: about 11 nautical miles south of the southern tip of the Isle of Wight.\n\nSource: Commonwealth War Graves Commission, 'Let us die like brothers': remembering the Mendi; also The National Archives (UK) blog, The sinking of SS Mendi: an avoidable tragedy",
+   "legend": null
+  },
+  {
+   "name": "russia-italy",
+   "question": "Europe: Russia and Italy join the war",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": null
+  },
+  {
+   "name": "turkestan-popup",
+   "question": "Open the 1916 revolt in Central Asia",
+   "pass": true,
+   "failures": [],
+   "popup": "Revolt against labour conscription in Central Asia\n\nFighting: July 1916 to 1917\n\nIn June 1916 the Tsar ordered men from Central Asia, until then free of military service, to be drafted to work behind the front. Revolts broke out across the region, among the largest at Jizzakh in July. They were crushed: in Semirechye more than 100,000 Kazakhs and Kyrgyz died, and many fled to China.\n\nEmpires involved: Russian Empire\n\nIn 1914: Jizzakh, Samarkand province, Turkestan (Russian Empire). Today: Uzbekistan.\n\nWhere the point is: Jizzakh, one of the largest uprisings; the revolts spread across Russian Central Asia.\n\nSource: Alexander Morrison, Russian Turkestan and the First World War (Oxford University Research Archive); also Tatiana Kotyukova (introduction), The 1916 uprising in Turkestan: a collection of primary sources",
+   "legend": null
+  },
+  {
+   "name": "convoy-popup",
+   "question": "Open the first American convoy",
+   "pass": true,
+   "failures": [],
+   "popup": "The American Expeditionary Forces sail\n\nSupporting the war: From 14 June 1917\n\nThe first convoy, about 14,000 soldiers and Marines, sailed from New York on 14 June 1917 and began arriving at Saint-Nazaire in France on 26 June. By November 1918 more than two million American soldiers had been shipped to Europe.\n\nEmpires involved: United States\n\nIn 1914: New York harbor, United States. Today: United States.\n\nWhere the point is: New York harbor, where the first convoy sailed from.\n\nSource: Naval History and Heritage Command (US Navy), H-Gram 008: First U.S. troop convoy to Europe; also 1914-1918-online, Warfare 1917-1918 (USA)",
    "legend": null
   }
  ]
