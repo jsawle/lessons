@@ -2,7 +2,7 @@
  "$schema": "../schema/lesson.schema.json",
  "formatVersion": "1.10",
  "id": "first-world-war-in-africa",
- "contentVersion": "0.1.0",
+ "contentVersion": "0.2.0",
  "status": "draft",
  "updated": "2026-11-30",
  "reviewed": null,
@@ -23,6 +23,12 @@
  "studentLogin": "Not needed to explore the map",
  "map": {
   "webmapId": "c3a661fa52a24cd189ebc7d0227815c7",
+  "image": {
+   "url": "https://jsawle.github.io/lessons/resources/assets/screenshots/first-world-war-in-africa.jpg",
+   "alt": "The map as it opens: Europe and Africa with countries and colonies named as they were in 1914, a cluster of colored circles on the Western Front, and colored circles and diamonds across West, South West and East Africa.",
+   "width": 1200,
+   "height": 675
+  },
   "about": "This map shows all the fighting of the First World War on one map, from August 1914 to November 1918, in Africa and on the Western Front in France and Belgium. There is no time slider: the color of each symbol gives the year the fighting began. Four risings against colonial rule have their own symbol. Countries and colonies are named and outlined as they were in August 1914. Every layer is on when the map opens, at the whole map.",
   "bookmarks": [
    "Europe and Africa",
@@ -59,6 +65,20 @@
   {
    "where": "Map and layers",
    "note": "Test map in the GIS for Schools sandbox, titled LAB. The borders layer is CShapes 2.0 (CC BY-NC-SA 4.0); ETH Zurich's permission is still pending. Not for a branded Atlas until it arrives.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": false
+  },
+  {
+   "where": "Year colors and labels",
+   "note": "Persona review, 30 November 2026: the five year colors include two blues and a dark gray that are hard to tell apart, for color-blind students and on a projector. Map 0.3.0 adds the year to each name label (for example Battle of Tanga, 1914); the year is also in every pop-up. Until it is published, students check the year in the pop-up.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": true
+  },
+  {
+   "where": "Pop-ups for the Chilembwe Rising and the Siege of Agadez",
+   "note": "Historians link both to the war (Chilembwe protested at Africans being sent to fight; Kaocen's revolt had Senussi and Ottoman support), but the pop-ups don't say so. Needs sourced wording in battles.json before question 5(b) can rely on it. Also check the Egba point's position (Abeokuta) and add one African primary source (for example Chilembwe's 1914 letter) from a checked source.",
    "status": "open",
    "date": "2026-11-30",
    "studentVisible": false
@@ -114,7 +134,7 @@
       "en": "Open the Europe and Africa bookmark and the legend. Look for fighting outside Europe."
      },
      {
-      "en": "Click Togoland, Kamerun, German South West Africa and German East Africa, and read who ruled each in August 1914."
+      "en": "Click Togoland, Kamerun, German South West Africa and German East Africa (today mainland Tanzania), and read who ruled each."
      },
      {
       "en": "Click each colony that borders German East Africa."
@@ -153,7 +173,7 @@
       "en": "Open the Togoland and Kamerun bookmark."
      },
      {
-      "en": "Click the Action at Chra and the Surrender of Kamina wireless station."
+      "en": "Click the circles in Togoland: the Action at Chra and the Surrender of Kamina wireless station. They are close together, so use the pop-up arrows."
      },
      {
       "en": "Click the Surrender of Mora, in the north of Kamerun."
@@ -249,7 +269,7 @@
     "answer": {
      "where": "Battle of Tanga, 3 to 5 November 1914: Britain (Indian Expeditionary Force B: mostly Indian soldiers, with British troops) against Germany (Schutztruppe: mostly African askari soldiers, with German officers and settler volunteers). 1914: Tanga, Longido, Abercorn, Karonga, on the borders of German East Africa. 1916: Salaita Hill, Latema Nek, Kondoa Irangi, Tabora, Kibata, inside German East Africa. 1917: Mahiwa, then Ngomano in Mozambique. 1918: Namacurra (Mozambique), Kasama and Abercorn (Northern Rhodesia). German surrender at Abercorn, 25 November 1918: \"two weeks after the Armistice in Europe.\"",
      "accept": "(a) Britain, with mostly Indian soldiers, against Germany, with mostly African askari soldiers and German officers. (b) From the borders of German East Africa in 1914, inland in 1916, south and into Mozambique in 1917, and through Mozambique into Northern Rhodesia in 1918. (c) November 25, 1918, at Abercorn in Northern Rhodesia (Zambia today), two weeks after the Armistice.",
-     "text": "The National Army Museum says the German commander, Lettow-Vorbeck, surrendered after learning of the Armistice and was never defeated in the field. The pop-up for Kasama (November 9 to 13, 1918) says the fighting went on after the Armistice in Europe."
+     "text": "The National Army Museum says the German commander, Lettow-Vorbeck, surrendered after learning of the Armistice and was never defeated in the field. His long retreat depended on carriers and on taking food from villages, and the British estimate of about 95,000 carriers and laborers dead in East Africa is part of its cost. The pop-up for Kasama (November 9 to 13, 1918) says the fighting went on after the Armistice in Europe."
     }
    },
    {
@@ -283,13 +303,13 @@
      }
     ],
     "ask": {
-     "en": "(a) For each rising, who rose against whom, and in which 1914 colony? (b) Which two pop-ups connect the rising to the war itself, and how? (c) Why might a war be a time when people rise against colonial rule?"
+     "en": "(a) For each rising, who rose against whom, and in which 1914 colony? (b) Which pop-ups connect a rising to the war itself, and how? (c) Why might a war be a time when people rise against colonial rule?"
     },
     "lines": 5,
     "answer": {
      "where": "Chilembwe Rising, 23 January to 3 February 1915: followers of John Chilembwe against Britain (Nyasaland government), Nyasaland. Volta-Bani War, 1 November 1915 to 31 December 1916: a coalition of villages (Marka, Bwa and others) against France, Upper Senegal and Niger; \"against French rule and wartime conscription\". Siege of Agadez (Kaocen revolt), 13 December 1916 to 3 March 1917: Tuareg forces led by Kaocen against France, Military Territory of Niger. Egba (Adubi) uprising, June to July 1918: Egba rebels against Britain (Nigeria government), Nigeria; \"defeated in July by troops returned from East Africa\".",
-     "accept": "(a) The four rows as above. (b) The Volta-Bani War (against wartime conscription) and the Egba uprising (put down by troops back from the East Africa campaign). (c) Any reasoned answer, for example: colonial armies were busy elsewhere, or the war brought new demands such as conscription.",
-     "text": "Two battles on the map were also fought by African peoples or states against a colonial power, though they are not shown as risings: El Herri (the Zaian Confederation against France, in Morocco) and Beringia (the Sultanate of Darfur against Britain and Egypt). A student who finds them is asking a good question about how the map sorts events."
+     "accept": "(a) The four rows as above. (b) The Volta-Bani War (against wartime conscription) and the Egba uprising (put down by troops back from the East Africa campaign) say so in the pop-up. Accept the Chilembwe Rising and the Siege of Agadez too where a student gives a reason from other reading. (c) Any reasoned answer, for example: colonial armies were busy elsewhere, or the war brought new demands such as conscription and carriers.",
+     "text": "Historians also link the Chilembwe Rising and Kaocen's revolt to the war, though their pop-ups do not say so; those pop-ups are being reviewed. Two battles on the map were also fought by African peoples or states against a colonial power, though they are not shown as risings: El Herri (the Zaian Confederation against France, in Morocco) and Beringia (the Sultanate of Darfur against Britain and Egypt)."
     }
    },
    {
@@ -348,7 +368,8 @@
  "discussion": [
   "The war in East Africa ended two weeks after the Armistice. What does that tell you about how news traveled in 1918, and about how Europe thought of the war in Africa?",
   "Most soldiers on both sides at Tanga came from Africa or India. Why do you think the First World War is usually told as a European war?",
-  "Two risings were linked to the war's demands on colonial people. What would you want to read to find out what those demands were?"
+  "Two risings were linked to the war's demands on colonial people. What would you want to read to find out what those demands were?",
+  "Africans also served outside Africa, for example in the French army in Europe. Why might that be left off a map of fighting in Africa?"
  ],
  "differentiation": {
   "support": "Give students a table with the four German colonies and the columns Ruled by, First fighting and Last fighting, and do question 1 together from the front.",
@@ -372,10 +393,10 @@
  },
  "studentSupport": {
   "beforeYouStart": {
-   "en": "In August 1914 almost all of Africa was ruled by European countries. Germany had four colonies there. When the war began in Europe, Britain, France, Belgium and Portugal fought German forces in Africa too. Many of the soldiers on both sides were Africans; the Germans called theirs askari. Armies in East Africa also used huge numbers of African carriers, who carried supplies on foot where there were no roads. The British government estimates that over a million men served as carriers and laborers there, and that about 95,000 of them died."
+   "en": "In August 1914 almost all of Africa was ruled by European countries: a colony or protectorate was ruled by another country, and a dominion, like South Africa, ran itself inside the British Empire. Germany had four colonies. When the war began, Britain, France, Belgium and Portugal fought German forces in Africa too. Many soldiers on both sides were Africans; the Germans called theirs askari. Armies also used African carriers, who carried supplies on foot. The British government estimates over a million men served as carriers and laborers in East Africa, and about 95,000 died."
   },
   "readingTheMap": {
-   "en": "The circles are battles, sieges, raids, captures and surrenders. Their color shows the year the fighting began (see the legend). Diamonds are risings against colonial rule. Thin gray borders and gray names show countries and colonies as they were in August 1914; the ruling country is in brackets, for example Kamerun (German). Names of the fighting appear when you zoom in to a region. Click anything to open its pop-up."
+   "en": "Circles are battles, sieges, raids, captures and surrenders; diamonds are risings against colonial rule. Their color is the year the fighting began, and the year is also in the name label and the pop-up date. Gray borders and names show countries and colonies in August 1914, with the ruling country in brackets, for example Kamerun (German). Names of the fighting appear when you zoom in to a region. If a pop-up says 1 of 2, use its arrows to see the other."
   },
   "tips": [
    "popups"
@@ -385,7 +406,7 @@
   }
  },
  "teacherNotes": {
-  "beforeClass": "The map opens on the whole of Europe and Africa with every layer on; the names of the fighting appear only when zoomed in, so the questions start from a bookmark. There is no time slider: the legend's colors for 1914 to 1918 carry the time. The map holds 39 events in Africa chosen from museum and archive sources, not every action, and it leaves out the war outside Africa and the Western Front. Where a fight sits inside a colony, a click may open 1 of 2: use the pop-up arrows.",
+  "beforeClass": "The map opens on the whole of Europe and Africa with every layer on; the names of the fighting appear only when zoomed in, so the questions start from a bookmark. There is no time slider: the legend's colors for 1914 to 1918 carry the time. The map holds 39 events in Africa chosen from museum and archive sources, not every action, and it leaves out the war outside Africa and the Western Front. Chra and Kamina are close together in Togoland: students may need the pop-up arrows. The lesson fits one 90-minute block or two shorter periods.",
   "misconceptions": [
    {
     "claim": "The war in Africa was fought by Europeans.",

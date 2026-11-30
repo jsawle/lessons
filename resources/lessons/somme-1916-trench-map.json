@@ -2,7 +2,7 @@
  "$schema": "../schema/lesson.schema.json",
  "formatVersion": "1.10",
  "id": "somme-1916-trench-map",
- "contentVersion": "0.1.0",
+ "contentVersion": "0.2.0",
  "status": "draft",
  "updated": "2026-11-30",
  "reviewed": null,
@@ -16,10 +16,16 @@
   "World History",
   "Geography"
  ],
- "time": "About 60 minutes: questions 1 to 6 and the big question, or two shorter periods",
+ "time": "About 60 minutes over two class periods: questions 1 to 3, then 4 to 6 and the big question",
  "studentLogin": "Not needed to explore the map",
  "map": {
   "webmapId": "2808d5c634f040d0b1336a2e9ce63c4d",
+  "image": {
+   "url": "https://jsawle.github.io/lessons/resources/assets/screenshots/somme-1916-trench-map.jpg",
+   "alt": "The map as it opens: a scanned 1916 map of the Somme area, cream with red and blue lines, laid over today's map of northern France between Amiens and Cambrai.",
+   "width": 1200,
+   "height": 675
+  },
   "about": "This map lays a scanned British map of the Somme battlefield in northern France, printed in December 1916, over a modern map of the same area. The old map marks the front line on four dates between July and November 1916, German trenches and the villages, woods and roads of the time. Turning the old map off shows the same ground today. The old map is on when the map opens.",
   "bookmarks": [
    "The Somme battlefield",
@@ -90,12 +96,12 @@
      }
     ],
     "ask": {
-     "en": "(a) What is the map's title and scale? (b) Who printed it, and when? (c) The map lists shops in four cities and a price. Who do you think bought it, and why?"
+     "en": "(a) What is the map's title and scale? (b) Who printed it, and when? (c) The map lists sellers in three British cities and in China, and a price: 1/-, which means one shilling. What does that suggest about who could buy it?"
     },
     "lines": 3,
     "answer": {
      "where": "Top right of the sheet: MAP of the SOMME AREA. SCALE 1:40,000. Bottom of the sheet: Ordnance Survey, December, 1916; Agents for the sale of maps published by the Geographical Section, General Staff: three shops in London, one each in Edinburgh, Liverpool and China; Crown Copyright Reserved; Price 1/- net.",
-     "accept": "(a) Map of the Somme Area, 1:40,000. (b) The Ordnance Survey, December 1916. (c) Any reasoned answer: people in Britain following the news, families of soldiers, schools or newspapers.",
+     "accept": "(a) Map of the Somme Area, 1:40,000. (b) The Ordnance Survey, December 1916. (c) Any reasoned answer: members of the public could buy it, for example people in Britain following the news, families of soldiers, schools or newspapers.",
      "text": "1/- is one shilling. The National Library of Scotland catalogs the sheet as a War Office (GSGS) map, Edition 2. A map sold in shops was public, which matters for question 6."
     }
    },
@@ -191,8 +197,8 @@
     "minutes": 8,
     "frontOfClass": [
      "Open the Longueval and Delville Wood bookmark. Find Bois Delville, the wood east of Longueval.",
-     "Follow the July 17 line: it runs through the wood.",
-     "Follow the September 13 line: it runs around the far side.",
+     "Follow the dashed July 17 line from Longueval: it loops around the wood.",
+     "Follow the solid September 13 line: it is beyond the wood.",
      "Read Before you start: who fought here in July 1916?"
     ],
     "steps": [
@@ -204,13 +210,13 @@
      }
     ],
     "ask": {
-     "en": "(a) Where does each line run: through the wood, around it, or away from it? (b) What does that tell you about when the wood was taken? (c) Use Before you start: who fought for the wood in July 1916?"
+     "en": "(a) How does the July 17 line run near the wood, and how does the September 13 line run? (b) What does that tell you about the wood in mid-July? (c) Use Before you start: who fought for the wood in July 1916?"
     },
     "lines": 3,
     "answer": {
-     "where": "Longueval and Delville Wood bookmark: the dashed July 17 line runs through Bois Delville, with part of the wood on each side; the solid September 13 line runs around the wood's north and east edges, so all of it is on the British side.",
-     "accept": "(a) The July 17 line runs through the wood; the September 13 line runs around its far side. (b) It was being fought over in mid-July and was taken completely between July 17 and September 13. (c) The South African Brigade, in its first battle on the Western Front, July 14 to 20, 1916.",
-     "text": "The National Archives says the South African Brigade fought at Delville Wood from July 14 to 20, 1916, and that 2,944 of its officers and men were recorded as killed, wounded, missing or died of wounds. The South African National Memorial stands in the wood today."
+     "where": "Longueval and Delville Wood bookmark: the dashed July 17 line comes from Longueval and loops around the north, east and south edges of Bois Delville, so the British held most of the wood as a bulge (a salient) with German lines on three sides. The solid September 13 line runs beyond the wood to the north and east.",
+     "accept": "(a) The July 17 line bulges out around most of the wood; the September 13 line is beyond it. (b) The British held the wood in a salient, with the enemy on three sides, so it was hard to hold; it was firmly behind the line by September 13. (c) The South African Brigade, in its first battle on the Western Front, July 14 to 20, 1916.",
+     "text": "The National Archives says the South African Brigade fought at Delville Wood from July 14 to 20, 1916, and that 2,944 of its officers and men were recorded as killed, wounded, missing or died of wounds. A good follow-up: what would it be like to hold a wood with the enemy on three sides? The South African National Memorial stands in the wood today."
     }
    },
    {
@@ -278,12 +284,12 @@
      }
     ],
     "ask": {
-     "en": "(a) What does this map show about the cost of the Battle of the Somme, and what doesn't it show? (b) Why might the government sell a map like this to the public in December 1916, and what might it choose to leave off?"
+     "en": "(a) What does this map show about the cost of the Battle of the Somme, and what doesn't it show? (b) Whose front lines and trenches does it show, and what might a German map of the same ground have shown instead?"
     },
     "lines": 4,
     "answer": {
-     "accept": "(a) Shows: how far the front moved, and when; the trenches and villages fought over. Doesn't show: the killed and wounded (57,470 British casualties on the first day; over a million on both sides), the destruction of the villages and woods, the soldiers. (b) Any reasoned answer: to show the public the ground gained, to support the war; it would leave off British trenches and positions, losses, and anything useful to the enemy.",
-     "text": "There is no single right answer to (b). Good answers use the map's own evidence: it was sold in shops (question 1), it shows only German trenches (question 2), and the gains it shows are measured in miles (question 3)."
+     "accept": "(a) Shows: how far the front moved, and when; the trenches and villages fought over. Doesn't show: the killed and wounded (57,470 British casualties on the first day; over a million on both sides), the destruction of the villages and woods, the soldiers. (b) British and French front lines and German trenches, but not British trenches; a German map might have shown German trenches and British positions, and the ground the Germans still held.",
+     "text": "There is no single right answer to (b). Good answers use the map's own evidence: it carries a sales list and a price (question 1), it shows only German trenches (question 2), and the gains it shows are measured in miles (question 3)."
     }
    }
   ],
@@ -337,10 +343,10 @@
  },
  "studentSupport": {
   "beforeYouStart": {
-   "en": "The Battle of the Somme was fought from July 1 to November 18, 1916, in northern France. British and French armies attacked German trenches. Soldiers from across the British Empire fought there, including Australia, Canada, India, New Zealand and South Africa. On the first day alone the British army had 57,470 casualties (killed, wounded, missing or captured), 19,240 of them killed. By the end, over a million soldiers on both sides were casualties. On September 15 the British used tanks for the first time. The South African Brigade fought for Delville Wood from July 14 to 20."
+   "en": "The Battle of the Somme was fought from July 1 to November 18, 1916, in northern France. British armies attacked German trenches, and French armies attacked south of them. Soldiers from across the British Empire fought there, including Australia, Canada, India, New Zealand, South Africa and Newfoundland. On the first day the British army had 57,470 casualties (killed, wounded, missing or captured), 19,240 of them killed. By the end, over a million soldiers on both sides were casualties. On September 15 the British used tanks for the first time. The South African Brigade fought for Delville Wood from July 14 to 20."
   },
   "readingTheMap": {
-   "en": "The old map is a scan of a paper map, laid over today's map. Blue lines are the British and French front line on four dates; each is labeled with its date. Red lines are German trenches, with the names the British gave them. Small gray blocks are villages; areas filled with tiny tree symbols are woods. The old map has no key and no pop-ups: zoom in to read it. Turn it off in the layer list to see the same place today. Measure in miles."
+   "en": "The old map is a scan of a paper map, laid over today's map. Thick blue lines with FRONT LINE and a date are the front line on four dates; thin wavy blue lines are rivers. Red lines with names are German trenches; thin brown lines with numbers are contours (height). Gray blocks are villages; tiny tree symbols are woods. There is no key and no pop-up: zoom in to read it. Turn it off in the layer list to see today's map. Measure in miles."
   },
   "tips": [],
   "reflection": {

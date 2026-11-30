@@ -1,0 +1,49 @@
+{
+ "format": "Data publish 1.0",
+ "id": "ww1-towns",
+ "version": "0.1.0",
+ "file": "maps/data/build/ww1/ww1-towns-v0_1_0.geojson",
+ "expectFeatures": 12,
+ "note": "LAB layer. Built by maps/data/ww1/towns.py (1.0) from towns.json. Added after the persona review of the WWI lessons (30 November 2026): the antique basemap does not label Paris, Saint-Quentin, Amiens or Mons at the Western Front zoom, and the lesson measures to them.",
+ "checks": [
+  {
+   "name": "Paris is in France",
+   "where": {
+    "Name": "Paris"
+   },
+   "expect": {
+    "In1914": "France",
+    "Today": "France"
+   }
+  },
+  {
+   "name": "Ypres has its Dutch name in the label",
+   "where": {
+    "Name": "Ypres"
+   },
+   "expect": {
+    "Label": "Ypres (Ieper)"
+   }
+  }
+ ],
+ "item": {
+  "title": "LAB: Towns on the Western Front, First World War (data for lessons) v0.1",
+  "snippet": "Test layer: twelve towns in France and Belgium used by the First World War lessons for finding places and measuring distances. Draft.",
+  "description": "<p><b>Test layer.</b> Twelve towns in France and Belgium that the First World War lessons use as landmarks: Paris, Amiens, Saint-Quentin, Arras, Albert, Cambrai, Reims, Château-Thierry, Verdun, Ypres (Ieper), Mons and Lille, with the country each was in in 1914 and today.</p><p><b>For:</b> the First World War lab map, whose antique basemap does not name these towns at the scale of the Western Front.</p><p><b>Sources:</b> Paris, Amiens, Reims and Lille from Natural Earth populated places (public domain); the others from GeoNames (CC BY 4.0), the same points as the battles data.</p><p><i>Data version 0.1 (30 November 2026), lab draft.</i></p>",
+  "tags": [
+   "First World War",
+   "World War I",
+   "Western Front",
+   "towns",
+   "world history",
+   "lab"
+  ],
+  "credits": "Town positions: Natural Earth; GeoNames (CC BY 4.0).",
+  "license": "Natural Earth: public domain. GeoNames: CC BY 4.0, credit GeoNames."
+ },
+ "publish": {
+  "org": "HNLEA4GfnbCFQZGa",
+  "orgLabel": "GIS for Schools",
+  "folder": "Map data"
+ }
+}

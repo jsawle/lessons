@@ -1,0 +1,137 @@
+[
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914–1918",
+    "where": "Reading the map; questions 2 to 6, step 1 of each (\"Drag the slider's circle to the Jul 1916 mark\", \"Drag the circle to the Jan 1917 mark\", \"Jan 1918 mark\", \"far right end\")",
+    "what": "Each section after the first starts by dragging the time bar's circle to a tick label. In atlas-time-map-wide.jpg the circle is small, the tick labels are small, and the bar doesn't show which month it is on. The packet says the arrow keys step one month when the handle has focus, but the sheet never mentions that. From August 1914 the keyboard route is 23 presses to Jul 1916, 29 to Jan 1917 and 41 to Jan 1918, with nothing on screen to count by.",
+    "why": "With a trackball, dropping a small circle on an exact month mark takes me several tries, and the circle can slip a month either way. The keyboard is easier for me, but I would have to count dozens of presses and could lose count. The 'Check: ... is in bold' lines are the only way I can tell whether I landed in the right month.",
+    "severity": "slows it down",
+    "suggest": "Add a keyboard route to Reading the map and to each step 1: 'Tab to the circle on the time bar and press the right arrow N times (Jul 1916 = 23 from the start)'. Keep the Check lines. Better still, make the dated entries already in the Atlas bookmarks panel (atlas-bookmarks-panel.jpg shows 'July 1916: the Somme and Verdun' with a date) set the slider, so one keypress or click gets me to the month.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914–1918",
+    "where": "Reading the map ('then use step forward and step back'); Q1 step 2, Q3 step 1, Q4 steps 1-2, Q5 steps 1-2",
+    "what": "The packet says the step buttons disappear when the window is about 1000 px wide. atlas-time-map-narrow-nov-1914.jpg shows only a play button and the circle. I zoom my browser in to make targets bigger, which makes the window narrower, so 'Press step forward' points to a button I won't have. The only other way to step is the arrow keys, which the sheet doesn't mention.",
+    "why": "If I can't step one month at a time I can't do Q3 ('step forward three times, watching the front line') or Q4 and Q5. The play button sits where step forward was. If I press it by mistake, the months run on and I lose my place.",
+    "severity": "stops the lesson",
+    "suggest": "Write every 'press step forward' step as 'press step forward (or the right arrow key with the time-bar circle selected)'. Add a line to Reading the map saying the step buttons may be hidden on small or zoomed screens.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914–1918",
+    "where": "Q1 step 4, Q2 step 3, Q3 step 2, Q4 step 4, Q5 step 3, Q6 step 2, and Your answer ('at least three distances you measured')",
+    "what": "The lesson has six Measure tasks. For most of them I have to find Paris, judge 'the closest part' of a thin front line, and click exactly on both points. Paris isn't labeled at the zoom shown in timemap-sep-1914.jpg, timemap-jul-1916-front.jpg or timemap-jun-1918.jpg, so I'd also need to zoom in to find it. The big question can't be finished without three measured distances.",
+    "why": "Measuring means two or more precise clicks on small targets, and doing it six times is the hardest part of this lesson for me. I don't know whether Measure can be used from the keyboard at all. If it can't, I can't answer the big question the way it's set.",
+    "severity": "stops the lesson",
+    "suggest": "Give another way to get each distance. For example, the front-line pop-up could include 'about X miles from Paris', or the sheet could offer choices ('about 25 / 50 / 100 miles'). Mark Paris on the map. Let 'Your answer' accept distances read from pop-ups or given by the teacher. Check in the live app whether Measure works with the keyboard.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914–1918",
+    "where": "Q1 step 3 (click the dashed line), Q4 steps 1-4 (Saint-Quentin; tip of 'Furthest German advance on the Somme')",
+    "what": "The dashed lines are thin and have gaps, and a click in a gap misses. In timemap-apr-1918.jpg the two dashed lines (Lys and Somme) sit close together, their labels overlap, and Operation Michael's red dot is close by. Saint-Quentin isn't labeled anywhere in the pictures, and Q4 step 4 asks me to measure to the 'tip' of a dashed line, which is a single small point.",
+    "why": "With a trackball I'll probably hit a gap, the wrong dashed line or the red dot, and have to close the pop-up and try again. Finding an unlabeled town and then clicking on it precisely adds more work.",
+    "severity": "slows it down",
+    "suggest": "Label Saint-Quentin on the map, or say 'use Search (magnifier, top left) to find Saint-Quentin'. Make the dashed lines easier to click (a wider click area if the map allows it). Let the Q4 distance come from the pop-up ('how far does the pop-up say the attack got') and make the measured distance optional.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914–1918",
+    "where": "Q6 step 2 ('Click the gray dots near the line in Belgium to find the Battle of Mons. Measure from Mons to the line.')",
+    "what": "The gray dots for earlier fighting are small and unlabeled. In timemap-armistice.jpg and timemap-jul-1917.jpg several of them sit close together beside the front line. To find Mons I have to click dots one at a time and read each pop-up, and then measure from one of those tiny dots.",
+    "why": "This is trial-and-error clicking on the smallest targets on the map, followed by a precise measure. It would take me a long time, and clicking near the line will often open the front-line pop-up instead.",
+    "severity": "slows it down",
+    "suggest": "Name Mons in the step ('use Search to find Mons') or give it a bookmark. Or rewrite the question so I read the Battle of Mons date from the Before you start text or a named pop-up, and estimate the distance with the scale bar instead of measuring.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914–1918",
+    "where": "Answer lines for Q1-Q6, Your answer, Looking back",
+    "what": "I count 17 answer parts across the six questions, plus a big-question paragraph that needs three distances and two pop-ups, plus Looking back. Many parts are short (a date, a distance, 'closer or farther'), but several are full explanations: Q3(c), Q4(c), Q5(c) and Q6(c).",
+    "why": "I type slowly and dictate longer answers, and a two-page sheet of written answers would take me much longer than the map work. The short factual parts make me write when I could just pick.",
+    "severity": "slows it down",
+    "suggest": "Turn the short parts into a fill-in table (month, front-line dates, distance to Paris) with tick boxes such as 'closer / farther'. Say on the sheet that the big question can be dictated, recorded or answered aloud to the teacher.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914–1918",
+    "where": "Whole lesson",
+    "what": "Nothing is timed. Each step has a Check line, so I can tell whether I'm on the right month. The 1-of-2 tip helps when symbols overlap. The big symbols for fighting this month are much easier to hit than the gray dots. Bookmarks do the panning for me. The front-line pop-up (timemap-front-popup.jpg) gives the dates as plain text I can copy.",
+    "why": "No clock means I can go at my own pace. Bookmarks and Check lines cut down how much fiddly clicking and panning I have to do.",
+    "severity": "works",
+    "suggest": "Keep the Check lines and bookmarks; add keyboard steps as above.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "A World War: Fighting in Africa, 1914–1918",
+    "where": "Q2 step 2 (Action at Chra, Surrender of Kamina wireless station); Q4 steps 2-3 (Tanga and nearby circles)",
+    "what": "In overview-togo-borders.jpg Togoland has one blue circle with no label of its own, and the Egba (Adubi) uprising label and red diamond sit right next to it. That's the spot where I have to find both Chra and Kamina. In overview-east-africa.jpg the Battle of Tanga circle touches two others, and two yellow circles near Longido overlap.",
+    "why": "When symbols touch or overlap, my click often lands on the wrong one. I'd then have to step through '1 of 2' arrows or close the pop-up and try again, which costs me a lot of extra clicks.",
+    "severity": "slows it down",
+    "suggest": "Keep the 1-of-2 tip and add 'if the pop-up shows the wrong place, use the arrows'. Say in Q2 that Chra and Kamina may share one spot. Spread or offset overlapping circles if the map can.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "A World War: Fighting in Africa, 1914–1918",
+    "where": "Q5 Answer (a) 'For each rising, who rose against whom, and in which 1914 colony?'; Q4(b); Q6(b); Your answer",
+    "what": "Q5(a) is four risings times three facts each, and all of it has to be copied from pop-ups. Q4(b) asks me to describe the fighting moving from 1914 to 1918 by name, and Q6(b) asks for two more things the map leaves out. In total there are about 19 answer parts plus a big-question answer that needs three regions.",
+    "why": "Copying names and colonies is slow typing for me. It's the writing, not the thinking, that would hold me up here.",
+    "severity": "slows it down",
+    "suggest": "Give Q5(a) as a table with columns Rising / Who rose / Against whom / 1914 colony. Allow the Q4(b) colony list as short notes or a sketch. Say the big question can be dictated or answered aloud.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "A World War: Fighting in Africa, 1914–1918",
+    "where": "Whole lesson",
+    "what": "There's no time slider, no measuring and no dragging. Every region has a bookmark, so I barely need to pan or zoom. The circles are a good size and most are labeled once the bookmark zooms in (overview-north-west-africa.jpg, overview-south-west-africa.jpg). The colonies I have to click in Q1 and Q3 are big areas that are easy to hit. Pop-ups put the facts on set lines ('Fought between', 'In 1914 this was in ... Today it is in'), so they're quick to find and copy. Q6 lets me pick any four fights.",
+    "why": "This is the lesson I could do most independently. Nearly every step is one bookmark and a click on a big target.",
+    "severity": "works",
+    "suggest": "Use this lesson's pattern (bookmark, then click a labeled symbol) as the model for the other two.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "Map set-up (packet note) and every question's step 1 ('Open the bookmark ...')",
+    "what": "The packet says the five bookmarks don't exist yet. Today a click anywhere on the scan opens a 'Pixel Value' pop-up. Without bookmarks I'd have to pan and zoom by hand to the title, the sellers' list, the Albert-Bapaume road and Delville Wood, all on a sheet that fills the screen (atlas-somme-map.jpg).",
+    "why": "For me the bookmarks are what makes this lesson possible. Without them every question begins with lots of dragging and zooming. A pop-up appearing on every stray click means one more thing to close each time.",
+    "severity": "stops the lesson",
+    "suggest": "Don't release the lesson until the fix is applied: the five bookmarks added and the Pixel Value pop-up turned off. Consider a sixth bookmark zoomed in on Courcelette for Q5.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "Q1 step 1 ('Zoom in until you can read it'); Q2 steps 2-3 ('Zoom in on the four blue lines and read the label on each'; red trench names)",
+    "what": "The map has no key or pop-ups, so everything has to be read by zooming in. In somme-whole-sheet.jpg the four line labels are spread across the sheet, and the November 30 label runs a long way across the top. At the zoom where the writing is readable (somme-pozieres-lines.jpg, somme-le-sars.jpg), only a small part of one line fits on screen, so I'd have to pan along each line to read its label.",
+    "why": "Panning means dragging, or a lot of arrow-key presses if those move the map. Zooming in and out several times per question adds up for me. I don't know whether the keyboard can pan this map.",
+    "severity": "slows it down",
+    "suggest": "Add a bookmark for each blue-line label (or one bookmark that shows all four labels at readable size), and one for the red trench names near le Sars. Then Q2 becomes four bookmark clicks instead of free panning.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "Q3 step 3 ('Measure along the road from there to where it crosses the July 17 line, then the September 13 line, then the November 30 line')",
+    "what": "I have to make three measurements, each starting and ending exactly where a thin road crosses a thin blue line, on a scan that needs deep zoom before the crossings are clear. At that zoom the stretch from La Boisselle to the November 30 line won't fit on screen, so I'd have to pan in the middle of a measurement.",
+    "why": "Clicking a road-and-line crossing precisely and then dragging the map mid-measure is the hardest action in all three lessons for me. If I miss by a little, I have to start again.",
+    "severity": "slows it down",
+    "suggest": "Have the Albert to Bapaume road bookmark show the whole road at the zoom needed to measure. Name a village at each crossing (e.g. Pozières, le Sars) so I can measure village to village. Or accept distances estimated with the map's own scale bar, or offered as choices.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "Q6 Answer (a) and (b); Your answer; Looking back",
+    "what": "The last questions are all extended writing: two 'show and hide' and 'why' questions, then a big-question answer that combines measurements, at least two dated lines and the casualty figures, then Looking back.",
+    "why": "This is the most essay-like ending of the three lessons. I'd need to dictate it, and the sheet doesn't say that's allowed.",
+    "severity": "minor",
+    "suggest": "Say on the sheet that answers can be dictated, recorded or given aloud. Offer a sentence frame for the big question ('The front moved about __ miles along the road between __ and __; the map shows __ but not __').",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "Q1 step 2, Q4 steps 1-2, Q5 step 1",
+    "what": "Once the bookmarks exist, Q1 (sellers and price, somme-sellers.jpg) and Q4 (Delville Wood, somme-delville-grid.jpg) only need a bookmark and looking: no clicks on small things, no measuring. The lines around the wood are clear at that view. The Q5 layer on/off toggle is a single control. Nothing is timed.",
+    "why": "These are steps I can do at my own pace with almost no fine pointer work.",
+    "severity": "works",
+    "suggest": "Keep these as look-and-read steps; use bookmarks the same way for Q2 and Q3.",
+    "needsLiveMap": false
+  }
+]

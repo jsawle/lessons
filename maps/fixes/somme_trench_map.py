@@ -1,4 +1,4 @@
-# Somme map fix 1.0: makes the "Somme Battlefield map" web map (2808d5c6..., GIS-4-Schools) ready for the lesson
+# Somme map fix 1.1: makes the "Somme Battlefield map" web map (2808d5c6..., GIS-4-Schools) ready for the lesson
 # "The Somme, 1916: Reading a Trench Map". Paste this whole file into one ArcGIS Notebook cell in the GIS for Schools
 # organization, signed in as the item's owner or an administrator.
 #   1. Run it with DRY_RUN = True and read the plan. Nothing is changed.
@@ -45,7 +45,7 @@ BOOKMARKS = [
     ("The map's title", [330159, 6471091, 340345, 6475178]),
     ("Who made and sold the map", [331394, 6429284, 344775, 6432380]),
     ("Albert to Bapaume road", [294365, 6445313, 312710, 6461272]),
-    ("Longueval and Delville Wood", [309033, 6448218, 315547, 6453123]),
+    ("Longueval and Delville Wood", [305782, 6448208, 315547, 6453123]),
 ]
 
 import copy, datetime, json, os
@@ -54,7 +54,7 @@ from arcgis.gis import GIS
 gis = GIS("home")
 item = gis.content.get(ITEM_ID)
 assert item is not None and item.type == "Web Map", "Web map not found"
-print(f"Somme map fix 1.0 | {item.title} ({item.id}) | owner {item.owner} | signed in as {gis.users.me.username}")
+print(f"Somme map fix 1.1 | {item.title} ({item.id}) | owner {item.owner} | signed in as {gis.users.me.username}")
 
 if RESTORE_FROM:
     data = json.load(open(os.path.join(RESTORE_FROM, "data.json"), encoding="utf-8"))

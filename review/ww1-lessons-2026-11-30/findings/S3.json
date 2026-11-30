@@ -1,0 +1,119 @@
+[
+  {
+    "lesson": "A World War: Fighting in Africa, 1914–1918",
+    "where": "Question 4 'East Africa: the longest campaign', steps 1 and 3, and Answer (b) 'Using the colors, describe where the fighting moved'",
+    "what": "The year of each fight is shown only by circle colour. From the pictures (overview-east-africa.jpg) the five colours look like dark blue, light blue, gold/yellow-orange, dark gray and orange-red. The gold circles (e.g. Belgian capture of Tabora, Fighting around Kibata) and the orange-red circles (e.g. German surrender at Abercorn, German occupation of Kasama, Battle of Namacurra) are the pair I'd mix up: both are warm colours of about the same size, with the same outline and no label or shape difference. Step 3 asks me to 'find the circles for 1916, 1917 and 1918', and answer (b) is built entirely on reading the colours.",
+    "why": "With red-green colour blindness, orange-red and gold/orange both look like a muddy yellow-brown to me, so I could put a 1918 fight down as 1916 (or the other way round) and write the wrong story of where the fighting moved, without knowing I'd got it wrong. The only way round it is to click every circle and read its date, which the sheet doesn't tell me to do.",
+    "severity": "slows it down",
+    "suggest": "Don't rely on hue alone for the year. Options: put the year in the label when zoomed in (e.g. 'Battle of Tanga, 1914'); use a light-to-dark ramp in one hue family so lightness gives the order; or use a colour-blind-safe palette with no red/orange next to yellow. On the sheet, add 'or click a circle and read its date' to step 3 and Answer (b).",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "A World War: Fighting in Africa, 1914–1918",
+    "where": "Map, Battles layer: the orange-red year vs the dark gray year (and dark blue vs dark gray)",
+    "what": "In the East Africa picture the dark gray circles (Battle of Mahiwa, Action at Ngomano) sit close to orange-red ones (Abercorn, Kasama, Namacurra). The dark blue circles (Battle of Longido, Tanga) are also dark. Three of the five year colours are dark-ish and only the hue tells them apart.",
+    "why": "When red looks darker to me, an orange-red circle can come out close to the dark gray one, so 1917 and 1918 could blur together. At this size, with a black outline, dark blue and dark gray are also hard to tell apart at a glance.",
+    "severity": "slows it down",
+    "suggest": "Make the five year colours differ clearly in lightness as well as hue (check with a deuteranopia/protanopia simulator), or add the year to labels/pop-up titles. Add simulated pictures to the review packet so this can be checked properly.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "A World War: Fighting in Africa, 1914–1918",
+    "where": "Question 4 step 2 'Click the Battle of Tanga' (East and Central Africa bookmark)",
+    "what": "Near Tanga there are several circles bunched together: a dark blue and a light blue circle overlapping on the coast, and a gold circle that sits right next to the words 'Battle of Tanga' (overview-east-africa.jpg, overview-tanga-popup.jpg). The label is closer to the gold circle than to the circle the pop-up actually opens from.",
+    "why": "If I go by 'the circle next to the name', I'd read Tanga as the gold colour. Since I'm already unsure about the colours, a label pointing at the wrong circle makes it worse, and Tanga is the starting point for the 'where did the fighting move' answer.",
+    "severity": "minor",
+    "suggest": "Place the Tanga label so it clearly belongs to its own circle (or use leader lines), and on the sheet say the start date of Tanga is in its pop-up.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "A World War: Fighting in Africa, 1914–1918",
+    "where": "Map, Western Front layer ('six lines in six colors') and the legend",
+    "what": "The packet says the Western Front is drawn as six lines in six different colours on this map. There's no picture of them or of the legend, so I can't check. None of the questions use these lines.",
+    "why": "Six line colours that differ only by hue is almost certain to include a pair I can't tell apart (e.g. red/green/orange/brown). It doesn't stop this lesson, but if a teacher asks 'which line is 1918?' I'd be stuck.",
+    "severity": "minor",
+    "suggest": "Label each line along its length with its date (as the Stalemate and Breakthrough map does), or use dash patterns as well as colour. Add a picture of these lines and of the legend to the packet.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "A World War: Fighting in Africa, 1914–1918",
+    "where": "Works: Reading the map, and Question 5 'Risings against colonial rule'",
+    "what": "Risings are diamonds and fights are circles, so the type of event is carried by shape, not colour. Question 5 says 'find the symbol' and 'click the three diamonds', which works for me. Pop-ups give the full dates, and names show in bold black text when zoomed in. The 1914 colonies are gray borders with the ruler in brackets, so no colour needed there.",
+    "why": "I could do Questions 1, 2, 3, 5 and 6 without needing to tell any colours apart.",
+    "severity": "works",
+    "suggest": "Keep the shape-based symbols and the bracketed rulers. Only the year colours need a second cue.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914–1918",
+    "where": "Question 1 step 3 'Click the Marne's red dot'; Question 6 step 2 'Click the gray dots'; Reading the map 'small gray dots are earlier months'",
+    "what": "The sheet names the symbols by colour ('red dot', 'gray dot'). On the map they also differ by size (large with a white outline vs small) and by bold name vs no name, which the Reading the map paragraph mentions, but the question steps only use the colour words.",
+    "why": "The 'red' battle circle is a dark crimson. To me it could look dark brownish-gray, close to the gray dots, especially zoomed out. Because of the size and bold label I can usually still pick the right one, but the instructions make me translate a colour word every time.",
+    "severity": "minor",
+    "suggest": "Say 'large circle' / 'small dot' (or 'the Marne's circle, next to its bold name') and keep the colour as an extra hint: 'Click the large red circle for the Marne', 'Click the small gray dots near the line'.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914–1918",
+    "where": "Question 2 step 3 'Click the Verdun and Somme dots' (July 1916); also May/June 1918 Cantigny and Belleau Wood, and July 1917 Passchendaele",
+    "what": "The battle circles are red and the Western Front line is dark red, almost the same hue, and several battles sit right on the line. In timemap-jul-1916-front.jpg the Somme circle touches the line, and I couldn't find the Verdun circle at all: the label 'Battle of Verdun' is there, but the line and its label 'Western Front, late 1914 to March 1917' run over the spot. Cantigny, Belleau Wood and Passchendaele also sit on the line.",
+    "why": "Red on dark red is the hardest case for me: they merge into one dark blob. The white outline helps a bit, but where the line label covers the circle (Verdun) I can't tell there's a dot to click, so I might click the line by mistake and get the front-line pop-up instead.",
+    "severity": "slows it down",
+    "suggest": "Draw the 'Fighting this month' layer above the line and its labels, and make the battle circle clearly differ from the line (e.g. a lighter or different-hue fill, or a thicker white halo). Check that the Verdun circle is visible in July 1916 in the live app.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914–1918",
+    "where": "Map, Fighting this month layer: blue square (capture/surrender) and purple diamond (rising)",
+    "what": "Purple and blue look much the same to me (purple loses its red part), but the symbols are different shapes, a square and a diamond, and the legend shows the shapes.",
+    "why": "Because shape carries the meaning, I can tell a capture from a rising without the colour. Just noting that the colour alone would not work.",
+    "severity": "minor",
+    "suggest": "Keep the different shapes. If the symbols are ever simplified to one shape, change the purple to something lighter/brighter that doesn't look blue.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914–1918",
+    "where": "Works: Reading the map and the Western Front layer",
+    "what": "There is only one line colour, and solid vs dashed carries the meaning (front line vs furthest advance). Each line is labeled along its length with its name and date (e.g. 'Furthest German advance, September 1914', 'Western Front, 10 June 1918'). The legend shows a solid and a dashed line. Bold names on the battles of the month, and the 'Check: ... is in bold' steps, let me confirm I'm on the right month without colour.",
+    "why": "I could follow every step about the front line using the pattern and the labels, not the colour. The 'Check: X is in bold' steps are very helpful.",
+    "severity": "works",
+    "suggest": "Keep the dashed/solid patterns and the line labels; use the same idea on the Africa map's Western Front lines.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "Reading the map 'Red lines are German trenches'; Question 2 step 3 'Zoom in on the red lines beyond them and read two of their names'",
+    "what": "The scan has two kinds of reddish line: red trench lines and brown/orange contour lines, which cover the whole sheet (somme-le-sars.jpg, somme-pozieres-lines.jpg). The sheet says 'red lines' and never mentions the brown contours. The trench lines are a bit thicker and have names written in red beside them; the contours are thinner, curvy, and carry height numbers (120, 130, 140).",
+    "why": "Red and brown look almost the same to me. If I go by 'the red lines', I could follow a contour and look for a trench name that isn't there. The real clues are the thickness, the names ending in 'Trench' and the zig-zag shapes, but the sheet doesn't tell me about them.",
+    "severity": "slows it down",
+    "suggest": "Add to Reading the map: 'Thin brown curvy lines with numbers are contour lines (height). German trenches are red, a little thicker, and have names such as Regina Trench next to them.' In step 3: 'find a red line with a name ending in Trench'. Add a colour-vision simulation of the le Sars close-up to the packet.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "Reading the map 'Blue lines are the British and French front line on four dates'; Questions 2, 3 and 5",
+    "what": "Rivers on the scan are also blue: the Somme river along the bottom is a thick blue line, and thinner blue rivers/streams run through the battlefield (e.g. near Gueudecourt in somme-le-sars.jpg, and along the Ancre near the 'before 1 July' line in the whole-sheet view). The sheet names front lines only by colour, so 'blue' doesn't uniquely mean 'front line'.",
+    "why": "Blue is the colour I can trust most, so I'd lean on 'blue = front line' and could end up following a river, especially zoomed out. The dates printed along the front lines are the real way to tell them apart.",
+    "severity": "minor",
+    "suggest": "Say: 'Thick blue lines with FRONT LINE and a date written along them are the front lines. Thin wavy blue lines are rivers.'",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "Question 3 steps 2-3 (front line before July 1 and the July 17 line) and Question 4 step 2",
+    "what": "All four front lines are the same blue, so the only differences are the dash pattern and the printed date. The 'before 1 July 1916' and '17 July 1916' lines are both long dashes (somme-pozieres-lines.jpg), and their date labels can be far from the part of the line I'm zoomed in on (e.g. near La Boisselle or Delville Wood, somme-delville-grid.jpg).",
+    "why": "When zoomed in on the road or the wood, I can't use colour to tell which dashed line is which, and the label may be off screen. I'd have to follow the line back to its label each time.",
+    "severity": "minor",
+    "suggest": "On the sheet, tell students to follow each line to its date label before measuring, or describe each line by its pattern: 'dashed (before 1 July and 17 July), solid (13 September), dash-dot (30 November)'.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "Works: blue front lines vs red trenches",
+    "what": "The main contrast the lesson needs, British/French front lines against German trenches, is blue against red, not red against green. The front lines also use dashed, solid and dash-dot patterns, and each has 'FRONT LINE' and its date written along it in big letters. Trench names are written next to the trenches.",
+    "why": "I can tell the blue front lines from the red trenches, and read the dates and names, so Questions 2 to 5 work for me once I know to ignore the brown contours.",
+    "severity": "works",
+    "suggest": "Keep pointing students to the printed dates and names; they're a better guide than the colours.",
+    "needsLiveMap": false
+  }
+]

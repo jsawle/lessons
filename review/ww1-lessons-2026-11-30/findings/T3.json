@@ -1,0 +1,146 @@
+[
+ {
+  "lesson": "western-front-1914-1918",
+  "where": "Sheet 'Reading the map' and every question's 'Press step forward'; lesson page 'From the front' for questions 1, 3, 4, 5",
+  "what": "The whole lesson moves by 'step forward'. The packet says the step buttons are hidden when the window is about 1000 px wide (picture atlas-time-map-narrow-nov-1914.jpg shows only play and the slider, no start or end date). My projector runs at 1024 wide, so 'From the front' tells me to press a button I won't have. Students on phones also lose the step buttons and have no arrow keys, so they must drag a tiny handle to one exact month out of 52 with a finger. Nothing on the sheet or the page says what to do then.",
+  "why": "I teach from the projector, and on cart days some kids are on phones. The first time 'step forward' isn't there I lose the room while I work it out, and the phone pairs can't do questions 1, 3, 4 or 5.",
+  "severity": "stops the lesson",
+  "suggest": "Add a line to 'From the front' and to the sheet: 'No step buttons? Click the slider's circle once, then use the left and right arrow keys.' For phones, put a tap-the-month route or a 'pair with a Chromebook' note in Before class. Test the lesson at 1024x768 and say in Before class which projector resolutions show the buttons.",
+  "needsLiveMap": true
+ },
+ {
+  "lesson": "western-front-1914-1918",
+  "where": "Questions 1, 2, 3, 5 ('measure ... to Paris'); question 4 ('Find Saint-Quentin', 'near Amiens'); question 6 ('click the gray dots near the line in Belgium to find ... Mons')",
+  "what": "Five measurements depend on places the map doesn't label at the Western Front view. In timemap-sep-1914, jul-1916, apr-1918 and jun-1918 the only names in France are 'France' and the battle labels: no Paris, no Saint-Quentin, no Amiens. In April 1918 the line that ran through Saint-Quentin in March is gone, so students have to remember where it was. Mons is one gray dot among a cluster in Belgium (timemap-armistice.jpg), found by clicking dot after dot.",
+  "why": "Half my class will measure to the word 'France' or guess where Paris is, and the answer key's ranges (10 to 20 miles in 1914) won't hold. Every zoom in to find a city and back out again costs a couple of minutes per pair, five times over.",
+  "severity": "slows it down",
+  "suggest": "Add a small labeled point layer for Paris, Amiens, Saint-Quentin and Mons that shows at the Western Front bookmark zoom, or say on the sheet 'Paris is where ... ; zoom in until you see its name'. Check the live map at the bookmark's zoom before deciding.",
+  "needsLiveMap": true
+ },
+ {
+  "lesson": "western-front-1914-1918",
+  "where": "Bookmarks panel (atlas-bookmarks-panel.jpg); Teacher notes 'Before class'",
+  "what": "The panel lists dated bookmarks below the place ones: 'September 1914: the Marne', 'November 1914: Tanga', 'July 1916: the Somme and Verdun', 'April 1918: German spring attacks', 'August 1918 ...', with '9/11/1914 12:00:00 AM' timestamps. They move the view but not the slider. The warning to use only the place bookmarks is in Teacher notes; the student sheet doesn't say it.",
+  "why": "Students click whatever looks most like the question. A pair clicks 'July 1916: the Somme and Verdun', believes they're in July 1916, and copies the wrong front line's dates into question 2 without knowing.",
+  "severity": "slows it down",
+  "suggest": "Remove the dated bookmarks from the map before release. Until then, add to the sheet's 'Reading the map': 'Use only the place bookmarks; the dated ones don't change the month.'",
+  "needsLiveMap": false
+ },
+ {
+  "lesson": "western-front-1914-1918",
+  "where": "Sheet questions 3 and 4 (drag to Jan 1917 or Jan 1918, then step forward 3 or 2 times)",
+  "what": "The time bar shows no date, so everything depends on landing exactly on the tick. With 52 months on the bar, a trackpad drag easily lands a month early or late. In question 4 a student who lands on Dec 1917 and steps twice is in Feb 1918; the March check ('pop-up says March 1917 to March 1918') still passes because that line runs to 20 March. Only the April check catches it, and in question 3 the Vimy Ridge check catches it. Neither question says what to do when a check fails.",
+  "why": "These are exactly the 'it's not working' hands that pile up in a 45-minute period. The checks are good, but students need the fix next to them.",
+  "severity": "slows it down",
+  "suggest": "After each 'Check:' add 'If not, press step forward or back one at a time until it is.' For question 4, make the March check something that differs from February (a March battle in bold, or the pop-up's end date 20 March 1918).",
+  "needsLiveMap": true
+ },
+ {
+  "lesson": "western-front-1914-1918",
+  "where": "Header 'Time: About 65 minutes over two class periods'; 'If you only do one' on Breakthrough: spring 1918",
+  "what": "The question times add up to 25 minutes on day 1 and 30 on day 2, before the big question, Looking back, getting the cart out, logging in, opening the map and finding Measure again. Day 2 is about 40 to 45 minutes of work in a 45-minute period with no setup. The big question needs distances measured on day 1, so the paper sheets have to come back. The 'If you only do one' route (question 4, about 15 minutes) gives one distance, Saint-Quentin to Amiens, but the big question asks for distances to Paris at five dates and at least three measurements.",
+  "why": "I plan in 45-minute blocks. If the stated time leaves out setup and the one-question route can't reach the big question, I find out halfway through day 2.",
+  "severity": "slows it down",
+  "suggest": "State the time including about 10 minutes of setup per period, or move the big question to a third short slot or homework. For 'If you only do one', give a version of the big question it can answer, or print the five Paris distances on the sheet for that route.",
+  "needsLiveMap": false
+ },
+ {
+  "lesson": "western-front-1914-1918",
+  "where": "Sheet line 'Open the map: Stalemate and Breakthrough ...' (the same line is on the Africa and Somme sheets); Before class",
+  "what": "On the printed sheet, 'Open the map' is a link title with no URL or QR code, so a student holding paper can't get to the map. If the district filter blocks the Atlas app or it crawls on 30 Chromebooks, the lesson gives no fallback: no printable pictures of the stops, though the six month pictures in this packet (Sept 1914, July 1916, July 1917, April 1918, June 1918, Armistice) would work as a paper version.",
+  "why": "My checks are: does the paper sheet work alone, and what if the site is blocked or slow? Right now the answer to both is no.",
+  "severity": "slows it down",
+  "suggest": "Print a short URL and a QR code under 'Open the map' on every sheet. Add a one-page 'map stops' handout with the line at each date, Paris marked and a scale bar, so pairs can measure with a ruler when the map won't load.",
+  "needsLiveMap": false
+ },
+ {
+  "lesson": "western-front-1914-1918",
+  "where": "Whole lesson",
+  "what": "Works: each question gives a month mark, a number of steps and a 'Check:' to confirm, which is the right answer to a time bar with no date. The clock-button warning is on the sheet itself. The 'Support' option (I move the slider from the front, students measure) fits a short-of-devices day. The month pictures show a clear, bold story on one screen: one line for 1914 to 1917, then the 1918 bulges.",
+  "why": "With the step-button and Paris fixes, I could run this from one projector with pairs on paper.",
+  "severity": "works",
+  "suggest": "Keep the month mark, steps and check pattern in every slider lesson.",
+  "needsLiveMap": false
+ },
+ {
+  "lesson": "first-world-war-in-africa",
+  "where": "Question 2, Togoland and Kamerun bookmark ('Click the Action at Chra and the Surrender of Kamina wireless station')",
+  "what": "In overview-togo-borders.jpg there's one dark blue dot in Togoland with no name, and the label right next to it reads 'Egba (Adubi) uprising', which belongs to the red diamond just east of it in Nigeria. Neither Chra nor Kamina is labeled at that view. If the bookmark opens at this zoom, students will think the Togoland dot is the Egba uprising, or click it and get '1 of 2' without knowing which is which.",
+  "why": "Question 2 is meant to be a quick 8-minute 'click two dots' question. A wrong label puts a wrong date and the wrong sides on the paper sheet, and I won't catch it until marking.",
+  "severity": "slows it down",
+  "suggest": "Make the Togoland and Kamerun bookmark zoom in far enough for the Chra and Kamina labels to show, or move the Egba label to the other side of its diamond. Add to the sheet: 'Togoland's dot opens 1 of 2: use the arrows.'",
+  "needsLiveMap": true
+ },
+ {
+  "lesson": "first-world-war-in-africa",
+  "where": "Question 4(b) ('Using the colors, describe where the fighting moved'); legend",
+  "what": "The five year colors include a dark blue and a light blue (overview-east-africa.jpg: Tanga and Longido dark, Bukoba light) and a dark gray close to the dark blue (Mahiwa, Ngomano). On my washed-out projector in a lit room, and for any color-blind student, 1914, 1915 and 1917 will run together. Question 4(b) depends entirely on reading them.",
+  "why": "If students can't tell the years apart from the screen, the 'longest campaign' question, the one marked 'If you only do one', falls apart for the class following on paper.",
+  "severity": "slows it down",
+  "suggest": "Use five colors that differ in lightness as well as hue, or add the year to each label at regional zoom (e.g. 'Battle of Tanga, 1914'). Tell students they can confirm the year from the pop-up date.",
+  "needsLiveMap": true
+ },
+ {
+  "lesson": "first-world-war-in-africa",
+  "where": "Header 'Time: About 65 minutes over two class periods'; question 1; 'If you only do one' (East Africa)",
+  "what": "As with the Western Front: 23 minutes of questions on day 1 and 31 on day 2, plus the big question and setup, in 45-minute periods. Question 1 asks for about ten pop-ups at the whole Europe and Africa view in 8 minutes, and Togoland is a thin strip that's hard to hit with a trackpad from that zoom. The East Africa route can't answer the big question on its own, which needs pop-ups from at least three regions of Africa.",
+  "why": "Same planning problem: the times leave out how long a class of shared Chromebooks takes to get started, and the single-question route promises more than it gives.",
+  "severity": "slows it down",
+  "suggest": "Do question 1 from the front as the default (the Support note already suggests it), and include setup in the stated time. For 'If you only do one', relax the big question to East Africa plus the 'Before you start' text, or add Tanga, Khorab and Chra pop-up text to the sheet.",
+  "needsLiveMap": false
+ },
+ {
+  "lesson": "first-world-war-in-africa",
+  "where": "Whole lesson",
+  "what": "Works: this is the lesson I'd run first. There's no time slider and no Measure; every step is 'open a bookmark, click a named dot'. The pop-ups are short and readable on a projector (overview-tanga-popup.jpg: dates, one sentence, who fought, 1914 colony and today's country). The carriers paragraph in 'Before you start' and question 6(b) work from paper alone. The regional bookmarks (overview-north-west-africa.jpg, overview-south-west-africa.jpg) show the labels clearly.",
+  "why": "It runs from one projected screen with pairs on paper, which is how I usually teach.",
+  "severity": "works",
+  "suggest": "Keep it this simple, and fix the Togoland zoom.",
+  "needsLiveMap": false
+ },
+ {
+  "lesson": "somme-1916-trench-map",
+  "where": "Every question ('Open the bookmark ...'); 'Reading the map' ('no pop-ups'); layer list",
+  "what": "The packet says the live map has no bookmarks, the layer is called 'somme_101723165_highres_auto_lambert93', and a click shows 'Pixel Value'. Every question starts with a bookmark that doesn't exist. Question 5 says 'turn the 1916 map off' in a layer list where it has a file name. The Atlas map title is 'Somme Battlefield map', not the lesson's title.",
+  "why": "If I ran it today, step 1 of question 1 fails in front of the class, and the pairs on paper have no way to find 'the line on the right' of a sheet that fills the screen.",
+  "severity": "stops the lesson",
+  "suggest": "Don't publish the lesson page until the map fix is applied: the five bookmarks, the layer renamed, the pixel pop-up off. Then recheck each bookmark at 1024 px wide.",
+  "needsLiveMap": false
+ },
+ {
+  "lesson": "somme-1916-trench-map",
+  "where": "Question 4, Longueval and Delville Wood ('Follow the July 17 line, then the September 13 line')",
+  "what": "Close in on the wood (somme-delville-grid.jpg), the only line labels are two fragments that read '1916'. The solid line is clearly September 13, but there are two dashed lines on this sheet ('before 1 July' and '17 July'), and at this zoom nothing says which dashed line runs through the wood. Students have to pan out to the label near Bazentin and track the line back.",
+  "why": "On a trackpad, panning out and following one dashed blue line back across the sheet is where pairs lose the line and copy each other.",
+  "severity": "slows it down",
+  "suggest": "Set the bookmark wide enough to include the '17 JULY 1916' label (Bazentin to Delville), or add to the sheet: 'The dashed line through the wood is the July 17 line; the before-1-July line is far to the west.' The Support strip of dates helps here too.",
+  "needsLiveMap": true
+ },
+ {
+  "lesson": "somme-1916-trench-map",
+  "where": "Header 'Time: About 60 minutes ... or two shorter periods'; 'If you only do one' (How far did they get?)",
+  "what": "The question times add up to 50 minutes, plus the big question, so it can't fit a 45-minute period, and unlike the other two lessons there's no split point. The 'If you only do one' route (question 3) gives the distances but not the map's maker and seller (question 1) or a named place between lines (Delville or Courcelette), which the big question's accept criteria require.",
+  "why": "I need to know where to stop on day 1 so the second day starts cleanly with a re-opened map.",
+  "severity": "slows it down",
+  "suggest": "State 'questions 1 to 3, then 4 to 6 and the big question', as the other lessons do. For the one-question route, print the title and seller lines on the sheet, or trim the big question's criteria for that route.",
+  "needsLiveMap": false
+ },
+ {
+  "lesson": "somme-1916-trench-map",
+  "where": "Before class; Further reading (National Library of Scotland scan)",
+  "what": "This is the one lesson whose map is a paper map, and the whole sheet prints well (somme-whole-sheet.jpg has a scale bar along the bottom, and somme-sellers.jpg is legible). The lesson doesn't offer a printed version, though. With a high-resolution scan layer loading on 30 Chromebooks over school wifi, a print is the obvious fallback, and with a ruler and the scale bar questions 1 to 4 and 6 work from paper.",
+  "why": "When the cart is short or the filter blocks the tiles, I need a paper route, and this lesson has the best one of the three.",
+  "severity": "minor",
+  "suggest": "Add a 'Print this map' link (A3 or two letter-size halves, with the scale bar) under Before class, plus one sentence on measuring with a ruler at 1:40,000. Check how fast the scan layer loads on a throttled connection.",
+  "needsLiveMap": true
+ },
+ {
+  "lesson": "somme-1916-trench-map",
+  "where": "Whole lesson",
+  "what": "Works: once the bookmarks exist, this runs well from one projector. The blue front-line labels are large ('FRONT LINE 13 SEPTEMBER 1916' in somme-pozieres-lines.jpg), the red trench names are readable close in (Regina, Bayonet and Bank Trench in somme-le-sars.jpg), and the seller list and 'Price 1/- net' are clear. The Albert to Bapaume road is straight, so one Measure line per date is quick. Question 6 is a whole-class discussion that needs no device.",
+  "why": "Few clicks, a big readable source and a strong discussion finish suit a 45-minute period.",
+  "severity": "works",
+  "suggest": "Keep the question count; just add the split point and the print option.",
+  "needsLiveMap": false
+ }
+]

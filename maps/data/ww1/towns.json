@@ -1,0 +1,101 @@
+{
+ "about": "Towns used by the First World War lessons for finding places and measuring (Towns layer). Positions from Natural Earth (public domain) and GeoNames (CC BY 4.0), the same GeoNames points as the battles data where a battle is at the town.",
+ "towns": [
+  {
+   "name": "Paris",
+   "in1914": "France",
+   "today": "France",
+   "lat": 48.858092,
+   "lon": 2.352992,
+   "basis": "Natural Earth populated places (public domain)"
+  },
+  {
+   "name": "Amiens",
+   "in1914": "France",
+   "today": "France",
+   "lat": 49.900377,
+   "lon": 2.300004,
+   "basis": "Natural Earth populated places (public domain)"
+  },
+  {
+   "name": "Reims",
+   "in1914": "France",
+   "today": "France",
+   "lat": 49.25039,
+   "lon": 4.029976,
+   "basis": "Natural Earth populated places (public domain)"
+  },
+  {
+   "name": "Lille",
+   "in1914": "France",
+   "today": "France",
+   "lat": 50.651915,
+   "lon": 3.078062,
+   "basis": "Natural Earth populated places (public domain)"
+  },
+  {
+   "name": "Saint-Quentin",
+   "in1914": "France",
+   "today": "France",
+   "lat": 49.8489,
+   "lon": 3.2875,
+   "basis": "GeoNames (town), as battle WF17"
+  },
+  {
+   "name": "Arras",
+   "in1914": "France",
+   "today": "France",
+   "lat": 50.29301,
+   "lon": 2.78186,
+   "basis": "GeoNames 3036784"
+  },
+  {
+   "name": "Albert",
+   "in1914": "France",
+   "today": "France",
+   "lat": 50.00091,
+   "lon": 2.65096,
+   "basis": "GeoNames 3038271"
+  },
+  {
+   "name": "Cambrai",
+   "in1914": "France",
+   "today": "France",
+   "lat": 50.17596,
+   "lon": 3.23472,
+   "basis": "GeoNames 3029030"
+  },
+  {
+   "name": "Château-Thierry",
+   "in1914": "France",
+   "today": "France",
+   "lat": 49.04636,
+   "lon": 3.40304,
+   "basis": "GeoNames 3026194"
+  },
+  {
+   "name": "Verdun",
+   "in1914": "France",
+   "today": "France",
+   "lat": 49.15964,
+   "lon": 5.3829,
+   "basis": "GeoNames 2969958"
+  },
+  {
+   "name": "Ypres",
+   "in1914": "Belgium",
+   "today": "Belgium",
+   "lat": 50.85114,
+   "lon": 2.88569,
+   "basis": "GeoNames 2795100"
+  },
+  {
+   "name": "Mons",
+   "in1914": "Belgium",
+   "today": "Belgium",
+   "lat": 50.45413,
+   "lon": 3.95229,
+   "basis": "GeoNames 2790869"
+  }
+ ]
+}
