@@ -45,10 +45,10 @@
  "knownIssues": [
   {
    "where": "Web map",
-   "note": "The lesson needs the map changes in maps/fixes/somme_trench_map.py (layer name, no pixel-value pop-up, the five bookmarks, the NLS credit, a description). Until they are run, the layer is named somme_101723165_highres_auto_lambert93, a click shows a Pixel Value pop-up, and there are no bookmarks.",
-   "status": "open",
+   "note": "The lesson needs the map changes in maps/fixes/somme_trench_map.py (layer name, no pixel-value pop-up, the five bookmarks, the NLS credit, a description). Until they are run, the layer is named somme_101723165_highres_auto_lambert93, a click shows a Pixel Value pop-up, and there are no bookmarks. Fixed 30 November 2026: Somme map fix 1.1 run (backup /arcgis/home/map-fixes-backup/somme-20261130T124915Z); checked in the Atlas app: no pop-up on the scan, five bookmarks, and Longueval and Delville Wood shows the July 17 and September 13 labels.",
+   "status": "fixed",
    "date": "2026-11-30",
-   "studentVisible": true
+   "studentVisible": false
   },
   {
    "where": "Scan",
