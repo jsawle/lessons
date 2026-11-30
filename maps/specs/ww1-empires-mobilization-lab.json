@@ -133,9 +133,8 @@
   {
    "title": "Places in the war",
    "source": {
-    "itemId": "PENDING",
-    "url": "PENDING",
-    "pending": "maps/data/ww1/ww1-mobilization-places.data.json"
+    "itemId": "73f2eb6a2ef548c99cd2204a2d3410d6",
+    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_mobilization_places_v0_2_0/FeatureServer/0"
    },
    "visible": true,
    "symbol": {
@@ -301,9 +300,8 @@
   {
    "title": "Routes: soldiers, workers and supplies (simplified)",
    "source": {
-    "itemId": "PENDING",
-    "url": "PENDING",
-    "pending": "maps/data/ww1/ww1-mobilization-routes.data.json"
+    "itemId": "04d8773348ba48c0b88b894cbe4f1f00",
+    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_mobilization_routes_v0_2_0/FeatureServer/0"
    },
    "visible": true,
    "symbol": {

@@ -2,10 +2,10 @@
  "tool": "Map builder 1.11",
  "spec": "maps/specs/ww1-empires-mobilization-lab.json",
  "specId": "ww1-empires-mobilization-lab",
- "specVersion": "0.3.0",
- "built": "2026-11-30T19:06:22Z",
- "webmapFingerprint": "f97b39db0894d03d8ea9bafa3495334e05444d92",
- "itemFingerprint": "d1d4c09eadbacc4d7c40dfe5ba0ccad0e77a36c4",
+ "specVersion": "0.4.0",
+ "built": "2026-11-30T20:10:44Z",
+ "webmapFingerprint": "6bc21b71265c4506b9112576a6ba326414cd1272",
+ "itemFingerprint": "66c96c7b7deb532e6b2fee2306b79385151cfc80",
  "checked": [
   "basemap is public and not CARTO",
   "every source layer is readable and every field the spec uses exists"
@@ -14,9 +14,9 @@
  "tested": {
   "tool": "Map test 1.3",
   "sdk": "5.2",
-  "when": "2026-11-30T19:13:33Z",
+  "when": "2026-11-30T20:20:51Z",
   "timeZone": "America/Chicago",
-  "webmapFingerprint": "f97b39db0894d03d8ea9bafa3495334e05444d92",
+  "webmapFingerprint": "6bc21b71265c4506b9112576a6ba326414cd1272",
   "pass": true,
   "checks": [
    {
@@ -86,6 +86,31 @@
    },
    {
     "name": "africa-names",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "south-africa",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "mendi-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "russia-italy",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "turkestan-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "convoy-popup",
     "pass": true,
     "failures": []
    }
