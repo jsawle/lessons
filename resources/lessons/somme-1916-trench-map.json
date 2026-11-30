@@ -2,7 +2,7 @@
  "$schema": "../schema/lesson.schema.json",
  "formatVersion": "1.10",
  "id": "somme-1916-trench-map",
- "contentVersion": "0.2.0",
+ "contentVersion": "0.2.1",
  "status": "draft",
  "updated": "2026-11-30",
  "reviewed": null,
@@ -409,7 +409,11 @@
   },
   {
    "code": "VA WHII.8.c",
-   "text": "Describing major battles, including, but not limited to Gallipoli, Marne, Meuse-Argonne, Somme, and Verdun (partial: the Somme)."
+   "text": "Describing major battles, including but not limited to Gallipoli, Marne, Meuse-Argonne, Somme, and Verdun (partial: the Somme)."
+  },
+  {
+   "code": "AP World KC-6.1.III.C.i",
+   "text": "New military technology led to increased levels of wartime casualties (Topic 7.3, Conducting World War I)."
   }
  ],
  "languages": {

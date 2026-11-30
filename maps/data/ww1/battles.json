@@ -200,6 +200,14 @@
   "EF1418_TANGA_IMG": {
    "title": "1914-1918-online. International Encyclopedia of the First World War: Tanga, Battle of",
    "url": "https://encyclopedia.1914-1918-online.net/article/tanga-battle-of/"
+  },
+  "TNA_NYASA": {
+   "title": "The National Archives (UK): Nyasaland in the First World War",
+   "url": "https://www.nationalarchives.gov.uk/africa/nyasaland/"
+  },
+  "ROTBERG_CHIL": {
+   "title": "Robert I. Rotberg, 'John Chilembwe', Harvard Magazine, March-April 2005 (quotes Chilembwe's open letter of 1914)",
+   "url": "https://www.harvardmagazine.com/2005/03/john-chilembwe-html"
   }
  },
  "battles": [
@@ -1260,13 +1268,15 @@
    "precision": "day",
    "sideA": "Followers of John Chilembwe",
    "sideB": "Britain (Nyasaland government)",
-   "summary": "Rising against British colonial rule in Nyasaland begins with an attack on the Magomero estate; Chilembwe is killed on 3 February.",
+   "summary": "Rising against British colonial rule in Nyasaland, rooted in long-standing grievances made worse by wartime demands for labour. Chilembwe had written in protest at Africans being sent to fight in the war. It begins with an attack on the Magomero estate; Chilembwe is killed on 3 February.",
    "place": "Magomero",
    "lat": -15.6028,
    "lon": 35.2603,
    "locBasis": "GeoNames populated place",
    "locPrecision": "site",
    "sources": [
+    "TNA_NYASA",
+    "ROTBERG_CHIL",
     "CAMB_CHIL",
     "UCA_NYASA"
    ],
@@ -1675,7 +1685,7 @@
    "precision": "day",
    "sideA": "Tuareg forces led by Kaocen",
    "sideB": "France",
-   "summary": "Tuareg forces besiege the French garrison at Agadez until a relief column arrives.",
+   "summary": "Tuareg forces led by Kaocen, in a revolt that historians count as part of the wider Senussi war of the First World War, besiege the French garrison at Agadez until a relief column arrives.",
    "place": "Agadez",
    "lat": 16.97333,
    "lon": 7.99111,

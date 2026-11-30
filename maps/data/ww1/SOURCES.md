@@ -1,6 +1,6 @@
 # WWI data: sources, licences and open checks
 
-## Battles (`battles.json`, data 0.4.0)
+## Battles (`battles.json`, data 0.5.0)
 
 - **Facts** (dates, sides, places) come from the sources named in each record: National Army Museum, American Battle Monuments Commission (US federal), The National Archives (UK), 1914-1918-online, London Gazette despatches, newspapers of the time (Papers Past), Western Front Association, SA Military History Society and published research. The full list with links is under `sources` in `battles.json`.
 - **Summaries** are written for this layer; nothing is copied from a source.
@@ -21,6 +21,12 @@ Left out: the attack on Namema (June 1916), because its location couldn't be con
 Settled 29 Nov 2026 (data 0.3.0):
 - AF10 Naulila, 18 December 1914: 1914-1918-online (Warfare 1914-1918, Portugal) and Luís Barroso, Relações Internacionais 47 (2015), a peer-reviewed article.
 - AF36 El Herri, 13 November 1914: Le Matin (Morocco, 2001) gives the day with times of the march and attack; Historical Reflections 46(3) (2020) gives November 1914. The day rests on the newspaper account, which matches the annual 13 November commemoration it reports.
+
+### Changes in data 0.5.0 (30 Nov 2026, from the persona review of the WWI lessons)
+
+- AF21 Chilembwe Rising: the summary says the rising grew from long-standing grievances made worse by wartime demands for labour (The National Archives (UK), Nyasaland in the First World War, which also gives the December 1914 Defence Ordinance and about 180,000 Nyasalanders as military labourers) and that Chilembwe had written in protest at Africans being sent to fight (Rotberg, Harvard Magazine, 2005, quoting his 1914 open letter). Not used: Wikipedia, and secondary pages that quote the letter without a source.
+- AF38 Siege of Agadez: the summary says historians count Kaocen's revolt as part of the wider Senussi war (the ProQuest article already cited: "a component part" of the "larger Senussi War"). The core.ac.uk source could not be reopened on 30 Nov to check its wording on the Senussi.
+- AF39 Egba uprising: position checked, GeoNames 2352947 Abeokuta (7.156 N, 3.345 E), about 70 km east of the Dahomey border; it looks close to the border only at the whole-Africa scale.
 
 ### Changes in data 0.4.0 (29 Nov 2026, from the persona review)
 

@@ -14,10 +14,10 @@ What US world history standards ask about the First World War, where the WWI map
 | Texas 113.42(b)(10)(B) and (C) | Total war, trench warfare, modern technology, high casualties; Versailles, boundaries, mandates | Somme trench map; Europe Redrawn |
 | Florida SS.912.W.7.2 and 7.3 | Changing nature of warfare (trench warfare, destruction of landscape); effects, including the end of four empires | Somme; Western Front; Europe Redrawn |
 | New York 10.5a and 10.5b | Imperialism and alliances led to world war; technology increased damage and casualties | Africa (imperialism); Somme (casualties) |
-| Virginia WHII.8.b and 8.c (2023) | Modern warfare on the Eastern and Western fronts; major battles including the Marne, Somme, Verdun, Meuse-Argonne, Gallipoli | Western Front; Somme (wording from a secondary listing, not yet read on the VDOE page) |
-| AP World History, Topic 7.3 | Conducting World War I: total war, propaganda, colonial mobilization, technology | Africa; Somme (topic list from secondary sources) |
+| Virginia WHII.8.b and 8.c (2023) | Changes to modern warfare used in battles on the Eastern and Western fronts; major battles including Gallipoli, Marne, Meuse-Argonne, Somme and Verdun | Western Front; Somme |
+| AP World History: Modern, Topic 7.3 (Learning Objective C) | First total war; mobilizing populations in the home countries and the colonies (KC-6.2.IV.A.i); new military technology and increased casualties (KC-6.1.III.C.i) | Africa; Somme |
 
-Sources: California Department of Education standards pages HSS-10.5.1 to 10.5.4; CPALMS SS.912.W.7.1 to 7.3; TEA 113.42(b)(10) as listed by ClassAce; NYSED framework 10.5 as listed by ClassAce and school sites; C3 Framework Dimension 2 (Appalachian State copy); Virginia 2023 WHII.8 as listed by Common Planner; AP topic list from World History Encyclopedia and Fiveable. To do before review: read Virginia WHII.8 and the AP Course and Exam Description on their own sites.
+Sources: California Department of Education standards pages HSS-10.5.1 to 10.5.4; CPALMS SS.912.W.7.1 to 7.3; TEA 113.42(b)(10) as listed by ClassAce; NYSED framework 10.5 as listed by ClassAce and school sites; C3 Framework Dimension 2 (Appalachian State copy); Virginia WHII.8 read on the Virginia Department of Education's copy of the April 2023 standards (doe.virginia.gov document 44219, marked as not yet edited for final publication; a secondary listing has "exemplified in" for "used in" in 8.b); AP read in the AP World History: Modern Course and Exam Description (apcentral.collegeboard.org), Topic 7.3.
 
 ## The lesson set
 

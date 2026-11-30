@@ -2,7 +2,7 @@
  "$schema": "../schema/lesson.schema.json",
  "formatVersion": "1.10",
  "id": "first-world-war-in-africa",
- "contentVersion": "0.2.0",
+ "contentVersion": "0.3.0",
  "status": "draft",
  "updated": "2026-11-30",
  "reviewed": null,
@@ -78,10 +78,10 @@
   },
   {
    "where": "Pop-ups for the Chilembwe Rising and the Siege of Agadez",
-   "note": "Historians link both to the war (Chilembwe protested at Africans being sent to fight; Kaocen's revolt had Senussi and Ottoman support), but the pop-ups don't say so. Needs sourced wording in battles.json before question 5(b) can rely on it. Also check the Egba point's position (Abeokuta) and add one African primary source (for example Chilembwe's 1914 letter) from a checked source.",
+   "note": "Battles data 0.5.0 gives the Chilembwe Rising and the Siege of Agadez pop-ups their link to the war (The National Archives (UK) and Rotberg 2005; the ProQuest article on Agadez), and the Egba point is checked (Abeokuta, GeoNames). Question 5 now quotes Chilembwe's 1914 letter. Fixed once data 0.5.0 is published and both WWI maps point to it; until then the two pop-ups lack the link and question 5(b) relies on the teacher.",
    "status": "open",
    "date": "2026-11-30",
-   "studentVisible": false
+   "studentVisible": true
   },
   {
    "where": "Pop-up text",
@@ -289,7 +289,7 @@
      "Open the legend: diamonds are risings against colonial rule.",
      "Open the North and West Africa bookmark and click the Volta-Bani War, the Siege of Agadez and the Egba uprising.",
      "Open the East and Central Africa bookmark and click the Chilembwe Rising.",
-     "Ask: which pop-ups connect the rising to the war itself?"
+     "Read Chilembwe's words in question 5(c) aloud. Ask: what was he protesting, and which pop-ups connect each rising to the war?"
     ],
     "steps": [
      {
@@ -303,13 +303,13 @@
      }
     ],
     "ask": {
-     "en": "(a) For each rising, who rose against whom, and in which 1914 colony? (b) Which pop-ups connect a rising to the war itself, and how? (c) Why might a war be a time when people rise against colonial rule?"
+     "en": "(a) For each rising, who rose against whom, and in which 1914 colony? (b) Which pop-ups connect a rising to the war itself, and how? (c) In 1914 John Chilembwe wrote, \"We understand that we have been invited to shed our innocent blood in this world's war.\" What was he protesting, and how does it help explain his rising?"
     },
-    "lines": 5,
+    "lines": 6,
     "answer": {
      "where": "Chilembwe Rising, 23 January to 3 February 1915: followers of John Chilembwe against Britain (Nyasaland government), Nyasaland. Volta-Bani War, 1 November 1915 to 31 December 1916: a coalition of villages (Marka, Bwa and others) against France, Upper Senegal and Niger; \"against French rule and wartime conscription\". Siege of Agadez (Kaocen revolt), 13 December 1916 to 3 March 1917: Tuareg forces led by Kaocen against France, Military Territory of Niger. Egba (Adubi) uprising, June to July 1918: Egba rebels against Britain (Nigeria government), Nigeria; \"defeated in July by troops returned from East Africa\".",
-     "accept": "(a) The four rows as above. (b) The Volta-Bani War (against wartime conscription) and the Egba uprising (put down by troops back from the East Africa campaign) say so in the pop-up. Accept the Chilembwe Rising and the Siege of Agadez too where a student gives a reason from other reading. (c) Any reasoned answer, for example: colonial armies were busy elsewhere, or the war brought new demands such as conscription and carriers.",
-     "text": "Historians also link the Chilembwe Rising and Kaocen's revolt to the war, though their pop-ups do not say so; those pop-ups are being reviewed. Two battles on the map were also fought by African peoples or states against a colonial power, though they are not shown as risings: El Herri (the Zaian Confederation against France, in Morocco) and Beringia (the Sultanate of Darfur against Britain and Egypt)."
+     "accept": "(a) The four rows as above. (b) Accept all four with the reason the pop-up gives: Chilembwe (wartime demands for labour, and his protest at Africans being sent to fight), Volta-Bani (wartime conscription), Agadez (part of the wider Senussi war) and Egba (put down by troops back from East Africa). (c) He was protesting that Africans were being asked to fight and die in a European war; strong answers link that to the recruiting of soldiers and carriers and to his rising two months later.",
+     "text": "Chilembwe's words come from an open letter he wrote after the war began, quoted by Robert Rotberg (Harvard Magazine, 2005). The National Archives (UK) says the rising was based on long-standing grievances made worse by wartime demands for labour; Nyasaland's government could force people to work for the war from December 1914. Two battles on the map were also fought by African peoples or states against a colonial power, though they are not shown as risings: El Herri (the Zaian Confederation against France, in Morocco) and Beringia (the Sultanate of Darfur against Britain and Egypt)."
     }
    },
    {
@@ -385,6 +385,11 @@
    "title": "When two bulls clash, the grass suffers: World War 1 in East Africa",
    "url": "https://www.gov.uk/government/news/when-two-bulls-clash-the-grass-suffers-world-war-1-in-east-africa",
    "source": "British High Commission, Dar es Salaam"
+  },
+  {
+   "title": "Nyasaland in the First World War",
+   "url": "https://www.nationalarchives.gov.uk/africa/nyasaland/",
+   "source": "The National Archives (UK)"
   }
  ],
  "assessment": {
@@ -454,6 +459,10 @@
   {
    "code": "NY 10.5a",
    "text": "International competition, fueled by nationalism, imperialism, and militarism along with shifts in the balance of power and alliances, led to world wars (partial: imperialism)."
+  },
+  {
+   "code": "AP World KC-6.2.IV.A.i",
+   "text": "Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies) for the purpose of waging war (Topic 7.3, Conducting World War I; partial: the colonies)."
   }
  ],
  "languages": {

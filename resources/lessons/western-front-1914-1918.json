@@ -2,7 +2,7 @@
  "$schema": "../schema/lesson.schema.json",
  "formatVersion": "1.10",
  "id": "western-front-1914-1918",
- "contentVersion": "0.2.1",
+ "contentVersion": "0.2.2",
  "status": "draft",
  "updated": "2026-11-30",
  "reviewed": null,
@@ -479,7 +479,7 @@
   },
   {
    "code": "VA WHII.8.c",
-   "text": "Describing major battles, including, but not limited to Gallipoli, Marne, Meuse-Argonne, Somme, and Verdun (partial: Marne, Somme and Verdun)."
+   "text": "Describing major battles, including but not limited to Gallipoli, Marne, Meuse-Argonne, Somme, and Verdun (partial: Marne, Somme and Verdun)."
   }
  ],
  "languages": {
