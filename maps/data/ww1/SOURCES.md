@@ -41,7 +41,7 @@ Settled 29 Nov 2026 (data 0.3.0):
 - 0.2.0: every area that reaches into the map's extent is kept whole (0.1.0 cut them at the edge, which drew straight lines across Russia and the Arctic in Map Viewer); Norway and Iceland added.
 - `borders_1914.py` 1.1 builds it; it refuses an area without an entry and an entry without an area.
 
-## Empires and mobilization: places and routes (`mobilization.json`, layers ww1-mobilization-places and -routes 0.1.0)
+## Empires and mobilization: places and routes (`mobilization.json`, layers ww1-mobilization-places and -routes 0.2.0)
 
 Rebuilt 30 Nov 2026 from the experimental map made with another AI model (GIS-4-Schools `ff65a32c`), whose 31 features were stored inside the web map. Every fact was re-checked against the source named in its record; the source pages were read through web search and fetch on 30 Nov (the workspace can't reach most of them directly).
 
@@ -58,24 +58,41 @@ Rebuilt 30 Nov 2026 from the experimental map made with another AI model (GIS-4-
   - Chinese Labour Corps (The National Archives, UK)
   - tirailleurs sénégalais (Chemins de mémoire)
   - British West Indies Regiment (The National Archives, UK; Imperial War Museums)
-  - Egyptian Labour Corps (Anderson, IJMES 2017; Ruiz, Georgetown)
+  - Egyptian Labour Corps (Anderson, IJMES 2017)
   - Canada's first contingent (Parks Canada; The National Archives, UK)
-  - the first AEF convoy (ABMC; American Legion; 1914-1918-online)
+  - the first AEF convoy (US Naval History and Heritage Command; ABMC; 1914-1918-online)
   - the Ottoman mobilization (1914-1918-online)
   - Germany's turnip winter (Deutsches Historisches Museum)
   - the German askari at Abercorn (DHM; CWGC)
 - **Dates:** text only (`WhenText`), no date fields. The day-level dates in the old map weren't all in its sources.
 - **Positions:**
-  - Natural Earth populated places (public domain) for 27 of the 29 places.
+  - Natural Earth populated places (public domain) for 32 of the 35 places.
   - Neuve-Chapelle uses the battles layer's GeoNames point.
   - Anzac Cove uses the CWGC position of Beach Cemetery, at the south end of the cove.
-  - Valcartier is shown at Quebec City, and Hoboken at New York harbor. Each pop-up says what its point stands for.
+  - The SS Mendi (0.2.0) is placed by hand 11 nautical miles south of St Catherine's Point, the southern tip of the Isle of Wight, from the CWGC description ("about 11 nautical miles off the southern tip"; Brand South Africa's page says "some 11 miles south"). Approximate.
+  - Valcartier is shown at Quebec City, and the first American convoy at New York harbor. Each pop-up says what its point stands for.
 - **Routes:** simplified lines through named places, drawn for the map. Each `RouteNote` says which stops are documented. A one-off check against Natural Earth land (50 m) on 30 Nov found no sea route crossing land except at ports, the Suez Canal, and the overland legs the notes describe (India to the coast, the Tigris, the rail line across Canada, rail across England).
 - **Not used:** Wikipedia, Wikiwand, Britannica, History.com.
-- **Open checks:**
-  - The Egyptian Labour Corps "used force" rests on Ruiz (Georgetown) and the IJMES abstract; read the IJMES article itself.
-  - The Egyptian Labour Corps in France (R14) rests on The Long, Long Trail, a well-sourced private site; find a museum or archive source.
-  - The American Legion article is the source for the first sailing from Hoboken on 14 June 1917; ABMC confirms the convoy but not the port.
+- **Source checks closed in 0.2.0 (30 Nov 2026):**
+  - Force used to recruit the Egyptian Labour Corps: Anderson's IJMES article, read in full, documents it in stages. A British inspector in May 1916 found men supplied through provincial governors "not all volunteers"; after the War Office's request for conscription was turned down in 1917, an October 1917 decree relied on "administrative pressure" through village headmen (ʿumdas); in February 1918 a British adviser reported officials "using pure compulsion". The pop-up now says this instead of "used force". Ruiz (Georgetown) is no longer cited.
+  - The Egyptian Labour Corps in France (R14): Anderson's article says at least 10,000 ELC labourers worked in French ports such as Marseilles, Calais and Boulogne at the height of the war; the Imperial War Museums film *An Egyptian Labour Contingent* (War Office Cinema Committee, 1917) shows a contingent from recruitment in Egypt to work at a French harbour. The Long, Long Trail is no longer cited. (Not used, but found: IWM negatives Q2389 and others, Egyptian labour parties at Boulogne in 1917, listed on Archives Hub.)
+  - The first American convoy: the US Navy's Naval History and Heritage Command (H-Gram 008) says it left New York City on 14 June 1917 in four groups, with 14,000 soldiers and Marines, and began arriving at Saint-Nazaire on 26 June; ABMC says the ships gathered in New York Harbor. Neither names Hoboken, so the point and route now say New York, and the American Legion article is no longer cited.
+
+## Empires and mobilization 0.2.0: South Africa, Russia and Italy
+
+Six places and three routes added 30 Nov 2026. Sources read through web search and fetch.
+
+- **South Africa:**
+  - German South West Africa (P30, R17): National Army Museum, South-West African campaign: the aim (stop the German navy using the ports), 1,800 troops at Lüderitz on 18 September 1914, about 12,000 rebels in the Maritz rebellion, surrender at Khorab on 9 July 1915. R17's start at Cape Town rests on the same page's picture of troops leaving Cape Town in 1914.
+  - South African Native Labour Corps (P31): CWGC (25,000 joined, 21,000 left for France; not permitted to serve as combat troops, carry weapons or mix with white communities) and The National Archives blog (some 21,000 worked on trenches, roads, railways, ports and harbours in France, September 1916 to 1918).
+  - SS Mendi (P32, R18): The National Archives blog (over 800 SANLC aboard; sailed from Cape Town via Nigeria to Plymouth; left Plymouth for Le Havre on 20 February 1917; 616 of the Corps and 30 crew died) and CWGC (11 nautical miles off the Isle of Wight; Hollybrook Memorial). The sources give different numbers of dead (616 TNA, 618 Historic England, "almost 650" crew and Corps CWGC), so the pop-up says "more than 600 men of the Corps". They also give different sailing dates from Cape Town (16 January SAHO, 25 January CWGC), so the pop-up gives none.
+- **Russia:**
+  - Mobilization (P33): NZHistory, The Russian Empire (Germany declared war on 1 August 1914; 5.25 million mobilized in 1914, 15 million by November 1917) and The National Archives blog, Timetable to mobilisation. The date of general mobilization differs between sources (28 July, NAM timeline; 29 July, TNA blog; 30 July in other accounts), so the pop-up says "the end of July 1914".
+  - Workers from Turkestan (R19) and the 1916 revolt (P34): Alexander Morrison, Russian Turkestan and the First World War (Oxford University Research Archive): the decree of 25 June 1916; the Muslim population of Turkestan had been exempt from military service; at least 125,000 men sent to European Russia, September 1916 to March 1917, to front areas (Pskov, Orsha, Kharkov), factories, railways and small businesses; at least 150,000 Kazakhs and Kyrgyz killed in Semirechye and about 100,000 fled to China. Tatiana Kotyukova's introduction to a collection of primary sources (islamperspectives.org): the Jizzakh uprising, 13 to 21 July 1916, was the largest; Andreas Kappeler's estimate of more than 100,000 dead in Semirechye. The pop-up uses the lower figure and says "June 1916" and "July" because the sources don't say which calendar their days are in (Russia used the Julian calendar, 13 days behind).
+  - 1914-1918-online articles on Turkestan and on Russian mobilization were blocked by the site's bot protection, so they are not cited.
+- **Italy (P35):** National WWI Museum and Memorial, Italy enters World War I (neutral in 1914; Pact of London, 26 April 1915; war on Austria-Hungary, 23 May 1915) and the National Army Museum timeline (23 May 1915).
+- **Routes:** a land check against Natural Earth 50 m found R17 and R18 crossing land only at Cape Town; R19 is an overland line, roughly along the Tashkent to Orenburg railway and on through Samara and Moscow, as its note says.
+- **Not used:** Wikipedia, Wikiwand, Britannica, History.com (all came up in searches).
 
 ## 1914 names and rulers for the University of Minnesota borders (`empires-1914.json`)
 

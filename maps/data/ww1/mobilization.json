@@ -1,5 +1,5 @@
 {
- "about": "Places and routes for the First World War empires and mobilization map. Rebuilt on 30 November 2026 from an experimental map made with another AI model (GIS-4-Schools item ff65a32c), keeping its stories where a source confirmed them and adding stories it lacked (the Chinese Labour Corps, West African and Somali tirailleurs, the British West Indies Regiment, the Egyptian Labour Corps, Canada, the AEF, and the German and Ottoman side). Every fact comes from the source named in its record; the summaries are written for this layer. Coordinates are town or harbour centres typed from the sources' place names (see LocationNote); routes are simplified sea and rail lines between named places (see RouteNote). Not used: Wikipedia, Wikidata or Britannica.",
+ "about": "Places and routes for the First World War empires and mobilization map. Rebuilt on 30 November 2026 from an experimental map made with another AI model (GIS-4-Schools item ff65a32c), keeping its stories where a source confirmed them and adding stories it lacked (the Chinese Labour Corps, West African and Somali tirailleurs, the British West Indies Regiment, the Egyptian Labour Corps, Canada, the AEF, and the German and Ottoman side). Data 0.2.0 (30 November 2026) closed three source checks (the Egyptian Labour Corps and the first American convoy) and added stories for South Africa, Russia and Italy. Every fact comes from the source named in its record; the summaries are written for this layer. Coordinates are town or harbour centres typed from the sources' place names (see LocationNote); routes are simplified sea and rail lines between named places (see RouteNote). Not used: Wikipedia, Wikidata or Britannica.",
  "sources": {
   "IWM_INDIA": {
    "name": "Imperial War Museums, India and the First World War",
@@ -133,10 +133,6 @@
    "name": "Kyle J. Anderson, The Egyptian Labor Corps: Workers, Peasants, and the State in World War I, International Journal of Middle East Studies (Cambridge University Press), 2017",
    "url": "https://www.cambridge.org/core/product/345E2D975EFD18631263DD1385EDB599"
   },
-  "LLT_ELC": {
-   "name": "The Long, Long Trail, Egyptian Labour Corps in France",
-   "url": "https://www.longlongtrail.co.uk/army/regiments-and-corps/the-labour-corps-of-1917-1918/egyptian-labour-corps-in-france/"
-  },
   "PARKS_CEF": {
    "name": "Parks Canada, Mobilizing the Canadian Expeditionary Force for War in 1914",
    "url": "https://parks.canada.ca/culture/cseh-twih/202340"
@@ -149,10 +145,6 @@
    "name": "American Battle Monuments Commission, Remembering World War I: American troop ships first arrive in France",
    "url": "https://abmc.gov/news-events/news/remembering-world-war-i-american-troop-ships-first-arrive-france"
   },
-  "LEGION_FIRST": {
-   "name": "The American Legion, First over there (March 2017)",
-   "url": "https://www.legion.org/information-center/news/magazine/2017/march/first-over-there"
-  },
   "IWM_GALLIPOLI": {
    "name": "Imperial War Museums, What you need to know about the Gallipoli campaign",
    "url": "https://www.iwm.org.uk/history/first-world-war/gallipoli/what-you-need-to-know-about-the-gallipoli-campaign"
@@ -161,13 +153,53 @@
    "name": "Imperial War Museums, British West Indies Regiment",
    "url": "https://www.iwm.org.uk/history/first-world-war/participation/british-west-indies-regiment"
   },
-  "GTOWN_ELC": {
-   "name": "Mario Ruiz, The Egyptian Labor Corps (NEH summer scholars project, Georgetown University)",
-   "url": "https://blogs.commons.georgetown.edu/world-war-i-in-the-middle-east/seminar-participants/neh-summer-scholars-2012/web-projects/mario-ruiz-the-egyptian-labor-corps/"
-  },
   "NZH_CANADA": {
    "name": "NZHistory, Dominion of Canada",
    "url": "https://nzhistory.govt.nz/war/canada-facts"
+  },
+  "IWM_ELC_FILM": {
+   "name": "Imperial War Museums film archive, An Egyptian Labour Contingent (War Office Cinema Committee, 1917)",
+   "url": "https://film.iwmcollections.org.uk/record/1069"
+  },
+  "NHHC_CONVOY": {
+   "name": "Naval History and Heritage Command (US Navy), H-Gram 008: First U.S. troop convoy to Europe",
+   "url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-008/h-008-1.html"
+  },
+  "NAM_SWA": {
+   "name": "National Army Museum, South-West African campaign",
+   "url": "https://www.nam.ac.uk/explore/south-west-african-campaign"
+  },
+  "TNA_MENDI": {
+   "name": "The National Archives (UK) blog, The sinking of SS Mendi: an avoidable tragedy",
+   "url": "https://blog.nationalarchives.gov.uk/sinking-ss-mendi-avoidable-tragedy/"
+  },
+  "CWGC_MENDI": {
+   "name": "Commonwealth War Graves Commission, 'Let us die like brothers': remembering the Mendi",
+   "url": "https://admin.cwgc.org/our-work/news/let-us-die-like-brothers-remembering-the-mendi"
+  },
+  "NZH_RUSSIA": {
+   "name": "NZHistory (New Zealand Ministry for Culture and Heritage), The Russian Empire",
+   "url": "https://nzhistory.govt.nz/war/russian-empire-facts"
+  },
+  "TNA_MOBILISATION": {
+   "name": "The National Archives (UK) blog, Timetable to mobilisation",
+   "url": "https://blog.nationalarchives.gov.uk/timetable-mobilisation/"
+  },
+  "MORRISON_TURK": {
+   "name": "Alexander Morrison, Russian Turkestan and the First World War (Oxford University Research Archive)",
+   "url": "https://ora.ox.ac.uk/objects/uuid:b3b572cb-a1cb-4f88-ab9f-725afc303fe0/files/s5d86p1920"
+  },
+  "KOTYUKOVA_1916": {
+   "name": "Tatiana Kotyukova (introduction), The 1916 uprising in Turkestan: a collection of primary sources",
+   "url": "https://www.islamperspectives.org/rpi/the-1916-uprising-in-turkestan-a-collection-of-primary-sources"
+  },
+  "WWIM_ITALY": {
+   "name": "National WWI Museum and Memorial, Italy enters World War I",
+   "url": "https://www.theworldwar.org/explore/italy"
+  },
+  "NAM_ITALY": {
+   "name": "National Army Museum, First World War in Focus timeline: Italy declares war on Austria-Hungary",
+   "url": "https://ww1.nam.ac.uk/?p=197"
   }
  },
  "places": [
@@ -642,11 +674,10 @@
    "empires": "British Empire",
    "lon": 31.24802,
    "lat": 30.05191,
-   "summary": "Britain recruited hundreds of thousands of Egyptian workers and peasants. Between March 1917 and June 1918 alone, 237,407 men joined the Egyptian Labour Corps, working in Palestine, Mesopotamia, France and elsewhere. As volunteers ran short, local officials used force to meet the quotas.",
+   "summary": "Britain recruited hundreds of thousands of Egyptian workers and peasants. Between March 1917 and June 1918 alone, 237,407 men joined the Egyptian Labour Corps, working in Palestine, Mesopotamia, France and elsewhere. As volunteers ran short, officials leaned on village headmen to meet recruiting targets, and in 1918 a British adviser reported “pure compulsion”.",
    "locationNote": "Cairo stands for recruiting across Egypt, mostly in the countryside.",
    "sources": [
-    "IJMES_ELC",
-    "GTOWN_ELC"
+    "IJMES_ELC"
    ],
    "positionBasis": "Natural Earth populated places (public domain): Cairo"
   },
@@ -672,17 +703,17 @@
    "id": "P28",
    "kind": "Supporting the war",
    "name": "The American Expeditionary Forces sail",
-   "label": "New York (Hoboken)",
+   "label": "New York",
    "when": "From 14 June 1917",
-   "place1914": "Hoboken, New Jersey, United States",
+   "place1914": "New York harbor, United States",
    "today": "United States",
    "empires": "United States",
    "lon": -73.99572,
    "lat": 40.72156,
-   "summary": "The first troop ships sailed from Hoboken on 14 June 1917. By November 1918 more than two million American soldiers had been shipped to Europe.",
-   "locationNote": "New York harbor; Hoboken, where the first ships sailed from, is on the New Jersey side of the harbor.",
+   "summary": "The first convoy, about 14,000 soldiers and Marines, sailed from New York on 14 June 1917 and began arriving at Saint-Nazaire in France on 26 June. By November 1918 more than two million American soldiers had been shipped to Europe.",
+   "locationNote": "New York harbor, where the first convoy sailed from.",
    "sources": [
-    "LEGION_FIRST",
+    "NHHC_CONVOY",
     "OL_AEF"
    ],
    "positionBasis": "Natural Earth populated places (public domain): New York"
@@ -704,6 +735,119 @@
     "NZH_RAROTONGA"
    ],
    "positionBasis": "Natural Earth populated places (public domain): Avarua"
+  },
+  {
+   "id": "P30",
+   "kind": "Fighting",
+   "name": "South Africa invades German South West Africa",
+   "label": "Lüderitz",
+   "when": "September 1914 to July 1915",
+   "place1914": "Lüderitzbucht, German South West Africa (German Empire)",
+   "today": "Namibia",
+   "empires": "British Empire (South Africa), German Empire",
+   "lon": 15.15943,
+   "lat": -26.648,
+   "summary": "South Africa, a dominion of the British Empire, invaded the German colony next door to stop the German navy using its ports. 1,800 troops occupied Lüderitz on 18 September 1914. About 12,000 Afrikaner rebels rose against the war and were defeated. German forces surrendered at Khorab on 9 July 1915.",
+   "locationNote": "The port of Lüderitz, where the South African troops landed.",
+   "sources": [
+    "NAM_SWA"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Lüderitz"
+  },
+  {
+   "id": "P31",
+   "kind": "Supporting the war",
+   "name": "The South African Native Labour Corps",
+   "label": "Cape Town",
+   "when": "1916 to 1918",
+   "place1914": "Cape Town, Union of South Africa (British Empire)",
+   "today": "South Africa",
+   "empires": "British Empire (South Africa)",
+   "lon": 18.43304,
+   "lat": -33.91806,
+   "summary": "25,000 Black South Africans joined the South African Native Labour Corps, and about 21,000 went to France, where they worked on trenches, roads, railways and in the ports. They were not allowed to serve as combat troops, to carry weapons, or to mix with white communities.",
+   "locationNote": "Cape Town stands for recruiting across South Africa; the SS Mendi sailed from here.",
+   "sources": [
+    "CWGC_MENDI",
+    "TNA_MENDI"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Cape Town"
+  },
+  {
+   "id": "P32",
+   "kind": "Supporting the war",
+   "name": "The sinking of the SS Mendi",
+   "label": "SS Mendi",
+   "when": "21 February 1917",
+   "place1914": "English Channel, off the Isle of Wight",
+   "today": "United Kingdom (sea)",
+   "empires": "British Empire (South Africa)",
+   "lon": -1.2975,
+   "lat": 50.392,
+   "summary": "The troopship Mendi, carrying over 800 men of the South African Native Labour Corps to France, sank in fog after another ship hit it. More than 600 men of the Corps died. Most have no known grave and are named on the Hollybrook Memorial in Southampton.",
+   "locationNote": "Approximate: about 11 nautical miles south of the southern tip of the Isle of Wight.",
+   "sources": [
+    "CWGC_MENDI",
+    "TNA_MENDI"
+   ],
+   "positionBasis": "Placed by hand from the CWGC description: 11 nautical miles south of St Catherine's Point (50.5755 N, 1.2975 W)"
+  },
+  {
+   "id": "P33",
+   "kind": "Joining the war",
+   "name": "Russia mobilizes",
+   "label": "St Petersburg",
+   "when": "End of July 1914",
+   "place1914": "St Petersburg (renamed Petrograd in August 1914), Russian Empire",
+   "today": "Russia",
+   "empires": "Russian Empire",
+   "lon": 30.31407,
+   "lat": 59.94096,
+   "summary": "Russia mobilized its army at the end of July 1914 to back Serbia, and Germany declared war on Russia on 1 August. Russia mobilized 5.25 million men in 1914 and about 15 million by November 1917.",
+   "locationNote": "The capital, where the mobilization was ordered.",
+   "sources": [
+    "NZH_RUSSIA",
+    "TNA_MOBILISATION"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): St. Petersburg"
+  },
+  {
+   "id": "P34",
+   "kind": "Fighting",
+   "name": "Revolt against labour conscription in Central Asia",
+   "label": "Jizzakh",
+   "when": "July 1916 to 1917",
+   "place1914": "Jizzakh, Samarkand province, Turkestan (Russian Empire)",
+   "today": "Uzbekistan",
+   "empires": "Russian Empire",
+   "lon": 67.83001,
+   "lat": 40.10038,
+   "summary": "In June 1916 the Tsar ordered men from Central Asia, until then free of military service, to be drafted to work behind the front. Revolts broke out across the region, among the largest at Jizzakh in July. They were crushed: in Semirechye more than 100,000 Kazakhs and Kyrgyz died, and many fled to China.",
+   "locationNote": "Jizzakh, one of the largest uprisings; the revolts spread across Russian Central Asia.",
+   "sources": [
+    "MORRISON_TURK",
+    "KOTYUKOVA_1916"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Jizzax"
+  },
+  {
+   "id": "P35",
+   "kind": "Joining the war",
+   "name": "Italy joins the Allies",
+   "label": "Rome",
+   "when": "23 May 1915",
+   "place1914": "Rome, Kingdom of Italy",
+   "today": "Italy",
+   "empires": "Italy, Austria-Hungary",
+   "lon": 12.48131,
+   "lat": 41.8979,
+   "summary": "Italy had been allied to Germany and Austria-Hungary, but stayed neutral in 1914. In the secret Pact of London of 26 April 1915, Britain and France promised to support Italy taking frontier lands from Austria-Hungary. Italy declared war on Austria-Hungary on 23 May 1915.",
+   "locationNote": "The capital.",
+   "sources": [
+    "WWIM_ITALY",
+    "NAM_ITALY"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Rome"
   }
  ],
  "routes": [
@@ -1998,10 +2142,11 @@
    "to": "Boulogne",
    "when": "1917",
    "empires": "British Empire",
-   "summary": "Companies of the Egyptian Labour Corps worked in France in 1917, behind the British front and in the ports, unloading ships at Boulogne.",
-   "routeNote": "A simplified sea line from Egypt to the French port where they were photographed at work; not a real voyage.",
+   "summary": "Companies of the Egyptian Labour Corps were shipped to France in 1917. At the height of the war at least 10,000 of them were working in French ports such as Marseilles, Calais and Boulogne, unloading ships.",
+   "routeNote": "A simplified sea line from Egypt to Boulogne, one of the ports the source names; not a real voyage.",
    "sources": [
-    "LLT_ELC"
+    "IJMES_ELC",
+    "IWM_ELC_FILM"
    ],
    "path": [
     [
@@ -2164,15 +2309,15 @@
    "id": "R16",
    "what": "Soldiers",
    "name": "The first American troop ships",
-   "from": "Hoboken",
+   "from": "New York",
    "to": "Saint-Nazaire",
    "when": "June 1917",
    "empires": "United States",
    "summary": "The first American convoy was ordered to Brest, but German submarines off the port sent it to Saint-Nazaire instead. More than two million American soldiers followed by November 1918.",
-   "routeNote": "Hoboken and Saint-Nazaire are documented; the sea line is drawn for the map.",
+   "routeNote": "New York and Saint-Nazaire are documented; the sea line is drawn for the map.",
    "sources": [
+    "NHHC_CONVOY",
     "ABMC_SHIPS",
-    "LEGION_FIRST",
     "OL_AEF"
    ],
    "path": [
@@ -2211,6 +2356,207 @@
     [
      -2.2,
      47.27
+    ]
+   ]
+  },
+  {
+   "id": "R17",
+   "what": "Soldiers",
+   "name": "South African troops to Lüderitz",
+   "from": "Cape Town",
+   "to": "Lüderitz",
+   "when": "September 1914",
+   "empires": "British Empire (South Africa)",
+   "summary": "South African troops sailed from Cape Town to occupy the German port of Lüderitz, which 1,800 of them took on 18 September 1914.",
+   "routeNote": "Cape Town and Lüderitz are documented (troops are shown leaving Cape Town in 1914); the sea line is drawn for the map.",
+   "sources": [
+    "NAM_SWA"
+   ],
+   "path": [
+    [
+     18.43304,
+     -33.91806
+    ],
+    [
+     18.2,
+     -33.6
+    ],
+    [
+     17.0,
+     -33.0
+    ],
+    [
+     15.5,
+     -30.0
+    ],
+    [
+     14.6,
+     -27.5
+    ],
+    [
+     15.0,
+     -26.7
+    ],
+    [
+     15.15943,
+     -26.648
+    ]
+   ]
+  },
+  {
+   "id": "R18",
+   "what": "Workers",
+   "name": "The SS Mendi's last voyage",
+   "from": "Cape Town",
+   "to": "off the Isle of Wight, via Plymouth",
+   "when": "January to February 1917",
+   "empires": "British Empire (South Africa)",
+   "summary": "The Mendi sailed from Cape Town with over 800 men of the South African Native Labour Corps, called in Nigeria and at Plymouth, and left Plymouth for Le Havre on 20 February 1917. It sank the next morning.",
+   "routeNote": "Cape Town, Plymouth and the place of the sinking are documented; the ship also called in Nigeria, which the line does not show. The sea line is drawn for the map.",
+   "sources": [
+    "TNA_MENDI",
+    "CWGC_MENDI"
+   ],
+   "path": [
+    [
+     18.43304,
+     -33.91806
+    ],
+    [
+     18.2,
+     -33.6
+    ],
+    [
+     16.0,
+     -30.0
+    ],
+    [
+     10.0,
+     -20.0
+    ],
+    [
+     5.0,
+     -8.0
+    ],
+    [
+     2.0,
+     2.0
+    ],
+    [
+     -6.0,
+     3.0
+    ],
+    [
+     -12.0,
+     4.5
+    ],
+    [
+     -17.0,
+     9.0
+    ],
+    [
+     -19.0,
+     14.0
+    ],
+    [
+     -19.0,
+     20.0
+    ],
+    [
+     -19.0,
+     27.0
+    ],
+    [
+     -14.0,
+     33.0
+    ],
+    [
+     -11.0,
+     38.0
+    ],
+    [
+     -10.0,
+     43.5
+    ],
+    [
+     -5.5,
+     48.3
+    ],
+    [
+     -4.5,
+     49.9
+    ],
+    [
+     -4.14,
+     50.33
+    ],
+    [
+     -4.16,
+     50.36
+    ],
+    [
+     -4.1,
+     50.2
+    ],
+    [
+     -3.5,
+     50.0
+    ],
+    [
+     -2.0,
+     50.3
+    ],
+    [
+     -1.2975,
+     50.392
+    ]
+   ]
+  },
+  {
+   "id": "R19",
+   "what": "Workers",
+   "name": "Workers from Turkestan to European Russia",
+   "from": "Turkestan (Tashkent)",
+   "to": "Behind the front (Orsha)",
+   "when": "September 1916 to March 1917",
+   "empires": "Russian Empire",
+   "summary": "At least 125,000 men from Turkestan were sent to European Russia: to areas behind the front, such as Orsha, and to factories, railways and small businesses.",
+   "routeNote": "Tashkent stands for Turkestan, and Orsha, behind the Western Front, for the places the men were sent; the line is drawn roughly along the railway through Orenburg, Samara and Moscow.",
+   "sources": [
+    "MORRISON_TURK"
+   ],
+   "path": [
+    [
+     69.26882,
+     41.30383
+    ],
+    [
+     65.5,
+     44.85
+    ],
+    [
+     61.67,
+     46.8
+    ],
+    [
+     57.2,
+     50.28
+    ],
+    [
+     55.11001,
+     51.77998
+    ],
+    [
+     50.14935,
+     53.19695
+    ],
+    [
+     37.61358,
+     55.75411
+    ],
+    [
+     30.42154,
+     54.51532
     ]
    ]
   }

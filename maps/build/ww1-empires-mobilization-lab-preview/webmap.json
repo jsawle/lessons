@@ -14,7 +14,7 @@
      "renderer": {
       "type": "uniqueValue",
       "valueExpression": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'Aden', 'British Empire',\n  'Anglo-Egyptian Sudan', 'British Empire',\n  'Anguilla', 'British Empire',\n  'Aruba', 'Other empires and their colonies',\n  'Ascension Island', 'British Empire',\n  'Australia', 'British Empire',\n  'Austria - Hungary', 'Austria-Hungary',\n  'Azores', 'Other empires and their colonies',\n  'Bahamas', 'British Empire',\n  'Baker Island', 'Other empires and their colonies',\n  'Barbados', 'British Empire',\n  'Bechuanaland', 'British Empire',\n  'Belgian Congo', 'Other empires and their colonies',\n  'Belgium', 'Other empires and their colonies',\n  'Bermuda', 'British Empire',\n  'Bonaire', 'Other empires and their colonies',\n  'British Burma', 'British Empire',\n  'British East Africa', 'British Empire',\n  'British Guyana', 'British Empire',\n  'British Honduras', 'British Empire',\n  'British Malaya', 'British Empire',\n  'British Somaliland', 'British Empire',\n  'British Virgin Islands', 'British Empire',\n  'Cabo Verde', 'Other empires and their colonies',\n  'Cameroons', 'German Empire',\n  'Canary Island', 'Other empires and their colonies',\n  'Caroline Islands', 'German Empire',\n  'Cayman Islands', 'British Empire',\n  'Ceylon', 'British Empire',\n  'Chagos Islands', 'British Empire',\n  'Chosen (Korea)', 'Japanese Empire',\n  'Christmas Island', 'British Empire',\n  'Cocos Islands', 'British Empire',\n  'Comoros', 'French Empire',\n  'Cook Islands', 'British Empire',\n  'Curacao', 'Other empires and their colonies',\n  'Cyprus', 'British Empire',\n  'Denmark', 'Other empires and their colonies',\n  'Dominica', 'British Empire',\n  'Dominion of Canada', 'British Empire',\n  'Dutch East Indies', 'Other empires and their colonies',\n  'Dutch Guiana', 'Other empires and their colonies',\n  'Egypt', 'British Empire',\n  'Ellice Island', 'British Empire',\n  'Eritrea', 'Other empires and their colonies',\n  'Falkland Islands', 'British Empire',\n  'Faroe Islands', 'Other empires and their colonies',\n  'Fiji', 'British Empire',\n  'Finland', 'Russian Empire',\n  'Formosa (Japan)', 'Japanese Empire',\n  'France', 'French Empire',\n  'French Guiana', 'French Empire',\n  'French Guinea', 'Other empires and their colonies',\n  'French Indo China', 'French Empire',\n  'French Somaliland', 'French Empire',\n  'French Southern Territories', 'French Empire',\n  'French Sudan', 'French Empire',\n  'French equatorial Africa', 'French Empire',\n  'German East Africa', 'German Empire',\n  'German New Guinea', 'German Empire',\n  'German Samoa Island', 'Other empires and their colonies',\n  'German South west Africa', 'German Empire',\n  'Germany', 'German Empire',\n  'Gibraltar', 'British Empire',\n  'Gilbert Islands', 'British Empire',\n  'Glorioso Islands', 'French Empire',\n  'Gold Coast', 'British Empire',\n  'Greenland', 'Other empires and their colonies',\n  'Grenada', 'British Empire',\n  'Guadeloupe', 'French Empire',\n  'Guam', 'Other empires and their colonies',\n  'Guernsey', 'British Empire',\n  'Hong Kong', 'British Empire',\n  'Howland Island', 'Other empires and their colonies',\n  'Iceland', 'Other empires and their colonies',\n  'India', 'British Empire',\n  'Ireland', 'British Empire',\n  'Isle of Man', 'British Empire',\n  'Italian Somaliland', 'Other empires and their colonies',\n  'Italy', 'Other empires and their colonies',\n  'Jamaica', 'British Empire',\n  'Japan', 'Japanese Empire',\n  'Jarvis Island', 'Other empires and their colonies',\n  'Jersey', 'British Empire',\n  'Juan De Nova Island', 'French Empire',\n  'Macao', 'Other empires and their colonies',\n  'Madagascar', 'French Empire',\n  'Madeira', 'Other empires and their colonies',\n  'Maldives', 'British Empire',\n  'Malta', 'British Empire',\n  'Marshall Islands', 'German Empire',\n  'Martinique', 'French Empire',\n  'Mauritius', 'British Empire',\n  'Mayotte', 'French Empire',\n  'Midway Islands', 'Other empires and their colonies',\n  'Morocco', 'French Empire',\n  'Nauru', 'German Empire',\n  'Netherlands', 'Other empires and their colonies',\n  'New Caledonia', 'French Empire',\n  'New Hebrides Island', 'Other empires and their colonies',\n  'New Zealand', 'British Empire',\n  'Nigeria', 'British Empire',\n  'Niue', 'British Empire',\n  'Norfolk Island', 'British Empire',\n  'Northern Mariana Islands', 'German Empire',\n  'Nyasaland', 'British Empire',\n  'Pelew', 'German Empire',\n  'Philippines', 'Other empires and their colonies',\n  'Pitcairn', 'British Empire',\n  'Portugal', 'Other empires and their colonies',\n  'Portuguese East Africa', 'Other empires and their colonies',\n  'Portuguese Timor', 'Other empires and their colonies',\n  'Portuguese West Africa', 'Other empires and their colonies',\n  'Puerto Rico', 'Other empires and their colonies',\n  'Rhodesia', 'British Empire',\n  'Rio De Oro', 'Other empires and their colonies',\n  'Rio Muni', 'Other empires and their colonies',\n  'Russian Federation', 'Russian Empire',\n  'Réunion', 'French Empire',\n  'Saba', 'Other empires and their colonies',\n  'Saint Lucia', 'British Empire',\n  'Saint Vincent and the Grenadines', 'British Empire',\n  'Samoa', 'German Empire',\n  'Senegal', 'British Empire',\n  'Seychelles', 'British Empire',\n  'Sierra Leone', 'British Empire',\n  'Singapore', 'British Empire',\n  'Solomon Islands', 'British Empire',\n  'South Africa', 'British Empire',\n  'South Georgia and South Sandwich Islands', 'British Empire',\n  'Spain', 'Other empires and their colonies',\n  'Spanish  Morocco', 'Other empires and their colonies',\n  'St. Christopher Islands', 'British Empire',\n  'St. Thomas Island', 'Other empires and their colonies',\n  'Sydney Miquelon Island', 'French Empire',\n  'Territory Of Alaska', 'Other empires and their colonies',\n  'Territory of Hawaii', 'Other empires and their colonies',\n  'Territory of Papua', 'British Empire',\n  'Togo', 'German Empire',\n  'Tokelau', 'British Empire',\n  'Tonga', 'British Empire',\n  'Trinidad', 'British Empire',\n  'Tripoli', 'Other empires and their colonies',\n  'Tuamotu Archipelago', 'French Empire',\n  'Tunis', 'French Empire',\n  'Turkey', 'Ottoman Empire',\n  'US Virgin Islands', 'Other empires and their colonies',\n  'Uganda', 'British Empire',\n  'United Kingdom', 'British Empire',\n  'United States', 'Other empires and their colonies',\n  'Wake Island', 'Other empires and their colonies',\n  'Wallis and Futuna', 'French Empire',\n  'Independent countries');",
-      "valueExpressionTitle": "Ruled by in 1914",
+      "valueExpressionTitle": "Who ruled it in 1914",
       "uniqueValueInfos": [
        {
         "value": "British Empire",
@@ -23,10 +23,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          230,
-          159,
-          0,
-          120
+          229,
+          127,
+          147,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -48,10 +48,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          86,
-          180,
-          233,
-          120
+          111,
+          156,
+          214,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -73,10 +73,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          204,
-          121,
-          167,
-          120
+          138,
+          106,
+          76,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -98,10 +98,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          0,
-          158,
-          115,
-          120
+          125,
+          184,
+          102,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -123,10 +123,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          240,
-          228,
-          66,
-          120
+          242,
+          226,
+          122,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -148,10 +148,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          213,
-          94,
-          0,
-          120
+          224,
+          137,
+          46,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -173,10 +173,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          0,
-          114,
-          178,
-          120
+          90,
+          74,
+          154,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -198,10 +198,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          154,
-          154,
-          154,
-          120
+          205,
+          205,
+          205,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -272,9 +272,43 @@
         ],
         "haloSize": 1
        },
+       "minScale": 80000000,
+       "maxScale": 0,
+       "repeatLabel": false,
+       "where": "NAME IN ('Abyssinia', 'Afghanistan', 'Anglo-Egyptian Sudan', 'Arabia', 'Argentina', 'Australia', 'Austria - Hungary ', 'Bechuanaland', 'Belgian Congo ', 'Bolivia', 'Brazil', 'British Burma', 'British East Africa', 'Cameroons', 'Chile', 'China', 'Colombia', 'Dominion of Canada', 'Dutch East Indies', 'Egypt', 'France', 'French Indo China', 'French Sudan', 'French equatorial Africa', 'German East Africa', 'German South west Africa', 'Germany', 'Greenland', 'India', 'Madagascar', 'Mexico', 'Nigeria', 'Persia', 'Peru', 'Portuguese East Africa ', 'Portuguese West Africa', 'Rhodesia', 'Russian Federation', 'Siam', 'South Africa ', 'Territory Of Alaska', 'Tripoli', 'Turkey', 'United States', 'Venezuela')"
+      },
+      {
+       "labelExpressionInfo": {
+        "expression": "var n = Trim($feature.NAME);\nvar s = Decode(n,\n  'Abyssinia', 'Abyssinia (Ethiopia)',\n  'Aden', 'Aden and its protectorate|British',\n  'Anglo-Egyptian Sudan', 'Anglo-Egyptian Sudan|British',\n  'Anguilla', 'Anguilla|British',\n  'Arabia', 'Central Arabia',\n  'Aruba', 'Aruba|Dutch',\n  'Ascension Island', 'Ascension Island|British',\n  'Australia', 'Australia|British',\n  'Austria - Hungary', 'Austria-Hungary',\n  'Azores', 'Azores|Portuguese',\n  'Bahamas', 'Bahamas|British',\n  'Baker Island', 'Baker Island|U.S.',\n  'Barbados', 'Barbados|British',\n  'Bechuanaland', 'Bechuanaland|British',\n  'Belgian Congo', 'Belgian Congo|Belgian',\n  'Bermuda', 'Bermuda|British',\n  'Bonaire', 'Bonaire|Dutch',\n  'British Burma', 'Burma|British',\n  'British East Africa', 'British East Africa|British',\n  'British Guyana', 'British Guiana|British',\n  'British Honduras', 'British Honduras|British',\n  'British Malaya', 'British Malaya and North Borneo|British',\n  'British Somaliland', 'British Somaliland|British',\n  'British Virgin Islands', 'British Virgin Islands|British',\n  'Cabo Verde', 'Cape Verde|Portuguese',\n  'Cameroons', 'Kamerun|German',\n  'Canary Island', 'Canary Islands|Spanish',\n  'Caroline Islands', 'Caroline Islands|German',\n  'Cayman Islands', 'Cayman Islands|British',\n  'Ceylon', 'Ceylon|British',\n  'Chagos Islands', 'Chagos Islands|British',\n  'Chosen (Korea)', 'Korea (Chosen)|Japanese',\n  'Christmas Island', 'Christmas Island|British',\n  'Cocos Islands', 'Cocos (Keeling) Islands|British',\n  'Comoros', 'Comoros|French',\n  'Cook Islands', 'Cook Islands|British',\n  'Curacao', 'Curaçao|Dutch',\n  'Cyprus', 'Cyprus|British',\n  'Dominica', 'Dominica|British',\n  'Dominion of Canada', 'Canada|British',\n  'Dutch East Indies', 'Dutch East Indies|Dutch',\n  'Dutch Guiana', 'Dutch Guiana (Suriname)|Dutch',\n  'Egypt', 'Egypt|British',\n  'Ellice Island', 'Ellice Islands|British',\n  'Eritrea', 'Eritrea|Italian',\n  'Falkland Islands', 'Falkland Islands|British',\n  'Faroe Islands', 'Faroe Islands|Danish',\n  'Fiji', 'Fiji|British',\n  'Finland', 'Finland|Russian',\n  'Formosa (Japan)', 'Taiwan (Formosa)|Japanese',\n  'French Guiana', 'French Guiana|French',\n  'French Guinea', 'Portuguese Guinea|Portuguese',\n  'French Indo China', 'French Indochina|French',\n  'French Somaliland', 'French Somaliland|French',\n  'French Southern Territories', 'Kerguelen Islands|French',\n  'French Sudan', 'French North and West Africa|French',\n  'French equatorial Africa', 'French Equatorial Africa (part)|French',\n  'German East Africa', 'German East Africa|German',\n  'German New Guinea', 'German New Guinea|German',\n  'German Samoa Island', 'Tutuila, American Samoa|U.S.',\n  'German South west Africa', 'German South West Africa|German',\n  'Gibraltar', 'Gibraltar|British',\n  'Gilbert Islands', 'Gilbert Islands|British',\n  'Glorioso Islands', 'Glorioso Islands|French',\n  'Gold Coast', 'Gold Coast|British',\n  'Greenland', 'Greenland|Danish',\n  'Grenada', 'Grenada|British',\n  'Guadeloupe', 'Guadeloupe|French',\n  'Guam', 'Guam|U.S.',\n  'Guernsey', 'Guernsey|British',\n  'Heard Island and McDonald Islands', 'Heard Island',\n  'Hong Kong', 'Hong Kong|British',\n  'Howland Island', 'Howland Island|U.S.',\n  'Iceland', 'Iceland|Danish',\n  'India', 'British India|British',\n  'Ireland', 'Ireland|British',\n  'Isle of Man', 'Isle of Man|British',\n  'Italian Somaliland', 'Italian Somaliland|Italian',\n  'Jamaica', 'Jamaica|British',\n  'Jarvis Island', 'Jarvis Island|U.S.',\n  'Jersey', 'Jersey|British',\n  'Juan De Nova Island', 'Juan de Nova Island|French',\n  'Macao', 'Macau|Portuguese',\n  'Madagascar', 'Madagascar|French',\n  'Madeira', 'Madeira|Portuguese',\n  'Maldives', 'Maldive Islands|British',\n  'Malta', 'Malta|British',\n  'Marshall Islands', 'Marshall Islands|German',\n  'Martinique', 'Martinique|French',\n  'Mauritius', 'Mauritius|British',\n  'Mayotte', 'Mayotte|French',\n  'Midway Islands', 'Midway Islands|U.S.',\n  'Morocco', 'Morocco|French',\n  'Nauru', 'Nauru|German',\n  'New Caledonia', 'New Caledonia|French',\n  'New Hebrides Island', 'New Hebrides|British and French',\n  'New Zealand', 'New Zealand|British',\n  'Nigeria', 'Nigeria|British',\n  'Niue', 'Niue|British',\n  'Norfolk Island', 'Norfolk Island|British',\n  'Northern Mariana Islands', 'Mariana Islands|German',\n  'Nyasaland', 'Nyasaland|British',\n  'Oman', 'Muscat and Oman',\n  'Pelew', 'Palau|German',\n  'Philippines', 'Philippines|U.S.',\n  'Pitcairn', 'Pitcairn Islands|British',\n  'Portuguese East Africa', 'Mozambique (Portuguese East Africa)|Portuguese',\n  'Portuguese Timor', 'Portuguese Timor|Portuguese',\n  'Portuguese West Africa', 'Angola (Portuguese West Africa)|Portuguese',\n  'Puerto Rico', 'Puerto Rico|U.S.',\n  'Rhodesia', 'Rhodesia|British',\n  'Rio De Oro', 'Río de Oro (Spanish Sahara)|Spanish',\n  'Rio Muni', 'Río Muni (Spanish Guinea)|Spanish',\n  'Rumania', 'Romania',\n  'Russian Federation', 'Russian Empire',\n  'Réunion', 'Réunion|French',\n  'Saba', 'Saba|Dutch',\n  'Saint Lucia', 'St Lucia|British',\n  'Saint Vincent and the Grenadines', 'St Vincent|British',\n  'Samoa', 'German Samoa|German',\n  'Senegal', 'The Gambia|British',\n  'Seychelles', 'Seychelles|British',\n  'Sierra Leone', 'Sierra Leone|British',\n  'Singapore', 'Singapore|British',\n  'Solomon Islands', 'British Solomon Islands|British',\n  'South Africa', 'Union of South Africa|British',\n  'South Georgia and South Sandwich Islands', 'South Georgia|British',\n  'Spanish  Morocco', 'Spanish Morocco and Ifni|Spanish',\n  'St. Christopher Islands', 'St Kitts, Nevis and Antigua|British',\n  'St. Thomas Island', 'São Tomé and Príncipe|Portuguese',\n  'Sydney Miquelon Island', 'Saint-Pierre and Miquelon|French',\n  'Territory Of Alaska', 'Alaska|U.S.',\n  'Territory of Hawaii', 'Hawaii|U.S.',\n  'Territory of Papua', 'Territory of Papua|British',\n  'Togo', 'Togoland|German',\n  'Tokelau', 'Tokelau (Union Islands)|British',\n  'Tonga', 'Tonga|British',\n  'Trinidad', 'Trinidad and Tobago|British',\n  'Tripoli', 'Libya|Italian',\n  'Tuamotu Archipelago', 'French Polynesia (Tuamotu Islands)|French',\n  'Tunis', 'Tunisia|French',\n  'Turkey', 'Ottoman Empire',\n  'US Virgin Islands', 'Danish West Indies|Danish',\n  'Uganda', 'Uganda|British',\n  'Wake Island', 'Wake Island|U.S.',\n  'Wallis and Futuna', 'Wallis and Futuna|French',\n  n);\nvar p = Split(s, '|');\nreturn IIf(Count(p) > 1, p[0] + TextFormatting.NewLine + '(' + p[1] + ')', s);"
+       },
+       "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         60,
+         60,
+         60,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 8,
+         "weight": "normal"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         179
+        ],
+        "haloSize": 1
+       },
        "minScale": 25000000,
        "maxScale": 0,
-       "repeatLabel": false
+       "repeatLabel": false,
+       "where": "NAME NOT IN ('Abyssinia', 'Afghanistan', 'Anglo-Egyptian Sudan', 'Arabia', 'Argentina', 'Australia', 'Austria - Hungary ', 'Bechuanaland', 'Belgian Congo ', 'Bolivia', 'Brazil', 'British Burma', 'British East Africa', 'Cameroons', 'Chile', 'China', 'Colombia', 'Dominion of Canada', 'Dutch East Indies', 'Egypt', 'France', 'French Indo China', 'French Sudan', 'French equatorial Africa', 'German East Africa', 'German South west Africa', 'Germany', 'Greenland', 'India', 'Madagascar', 'Mexico', 'Nigeria', 'Persia', 'Peru', 'Portuguese East Africa ', 'Portuguese West Africa', 'Rhodesia', 'Russian Federation', 'Siam', 'South Africa ', 'Territory Of Alaska', 'Tripoli', 'Turkey', 'United States', 'Venezuela')"
       }
      ]
     },
@@ -303,7 +337,7 @@
       "name": "status",
       "title": "Who ruled it",
       "returnType": "string",
-      "expression": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'Abyssinia', 'Independent',\n  'Aden', 'British',\n  'Afghanistan', 'Independent',\n  'Albania', 'Independent since 1912',\n  'Andorra', 'Independent',\n  'Anglo-Egyptian Sudan', 'Ruled by Britain, jointly in name with Egypt',\n  'Anguilla', 'British colony',\n  'Antarctica', 'Not part of the map: hidden',\n  'Arabia', 'Ruled by independent Arab rulers; this layer does not show their borders',\n  'Argentina', 'Independent',\n  'Aruba', 'Dutch colony',\n  'Ascension Island', 'British',\n  'Australia', 'Dominion of the British Empire',\n  'Austria - Hungary', 'Independent country, made up of the Austrian Empire and the Kingdom of Hungary',\n  'Azores', 'Part of Portugal',\n  'Bahamas', 'British colony',\n  'Baker Island', 'U.S.',\n  'Barbados', 'British colony',\n  'Bechuanaland', 'British protectorate',\n  'Belgian Congo', 'Belgian colony',\n  'Belgium', 'Independent country with a colony',\n  'Bermuda', 'British colony',\n  'Bhutan', 'Independent',\n  'Bolivia', 'Independent',\n  'Bonaire', 'Dutch colony',\n  'Bouvet Island', 'Uninhabited island',\n  'Brazil', 'Independent',\n  'British Burma', 'Part of British India',\n  'British East Africa', 'British protectorate',\n  'British Guyana', 'British colony',\n  'British Honduras', 'British colony',\n  'British Malaya', 'British colonies and protectorates',\n  'British Somaliland', 'British protectorate',\n  'British Virgin Islands', 'British colony',\n  'Bulgaria', 'Independent; joined the Central Powers in 1915',\n  'Cabo Verde', 'Portuguese colony',\n  'Cameroons', 'German colony',\n  'Canary Island', 'Part of Spain',\n  'Caroline Islands', 'German (part of German New Guinea)',\n  'Cayman Islands', 'British (governed with Jamaica)',\n  'Ceylon', 'British colony',\n  'Chagos Islands', 'British',\n  'Chile', 'Independent',\n  'China', 'Independent republic; Germany, Britain and other powers held leased ports such as Qingdao and Weihaiwei',\n  'Chosen (Korea)', 'Japanese colony since 1910',\n  'Christmas Island', 'British',\n  'Cocos Islands', 'British',\n  'Colombia', 'Independent',\n  'Comoros', 'French',\n  'Cook Islands', 'Ruled by New Zealand',\n  'Costa Rica', 'Independent',\n  'Cuba', 'Independent',\n  'Curacao', 'Dutch colony',\n  'Cyprus', 'Run by Britain since 1878; Britain annexed it in November 1914',\n  'Denmark', 'Independent country with colonies; neutral in the war',\n  'Dominica', 'British colony',\n  'Dominican Republic', 'Independent',\n  'Dominion of Canada', 'Dominion of the British Empire',\n  'Dutch East Indies', 'Dutch colony',\n  'Dutch Guiana', 'Dutch colony',\n  'Ecuador', 'Independent',\n  'Egypt', 'Under British control; made a British protectorate in December 1914',\n  'El Salvador', 'Independent',\n  'Ellice Island', 'British (Gilbert and Ellice Islands)',\n  'Eritrea', 'Italian colony',\n  'Falkland Islands', 'British colony',\n  'Faroe Islands', 'Danish',\n  'Fiji', 'British colony',\n  'Finland', 'Grand Duchy of Finland, part of the Russian Empire',\n  'Formosa (Japan)', 'Japanese colony since 1895',\n  'France', 'Independent country, at the centre of the French Empire',\n  'French Guiana', 'French colony',\n  'French Guinea', 'Portuguese colony',\n  'French Indo China', 'French colony and protectorates',\n  'French Somaliland', 'French colony',\n  'French Southern Territories', 'French',\n  'French Sudan', 'French: Algeria, French West Africa and the Sahara, drawn as one area',\n  'French equatorial Africa', 'French colonies',\n  'German East Africa', 'German colony',\n  'German New Guinea', 'German colony',\n  'German Samoa Island', 'U.S. territory',\n  'German South west Africa', 'German colony',\n  'Germany', 'Independent country, at the centre of the German Empire',\n  'Gibraltar', 'British colony',\n  'Gilbert Islands', 'British (Gilbert and Ellice Islands)',\n  'Glorioso Islands', 'French',\n  'Gold Coast', 'British colony',\n  'Greece', 'Independent',\n  'Greenland', 'Danish colony',\n  'Grenada', 'British colony',\n  'Guadeloupe', 'French colony',\n  'Guam', 'U.S. territory',\n  'Guatemala', 'Independent',\n  'Guernsey', 'British Crown dependency',\n  'Haiti', 'Independent',\n  'Heard Island and McDonald Islands', 'Uninhabited island',\n  'Honduras', 'Independent',\n  'Hong Kong', 'British colony',\n  'Howland Island', 'U.S.',\n  'Iceland', 'Danish (Iceland had home rule)',\n  'India', 'British India, including the princely states',\n  'Ireland', 'Part of the United Kingdom',\n  'Isle of Man', 'British Crown dependency',\n  'Italian Somaliland', 'Italian colony',\n  'Italy', 'Independent country with colonies; neutral until it joined the war in May 1915',\n  'Jamaica', 'British colony',\n  'Jan Mayen', 'Uninhabited island',\n  'Japan', 'Independent country, at the centre of the Japanese Empire',\n  'Jarvis Island', 'U.S.',\n  'Jersey', 'British Crown dependency',\n  'Juan De Nova Island', 'French',\n  'Liberia', 'Independent',\n  'Liechtenstein', 'Independent',\n  'Luxembourg', 'Independent; occupied by Germany from August 1914',\n  'Macao', 'Portuguese colony',\n  'Madagascar', 'French colony',\n  'Madeira', 'Part of Portugal',\n  'Maldives', 'British protectorate',\n  'Malta', 'British colony',\n  'Marshall Islands', 'German (part of German New Guinea)',\n  'Martinique', 'French colony',\n  'Mauritius', 'British colony',\n  'Mayotte', 'French',\n  'Mexico', 'Independent',\n  'Midway Islands', 'U.S.',\n  'Monaco', 'Independent',\n  'Montenegro', 'Independent',\n  'Morocco', 'French protectorate since 1912',\n  'Nauru', 'German (part of German New Guinea)',\n  'Nepal', 'Independent',\n  'Netherlands', 'Independent country with colonies; neutral in the war',\n  'New Caledonia', 'French colony',\n  'New Hebrides Island', 'Ruled jointly by Britain and France',\n  'New Zealand', 'Dominion of the British Empire',\n  'Nicaragua', 'Independent',\n  'Nigeria', 'British colony and protectorate',\n  'Niue', 'Ruled by New Zealand',\n  'Norfolk Island', 'Ruled by Australia',\n  'Northern Mariana Islands', 'German (part of German New Guinea)',\n  'Norway', 'Independent; neutral in the war',\n  'Nyasaland', 'British protectorate',\n  'Oman', 'Independent sultanate',\n  'Panama', 'Independent',\n  'Paraguay', 'Independent',\n  'Pelew', 'German (part of German New Guinea)',\n  'Persia', 'Independent',\n  'Peru', 'Independent',\n  'Philippines', 'U.S. territory',\n  'Pitcairn', 'British',\n  'Portugal', 'Independent country with colonies; joined the war in 1916',\n  'Portuguese East Africa', 'Portuguese colony',\n  'Portuguese Timor', 'Portuguese colony',\n  'Portuguese West Africa', 'Portuguese colony',\n  'Puerto Rico', 'U.S. territory',\n  'Rhodesia', 'Run by the British South Africa Company',\n  'Rio De Oro', 'Spanish colony',\n  'Rio Muni', 'Spanish colony',\n  'Rumania', 'Independent; joined the Allies in 1916',\n  'Russian Federation', 'Independent country, at the centre of the Russian Empire',\n  'Réunion', 'French colony',\n  'Saba', 'Dutch colony',\n  'Saint Lucia', 'British colony',\n  'Saint Vincent and the Grenadines', 'British colony',\n  'Samoa', 'German colony',\n  'San Marino', 'Independent',\n  'Senegal', 'British colony and protectorate',\n  'Serbia', 'Independent',\n  'Seychelles', 'British colony',\n  'Siam', 'Independent',\n  'Sierra Leone', 'British colony and protectorate',\n  'Singapore', 'British colony (Straits Settlements)',\n  'Solomon Islands', 'British protectorate',\n  'South Africa', 'Dominion of the British Empire',\n  'South Georgia and South Sandwich Islands', 'British (Falkland Islands Dependencies)',\n  'Spain', 'Independent country with colonies; neutral in the war',\n  'Spanish  Morocco', 'Spanish',\n  'St. Christopher Islands', 'British colonies',\n  'St. Thomas Island', 'Portuguese colony',\n  'Svalbard', 'Not ruled by any country in 1914',\n  'Sweden', 'Independent; neutral in the war',\n  'Switzerland', 'Independent; neutral in the war',\n  'Sydney Miquelon Island', 'French colony',\n  'Territory Of Alaska', 'U.S. territory',\n  'Territory of Hawaii', 'U.S. territory',\n  'Territory of Papua', 'Ruled by Australia',\n  'Togo', 'German colony',\n  'Tokelau', 'British',\n  'Tonga', 'British protectorate',\n  'Trinidad', 'British colony',\n  'Tripoli', 'Italian colony since 1912',\n  'Tuamotu Archipelago', 'French colony',\n  'Tunis', 'French protectorate',\n  'Turkey', 'Independent country; its lands stretched from Constantinople to Mesopotamia, Syria, Palestine and the Red Sea coast',\n  'US Virgin Islands', 'Danish colony; sold to the United States in 1917',\n  'Uganda', 'British protectorate',\n  'United Kingdom', 'Independent country, at the centre of the British Empire',\n  'United States', 'Independent country with overseas territories; neutral until April 1917',\n  'Uruguay', 'Independent',\n  'Venezuela', 'Independent',\n  'Wake Island', 'U.S.',\n  'Wallis and Futuna', 'French protectorate',\n  '');"
+      "expression": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'Abyssinia', 'Independent',\n  'Aden', 'British',\n  'Afghanistan', 'Independent',\n  'Albania', 'Independent since 1912',\n  'Andorra', 'Independent',\n  'Anglo-Egyptian Sudan', 'Ruled by Britain, jointly in name with Egypt',\n  'Anguilla', 'British colony',\n  'Antarctica', 'Not part of the map: hidden',\n  'Arabia', 'Ruled by independent Arab rulers; this layer does not show their borders',\n  'Argentina', 'Independent',\n  'Aruba', 'Dutch colony',\n  'Ascension Island', 'British',\n  'Australia', 'Dominion of the British Empire: it ran its own affairs, but was at war when Britain was',\n  'Austria - Hungary', 'An empire made up of the Austrian Empire and the Kingdom of Hungary',\n  'Azores', 'Part of Portugal',\n  'Bahamas', 'British colony',\n  'Baker Island', 'U.S.',\n  'Barbados', 'British colony',\n  'Bechuanaland', 'British protectorate: under British protection and control',\n  'Belgian Congo', 'Belgian colony',\n  'Belgium', 'Independent country with a colony',\n  'Bermuda', 'British colony',\n  'Bhutan', 'Independent',\n  'Bolivia', 'Independent',\n  'Bonaire', 'Dutch colony',\n  'Bouvet Island', 'Uninhabited island',\n  'Brazil', 'Independent',\n  'British Burma', 'Part of British India',\n  'British East Africa', 'British protectorate: under British protection and control',\n  'British Guyana', 'British colony',\n  'British Honduras', 'British colony',\n  'British Malaya', 'British colonies and protectorates',\n  'British Somaliland', 'British protectorate: under British protection and control',\n  'British Virgin Islands', 'British colony',\n  'Bulgaria', 'Independent; joined the Central Powers in 1915',\n  'Cabo Verde', 'Portuguese colony',\n  'Cameroons', 'German colony',\n  'Canary Island', 'Part of Spain',\n  'Caroline Islands', 'German (part of German New Guinea)',\n  'Cayman Islands', 'British (governed with Jamaica)',\n  'Ceylon', 'British colony',\n  'Chagos Islands', 'British',\n  'Chile', 'Independent',\n  'China', 'Independent republic; Germany, Britain and other powers held leased ports such as Qingdao and Weihaiwei',\n  'Chosen (Korea)', 'Japanese colony since 1910',\n  'Christmas Island', 'British',\n  'Cocos Islands', 'British',\n  'Colombia', 'Independent',\n  'Comoros', 'French',\n  'Cook Islands', 'Ruled by New Zealand',\n  'Costa Rica', 'Independent',\n  'Cuba', 'Independent',\n  'Curacao', 'Dutch colony',\n  'Cyprus', 'Run by Britain since 1878; Britain annexed it in November 1914',\n  'Denmark', 'Independent country with colonies; neutral in the war',\n  'Dominica', 'British colony',\n  'Dominican Republic', 'Independent',\n  'Dominion of Canada', 'Dominion of the British Empire: it ran its own affairs, but was at war when Britain was',\n  'Dutch East Indies', 'Dutch colony',\n  'Dutch Guiana', 'Dutch colony',\n  'Ecuador', 'Independent',\n  'Egypt', 'Under British control; made a British protectorate in December 1914',\n  'El Salvador', 'Independent',\n  'Ellice Island', 'British (Gilbert and Ellice Islands)',\n  'Eritrea', 'Italian colony',\n  'Falkland Islands', 'British colony',\n  'Faroe Islands', 'Danish',\n  'Fiji', 'British colony',\n  'Finland', 'Grand Duchy of Finland, part of the Russian Empire',\n  'Formosa (Japan)', 'Japanese colony since 1895',\n  'France', 'The country at the centre of the French Empire',\n  'French Guiana', 'French colony',\n  'French Guinea', 'Portuguese colony',\n  'French Indo China', 'French colony and protectorates',\n  'French Somaliland', 'French colony',\n  'French Southern Territories', 'French',\n  'French Sudan', 'French: Algeria, French West Africa and the Sahara, drawn as one area',\n  'French equatorial Africa', 'French colonies',\n  'German East Africa', 'German colony',\n  'German New Guinea', 'German colony',\n  'German Samoa Island', 'U.S. territory',\n  'German South west Africa', 'German colony',\n  'Germany', 'The country at the centre of the German Empire',\n  'Gibraltar', 'British colony',\n  'Gilbert Islands', 'British (Gilbert and Ellice Islands)',\n  'Glorioso Islands', 'French',\n  'Gold Coast', 'British colony',\n  'Greece', 'Independent',\n  'Greenland', 'Danish colony',\n  'Grenada', 'British colony',\n  'Guadeloupe', 'French colony',\n  'Guam', 'U.S. territory',\n  'Guatemala', 'Independent',\n  'Guernsey', 'British Crown dependency',\n  'Haiti', 'Independent',\n  'Heard Island and McDonald Islands', 'Uninhabited island',\n  'Honduras', 'Independent',\n  'Hong Kong', 'British colony',\n  'Howland Island', 'U.S.',\n  'Iceland', 'Danish (Iceland had home rule)',\n  'India', 'British India, including the princely states',\n  'Ireland', 'Part of the United Kingdom',\n  'Isle of Man', 'British Crown dependency',\n  'Italian Somaliland', 'Italian colony',\n  'Italy', 'Independent country with colonies; neutral until it joined the war in May 1915',\n  'Jamaica', 'British colony',\n  'Jan Mayen', 'Uninhabited island',\n  'Japan', 'The country at the centre of the Japanese Empire',\n  'Jarvis Island', 'U.S.',\n  'Jersey', 'British Crown dependency',\n  'Juan De Nova Island', 'French',\n  'Liberia', 'Independent',\n  'Liechtenstein', 'Independent',\n  'Luxembourg', 'Independent; occupied by Germany from August 1914',\n  'Macao', 'Portuguese colony',\n  'Madagascar', 'French colony',\n  'Madeira', 'Part of Portugal',\n  'Maldives', 'British protectorate: under British protection and control',\n  'Malta', 'British colony',\n  'Marshall Islands', 'German (part of German New Guinea)',\n  'Martinique', 'French colony',\n  'Mauritius', 'British colony',\n  'Mayotte', 'French',\n  'Mexico', 'Independent',\n  'Midway Islands', 'U.S.',\n  'Monaco', 'Independent',\n  'Montenegro', 'Independent',\n  'Morocco', 'French protectorate since 1912: under French protection and control',\n  'Nauru', 'German (part of German New Guinea)',\n  'Nepal', 'Independent',\n  'Netherlands', 'Independent country with colonies; neutral in the war',\n  'New Caledonia', 'French colony',\n  'New Hebrides Island', 'Ruled jointly by Britain and France',\n  'New Zealand', 'Dominion of the British Empire: it ran its own affairs, but was at war when Britain was',\n  'Nicaragua', 'Independent',\n  'Nigeria', 'British colony and protectorate',\n  'Niue', 'Ruled by New Zealand',\n  'Norfolk Island', 'Ruled by Australia',\n  'Northern Mariana Islands', 'German (part of German New Guinea)',\n  'Norway', 'Independent; neutral in the war',\n  'Nyasaland', 'British protectorate: under British protection and control',\n  'Oman', 'Independent sultanate',\n  'Panama', 'Independent',\n  'Paraguay', 'Independent',\n  'Pelew', 'German (part of German New Guinea)',\n  'Persia', 'Independent',\n  'Peru', 'Independent',\n  'Philippines', 'U.S. territory',\n  'Pitcairn', 'British',\n  'Portugal', 'Independent country with colonies; joined the war in 1916',\n  'Portuguese East Africa', 'Portuguese colony',\n  'Portuguese Timor', 'Portuguese colony',\n  'Portuguese West Africa', 'Portuguese colony',\n  'Puerto Rico', 'U.S. territory',\n  'Rhodesia', 'Run by the British South Africa Company',\n  'Rio De Oro', 'Spanish colony',\n  'Rio Muni', 'Spanish colony',\n  'Rumania', 'Independent; joined the Allies in 1916',\n  'Russian Federation', 'The country at the centre of the Russian Empire',\n  'Réunion', 'French colony',\n  'Saba', 'Dutch colony',\n  'Saint Lucia', 'British colony',\n  'Saint Vincent and the Grenadines', 'British colony',\n  'Samoa', 'German colony',\n  'San Marino', 'Independent',\n  'Senegal', 'British colony and protectorate',\n  'Serbia', 'Independent',\n  'Seychelles', 'British colony',\n  'Siam', 'Independent',\n  'Sierra Leone', 'British colony and protectorate',\n  'Singapore', 'British colony (Straits Settlements)',\n  'Solomon Islands', 'British protectorate: under British protection and control',\n  'South Africa', 'Dominion of the British Empire: it ran its own affairs, but was at war when Britain was',\n  'South Georgia and South Sandwich Islands', 'British (Falkland Islands Dependencies)',\n  'Spain', 'Independent country with colonies; neutral in the war',\n  'Spanish  Morocco', 'Spanish',\n  'St. Christopher Islands', 'British colonies',\n  'St. Thomas Island', 'Portuguese colony',\n  'Svalbard', 'Not ruled by any country in 1914',\n  'Sweden', 'Independent; neutral in the war',\n  'Switzerland', 'Independent; neutral in the war',\n  'Sydney Miquelon Island', 'French colony',\n  'Territory Of Alaska', 'U.S. territory',\n  'Territory of Hawaii', 'U.S. territory',\n  'Territory of Papua', 'Ruled by Australia',\n  'Togo', 'German colony',\n  'Tokelau', 'British',\n  'Tonga', 'British protectorate: under British protection and control',\n  'Trinidad', 'British colony',\n  'Tripoli', 'Italian colony since 1912',\n  'Tuamotu Archipelago', 'French colony',\n  'Tunis', 'French protectorate: under French protection and control',\n  'Turkey', 'The Ottoman Empire: its lands stretched from Constantinople to Mesopotamia, Syria, Palestine and the Red Sea coast',\n  'US Virgin Islands', 'Danish colony; sold to the United States in 1917',\n  'Uganda', 'British protectorate: under British protection and control',\n  'United Kingdom', 'The country at the centre of the British Empire',\n  'United States', 'Independent country with overseas territories; neutral until April 1917',\n  'Uruguay', 'Independent',\n  'Venezuela', 'Independent',\n  'Wake Island', 'U.S.',\n  'Wallis and Futuna', 'French protectorate: under French protection and control',\n  '');"
      },
      {
       "name": "note",
@@ -522,7 +556,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -808,7 +842,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -1266,7 +1300,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -1340,7 +1374,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -1686,7 +1720,7 @@
           "Source2Url": "https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-ottoman-empiremiddle-east/",
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -1836,7 +1870,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -2090,7 +2124,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -2184,7 +2218,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -2458,7 +2492,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -3222,7 +3256,7 @@
           "Source2Url": "https://www.cheminsdememoire.gouv.fr/en/french-colonial-army-1914-18",
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -3440,7 +3474,7 @@
           "Source2Url": "https://www.cheminsdememoire.gouv.fr/en/node/303",
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -3622,7 +3656,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -4602,7 +4636,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -5036,15 +5070,15 @@
           "ToPlace": "Boulogne",
           "WhenText": "1917",
           "Empires": "British Empire",
-          "Summary": "Companies of the Egyptian Labour Corps worked in France in 1917, behind the British front and in the ports, unloading ships at Boulogne.",
-          "RouteNote": "A simplified sea line from Egypt to the French port where they were photographed at work; not a real voyage.",
-          "Source1": "The Long, Long Trail, Egyptian Labour Corps in France",
-          "Source1Url": "https://www.longlongtrail.co.uk/army/regiments-and-corps/the-labour-corps-of-1917-1918/egyptian-labour-corps-in-france/",
-          "Source2": null,
-          "Source2Url": null,
+          "Summary": "Companies of the Egyptian Labour Corps were shipped to France in 1917. At the height of the war at least 10,000 of them were working in French ports such as Marseilles, Calais and Boulogne, unloading ships.",
+          "RouteNote": "A simplified sea line from Egypt to Boulogne, one of the ports the source names; not a real voyage.",
+          "Source1": "Kyle J. Anderson, The Egyptian Labor Corps: Workers, Peasants, and the State in World War I, International Journal of Middle East Studies (Cambridge University Press), 2017",
+          "Source1Url": "https://www.cambridge.org/core/product/345E2D975EFD18631263DD1385EDB599",
+          "Source2": "Imperial War Museums film archive, An Egyptian Labour Contingent (War Office Cinema Committee, 1917)",
+          "Source2Url": "https://film.iwmcollections.org.uk/record/1069",
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -5290,7 +5324,7 @@
           "Source2Url": "https://www.nationalarchives.gov.uk/north-america/canada/",
           "Source3": "NZHistory, Dominion of Canada",
           "Source3Url": "https://nzhistory.govt.nz/war/canada-facts",
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -5584,19 +5618,19 @@
           "RouteId": "R16",
           "Name": "The first American troop ships",
           "What": "Soldiers",
-          "FromPlace": "Hoboken",
+          "FromPlace": "New York",
           "ToPlace": "Saint-Nazaire",
           "WhenText": "June 1917",
           "Empires": "United States",
           "Summary": "The first American convoy was ordered to Brest, but German submarines off the port sent it to Saint-Nazaire instead. More than two million American soldiers followed by November 1918.",
-          "RouteNote": "Hoboken and Saint-Nazaire are documented; the sea line is drawn for the map.",
-          "Source1": "American Battle Monuments Commission, Remembering World War I: American troop ships first arrive in France",
-          "Source1Url": "https://abmc.gov/news-events/news/remembering-world-war-i-american-troop-ships-first-arrive-france",
-          "Source2": "The American Legion, First over there (March 2017)",
-          "Source2Url": "https://www.legion.org/information-center/news/magazine/2017/march/first-over-there",
+          "RouteNote": "New York and Saint-Nazaire are documented; the sea line is drawn for the map.",
+          "Source1": "Naval History and Heritage Command (US Navy), H-Gram 008: First U.S. troop convoy to Europe",
+          "Source1Url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-008/h-008-1.html",
+          "Source2": "American Battle Monuments Commission, Remembering World War I: American troop ships first arrive in France",
+          "Source2Url": "https://abmc.gov/news-events/news/remembering-world-war-i-american-troop-ships-first-arrive-france",
           "Source3": "1914-1918-online, Warfare 1917-1918 (USA)",
           "Source3Url": "https://encyclopedia.1914-1918-online.net/article/warfare_1917-1918_usa",
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "paths": [
@@ -5903,6 +5937,684 @@
            "wkid": 4326
           }
          }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 17,
+          "RouteId": "R17",
+          "Name": "South African troops to Lüderitz",
+          "What": "Soldiers",
+          "FromPlace": "Cape Town",
+          "ToPlace": "Lüderitz",
+          "WhenText": "September 1914",
+          "Empires": "British Empire (South Africa)",
+          "Summary": "South African troops sailed from Cape Town to occupy the German port of Lüderitz, which 1,800 of them took on 18 September 1914.",
+          "RouteNote": "Cape Town and Lüderitz are documented (troops are shown leaving Cape Town in 1914); the sea line is drawn for the map.",
+          "Source1": "National Army Museum, South-West African campaign",
+          "Source1Url": "https://www.nam.ac.uk/explore/south-west-african-campaign",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.2.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             18.43304,
+             -33.91806
+            ],
+            [
+             18.2,
+             -33.6
+            ],
+            [
+             17.0,
+             -33.0
+            ],
+            [
+             16.5,
+             -32.0
+            ],
+            [
+             16.0,
+             -31.0
+            ],
+            [
+             15.5,
+             -30.0
+            ],
+            [
+             15.05,
+             -28.75
+            ],
+            [
+             14.6,
+             -27.5
+            ],
+            [
+             15.0,
+             -26.7
+            ],
+            [
+             15.1594,
+             -26.648
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 18,
+          "RouteId": "R18",
+          "Name": "The SS Mendi's last voyage",
+          "What": "Workers",
+          "FromPlace": "Cape Town",
+          "ToPlace": "off the Isle of Wight, via Plymouth",
+          "WhenText": "January to February 1917",
+          "Empires": "British Empire (South Africa)",
+          "Summary": "The Mendi sailed from Cape Town with over 800 men of the South African Native Labour Corps, called in Nigeria and at Plymouth, and left Plymouth for Le Havre on 20 February 1917. It sank the next morning.",
+          "RouteNote": "Cape Town, Plymouth and the place of the sinking are documented; the ship also called in Nigeria, which the line does not show. The sea line is drawn for the map.",
+          "Source1": "The National Archives (UK) blog, The sinking of SS Mendi: an avoidable tragedy",
+          "Source1Url": "https://blog.nationalarchives.gov.uk/sinking-ss-mendi-avoidable-tragedy/",
+          "Source2": "Commonwealth War Graves Commission, 'Let us die like brothers': remembering the Mendi",
+          "Source2Url": "https://admin.cwgc.org/our-work/news/let-us-die-like-brothers-remembering-the-mendi",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.2.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             18.43304,
+             -33.91806
+            ],
+            [
+             18.2,
+             -33.6
+            ],
+            [
+             17.4667,
+             -32.4
+            ],
+            [
+             16.7333,
+             -31.2
+            ],
+            [
+             16.0,
+             -30.0
+            ],
+            [
+             15.4,
+             -29.0
+            ],
+            [
+             14.8,
+             -28.0
+            ],
+            [
+             14.2,
+             -27.0
+            ],
+            [
+             13.6,
+             -26.0
+            ],
+            [
+             13.0,
+             -25.0
+            ],
+            [
+             12.4,
+             -24.0
+            ],
+            [
+             11.8,
+             -23.0
+            ],
+            [
+             11.2,
+             -22.0
+            ],
+            [
+             10.6,
+             -21.0
+            ],
+            [
+             10.0,
+             -20.0
+            ],
+            [
+             9.5833,
+             -19.0
+            ],
+            [
+             9.1667,
+             -18.0
+            ],
+            [
+             8.75,
+             -17.0
+            ],
+            [
+             8.3333,
+             -16.0
+            ],
+            [
+             7.9167,
+             -15.0
+            ],
+            [
+             7.5,
+             -14.0
+            ],
+            [
+             7.0833,
+             -13.0
+            ],
+            [
+             6.6667,
+             -12.0
+            ],
+            [
+             6.25,
+             -11.0
+            ],
+            [
+             5.8333,
+             -10.0
+            ],
+            [
+             5.4167,
+             -9.0
+            ],
+            [
+             5.0,
+             -8.0
+            ],
+            [
+             4.7,
+             -7.0
+            ],
+            [
+             4.4,
+             -6.0
+            ],
+            [
+             4.1,
+             -5.0
+            ],
+            [
+             3.8,
+             -4.0
+            ],
+            [
+             3.5,
+             -3.0
+            ],
+            [
+             3.2,
+             -2.0
+            ],
+            [
+             2.9,
+             -1.0
+            ],
+            [
+             2.6,
+             0.0
+            ],
+            [
+             2.3,
+             1.0
+            ],
+            [
+             2.0,
+             2.0
+            ],
+            [
+             1.0,
+             2.125
+            ],
+            [
+             0.0,
+             2.25
+            ],
+            [
+             -1.0,
+             2.375
+            ],
+            [
+             -2.0,
+             2.5
+            ],
+            [
+             -3.0,
+             2.625
+            ],
+            [
+             -4.0,
+             2.75
+            ],
+            [
+             -5.0,
+             2.875
+            ],
+            [
+             -6.0,
+             3.0
+            ],
+            [
+             -7.0,
+             3.25
+            ],
+            [
+             -8.0,
+             3.5
+            ],
+            [
+             -9.0,
+             3.75
+            ],
+            [
+             -10.0,
+             4.0
+            ],
+            [
+             -11.0,
+             4.25
+            ],
+            [
+             -12.0,
+             4.5
+            ],
+            [
+             -13.0,
+             5.4
+            ],
+            [
+             -14.0,
+             6.3
+            ],
+            [
+             -15.0,
+             7.2
+            ],
+            [
+             -16.0,
+             8.1
+            ],
+            [
+             -17.0,
+             9.0
+            ],
+            [
+             -17.4,
+             10.0
+            ],
+            [
+             -17.8,
+             11.0
+            ],
+            [
+             -18.2,
+             12.0
+            ],
+            [
+             -18.6,
+             13.0
+            ],
+            [
+             -19.0,
+             14.0
+            ],
+            [
+             -19.0,
+             15.0
+            ],
+            [
+             -19.0,
+             16.0
+            ],
+            [
+             -19.0,
+             17.0
+            ],
+            [
+             -19.0,
+             18.0
+            ],
+            [
+             -19.0,
+             19.0
+            ],
+            [
+             -19.0,
+             20.0
+            ],
+            [
+             -19.0,
+             21.0
+            ],
+            [
+             -19.0,
+             22.0
+            ],
+            [
+             -19.0,
+             23.0
+            ],
+            [
+             -19.0,
+             24.0
+            ],
+            [
+             -19.0,
+             25.0
+            ],
+            [
+             -19.0,
+             26.0
+            ],
+            [
+             -19.0,
+             27.0
+            ],
+            [
+             -18.1667,
+             28.0
+            ],
+            [
+             -17.3333,
+             29.0
+            ],
+            [
+             -16.5,
+             30.0
+            ],
+            [
+             -15.6667,
+             31.0
+            ],
+            [
+             -14.8333,
+             32.0
+            ],
+            [
+             -14.0,
+             33.0
+            ],
+            [
+             -13.4,
+             34.0
+            ],
+            [
+             -12.8,
+             35.0
+            ],
+            [
+             -12.2,
+             36.0
+            ],
+            [
+             -11.6,
+             37.0
+            ],
+            [
+             -11.0,
+             38.0
+            ],
+            [
+             -10.8,
+             39.1
+            ],
+            [
+             -10.6,
+             40.2
+            ],
+            [
+             -10.4,
+             41.3
+            ],
+            [
+             -10.2,
+             42.4
+            ],
+            [
+             -10.0,
+             43.5
+            ],
+            [
+             -8.875,
+             44.7
+            ],
+            [
+             -7.75,
+             45.9
+            ],
+            [
+             -6.625,
+             47.1
+            ],
+            [
+             -5.5,
+             48.3
+            ],
+            [
+             -4.5,
+             49.9
+            ],
+            [
+             -4.14,
+             50.33
+            ],
+            [
+             -4.16,
+             50.36
+            ],
+            [
+             -4.1,
+             50.2
+            ],
+            [
+             -3.5,
+             50.0
+            ],
+            [
+             -2.0,
+             50.3
+            ],
+            [
+             -1.2975,
+             50.392
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 19,
+          "RouteId": "R19",
+          "Name": "Workers from Turkestan to European Russia",
+          "What": "Workers",
+          "FromPlace": "Turkestan (Tashkent)",
+          "ToPlace": "Behind the front (Orsha)",
+          "WhenText": "September 1916 to March 1917",
+          "Empires": "Russian Empire",
+          "Summary": "At least 125,000 men from Turkestan were sent to European Russia: to areas behind the front, such as Orsha, and to factories, railways and small businesses.",
+          "RouteNote": "Tashkent stands for Turkestan, and Orsha, behind the Western Front, for the places the men were sent; the line is drawn roughly along the railway through Orenburg, Samara and Moscow.",
+          "Source1": "Alexander Morrison, Russian Turkestan and the First World War (Oxford University Research Archive)",
+          "Source1Url": "https://ora.ox.ac.uk/objects/uuid:b3b572cb-a1cb-4f88-ab9f-725afc303fe0/files/s5d86p1920",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.2.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             69.26882,
+             41.30383
+            ],
+            [
+             68.0125,
+             42.4859
+            ],
+            [
+             66.7563,
+             43.6679
+            ],
+            [
+             65.5,
+             44.85
+            ],
+            [
+             64.2233,
+             45.5
+            ],
+            [
+             62.9467,
+             46.15
+            ],
+            [
+             61.67,
+             46.8
+            ],
+            [
+             60.5525,
+             47.67
+            ],
+            [
+             59.435,
+             48.54
+            ],
+            [
+             58.3175,
+             49.41
+            ],
+            [
+             57.2,
+             50.28
+            ],
+            [
+             56.155,
+             51.03
+            ],
+            [
+             55.11,
+             51.78
+            ],
+            [
+             53.8698,
+             52.1342
+            ],
+            [
+             52.6297,
+             52.4885
+            ],
+            [
+             51.3895,
+             52.8427
+            ],
+            [
+             50.1493,
+             53.197
+            ],
+            [
+             49.1047,
+             53.41
+            ],
+            [
+             48.0601,
+             53.6231
+            ],
+            [
+             47.0154,
+             53.8362
+            ],
+            [
+             45.9708,
+             54.0493
+            ],
+            [
+             44.9261,
+             54.2624
+            ],
+            [
+             43.8815,
+             54.4755
+            ],
+            [
+             42.8368,
+             54.6886
+            ],
+            [
+             41.7922,
+             54.9017
+            ],
+            [
+             40.7475,
+             55.1148
+            ],
+            [
+             39.7029,
+             55.3279
+            ],
+            [
+             38.6582,
+             55.541
+            ],
+            [
+             37.6136,
+             55.7541
+            ],
+            [
+             36.5861,
+             55.5771
+            ],
+            [
+             35.5587,
+             55.4002
+            ],
+            [
+             34.5313,
+             55.2232
+            ],
+            [
+             33.5038,
+             55.0462
+            ],
+            [
+             32.4764,
+             54.8693
+            ],
+            [
+             31.449,
+             54.6923
+            ],
+            [
+             30.4215,
+             54.5153
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
         }
        ]
       },
@@ -6065,7 +6777,74 @@
           },
           "minScale": 60000000,
           "maxScale": 0,
-          "repeatLabel": false
+          "repeatLabel": false,
+          "where": "PlaceId NOT IN ('P10','P19','P20','P32')"
+         },
+         {
+          "labelExpressionInfo": {
+           "expression": "$feature.Label"
+          },
+          "labelPlacement": "esriServerPointLabelPlacementCenterLeft",
+          "symbol": {
+           "type": "esriTS",
+           "color": [
+            26,
+            26,
+            26,
+            255
+           ],
+           "font": {
+            "family": "Noto Sans",
+            "size": 9,
+            "weight": "bold"
+           },
+           "horizontalAlignment": "center",
+           "verticalAlignment": "baseline",
+           "haloColor": [
+            255,
+            255,
+            255,
+            230
+           ],
+           "haloSize": 1.5
+          },
+          "minScale": 60000000,
+          "maxScale": 0,
+          "repeatLabel": false,
+          "where": "PlaceId IN ('P10','P19','P20')"
+         },
+         {
+          "labelExpressionInfo": {
+           "expression": "$feature.Label"
+          },
+          "labelPlacement": "esriServerPointLabelPlacementBelowCenter",
+          "symbol": {
+           "type": "esriTS",
+           "color": [
+            26,
+            26,
+            26,
+            255
+           ],
+           "font": {
+            "family": "Noto Sans",
+            "size": 9,
+            "weight": "bold"
+           },
+           "horizontalAlignment": "center",
+           "verticalAlignment": "baseline",
+           "haloColor": [
+            255,
+            255,
+            255,
+            230
+           ],
+           "haloSize": 1.5
+          },
+          "minScale": 60000000,
+          "maxScale": 0,
+          "repeatLabel": false,
+          "where": "PlaceId IN ('P32')"
          }
         ]
        },
@@ -6216,7 +6995,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 18.383,
@@ -6246,7 +7025,7 @@
           "Source2Url": "https://nzhistory.govt.nz/page/assassination-archduke-ferdinand",
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 16.36469,
@@ -6276,7 +7055,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 139.74946,
@@ -6306,7 +7085,7 @@
           "Source2Url": "https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-ottoman-empiremiddle-east/",
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 28.97428,
@@ -6336,7 +7115,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": -77.01136,
@@ -6366,7 +7145,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": -171.7686,
@@ -6396,7 +7175,7 @@
           "Source2Url": "https://encyclopedia.1914-1918-online.net/article/qingdao-siege-ofgerman-japanese-war/",
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 120.32806,
@@ -6426,7 +7205,7 @@
           "Source2Url": "https://www.nam.ac.uk/explore/east-africa-campaign",
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 39.09001,
@@ -6456,7 +7235,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": -57.84997,
@@ -6486,7 +7265,7 @@
           "Source2Url": "https://www.iwm.org.uk/history/first-world-war/gallipoli/what-you-need-to-know-about-the-gallipoli-campaign",
           "Source3": "Imperial War Museums, India and the First World War",
           "Source3Url": "https://www.iwm.org.uk/history/first-world-war/participation/india",
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 26.27639,
@@ -6516,7 +7295,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 2.78196,
@@ -6546,7 +7325,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 44.39192,
@@ -6576,7 +7355,7 @@
           "Source2Url": "https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/4005065/",
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 31.37001,
@@ -6606,7 +7385,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 74.34808,
@@ -6636,7 +7415,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 39.2664,
@@ -6666,7 +7445,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 57.49999,
@@ -6696,7 +7475,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 55.44999,
@@ -6726,7 +7505,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": -61.08003,
@@ -6756,7 +7535,7 @@
           "Source2Url": "https://prod-site-internet-minarm-admin.cloud.defense.gouv.fr/sites/default/files/mission-liberation/LIVRET%20DESTINS%20CREOLES.pdf",
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 55.44808,
@@ -6786,7 +7565,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": -0.11867,
@@ -6816,7 +7595,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 13.3996,
@@ -6846,7 +7625,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 122.09998,
@@ -6876,7 +7655,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": -17.47508,
@@ -6906,7 +7685,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 43.148,
@@ -6936,7 +7715,7 @@
           "Source2Url": "https://www.iwm.org.uk/history/the-story-of-the-british-west-indies-regiment-in-the-first-world-war",
           "Source3": "Imperial War Museums, British West Indies Regiment",
           "Source3Url": "https://www.iwm.org.uk/history/first-world-war/participation/british-west-indies-regiment",
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": -76.76743,
@@ -6957,16 +7736,16 @@
           "Place1914": "Cairo, Egypt (under British control)",
           "Today": "Egypt",
           "Empires": "British Empire",
-          "Summary": "Britain recruited hundreds of thousands of Egyptian workers and peasants. Between March 1917 and June 1918 alone, 237,407 men joined the Egyptian Labour Corps, working in Palestine, Mesopotamia, France and elsewhere. As volunteers ran short, local officials used force to meet the quotas.",
+          "Summary": "Britain recruited hundreds of thousands of Egyptian workers and peasants. Between March 1917 and June 1918 alone, 237,407 men joined the Egyptian Labour Corps, working in Palestine, Mesopotamia, France and elsewhere. As volunteers ran short, officials leaned on village headmen to meet recruiting targets, and in 1918 a British adviser reported “pure compulsion”.",
           "LocationNote": "Cairo stands for recruiting across Egypt, mostly in the countryside.",
           "LocationBasis": "Natural Earth populated places (public domain): Cairo",
           "Source1": "Kyle J. Anderson, The Egyptian Labor Corps: Workers, Peasants, and the State in World War I, International Journal of Middle East Studies (Cambridge University Press), 2017",
           "Source1Url": "https://www.cambridge.org/core/product/345E2D975EFD18631263DD1385EDB599",
-          "Source2": "Mario Ruiz, The Egyptian Labor Corps (NEH summer scholars project, Georgetown University)",
-          "Source2Url": "https://blogs.commons.georgetown.edu/world-war-i-in-the-middle-east/seminar-participants/neh-summer-scholars-2012/web-projects/mario-ruiz-the-egyptian-labor-corps/",
+          "Source2": null,
+          "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": 31.24802,
@@ -6996,7 +7775,7 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": -71.24561,
@@ -7011,22 +7790,22 @@
           "OBJECTID": 28,
           "PlaceId": "P28",
           "Name": "The American Expeditionary Forces sail",
-          "Label": "New York (Hoboken)",
+          "Label": "New York",
           "Kind": "Supporting the war",
           "WhenText": "From 14 June 1917",
-          "Place1914": "Hoboken, New Jersey, United States",
+          "Place1914": "New York harbor, United States",
           "Today": "United States",
           "Empires": "United States",
-          "Summary": "The first troop ships sailed from Hoboken on 14 June 1917. By November 1918 more than two million American soldiers had been shipped to Europe.",
-          "LocationNote": "New York harbor; Hoboken, where the first ships sailed from, is on the New Jersey side of the harbor.",
+          "Summary": "The first convoy, about 14,000 soldiers and Marines, sailed from New York on 14 June 1917 and began arriving at Saint-Nazaire in France on 26 June. By November 1918 more than two million American soldiers had been shipped to Europe.",
+          "LocationNote": "New York harbor, where the first convoy sailed from.",
           "LocationBasis": "Natural Earth populated places (public domain): New York",
-          "Source1": "The American Legion, First over there (March 2017)",
-          "Source1Url": "https://www.legion.org/information-center/news/magazine/2017/march/first-over-there",
+          "Source1": "Naval History and Heritage Command (US Navy), H-Gram 008: First U.S. troop convoy to Europe",
+          "Source1Url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-008/h-008-1.html",
           "Source2": "1914-1918-online, Warfare 1917-1918 (USA)",
           "Source2Url": "https://encyclopedia.1914-1918-online.net/article/warfare_1917-1918_usa",
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": -73.99572,
@@ -7056,11 +7835,191 @@
           "Source2Url": null,
           "Source3": null,
           "Source3Url": null,
-          "DataVersion": "0.1.0"
+          "DataVersion": "0.2.0"
          },
          "geometry": {
           "x": -159.78544,
           "y": -21.19623,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 30,
+          "PlaceId": "P30",
+          "Name": "South Africa invades German South West Africa",
+          "Label": "Lüderitz",
+          "Kind": "Fighting",
+          "WhenText": "September 1914 to July 1915",
+          "Place1914": "Lüderitzbucht, German South West Africa (German Empire)",
+          "Today": "Namibia",
+          "Empires": "British Empire (South Africa), German Empire",
+          "Summary": "South Africa, a dominion of the British Empire, invaded the German colony next door to stop the German navy using its ports. 1,800 troops occupied Lüderitz on 18 September 1914. About 12,000 Afrikaner rebels rose against the war and were defeated. German forces surrendered at Khorab on 9 July 1915.",
+          "LocationNote": "The port of Lüderitz, where the South African troops landed.",
+          "LocationBasis": "Natural Earth populated places (public domain): Lüderitz",
+          "Source1": "National Army Museum, South-West African campaign",
+          "Source1Url": "https://www.nam.ac.uk/explore/south-west-african-campaign",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.2.0"
+         },
+         "geometry": {
+          "x": 15.15943,
+          "y": -26.648,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 31,
+          "PlaceId": "P31",
+          "Name": "The South African Native Labour Corps",
+          "Label": "Cape Town",
+          "Kind": "Supporting the war",
+          "WhenText": "1916 to 1918",
+          "Place1914": "Cape Town, Union of South Africa (British Empire)",
+          "Today": "South Africa",
+          "Empires": "British Empire (South Africa)",
+          "Summary": "25,000 Black South Africans joined the South African Native Labour Corps, and about 21,000 went to France, where they worked on trenches, roads, railways and in the ports. They were not allowed to serve as combat troops, to carry weapons, or to mix with white communities.",
+          "LocationNote": "Cape Town stands for recruiting across South Africa; the SS Mendi sailed from here.",
+          "LocationBasis": "Natural Earth populated places (public domain): Cape Town",
+          "Source1": "Commonwealth War Graves Commission, 'Let us die like brothers': remembering the Mendi",
+          "Source1Url": "https://admin.cwgc.org/our-work/news/let-us-die-like-brothers-remembering-the-mendi",
+          "Source2": "The National Archives (UK) blog, The sinking of SS Mendi: an avoidable tragedy",
+          "Source2Url": "https://blog.nationalarchives.gov.uk/sinking-ss-mendi-avoidable-tragedy/",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.2.0"
+         },
+         "geometry": {
+          "x": 18.43304,
+          "y": -33.91806,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 32,
+          "PlaceId": "P32",
+          "Name": "The sinking of the SS Mendi",
+          "Label": "SS Mendi",
+          "Kind": "Supporting the war",
+          "WhenText": "21 February 1917",
+          "Place1914": "English Channel, off the Isle of Wight",
+          "Today": "United Kingdom (sea)",
+          "Empires": "British Empire (South Africa)",
+          "Summary": "The troopship Mendi, carrying over 800 men of the South African Native Labour Corps to France, sank in fog after another ship hit it. More than 600 men of the Corps died. Most have no known grave and are named on the Hollybrook Memorial in Southampton.",
+          "LocationNote": "Approximate: about 11 nautical miles south of the southern tip of the Isle of Wight.",
+          "LocationBasis": "Placed by hand from the CWGC description: 11 nautical miles south of St Catherine's Point (50.5755 N, 1.2975 W)",
+          "Source1": "Commonwealth War Graves Commission, 'Let us die like brothers': remembering the Mendi",
+          "Source1Url": "https://admin.cwgc.org/our-work/news/let-us-die-like-brothers-remembering-the-mendi",
+          "Source2": "The National Archives (UK) blog, The sinking of SS Mendi: an avoidable tragedy",
+          "Source2Url": "https://blog.nationalarchives.gov.uk/sinking-ss-mendi-avoidable-tragedy/",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.2.0"
+         },
+         "geometry": {
+          "x": -1.2975,
+          "y": 50.392,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 33,
+          "PlaceId": "P33",
+          "Name": "Russia mobilizes",
+          "Label": "St Petersburg",
+          "Kind": "Joining the war",
+          "WhenText": "End of July 1914",
+          "Place1914": "St Petersburg (renamed Petrograd in August 1914), Russian Empire",
+          "Today": "Russia",
+          "Empires": "Russian Empire",
+          "Summary": "Russia mobilized its army at the end of July 1914 to back Serbia, and Germany declared war on Russia on 1 August. Russia mobilized 5.25 million men in 1914 and about 15 million by November 1917.",
+          "LocationNote": "The capital, where the mobilization was ordered.",
+          "LocationBasis": "Natural Earth populated places (public domain): St. Petersburg",
+          "Source1": "NZHistory (New Zealand Ministry for Culture and Heritage), The Russian Empire",
+          "Source1Url": "https://nzhistory.govt.nz/war/russian-empire-facts",
+          "Source2": "The National Archives (UK) blog, Timetable to mobilisation",
+          "Source2Url": "https://blog.nationalarchives.gov.uk/timetable-mobilisation/",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.2.0"
+         },
+         "geometry": {
+          "x": 30.31407,
+          "y": 59.94096,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 34,
+          "PlaceId": "P34",
+          "Name": "Revolt against labour conscription in Central Asia",
+          "Label": "Jizzakh",
+          "Kind": "Fighting",
+          "WhenText": "July 1916 to 1917",
+          "Place1914": "Jizzakh, Samarkand province, Turkestan (Russian Empire)",
+          "Today": "Uzbekistan",
+          "Empires": "Russian Empire",
+          "Summary": "In June 1916 the Tsar ordered men from Central Asia, until then free of military service, to be drafted to work behind the front. Revolts broke out across the region, among the largest at Jizzakh in July. They were crushed: in Semirechye more than 100,000 Kazakhs and Kyrgyz died, and many fled to China.",
+          "LocationNote": "Jizzakh, one of the largest uprisings; the revolts spread across Russian Central Asia.",
+          "LocationBasis": "Natural Earth populated places (public domain): Jizzax",
+          "Source1": "Alexander Morrison, Russian Turkestan and the First World War (Oxford University Research Archive)",
+          "Source1Url": "https://ora.ox.ac.uk/objects/uuid:b3b572cb-a1cb-4f88-ab9f-725afc303fe0/files/s5d86p1920",
+          "Source2": "Tatiana Kotyukova (introduction), The 1916 uprising in Turkestan: a collection of primary sources",
+          "Source2Url": "https://www.islamperspectives.org/rpi/the-1916-uprising-in-turkestan-a-collection-of-primary-sources",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.2.0"
+         },
+         "geometry": {
+          "x": 67.83001,
+          "y": 40.10038,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 35,
+          "PlaceId": "P35",
+          "Name": "Italy joins the Allies",
+          "Label": "Rome",
+          "Kind": "Joining the war",
+          "WhenText": "23 May 1915",
+          "Place1914": "Rome, Kingdom of Italy",
+          "Today": "Italy",
+          "Empires": "Italy, Austria-Hungary",
+          "Summary": "Italy had been allied to Germany and Austria-Hungary, but stayed neutral in 1914. In the secret Pact of London of 26 April 1915, Britain and France promised to support Italy taking frontier lands from Austria-Hungary. Italy declared war on Austria-Hungary on 23 May 1915.",
+          "LocationNote": "The capital.",
+          "LocationBasis": "Natural Earth populated places (public domain): Rome",
+          "Source1": "National WWI Museum and Memorial, Italy enters World War I",
+          "Source1Url": "https://www.theworldwar.org/explore/italy",
+          "Source2": "National Army Museum, First World War in Focus timeline: Italy declares war on Austria-Hungary",
+          "Source2Url": "https://ww1.nam.ac.uk/?p=197",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.2.0"
+         },
+         "geometry": {
+          "x": 12.48131,
+          "y": 41.8979,
           "spatialReference": {
            "wkid": 4326
           }
@@ -7073,7 +8032,7 @@
        "popupElements": [
         {
          "type": "text",
-         "text": "<p><b>{Kind}: {WhenText}</b></p><p>{Summary}</p><p><b>Empires involved:</b> {Empires}</p><p><b>In 1914:</b> {Place1914}. <b>Today:</b> {Today}.</p><p><i>The point marks {LocationNote}</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/more}</p>"
+         "text": "<p><b>{Kind}: {WhenText}</b></p><p>{Summary}</p><p><b>Empires involved:</b> {Empires}</p><p><b>In 1914:</b> {Place1914}. <b>Today:</b> {Today}.</p><p><i>Where the point is: {LocationNote}</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/more}</p>"
         }
        ],
        "showAttachments": false,

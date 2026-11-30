@@ -2,7 +2,7 @@
  "$schema": "../schema/lesson.schema.json",
  "formatVersion": "1.10",
  "id": "empires-and-mobilization-1914-1918",
- "contentVersion": "0.1.1",
+ "contentVersion": "0.1.2",
  "status": "draft",
  "updated": "2026-11-30",
  "reviewed": null,
@@ -29,7 +29,7 @@
    "width": 1200,
    "height": 675
   },
-  "about": "This map shows the world in 1914, colored by the empire that ruled each place, with 29 places and 16 routes from the First World War. Squares are countries joining the war, circles are fighting, and diamonds are people and places supporting the war. Lines show soldiers, workers and supplies on the move; they are simplified and join named places. Large places are named from the region bookmarks; zoom in for the rest. Every layer is on when the map opens, at the whole world.",
+  "about": "This map shows the world in 1914, colored by the empire that ruled each place, with 35 places and 19 routes from the First World War. Squares are countries joining the war, circles are fighting, and diamonds are people and places supporting the war. Lines show soldiers, workers and supplies on the move; they are simplified and join named places. Large places are named from the region bookmarks; zoom in for the rest. Every layer is on when the map opens, at the whole world.",
   "bookmarks": [
    "The world",
    "Europe and the Mediterranean",
@@ -43,12 +43,12 @@
   "layers": [
    {
     "name": "Places in the war",
-    "shows": "29 places: squares for countries joining the war, circles for fighting, diamonds for soldiers, workers, supplies and home fronts. The pop-up gives the date, a summary, the empires involved, the place in 1914 and today, what the point stands for, and the sources.",
+    "shows": "35 places: squares for countries joining the war, circles for fighting, diamonds for soldiers, workers, supplies and home fronts. The pop-up gives the date, a summary, the empires involved, the place in 1914 and today, what the point stands for, and the sources.",
     "source": "Compiled for this map from museum, archive and government history sources named in each pop-up, including the Imperial War Museums, The National Archives (UK), NZHistory and Chemins de mémoire."
    },
    {
     "name": "Routes: soldiers, workers and supplies (simplified)",
-    "shows": "16 routes: solid lines for soldiers, dashed lines for workers and a dash-dot line for supplies, each with an arrow at the end. The pop-up gives the dates, a summary, the empires involved, which stops are documented and the sources.",
+    "shows": "19 routes: solid lines for soldiers, dashed lines for workers and a dash-dot line for supplies, each with an arrow at the end. The pop-up gives the dates, a summary, the empires involved, which stops are documented and the sources.",
     "source": "Compiled for this map from the sources named in each pop-up; the lines are drawn for the map and are not ships' tracks."
    },
    {
@@ -61,22 +61,22 @@
  "knownIssues": [
   {
    "where": "Map and layers",
-   "note": "Test map in the GIS for Schools sandbox, titled LAB (map 0.3.0, data 0.1.0). The borders are the University of Minnesota's layer, used from its own service; the 1914 rulers were written for the map and are not yet checked by a historian.",
+   "note": "Test map in the GIS for Schools sandbox, titled LAB (map 0.4.0, data 0.2.0). The borders are the University of Minnesota's layer, used from its own service; the 1914 rulers were written for the map and are not yet checked by a historian.",
    "status": "open",
    "date": "2026-11-30",
    "studentVisible": false
   },
   {
    "where": "Coverage",
-   "note": "The map shows examples, not every contribution. It has no stories yet for Russia, Italy or South Africa, and most of its long routes are Allied ones. Question 6 asks students about this.",
+   "note": "The map shows examples, not every contribution. Data 0.2.0 added South Africa (German South West Africa, the Native Labour Corps, the SS Mendi), Russia (mobilization, workers from Turkestan, the 1916 revolt in Central Asia) and Italy; Russia, the largest army of the war, still has only three stories, and most of the long routes are Allied ones. Question 6 asks students about this.",
    "status": "open",
    "date": "2026-11-30",
    "studentVisible": false
   },
   {
    "where": "Pop-ups for the Egyptian Labour Corps and the first American troop ships",
-   "note": "Three facts rest on weaker sources and are being checked: the Egyptian Labour Corps in France (The Long, Long Trail), force used to recruit the Corps (a Georgetown project page and a journal abstract), and the first sailing from Hoboken on June 14, 1917 (The American Legion). See maps/data/ww1/SOURCES.md.",
-   "status": "open",
+   "note": "Fixed in data 0.2.0: the three facts that rested on weaker sources now rest on stronger ones. The Egyptian Labour Corps in France and the force used to recruit it come from Anderson's article in the International Journal of Middle East Studies (2017), read in full, and an Imperial War Museums film of 1917; the first American convoy now follows the US Navy's history: it sailed from New York on June 14, 1917. See maps/data/ww1/SOURCES.md.",
+   "status": "fixed",
    "date": "2026-11-30",
    "studentVisible": false
   },
@@ -264,7 +264,7 @@
     "answer": {
      "where": "Weihaiwei: about 95,500 Chinese workers for the British by the end of 1918, building ports, unloading ships and moving stores. Route: after Germany restarted unrestricted submarine warfare in 1917, later groups crossed the Pacific, went by train across Canada and on by ship. Mauritius: more than 1,500 men in Mesopotamia as drivers, dockworkers, carpenters and cooks. Seychelles: the Carrier Corps carried supplies in East Africa and lost 341 men. Egypt: 237,407 joined the Egyptian Labour Corps between March 1917 and June 1918. Martinique: soldiers, rum and sugar.",
      "accept": "(a) China: building ports, unloading ships and moving stores behind the Western Front; Mauritius: drivers, dockworkers, carpenters and cooks in Mesopotamia; the Seychelles: carrying supplies in East Africa; Egypt: labor in Palestine, Mesopotamia, France and elsewhere. (b) German submarines made the long sea route dangerous after Germany restarted unrestricted submarine warfare in 1917. (c) Rum and sugar (and soldiers).",
-     "text": "The Egyptian Labour Corps pop-up also says that as volunteers ran short, local officials used force to meet the quotas."
+     "text": "The Egyptian Labour Corps pop-up also says that as volunteers ran short, officials leaned on village headmen to meet recruiting targets, and that in 1918 a British adviser reported “pure compulsion”."
     }
    },
    {
@@ -341,7 +341,7 @@
     "answer": {
      "where": "The Gambia pop-up: In 1914: British colony and protectorate. The source layer calls this “Senegal”, but its outline is the Gambia. Routes: About this line, for example The stops are documented; the lines between them are drawn for the map.",
      "accept": "(a) Senegal; the source layer used the wrong name, and other names on old maps can be from a later date (for example Russian Federation, or Turkey for the Ottoman Empire), so a historical map has to be checked. (b) It tells you where people or supplies started and ended, the dates, and which stops are documented; it does not show the exact route, the ships, or how many people traveled. (c) Reasons: the Allies controlled the seas and blockaded Germany; the map's makers chose these examples; the Central Powers had fewer colonies and lost most of them early. Things to find out: how Germany, Austria-Hungary and the Ottoman Empire raised soldiers and workers, for example the Ottoman call-up or the askari in East Africa.",
-     "text": "The item description says the map has no stories yet for Russia, Italy or South Africa: a good prompt for what else students would add."
+     "text": "The item description says Russia, the largest army of the war, has only three stories: a good prompt for what else students would add."
     }
    }
   ],
@@ -366,12 +366,12 @@
  "discussion": [
   "Canada was automatically at war when Britain declared war. What does that tell you about what it meant to be part of an empire in 1914?",
   "More than 1.5 million men served in the Indian Army. Why do you think the First World War is often told as a European war?",
-  "The Egyptian Labour Corps pop-up says officials used force to meet quotas. What sources would you want to read to check that, and why might records of it be hard to find?",
+  "The Egyptian Labour Corps pop-up says that in 1918 a British adviser reported “pure compulsion” in recruiting. What sources would you want to read to check that, and why might records of it be hard to find?",
   "What would this map look like if it were made in 1918 by one of the empires? What might it leave out or add?"
  ],
  "differentiation": {
   "support": "Give students a table with the columns Place, Empire, Who went or what was sent, Where to, and Date, and do questions 1 and 2 together from the front.",
-  "stretch": "Choose one route and find out more from the source named in its pop-up. Then write the pop-up you would add for Russia, Italy or South Africa, with a source."
+  "stretch": "Choose one route and find out more from the source named in its pop-up. Then write the pop-up you would add for a country or colony the map leaves out, with a source."
  },
  "resources": [
   {
@@ -409,7 +409,7 @@
   }
  },
  "teacherNotes": {
-  "beforeClass": "The map opens on the whole world with every layer on. Names of places in the war appear when zoomed to a region, so each question starts from a bookmark. The map shows 29 places and 16 routes chosen from museum, archive and government sources: examples, not every contribution, and it has no stories yet for Russia, Italy or South Africa. Routes are simplified lines between named places, not ships' tracks. Measure in MapMaker gives miles. The lesson fits one 90-minute block or two shorter periods.",
+  "beforeClass": "The map opens on the whole world with every layer on. Names of places in the war appear when zoomed to a region, so each question starts from a bookmark. The map shows 35 places and 19 routes chosen from museum, archive and government sources: examples, not every contribution (Russia, the largest army of the war, has only three stories). Routes are simplified lines between named places, not ships' tracks. Measure in MapMaker gives miles. The lesson fits one 90-minute block or two shorter periods.",
   "misconceptions": [
    {
     "claim": "The First World War was fought only in Europe, by Europeans.",
