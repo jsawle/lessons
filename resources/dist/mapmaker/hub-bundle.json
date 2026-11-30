@@ -296,7 +296,7 @@
            "settings": {
             "cardId": "conx03g00",
             "schemaVersion": 2.1,
-            "markdown": "<style>.mml{font-family:\"Avenir Next\",Avenir,\"Segoe UI\",Helvetica,Arial,sans-serif;color:#141414;font-size:17px;line-height:1.6;max-width:72rem;margin:0 auto;padding:6px 0}.mml a{color:#145447;text-decoration:underline;text-underline-offset:.18em}.mml a:hover{color:#0E3D34}.mml a:focus-visible{outline:3px solid #1A6B5C;outline-offset:2px}.mml h1{font-size:2.4rem;line-height:1.15;font-weight:700;margin:.15em 0 .3em;color:#141414}.mml h2{display:inline-block;font-size:1.6rem;line-height:1.2;font-weight:700;margin:0 0 .6em;padding-bottom:.25em;border-bottom:3px solid #1A6B5C;color:#141414}.mml h3{font-size:1.15rem;line-height:1.3;font-weight:700;margin:1em 0 .35em;color:#141414}.mml p{margin:0 0 .7em}.mml ul,.mml ol{margin:0 0 .8em;padding-left:1.3em}.mml li{margin:0 0 .3em}.mml code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em}.mml-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.mml .mml-anchor{display:block;height:0;scroll-margin-top:96px}.mml-hero{background:#F3F3F3;border-top:4px solid #1A6B5C;border-radius:4px;padding:26px 24px 18px}.mml-crumbs{font-size:.95rem;color:#4A4A4A}.mml-summary{font-size:1.15rem;max-width:46rem}.mml-herogrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(16rem,22rem);gap:1.2em 2em;align-items:start}.mml-pic img{display:block;width:100%;height:auto;border:1px solid #D4D4D4;border-radius:4px;background:#fff}.mml .mml-piclink{display:block;text-decoration:none}.mml-pic p{font-size:.85rem;margin:.3em 0 0}@media (max-width:760px){.mml-herogrid{grid-template-columns:1fr}.mml-pic{max-width:22rem}}.mml .mml-facts{list-style:none;padding:0;margin:.4em 0 1em;display:flex;flex-wrap:wrap;gap:.4em 1.8em}.mml-facts li{display:flex;flex-direction:column;margin:0}.mml-k{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.07em;color:#4A4A4A;font-weight:700}.mml-v{font-weight:600}.mml-actions{display:flex;flex-wrap:wrap;gap:.6em;margin:.3em 0 .9em}.mml .mml-btn{display:inline-block;font-weight:600;line-height:1.25;padding:.65em 1em;border-radius:4px;border:2px solid #1A6B5C;background:#fff;color:#145447;text-decoration:none!important}.mml .mml-btn:hover{background:#E6F2EF;color:#0E3D34}.mml .mml-primary{background:#1A6B5C;border-color:#1A6B5C;color:#fff}.mml .mml-primary:hover{background:#145447;border-color:#145447;color:#fff}.mml-chip{display:inline-block;font-size:.8rem;font-weight:600;padding:.1em .6em;border-radius:999px;border:1px solid #D4D4D4;background:#fff}.mml-notice{background:#FDF2E6;border:1px solid #F2C48D;border-left:8px solid #C97A00;border-radius:4px;padding:.8em 1.1em;margin:0 0 1em;color:#141414}.mml .mml-std{list-style:none;padding:0;margin:0;display:inline}.mml .mml-std li{display:inline;margin:0}.mml .mml-std li+li::before{content:\" · \";color:#4A4A4A}.mml .mml-unit{display:block;font-size:1.65rem;line-height:1.2;font-weight:800;color:#0E3D34;margin:1.6em 0 .6em;padding:0 0 .3em .6em;border:0;border-left:8px solid #1A6B5C;border-bottom:2px solid #D4D4D4}.mml .mml-unit:first-child{margin-top:.4em}.mml-ans{border:1px solid #D4D4D4;border-radius:4px;padding:.85em 1.1em .5em;margin:0 0 .9em}.mml-ans h3{margin:0 0 .4em}.mml-ans .mml-k{margin-top:.5em}.mml-ok{background:#E8F4EA;color:#1F6B2B;border-color:#AED6B5}.mml-open{background:#FBEAE8;color:#A3261B;border-color:#F1B9B3}.mml-muted{color:#4A4A4A}.mml-prose{max-width:46rem}.mml-tablewrap{border:1px solid #D4D4D4;border-radius:4px;margin:0 0 1em}.mml table{border-collapse:collapse;width:100%;font-size:.96rem;margin:0}.mml th,.mml td{text-align:left;vertical-align:top;padding:.6em .8em;border-bottom:1px solid #D4D4D4;overflow-wrap:break-word;color:#141414}.mml th code{white-space:nowrap}.mml-ph{display:none}.mml thead th{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:#4A4A4A;background:#F3F3F3}.mml tr:last-child th,.mml tr:last-child td{border-bottom:0}.mml-cq{border:1px solid #D4D4D4;border-left:8px solid #1A6B5C;border-radius:4px;padding:1em 1.2em;margin:0 0 1em;background:#fff}.mml-exemplar{border:1px solid #D4D4D4;border-left:8px solid #35AC46;border-radius:4px;padding:.6em 1.2em;margin:0 0 1em;background:#fff}.mml-cq .mml-q{font-size:1.3rem;font-weight:700;line-height:1.35;margin:.2em 0 0}.mml .mml-qs{list-style:none;padding:0;margin:0 0 1em;counter-reset:mmlq}.mml-qs>li{counter-increment:mmlq;position:relative;border:1px solid #D4D4D4;border-radius:4px;padding:.85em 1.1em .5em 3.4em;margin:0 0 .9em}.mml-qs>li::before{content:counter(mmlq);position:absolute;left:.9em;top:.85em;width:1.9em;height:1.9em;line-height:1.9em;text-align:center;border-radius:50%;background:#1A6B5C;color:#fff;font-weight:700}.mml-qs h3{margin:.1em 0 .3em}.mml-tools{font-size:.95rem}.mml-core{background:#E6F2EF;color:#0E3D34;border-color:#9CCFC4}.mml-qs h3 .mml-chip{font-size:.75rem;vertical-align:middle;margin-left:.3em}.mml .mml-steps{margin:.2em 0 .7em;padding-left:1.4em;font-size:.97rem}.mml .mml-steps li{margin:0 0 .2em}.mml-sheet{border:1px solid #D4D4D4;border-radius:4px;padding:1.2em 1.4em .6em;max-width:46rem;box-shadow:0 1px 3px rgba(0,0,0,.06);background:#fff}.mml-sheet ol{padding-left:1.4em}.mml-sheet h4{font-size:1.05rem;line-height:1.3;font-weight:700;margin:1em 0 .3em;color:#141414}.mml-sheet .mml-tip{background:#F3F3F3;border-radius:4px;padding:.5em .75em}.mml-sheet .mml-sheetlabel{display:inline;font-weight:700;color:#145447;margin:0}.mml-sheet .mml-sheetsteps{margin:.1em 0 .4em;padding-left:1.4em}.mml-sheet .mml-sheetsteps li{margin:0}.mml-blank{display:inline-block;min-width:6em;border-bottom:1px solid #4A4A4A}.mml .mml-words{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.45em}.mml-words li{border:1px solid #D4D4D4;border-radius:4px;padding:.1em .6em;font-weight:600;margin:0}.mml .mml-cards{list-style:none;padding:0;margin:0 0 1em;display:flex;flex-wrap:wrap;gap:1em}.mml-cards>li{flex:1 1 15rem;min-width:0;margin:0}.mml .mml-cards a{display:block;height:100%;border:1px solid #D4D4D4;border-top:4px solid #1A6B5C;border-radius:4px;padding:.9em 1em;text-decoration:none!important;color:#141414}.mml .mml-cards a:hover{box-shadow:0 4px 14px rgba(0,0,0,.12)}.mml-card-title{display:block;font-weight:700;font-size:1.05rem;color:#145447;text-decoration:underline}.mml-card-text{display:block;color:#4A4A4A;font-size:.95rem}.mml .mml-lessons{list-style:none;padding:0;margin:0 0 1.4em;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em}.mml-lessons>li{display:flex;flex-direction:column;min-height:16rem;border:1px solid #D4D4D4;border-top:4px solid #1A6B5C;border-radius:4px;padding:.9em 1.1em .9em;margin:0;background:#fff;transition:transform .2s ease,box-shadow .2s ease,border-top-width .2s ease}.mml-lessons>li:hover,.mml-lessons>li:focus-within{transform:translateY(-4px);box-shadow:0 8px 22px rgba(0,0,0,.14);border-top-width:8px}.mml-lessons>li:hover h3 a,.mml-lessons>li:focus-within h3 a{color:#0E3D34}.mml .mml-lessons h3{display:block;border:0;font-size:1.3rem;line-height:1.25;font-weight:800;margin:.1em 0 .35em;padding:0}.mml .mml-lessons h3 a{text-decoration:none}.mml .mml-lessons h3 a:hover,.mml .mml-lessons h3 a:focus-visible{text-decoration:underline}.mml-lessons .mml-sum{flex:1;margin-bottom:.4em}@media (max-width:900px){.mml .mml-lessons{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.mml .mml-lessons{grid-template-columns:1fr}.mml-lessons>li{min-height:0}}@media (prefers-reduced-motion:reduce){.mml-lessons>li{transition:none}.mml-lessons>li:hover{transform:none}}.mml-foot{background:#0E3D34;color:#fff;border-radius:4px;padding:20px 24px 16px;font-size:.92rem}.mml.mml-foot p{color:#fff}.mml.mml-foot a{color:#fff}.mml.mml-foot h2{display:block;color:#fff;font-size:1.05rem;border:0;padding:0;margin:0 0 .5em}.mml-foot .mml-tablewrap{border-color:#4E8A7E;max-width:32rem}.mml.mml-foot table,.mml.mml-foot tr,.mml.mml-foot th,.mml.mml-foot td{background:#0E3D34!important;color:#fff!important}.mml.mml-foot th,.mml.mml-foot td{border-bottom:1px solid #4E8A7E;padding:.3em .6em}.mml.mml-foot thead th{background:#082A23!important;color:#fff!important}@media (max-width:640px){.mml h1{font-size:1.9rem}.mml-hero{padding:20px 16px 14px}.mml .mml-qs>li{padding-left:3em}.mml-foot{padding:16px}.mml table,.mml tbody,.mml tr,.mml th,.mml td{display:block;width:auto}.mml thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.mml tr{border-bottom:1px solid #D4D4D4;padding:.45em 0}.mml tr:last-child{border-bottom:0}.mml th,.mml td{border:0;padding:.2em .8em}.mml-ph{display:inline;font-weight:700}}@media print{.mml-actions,.mml-foot{display:none}}</style><div class=\"mml mml-hero\"><h1>MapMaker lessons: World History</h1><p class=\"mml-summary\">Lessons that teach World History with National Geographic MapMaker maps, arranged by topic in the order most courses teach them. Each one pairs a map with an inquiry, a Word student sheet in English, and a separate teacher page with the answers.</p><p><span class=\"mml-muted\">4 lessons · World History · no account or login needed</span></p></div>"
+            "markdown": "<style>.mml{font-family:\"Avenir Next\",Avenir,\"Segoe UI\",Helvetica,Arial,sans-serif;color:#141414;font-size:17px;line-height:1.6;max-width:72rem;margin:0 auto;padding:6px 0}.mml a{color:#145447;text-decoration:underline;text-underline-offset:.18em}.mml a:hover{color:#0E3D34}.mml a:focus-visible{outline:3px solid #1A6B5C;outline-offset:2px}.mml h1{font-size:2.4rem;line-height:1.15;font-weight:700;margin:.15em 0 .3em;color:#141414}.mml h2{display:inline-block;font-size:1.6rem;line-height:1.2;font-weight:700;margin:0 0 .6em;padding-bottom:.25em;border-bottom:3px solid #1A6B5C;color:#141414}.mml h3{font-size:1.15rem;line-height:1.3;font-weight:700;margin:1em 0 .35em;color:#141414}.mml p{margin:0 0 .7em}.mml ul,.mml ol{margin:0 0 .8em;padding-left:1.3em}.mml li{margin:0 0 .3em}.mml code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em}.mml-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.mml .mml-anchor{display:block;height:0;scroll-margin-top:96px}.mml-hero{background:#F3F3F3;border-top:4px solid #1A6B5C;border-radius:4px;padding:26px 24px 18px}.mml-crumbs{font-size:.95rem;color:#4A4A4A}.mml-summary{font-size:1.15rem;max-width:46rem}.mml-herogrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(16rem,22rem);gap:1.2em 2em;align-items:start}.mml-pic img{display:block;width:100%;height:auto;border:1px solid #D4D4D4;border-radius:4px;background:#fff}.mml .mml-piclink{display:block;text-decoration:none}.mml-pic p{font-size:.85rem;margin:.3em 0 0}@media (max-width:760px){.mml-herogrid{grid-template-columns:1fr}.mml-pic{max-width:22rem}}.mml .mml-facts{list-style:none;padding:0;margin:.4em 0 1em;display:flex;flex-wrap:wrap;gap:.4em 1.8em}.mml-facts li{display:flex;flex-direction:column;margin:0}.mml-k{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.07em;color:#4A4A4A;font-weight:700}.mml-v{font-weight:600}.mml-actions{display:flex;flex-wrap:wrap;gap:.6em;margin:.3em 0 .9em}.mml .mml-btn{display:inline-block;font-weight:600;line-height:1.25;padding:.65em 1em;border-radius:4px;border:2px solid #1A6B5C;background:#fff;color:#145447;text-decoration:none!important}.mml .mml-btn:hover{background:#E6F2EF;color:#0E3D34}.mml .mml-primary{background:#1A6B5C;border-color:#1A6B5C;color:#fff}.mml .mml-primary:hover{background:#145447;border-color:#145447;color:#fff}.mml-chip{display:inline-block;font-size:.8rem;font-weight:600;padding:.1em .6em;border-radius:999px;border:1px solid #D4D4D4;background:#fff}.mml-notice{background:#FDF2E6;border:1px solid #F2C48D;border-left:8px solid #C97A00;border-radius:4px;padding:.8em 1.1em;margin:0 0 1em;color:#141414}.mml .mml-std{list-style:none;padding:0;margin:0;display:inline}.mml .mml-std li{display:inline;margin:0}.mml .mml-std li+li::before{content:\" · \";color:#4A4A4A}.mml .mml-unit{display:block;font-size:1.65rem;line-height:1.2;font-weight:800;color:#0E3D34;margin:1.6em 0 .6em;padding:0 0 .3em .6em;border:0;border-left:8px solid #1A6B5C;border-bottom:2px solid #D4D4D4}.mml .mml-unit:first-child{margin-top:.4em}.mml-ans{border:1px solid #D4D4D4;border-radius:4px;padding:.85em 1.1em .5em;margin:0 0 .9em}.mml-ans h3{margin:0 0 .4em}.mml-ans .mml-k{margin-top:.5em}.mml-ok{background:#E8F4EA;color:#1F6B2B;border-color:#AED6B5}.mml-open{background:#FBEAE8;color:#A3261B;border-color:#F1B9B3}.mml-muted{color:#4A4A4A}.mml-prose{max-width:46rem}.mml-tablewrap{border:1px solid #D4D4D4;border-radius:4px;margin:0 0 1em}.mml table{border-collapse:collapse;width:100%;font-size:.96rem;margin:0}.mml th,.mml td{text-align:left;vertical-align:top;padding:.6em .8em;border-bottom:1px solid #D4D4D4;overflow-wrap:break-word;color:#141414}.mml th code{white-space:nowrap}.mml-ph{display:none}.mml thead th{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:#4A4A4A;background:#F3F3F3}.mml tr:last-child th,.mml tr:last-child td{border-bottom:0}.mml-cq{border:1px solid #D4D4D4;border-left:8px solid #1A6B5C;border-radius:4px;padding:1em 1.2em;margin:0 0 1em;background:#fff}.mml-exemplar{border:1px solid #D4D4D4;border-left:8px solid #35AC46;border-radius:4px;padding:.6em 1.2em;margin:0 0 1em;background:#fff}.mml-cq .mml-q{font-size:1.3rem;font-weight:700;line-height:1.35;margin:.2em 0 0}.mml .mml-qs{list-style:none;padding:0;margin:0 0 1em;counter-reset:mmlq}.mml-qs>li{counter-increment:mmlq;position:relative;border:1px solid #D4D4D4;border-radius:4px;padding:.85em 1.1em .5em 3.4em;margin:0 0 .9em}.mml-qs>li::before{content:counter(mmlq);position:absolute;left:.9em;top:.85em;width:1.9em;height:1.9em;line-height:1.9em;text-align:center;border-radius:50%;background:#1A6B5C;color:#fff;font-weight:700}.mml-qs h3{margin:.1em 0 .3em}.mml-tools{font-size:.95rem}.mml-core{background:#E6F2EF;color:#0E3D34;border-color:#9CCFC4}.mml-qs h3 .mml-chip{font-size:.75rem;vertical-align:middle;margin-left:.3em}.mml .mml-steps{margin:.2em 0 .7em;padding-left:1.4em;font-size:.97rem}.mml .mml-steps li{margin:0 0 .2em}.mml-sheet{border:1px solid #D4D4D4;border-radius:4px;padding:1.2em 1.4em .6em;max-width:46rem;box-shadow:0 1px 3px rgba(0,0,0,.06);background:#fff}.mml-sheet ol{padding-left:1.4em}.mml-sheet h4{font-size:1.05rem;line-height:1.3;font-weight:700;margin:1em 0 .3em;color:#141414}.mml-sheet .mml-tip{background:#F3F3F3;border-radius:4px;padding:.5em .75em}.mml-sheet .mml-sheetlabel{display:inline;font-weight:700;color:#145447;margin:0}.mml-sheet .mml-sheetsteps{margin:.1em 0 .4em;padding-left:1.4em}.mml-sheet .mml-sheetsteps li{margin:0}.mml-blank{display:inline-block;min-width:6em;border-bottom:1px solid #4A4A4A}.mml .mml-words{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.45em}.mml-words li{border:1px solid #D4D4D4;border-radius:4px;padding:.1em .6em;font-weight:600;margin:0}.mml .mml-cards{list-style:none;padding:0;margin:0 0 1em;display:flex;flex-wrap:wrap;gap:1em}.mml-cards>li{flex:1 1 15rem;min-width:0;margin:0}.mml .mml-cards a{display:block;height:100%;border:1px solid #D4D4D4;border-top:4px solid #1A6B5C;border-radius:4px;padding:.9em 1em;text-decoration:none!important;color:#141414}.mml .mml-cards a:hover{box-shadow:0 4px 14px rgba(0,0,0,.12)}.mml-card-title{display:block;font-weight:700;font-size:1.05rem;color:#145447;text-decoration:underline}.mml-card-text{display:block;color:#4A4A4A;font-size:.95rem}.mml .mml-lessons{list-style:none;padding:0;margin:0 0 1.4em;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em}.mml-lessons>li{display:flex;flex-direction:column;min-height:16rem;border:1px solid #D4D4D4;border-top:4px solid #1A6B5C;border-radius:4px;padding:.9em 1.1em .9em;margin:0;background:#fff;transition:transform .2s ease,box-shadow .2s ease,border-top-width .2s ease}.mml-lessons>li:hover,.mml-lessons>li:focus-within{transform:translateY(-4px);box-shadow:0 8px 22px rgba(0,0,0,.14);border-top-width:8px}.mml-lessons>li:hover h3 a,.mml-lessons>li:focus-within h3 a{color:#0E3D34}.mml .mml-lessons h3{display:block;border:0;font-size:1.3rem;line-height:1.25;font-weight:800;margin:.1em 0 .35em;padding:0}.mml .mml-lessons h3 a{text-decoration:none}.mml .mml-lessons h3 a:hover,.mml .mml-lessons h3 a:focus-visible{text-decoration:underline}.mml-lessons .mml-sum{flex:1;margin-bottom:.4em}@media (max-width:900px){.mml .mml-lessons{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.mml .mml-lessons{grid-template-columns:1fr}.mml-lessons>li{min-height:0}}@media (prefers-reduced-motion:reduce){.mml-lessons>li{transition:none}.mml-lessons>li:hover{transform:none}}.mml-foot{background:#0E3D34;color:#fff;border-radius:4px;padding:20px 24px 16px;font-size:.92rem}.mml.mml-foot p{color:#fff}.mml.mml-foot a{color:#fff}.mml.mml-foot h2{display:block;color:#fff;font-size:1.05rem;border:0;padding:0;margin:0 0 .5em}.mml-foot .mml-tablewrap{border-color:#4E8A7E;max-width:32rem}.mml.mml-foot table,.mml.mml-foot tr,.mml.mml-foot th,.mml.mml-foot td{background:#0E3D34!important;color:#fff!important}.mml.mml-foot th,.mml.mml-foot td{border-bottom:1px solid #4E8A7E;padding:.3em .6em}.mml.mml-foot thead th{background:#082A23!important;color:#fff!important}@media (max-width:640px){.mml h1{font-size:1.9rem}.mml-hero{padding:20px 16px 14px}.mml .mml-qs>li{padding-left:3em}.mml-foot{padding:16px}.mml table,.mml tbody,.mml tr,.mml th,.mml td{display:block;width:auto}.mml thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.mml tr{border-bottom:1px solid #D4D4D4;padding:.45em 0}.mml tr:last-child{border-bottom:0}.mml th,.mml td{border:0;padding:.2em .8em}.mml-ph{display:inline;font-weight:700}}@media print{.mml-actions,.mml-foot{display:none}}</style><div class=\"mml mml-hero\"><h1>MapMaker lessons: World History</h1><p class=\"mml-summary\">Lessons that teach World History with National Geographic MapMaker maps, arranged by topic in the order most courses teach them. Each one pairs a map with an inquiry, a Word student sheet in English, and a separate teacher page with the answers.</p><p><span class=\"mml-muted\">5 lessons · World History · no account or login needed</span></p></div>"
            }
           },
           "width": 12
@@ -336,7 +336,7 @@
            "settings": {
             "cardId": "coxwlsf00",
             "schemaVersion": 2.1,
-            "markdown": "<div class=\"mml\"><h2 class=\"mml-unit\">The First World War and the peace</h2><ul class=\"mml-lessons\"><li><h3><a href=\"/pages/first-world-war-in-africa\">A World War: Fighting in Africa, 1914–1918</a></h3><p class=\"mml-muted\">Grade 9-10 · About 65 minutes over two class periods: questions 1 to 3, then 4 to 6 and the big question · also fits: Industrialization and imperialism</p><p class=\"mml-sum\">Most maps of the First World War stop at Europe. This one doesn&#39;t. Students read who ruled each part of Africa in 1914, follow the fighting from Togoland in August 1914 to a German surrender in Northern Rhodesia two weeks after the Armistice, and find four risings against colonial rule.</p></li><li><h3><a href=\"/pages/europe-redrawn-1914-1924\">Europe Redrawn, 1914–1924</a></h3><p class=\"mml-muted\">Grade 9-10 · About 65 minutes over two class periods: questions 1 to 4, then 5, 6 and the big question · also fits: Between the wars</p><p class=\"mml-sum\">Move a time slider from the empires of 1914 to the new countries of 1924. Each time a border moves, the land that changed hands is hatched for a year: students click it to read who lost it, who gained it and when, then match the dates to the peace treaties.</p></li><li><h3><a href=\"/pages/western-front-1914-1918\">Stalemate and Breakthrough: The Western Front, 1914–1918</a></h3><p class=\"mml-muted\">Grade 9-10 · About 65 minutes over two class periods: questions 1 to 3, then 4 to 6 and the big question</p><p class=\"mml-sum\">Step a time slider month by month through the First World War and watch the Western Front: fast-moving in 1914, almost still for three years, then breaking open in 1918. Students measure how close the front came to Paris at five dates and explain what changed.</p></li><li><h3><a href=\"/pages/somme-1916-trench-map\">The Somme, 1916: Reading a Trench Map</a></h3><p class=\"mml-muted\">Grade 9-10 · About 60 minutes over two class periods: questions 1 to 3, then 4 to 6 and the big question</p><p class=\"mml-sum\">A British map printed in December 1916 and sold to the public marks the front line on four dates of the Battle of the Somme. Students measure how far the British advanced along one road in nearly five months, find Delville Wood, compare the battlefield with today&#39;s map, and ask what the map&#39;s makers chose to show.</p></li></ul></div>"
+            "markdown": "<div class=\"mml\"><h2 class=\"mml-unit\">The First World War and the peace</h2><ul class=\"mml-lessons\"><li><h3><a href=\"/pages/first-world-war-in-africa\">A World War: Fighting in Africa, 1914–1918</a></h3><p class=\"mml-muted\">Grade 9-10 · About 65 minutes over two class periods: questions 1 to 3, then 4 to 6 and the big question · also fits: Industrialization and imperialism</p><p class=\"mml-sum\">Most maps of the First World War stop at Europe. This one doesn&#39;t. Students read who ruled each part of Africa in 1914, follow the fighting from Togoland in August 1914 to a German surrender in Northern Rhodesia two weeks after the Armistice, and find four risings against colonial rule.</p></li><li><h3><a href=\"/pages/empires-and-mobilization-1914-1918\">Empires at War: Mobilizing the World, 1914–1918</a></h3><p class=\"mml-muted\">Grade 9-10 · About 75 minutes over two class periods: questions 1 to 3, then 4 to 6 and the big question · also fits: Industrialization and imperialism</p><p class=\"mml-sum\">The First World War began with a murder in Sarajevo, but within months it was being fought in the Pacific, China, Africa and the South Atlantic. Students read who ruled the world in 1914, follow soldiers, workers and supplies from India, China, Africa, the Caribbean, the Pacific and the Americas, compare home fronts on both sides, and question what a map of routes can show.</p></li><li><h3><a href=\"/pages/europe-redrawn-1914-1924\">Europe Redrawn, 1914–1924</a></h3><p class=\"mml-muted\">Grade 9-10 · About 65 minutes over two class periods: questions 1 to 4, then 5, 6 and the big question · also fits: Between the wars</p><p class=\"mml-sum\">Move a time slider from the empires of 1914 to the new countries of 1924. Each time a border moves, the land that changed hands is hatched for a year: students click it to read who lost it, who gained it and when, then match the dates to the peace treaties.</p></li><li><h3><a href=\"/pages/western-front-1914-1918\">Stalemate and Breakthrough: The Western Front, 1914–1918</a></h3><p class=\"mml-muted\">Grade 9-10 · About 65 minutes over two class periods: questions 1 to 3, then 4 to 6 and the big question</p><p class=\"mml-sum\">Step a time slider month by month through the First World War and watch the Western Front: fast-moving in 1914, almost still for three years, then breaking open in 1918. Students measure how close the front came to Paris at five dates and explain what changed.</p></li><li><h3><a href=\"/pages/somme-1916-trench-map\">The Somme, 1916: Reading a Trench Map</a></h3><p class=\"mml-muted\">Grade 9-10 · About 60 minutes over two class periods: questions 1 to 3, then 4 to 6 and the big question</p><p class=\"mml-sum\">A British map printed in December 1916 and sold to the public marks the front line on four dates of the Battle of the Somme. Students measure how far the British advanced along one road in nearly five months, find Delville Wood, compare the battlefield with today&#39;s map, and ask what the map&#39;s makers chose to show.</p></li></ul></div>"
            }
           },
           "width": 12
@@ -7597,6 +7597,464 @@
    }
   },
   {
+   "slug": "empires-and-mobilization-1914-1918",
+   "kind": "lesson",
+   "lessonId": "empires-and-mobilization-1914-1918",
+   "title": "Empires at War: Mobilizing the World, 1914–1918",
+   "summary": "The First World War began with a murder in Sarajevo, but within months it was being fought in the Pacific, China, Africa and the South Atlantic. Students read who ruled the world in 1914, follow soldiers, workers and supplies from India, China, Africa, the Caribbean, the Pacific and the Americas, compare home fronts on both sides, and question what a map of routes can show.",
+   "tags": [
+    "MapMaker",
+    "Lesson",
+    "World History",
+    "Grade 9-10",
+    "The First World War and the peace"
+   ],
+   "courses": [
+    "World History"
+   ],
+   "contentVersion": "0.1.2",
+   "layout": {
+    "sections": [
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c7m5asa00",
+            "schemaVersion": 2.1,
+            "markdown": "<style>.mml{font-family:\"Avenir Next\",Avenir,\"Segoe UI\",Helvetica,Arial,sans-serif;color:#141414;font-size:17px;line-height:1.6;max-width:72rem;margin:0 auto;padding:6px 0}.mml a{color:#145447;text-decoration:underline;text-underline-offset:.18em}.mml a:hover{color:#0E3D34}.mml a:focus-visible{outline:3px solid #1A6B5C;outline-offset:2px}.mml h1{font-size:2.4rem;line-height:1.15;font-weight:700;margin:.15em 0 .3em;color:#141414}.mml h2{display:inline-block;font-size:1.6rem;line-height:1.2;font-weight:700;margin:0 0 .6em;padding-bottom:.25em;border-bottom:3px solid #1A6B5C;color:#141414}.mml h3{font-size:1.15rem;line-height:1.3;font-weight:700;margin:1em 0 .35em;color:#141414}.mml p{margin:0 0 .7em}.mml ul,.mml ol{margin:0 0 .8em;padding-left:1.3em}.mml li{margin:0 0 .3em}.mml code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em}.mml-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.mml .mml-anchor{display:block;height:0;scroll-margin-top:96px}.mml-hero{background:#F3F3F3;border-top:4px solid #1A6B5C;border-radius:4px;padding:26px 24px 18px}.mml-crumbs{font-size:.95rem;color:#4A4A4A}.mml-summary{font-size:1.15rem;max-width:46rem}.mml-herogrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(16rem,22rem);gap:1.2em 2em;align-items:start}.mml-pic img{display:block;width:100%;height:auto;border:1px solid #D4D4D4;border-radius:4px;background:#fff}.mml .mml-piclink{display:block;text-decoration:none}.mml-pic p{font-size:.85rem;margin:.3em 0 0}@media (max-width:760px){.mml-herogrid{grid-template-columns:1fr}.mml-pic{max-width:22rem}}.mml .mml-facts{list-style:none;padding:0;margin:.4em 0 1em;display:flex;flex-wrap:wrap;gap:.4em 1.8em}.mml-facts li{display:flex;flex-direction:column;margin:0}.mml-k{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.07em;color:#4A4A4A;font-weight:700}.mml-v{font-weight:600}.mml-actions{display:flex;flex-wrap:wrap;gap:.6em;margin:.3em 0 .9em}.mml .mml-btn{display:inline-block;font-weight:600;line-height:1.25;padding:.65em 1em;border-radius:4px;border:2px solid #1A6B5C;background:#fff;color:#145447;text-decoration:none!important}.mml .mml-btn:hover{background:#E6F2EF;color:#0E3D34}.mml .mml-primary{background:#1A6B5C;border-color:#1A6B5C;color:#fff}.mml .mml-primary:hover{background:#145447;border-color:#145447;color:#fff}.mml-chip{display:inline-block;font-size:.8rem;font-weight:600;padding:.1em .6em;border-radius:999px;border:1px solid #D4D4D4;background:#fff}.mml-notice{background:#FDF2E6;border:1px solid #F2C48D;border-left:8px solid #C97A00;border-radius:4px;padding:.8em 1.1em;margin:0 0 1em;color:#141414}.mml .mml-std{list-style:none;padding:0;margin:0;display:inline}.mml .mml-std li{display:inline;margin:0}.mml .mml-std li+li::before{content:\" · \";color:#4A4A4A}.mml .mml-unit{display:block;font-size:1.65rem;line-height:1.2;font-weight:800;color:#0E3D34;margin:1.6em 0 .6em;padding:0 0 .3em .6em;border:0;border-left:8px solid #1A6B5C;border-bottom:2px solid #D4D4D4}.mml .mml-unit:first-child{margin-top:.4em}.mml-ans{border:1px solid #D4D4D4;border-radius:4px;padding:.85em 1.1em .5em;margin:0 0 .9em}.mml-ans h3{margin:0 0 .4em}.mml-ans .mml-k{margin-top:.5em}.mml-ok{background:#E8F4EA;color:#1F6B2B;border-color:#AED6B5}.mml-open{background:#FBEAE8;color:#A3261B;border-color:#F1B9B3}.mml-muted{color:#4A4A4A}.mml-prose{max-width:46rem}.mml-tablewrap{border:1px solid #D4D4D4;border-radius:4px;margin:0 0 1em}.mml table{border-collapse:collapse;width:100%;font-size:.96rem;margin:0}.mml th,.mml td{text-align:left;vertical-align:top;padding:.6em .8em;border-bottom:1px solid #D4D4D4;overflow-wrap:break-word;color:#141414}.mml th code{white-space:nowrap}.mml-ph{display:none}.mml thead th{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:#4A4A4A;background:#F3F3F3}.mml tr:last-child th,.mml tr:last-child td{border-bottom:0}.mml-cq{border:1px solid #D4D4D4;border-left:8px solid #1A6B5C;border-radius:4px;padding:1em 1.2em;margin:0 0 1em;background:#fff}.mml-exemplar{border:1px solid #D4D4D4;border-left:8px solid #35AC46;border-radius:4px;padding:.6em 1.2em;margin:0 0 1em;background:#fff}.mml-cq .mml-q{font-size:1.3rem;font-weight:700;line-height:1.35;margin:.2em 0 0}.mml .mml-qs{list-style:none;padding:0;margin:0 0 1em;counter-reset:mmlq}.mml-qs>li{counter-increment:mmlq;position:relative;border:1px solid #D4D4D4;border-radius:4px;padding:.85em 1.1em .5em 3.4em;margin:0 0 .9em}.mml-qs>li::before{content:counter(mmlq);position:absolute;left:.9em;top:.85em;width:1.9em;height:1.9em;line-height:1.9em;text-align:center;border-radius:50%;background:#1A6B5C;color:#fff;font-weight:700}.mml-qs h3{margin:.1em 0 .3em}.mml-tools{font-size:.95rem}.mml-core{background:#E6F2EF;color:#0E3D34;border-color:#9CCFC4}.mml-qs h3 .mml-chip{font-size:.75rem;vertical-align:middle;margin-left:.3em}.mml .mml-steps{margin:.2em 0 .7em;padding-left:1.4em;font-size:.97rem}.mml .mml-steps li{margin:0 0 .2em}.mml-sheet{border:1px solid #D4D4D4;border-radius:4px;padding:1.2em 1.4em .6em;max-width:46rem;box-shadow:0 1px 3px rgba(0,0,0,.06);background:#fff}.mml-sheet ol{padding-left:1.4em}.mml-sheet h4{font-size:1.05rem;line-height:1.3;font-weight:700;margin:1em 0 .3em;color:#141414}.mml-sheet .mml-tip{background:#F3F3F3;border-radius:4px;padding:.5em .75em}.mml-sheet .mml-sheetlabel{display:inline;font-weight:700;color:#145447;margin:0}.mml-sheet .mml-sheetsteps{margin:.1em 0 .4em;padding-left:1.4em}.mml-sheet .mml-sheetsteps li{margin:0}.mml-blank{display:inline-block;min-width:6em;border-bottom:1px solid #4A4A4A}.mml .mml-words{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.45em}.mml-words li{border:1px solid #D4D4D4;border-radius:4px;padding:.1em .6em;font-weight:600;margin:0}.mml .mml-cards{list-style:none;padding:0;margin:0 0 1em;display:flex;flex-wrap:wrap;gap:1em}.mml-cards>li{flex:1 1 15rem;min-width:0;margin:0}.mml .mml-cards a{display:block;height:100%;border:1px solid #D4D4D4;border-top:4px solid #1A6B5C;border-radius:4px;padding:.9em 1em;text-decoration:none!important;color:#141414}.mml .mml-cards a:hover{box-shadow:0 4px 14px rgba(0,0,0,.12)}.mml-card-title{display:block;font-weight:700;font-size:1.05rem;color:#145447;text-decoration:underline}.mml-card-text{display:block;color:#4A4A4A;font-size:.95rem}.mml .mml-lessons{list-style:none;padding:0;margin:0 0 1.4em;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em}.mml-lessons>li{display:flex;flex-direction:column;min-height:16rem;border:1px solid #D4D4D4;border-top:4px solid #1A6B5C;border-radius:4px;padding:.9em 1.1em .9em;margin:0;background:#fff;transition:transform .2s ease,box-shadow .2s ease,border-top-width .2s ease}.mml-lessons>li:hover,.mml-lessons>li:focus-within{transform:translateY(-4px);box-shadow:0 8px 22px rgba(0,0,0,.14);border-top-width:8px}.mml-lessons>li:hover h3 a,.mml-lessons>li:focus-within h3 a{color:#0E3D34}.mml .mml-lessons h3{display:block;border:0;font-size:1.3rem;line-height:1.25;font-weight:800;margin:.1em 0 .35em;padding:0}.mml .mml-lessons h3 a{text-decoration:none}.mml .mml-lessons h3 a:hover,.mml .mml-lessons h3 a:focus-visible{text-decoration:underline}.mml-lessons .mml-sum{flex:1;margin-bottom:.4em}@media (max-width:900px){.mml .mml-lessons{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.mml .mml-lessons{grid-template-columns:1fr}.mml-lessons>li{min-height:0}}@media (prefers-reduced-motion:reduce){.mml-lessons>li{transition:none}.mml-lessons>li:hover{transform:none}}.mml-foot{background:#0E3D34;color:#fff;border-radius:4px;padding:20px 24px 16px;font-size:.92rem}.mml.mml-foot p{color:#fff}.mml.mml-foot a{color:#fff}.mml.mml-foot h2{display:block;color:#fff;font-size:1.05rem;border:0;padding:0;margin:0 0 .5em}.mml-foot .mml-tablewrap{border-color:#4E8A7E;max-width:32rem}.mml.mml-foot table,.mml.mml-foot tr,.mml.mml-foot th,.mml.mml-foot td{background:#0E3D34!important;color:#fff!important}.mml.mml-foot th,.mml.mml-foot td{border-bottom:1px solid #4E8A7E;padding:.3em .6em}.mml.mml-foot thead th{background:#082A23!important;color:#fff!important}@media (max-width:640px){.mml h1{font-size:1.9rem}.mml-hero{padding:20px 16px 14px}.mml .mml-qs>li{padding-left:3em}.mml-foot{padding:16px}.mml table,.mml tbody,.mml tr,.mml th,.mml td{display:block;width:auto}.mml thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.mml tr{border-bottom:1px solid #D4D4D4;padding:.45em 0}.mml tr:last-child{border-bottom:0}.mml th,.mml td{border:0;padding:.2em .8em}.mml-ph{display:inline;font-weight:700}}@media print{.mml-actions,.mml-foot{display:none}}@font-face{font-family:\"MML Roboto\";font-style:normal;font-weight:700;font-display:swap;src:url(https://jsawle.github.io/lessons/resources/assets/fonts/roboto-latin-700-normal.woff2) format(\"woff2\")}.mml .mml-gc{display:inline-flex;align-items:center;gap:.5em;padding:.3em 1em .3em .45em;font-family:\"MML Roboto\",Roboto,Arial,sans-serif;font-weight:700}.mml .mml-gc img{display:block;flex:none;width:32px;height:32px;border:0;margin:0}.mml .mml-gc:hover img{filter:brightness(.8)}</style><div class=\"mml mml-hero\"><p class=\"mml-crumbs\"><a href=\"/pages/world-history-lessons\">Lessons</a> › World History › The First World War and the peace</p><h1>Empires at War: Mobilizing the World, 1914–1918</h1><div class=\"mml-herogrid\"><div><p class=\"mml-summary\">The First World War began with a murder in Sarajevo, but within months it was being fought in the Pacific, China, Africa and the South Atlantic. Students read who ruled the world in 1914, follow soldiers, workers and supplies from India, China, Africa, the Caribbean, the Pacific and the Americas, compare home fronts on both sides, and question what a map of routes can show.</p><ul class=\"mml-facts\"><li><span class=\"mml-k\">Grade</span><span class=\"mml-v\">9-10</span></li><li><span class=\"mml-k\">Time</span><span class=\"mml-v\">About 75 minutes over two class periods: questions 1 to 3, then 4 to 6 and the big question</span></li><li><span class=\"mml-k\">Topic</span><span class=\"mml-v\">The First World War and the peace <span class=\"mml-muted\">(also fits: Industrialization and imperialism)</span></span></li><li><span class=\"mml-k\">Student login</span><span class=\"mml-v\">Not needed to explore the map</span></li><li><span class=\"mml-k\">Standards</span><span class=\"mml-v\"><ul class=\"mml-std\"><li><code>C3 D2.His.1.9-12</code></li><li><code>C3 D2.His.10.9-12</code></li><li><code>CA HSS-10.5.2</code></li><li><code>CA HSS-10.5.4</code></li><li><code>AP World KC-6.2.IV.A.i</code></li><li><code>NY 10.5a</code></li></ul></span></li></ul><p class=\"mml-actions\"><a class=\"mml-btn mml-primary\" href=\"https://mpmkr.maps.arcgis.com/apps/instant/atlas/index.html?appid=0cd1cdee853c413a84bfe4b9a6931f0d&amp;webmap=b05e59619e574d0aa56fc6106daa85fc\" target=\"_blank\" rel=\"noopener\">Open in MapMaker<span class=\"mml-sr\"> (opens in a new tab)</span></a> <a class=\"mml-btn mml-gc\" href=\"https://classroom.google.com/share?url=https%3A%2F%2Fmpmkr.maps.arcgis.com%2Fapps%2Finstant%2Fatlas%2Findex.html%3Fappid%3D0cd1cdee853c413a84bfe4b9a6931f0d%26webmap%3Db05e59619e574d0aa56fc6106daa85fc\" target=\"_blank\" rel=\"noopener\"><img src=\"https://jsawle.github.io/lessons/resources/assets/brand/classroom-icon.png\" alt=\"\" width=\"32\" height=\"32\">Share to Google Classroom<span class=\"mml-sr\"> (opens in a new tab)</span></a> <a class=\"mml-btn\" href=\"#empires-and-mobilization-1914-1918-student-activity\">Student sheet</a> <a class=\"mml-btn\" href=\"#empires-and-mobilization-1914-1918-teacher-notes\">Teacher notes</a></p></div><div class=\"mml-pic\"><a class=\"mml-piclink\" href=\"https://mpmkr.maps.arcgis.com/apps/instant/atlas/index.html?appid=0cd1cdee853c413a84bfe4b9a6931f0d&amp;webmap=b05e59619e574d0aa56fc6106daa85fc\" target=\"_blank\" rel=\"noopener\"><span class=\"mml-sr\">Open in MapMaker: </span><img src=\"https://jsawle.github.io/lessons/resources/assets/screenshots/empires-and-mobilization-1914-1918.jpg\" alt=\"The map as it opens: the world in 1914, with the British Empire in pink, the French in blue, the German in brown, the Russian in green and the Ottoman in yellow, squares, circles and diamonds for places in the war, and lines with arrows from Asia, Africa, the Pacific and the Americas to Europe and the Middle East.\" width=\"1200\" height=\"675\"><span class=\"mml-sr\"> (opens in a new tab)</span></a><p class=\"mml-muted\">The map as it opens.</p></div></div></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     },
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c7w4wh900",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml\"><h2>Inquiry</h2><div class=\"mml-cq\"><span class=\"mml-k\">Compelling question</span><p class=\"mml-q\">How did empires turn a war that began in Europe into a world war?</p></div><p class=\"mml-prose\">Pick the questions that suit your class: each one is answered from the map and says about how long it takes. The one marked <strong>If you only do one</strong> gets to the big question on its own in about 15 minutes. Under each question, <strong>From the front</strong> gives the exact clicks for teaching it on a projector. Answers and what to accept are linked under Teacher notes.</p><ol class=\"mml-qs\"><li><h3>Notice: the empires of 1914 <span class=\"mml-chip\">About 8 minutes</span></h3><p>Use the legend and the 1914 colors to find which empires ruled land outside Europe, and read who ruled four places.</p><p class=\"mml-k\">From the front</p><ol class=\"mml-steps\"><li>Open The world bookmark and the legend. Read the list under Who ruled it in 1914.</li><li>Open Africa and the Indian Ocean and click Kamerun and French North and West Africa; open The Middle East and India and click British India; open East Asia and click Korea.</li><li>Ask: which empires reached furthest outside Europe?</li></ol><p class=\"mml-tools\"><span class=\"mml-muted\">Tools:</span> <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/navigating-mapmaker\" target=\"_blank\" rel=\"noopener\">Bookmarks<span class=\"mml-sr\">, how-to video: Navigating MapMaker (opens in a new tab)</span></a> · <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data\" target=\"_blank\" rel=\"noopener\">Pop-ups<span class=\"mml-sr\">, how-to video: Explore Layers and Data (opens in a new tab)</span></a> · <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data\" target=\"_blank\" rel=\"noopener\">Legend<span class=\"mml-sr\">, how-to video: Explore Layers and Data (opens in a new tab)</span></a></p></li><li><h3>How the war spread <span class=\"mml-chip\">About 12 minutes</span></h3><p>Read the squares for countries joining the war and three fights far from Europe, and put them in order.</p><p class=\"mml-k\">From the front</p><ol class=\"mml-steps\"><li>Open the Europe and the Mediterranean bookmark. Click Sarajevo, Vienna and Constantinople and read the dates.</li><li>Open East Asia and click Tokyo and Qingdao.</li><li>Open Samoa and the Cook Islands and click Apia, then The world and click the Falkland Islands.</li><li>Ask: why would Japan fight Germany over a port in China?</li></ol><p class=\"mml-tools\"><span class=\"mml-muted\">Tools:</span> <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/navigating-mapmaker\" target=\"_blank\" rel=\"noopener\">Bookmarks<span class=\"mml-sr\">, how-to video: Navigating MapMaker (opens in a new tab)</span></a> · <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data\" target=\"_blank\" rel=\"noopener\">Pop-ups<span class=\"mml-sr\">, how-to video: Explore Layers and Data (opens in a new tab)</span></a></p></li><li><h3>Soldiers from the empires <span class=\"mml-chip mml-core\">If you only do one</span> <span class=\"mml-chip\">About 15 minutes</span></h3><p>Follow the solid lines, read where soldiers came from and where they went, and measure one journey.</p><p class=\"mml-k\">From the front</p><ol class=\"mml-steps\"><li>Open The world bookmark. Show that solid lines are soldiers and the arrow is where they went.</li><li>Click the diamonds at Punjab (Lahore), Dakar, Quebec (Valcartier) and Kingston, and click the line from Albany.</li><li>Measure from Punjab (Lahore) to Neuve-Chapelle in a straight line.</li><li>Ask: why did the Indian soldiers&#39; route on the map run so much further than the straight line?</li></ol><p class=\"mml-tools\"><span class=\"mml-muted\">Tools:</span> <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/navigating-mapmaker\" target=\"_blank\" rel=\"noopener\">Bookmarks<span class=\"mml-sr\">, how-to video: Navigating MapMaker (opens in a new tab)</span></a> · <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data\" target=\"_blank\" rel=\"noopener\">Pop-ups<span class=\"mml-sr\">, how-to video: Explore Layers and Data (opens in a new tab)</span></a> · <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data\" target=\"_blank\" rel=\"noopener\">Legend<span class=\"mml-sr\">, how-to video: Explore Layers and Data (opens in a new tab)</span></a> · <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/measure-with-mapmaker\" target=\"_blank\" rel=\"noopener\">Measure<span class=\"mml-sr\">, how-to video: Measure with MapMaker (opens in a new tab)</span></a></p></li><li><h3>Workers and supplies <span class=\"mml-chip\">About 12 minutes</span></h3><p>Follow the dashed lines for workers and the dash-dot line for supplies, and read what work people did.</p><p class=\"mml-k\">From the front</p><ol class=\"mml-steps\"><li>Show the legend: dashed lines are workers, dash-dot is supplies.</li><li>Open East Asia and click Weihaiwei, then click the dashed line that crosses the Pacific.</li><li>Open Africa and the Indian Ocean and click Mauritius and Seychelles. Click Egypt on the Europe and the Mediterranean bookmark.</li><li>Click Martinique on The Americas and the Atlantic bookmark.</li><li>Ask: why might an empire need workers as well as soldiers?</li></ol><p class=\"mml-tools\"><span class=\"mml-muted\">Tools:</span> <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/navigating-mapmaker\" target=\"_blank\" rel=\"noopener\">Bookmarks<span class=\"mml-sr\">, how-to video: Navigating MapMaker (opens in a new tab)</span></a> · <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data\" target=\"_blank\" rel=\"noopener\">Pop-ups<span class=\"mml-sr\">, how-to video: Explore Layers and Data (opens in a new tab)</span></a> · <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data\" target=\"_blank\" rel=\"noopener\">Legend<span class=\"mml-sr\">, how-to video: Explore Layers and Data (opens in a new tab)</span></a></p></li><li><h3>Both sides of the war <span class=\"mml-chip\">About 10 minutes</span></h3><p>Compare places from the Central Powers&#39; side with places from the Allied side: two home fronts and the end of the war in East Africa.</p><p class=\"mml-k\">From the front</p><ol class=\"mml-steps\"><li>Open Europe and the Mediterranean. Click London and Berlin and read both.</li><li>Click Constantinople again and read what the Ottoman Empire did in August 1914.</li><li>Open Africa and the Indian Ocean and click Abercorn.</li><li>Ask: how did the war reach people who never went near a battle?</li></ol><p class=\"mml-tools\"><span class=\"mml-muted\">Tools:</span> <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/navigating-mapmaker\" target=\"_blank\" rel=\"noopener\">Bookmarks<span class=\"mml-sr\">, how-to video: Navigating MapMaker (opens in a new tab)</span></a> · <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data\" target=\"_blank\" rel=\"noopener\">Pop-ups<span class=\"mml-sr\">, how-to video: Explore Layers and Data (opens in a new tab)</span></a></p></li><li><h3>Question the map <span class=\"mml-chip\">About 8 minutes</span></h3><p>Look at how the map was made: a corrected name, a simplified route, and which side&#39;s routes it shows.</p><p class=\"mml-k\">From the front</p><ol class=\"mml-steps\"><li>Open Africa and the Indian Ocean, zoom in on the small British colony along the Gambia River south-east of Dakar, and click it. Read the last lines.</li><li>Click any route and read About this line.</li><li>Ask: almost all the long routes on this map are Allied ones. What might explain that, and what is missing?</li></ol><p class=\"mml-tools\"><span class=\"mml-muted\">Tools:</span> <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data\" target=\"_blank\" rel=\"noopener\">Pop-ups<span class=\"mml-sr\">, how-to video: Explore Layers and Data (opens in a new tab)</span></a> · <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data\" target=\"_blank\" rel=\"noopener\">Legend<span class=\"mml-sr\">, how-to video: Explore Layers and Data (opens in a new tab)</span></a></p></li></ol><h3>Answering the compelling question</h3><p class=\"mml-prose\">Students answer the compelling question with evidence from at least three continents on the map. Accept answers that explain how countries joined (alliances and declarations from Sarajevo to Washington), how fighting reached colonies and leased ports (Samoa, Qingdao, Tanga, the Falklands), and how empires drew soldiers, workers and supplies from their colonies and dominions (India, West Africa, the Caribbean, Canada, Australia and New Zealand, China, Egypt), with dates and numbers from the pop-ups. Strong answers include the Central Powers&#39; side and say what the map leaves out.</p><p class=\"mml-tools\"><span class=\"mml-muted\">Tools:</span> <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data\" target=\"_blank\" rel=\"noopener\">Pop-ups<span class=\"mml-sr\">, how-to video: Explore Layers and Data (opens in a new tab)</span></a> · <a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data\" target=\"_blank\" rel=\"noopener\">Legend<span class=\"mml-sr\">, how-to video: Explore Layers and Data (opens in a new tab)</span></a></p></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     },
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c7263ec00",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml\"><a class=\"mml-anchor\" id=\"empires-and-mobilization-1914-1918-standards\"></a><h2>Standards</h2><div class=\"mml-tablewrap\"><table><thead><tr><th scope=\"col\">Code</th><th scope=\"col\">Framework</th><th scope=\"col\">Standard</th></tr></thead><tbody><tr><th scope=\"row\"><code>C3 D2.His.1.9-12</code></th><td><span class=\"mml-ph\">Framework: </span>C3 Framework</td><td><span class=\"mml-ph\">Standard: </span>Evaluate how historical events and developments were shaped by unique circumstances of time and place as well as broader historical contexts.</td></tr><tr><th scope=\"row\"><code>C3 D2.His.10.9-12</code></th><td><span class=\"mml-ph\">Framework: </span>C3 Framework</td><td><span class=\"mml-ph\">Standard: </span>Detect possible limitations in various kinds of historical evidence and differing secondary interpretations.</td></tr><tr><th scope=\"row\"><code>CA HSS-10.5.2</code></th><td><span class=\"mml-ph\">Framework: </span>California</td><td><span class=\"mml-ph\">Standard: </span>Examine the principal theaters of battle, major turning points, and the importance of geographic factors in military decisions and outcomes (e.g., topography, waterways, distance, climate) (partial: theaters outside Europe).</td></tr><tr><th scope=\"row\"><code>CA HSS-10.5.4</code></th><td><span class=\"mml-ph\">Framework: </span>California</td><td><span class=\"mml-ph\">Standard: </span>Understand the nature of the war and its human costs (military and civilian) on all sides of the conflict, including how colonial peoples contributed to the war effort.</td></tr><tr><th scope=\"row\"><code>AP World KC-6.2.IV.A.i</code></th><td><span class=\"mml-ph\">Framework: </span>AP</td><td><span class=\"mml-ph\">Standard: </span>Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies) for the purpose of waging war (Topic 7.3, Conducting World War I).</td></tr><tr><th scope=\"row\"><code>NY 10.5a</code></th><td><span class=\"mml-ph\">Framework: </span>NY</td><td><span class=\"mml-ph\">Standard: </span>International competition, fueled by nationalism, imperialism, and militarism along with shifts in the balance of power and alliances, led to world wars (partial: imperialism).</td></tr></tbody></table></div><p class=\"mml-muted\">National frameworks first, then state examples. For your own state's standards, ask Vera or use the prompt under Make your own questions.</p></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     },
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c7c5p3b00",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml\"><a class=\"mml-anchor\" id=\"empires-and-mobilization-1914-1918-student-activity\"></a><h2>Student activity</h2><p class=\"mml-prose\">This is what students see on the Word sheet. To edit it, download it and upload it to Google Drive (it opens in Google Docs) or open it in Word. Students need no account or login.</p><p class=\"mml-actions\"><a class=\"mml-btn\" href=\"{{SHEET:empires-and-mobilization-1914-1918:en}}\">Download Word (English)</a></p><p class=\"mml-muted\">The Share to Google Classroom button at the top of the page shares the MapMaker map with a class, not the sheet. To assign the sheet, attach your Drive copy in Classroom and choose Make a copy for each student.</p><div class=\"mml-sheet\" lang=\"en\"><h3>Empires at War: Mobilizing the World, 1914–1918</h3><p class=\"mml-muted\">Student sheet</p><p>Name <span class=\"mml-blank\"> </span> Date <span class=\"mml-blank\"> </span></p><p><strong>Big question:</strong> How did empires turn a war that began in Europe into a world war?</p><p><em>Open the map in MapMaker: Empires at War: Mobilizing the World, 1914–1918</em></p><h4>Before you start</h4><p>In 1914 a few empires ruled much of the world. A colony or protectorate was ruled by another country; a dominion, like Canada or Australia, ran its own affairs but was at war when Britain was. Mobilization means gathering soldiers, workers and supplies for war. The war was fought between the Allies (Britain, France and Russia, joined by Japan in 1914, Italy in 1915 and the United States in 1917, among others) and the Central Powers (Germany, Austria-Hungary, the Ottoman Empire and Bulgaria).</p><h4>Reading the map</h4><p>The colors show who ruled each place in 1914, and the legend names them under Who ruled it in 1914. Squares are countries joining the war, circles are fighting, and diamonds are people and places supporting the war. Solid lines are soldiers, dashed lines are workers, and the dash-dot line is supplies; the arrow shows where they went. Each point stands for a wider place, and its pop-up says which. Names show when you zoom in.</p><p class=\"mml-tip\"><strong>Tip:</strong> If a pop-up says 1 of 2 (or more), more than one thing is at that spot. Use the arrows in the pop-up to see each one.</p><h4>Questions</h4><ol><li><strong>Notice: the empires of 1914</strong><p class=\"mml-sheetlabel\">On the map:</p><ol class=\"mml-sheetsteps\"><li>Open The world bookmark and the legend. Read the list under Who ruled it in 1914.</li><li>Open the Africa and the Indian Ocean bookmark and click Kamerun and French North and West Africa. Read the first line of each pop-up.</li><li>Open The Middle East and India bookmark and click British India. Then open East Asia and click Korea, the peninsula between China and Japan.</li></ol><p><span class=\"mml-sheetlabel\">Answer:</span> (a) Which two empires ruled the most land outside Europe? (b) Who ruled each of the four places you clicked? (c) Name one empire on the legend that had little or no land outside its home region.</p></li><li><strong>How the war spread</strong><p class=\"mml-sheetlabel\">On the map:</p><ol class=\"mml-sheetsteps\"><li>Open the Europe and the Mediterranean bookmark. Click the squares at Sarajevo, Vienna and Constantinople and note each date.</li><li>Open the East Asia bookmark. Click Tokyo and Qingdao.</li><li>Open the Samoa and the Cook Islands bookmark and click Apia. Then open The world bookmark and click the circle off the southern tip of South America, at the Falkland Islands.</li></ol><p><span class=\"mml-sheetlabel\">Answer:</span> (a) Put these in order with their dates: the assassination in Sarajevo, Austria-Hungary&#39;s declaration of war, Japan&#39;s declaration of war, the Ottoman Empire entering the war, the United States declaring war. (b) How many months after the assassination was there fighting in Samoa, China and the South Atlantic? (c) Why did Japan go to war with Germany?</p></li><li><strong>Soldiers from the empires</strong><p class=\"mml-sheetlabel\">On the map:</p><ol class=\"mml-sheetsteps\"><li>Open The world bookmark. Find the solid lines: they show soldiers, and the arrow is where they went.</li><li>Click the diamonds at Punjab (Lahore), Dakar, Quebec (Valcartier) and Kingston. Then click the solid line that starts at Albany in Australia.</li><li>Open The world bookmark. Use Measure: click Neuve-Chapelle, the circle in northern France where the solid line from the Punjab ends, then double-click Punjab (Lahore). Read the distance in miles.</li></ol><p><span class=\"mml-sheetlabel\">Answer:</span> (a) Choose four places outside Europe that sent soldiers. For each, write which empire it belonged to and where its soldiers went. (b) How far is it in a straight line from Punjab (Lahore) to Neuve-Chapelle, in miles? (c) Why does the route on the map go a much longer way?</p></li><li><strong>Workers and supplies</strong><p class=\"mml-sheetlabel\">On the map:</p><ol class=\"mml-sheetsteps\"><li>Open the East Asia bookmark. Click the diamond at Weihaiwei, then the dashed line that leaves it.</li><li>Open the Africa and the Indian Ocean bookmark. Click the diamonds at Mauritius and the Seychelles.</li><li>Open the Europe and the Mediterranean bookmark and click the diamond at Egypt. Then open The Americas and the Atlantic and click Martinique.</li></ol><p><span class=\"mml-sheetlabel\">Answer:</span> (a) What work did people from China, Mauritius, the Seychelles and Egypt do? (b) Why did later groups of Chinese workers cross Canada instead of sailing all the way by sea? (c) What did Martinique send to France?</p></li><li><strong>Both sides of the war</strong><p class=\"mml-sheetlabel\">On the map:</p><ol class=\"mml-sheetsteps\"><li>Open the Europe and the Mediterranean bookmark. Click the diamonds at London and Berlin.</li><li>Click Constantinople again and read what happened on August 3, 1914.</li><li>Open the Africa and the Indian Ocean bookmark and click the circle at Abercorn.</li></ol><p><span class=\"mml-sheetlabel\">Answer:</span> (a) Compare food on the home front in London and Berlin. (b) Who did the Ottoman Empire call up in August 1914? (c) Who was in the German force that laid down its arms at Abercorn, and when?</p></li><li><strong>Question the map</strong><p class=\"mml-sheetlabel\">On the map:</p><ol class=\"mml-sheetsteps\"><li>Open the Africa and the Indian Ocean bookmark. Zoom in on the small British colony along the Gambia River, just south-east of Dakar, and click it. Read the whole pop-up.</li><li>Click any route and read the line that starts About this line.</li><li>Look at all the routes on The world bookmark and note which empires they belong to.</li></ol><p><span class=\"mml-sheetlabel\">Answer:</span> (a) What did the source layer call The Gambia, and why does a 1914 map need care with names? (b) What can a route line on this map tell you, and what can&#39;t it? (c) Almost all the long routes are Allied ones. Give one reason that might explain it and one thing you would want to find out about the Central Powers&#39; side.</p></li></ol><p><strong>Your answer:</strong> Answer the big question, How did empires turn a war that began in Europe into a world war?, using pop-ups from at least three continents and the 1914 colors.</p><h4>Looking back</h4><p>Before this lesson, who would you have said fought in the First World War? What would you add now?</p></div></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     },
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c6i6w0e00",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml\"><a class=\"mml-anchor\" id=\"empires-and-mobilization-1914-1918-teacher-notes\"></a><h2>Teacher notes</h2><p class=\"mml-prose\"><strong>Subjects:</strong> World History, Geography. <strong>Grade:</strong> 9-10. <strong>Time:</strong> About 75 minutes over two class periods: questions 1 to 3, then 4 to 6 and the big question.</p><h3>Learning objectives</h3><p>Students will:</p><ul><li>Identify which empires ruled the world in 1914, using a layer of 1914 borders.</li><li>Explain how the war spread from Europe to Asia, Africa, the Pacific and the South Atlantic, using dates from pop-ups.</li><li>Describe how empires drew soldiers, workers and supplies from their colonies and dominions.</li><li>Compare the home fronts and war efforts of the Allies and the Central Powers.</li><li>Evaluate what a map of selected places and simplified routes can and cannot show.</li></ul><h3>Map skills</h3><ul class=\"mml-words\"><li>Using bookmarks to find places</li><li>Reading pop-ups</li><li>Using a map legend</li><li>Measuring distances on a map</li></ul><h3>Ways to run this lesson</h3><ul class=\"mml-words\"><li>Front-of-class demonstration</li><li>1:1 devices</li><li>Computer lab</li><li>Homework or flipped classroom</li></ul><h3>Before class</h3><p class=\"mml-prose\"><strong>About this map:</strong> The map opens on the whole world with every layer on. Names of places in the war appear when zoomed to a region, so each question starts from a bookmark. The map shows 35 places and 19 routes chosen from museum, archive and government sources: examples, not every contribution (Russia, the largest army of the war, has only three stories). Routes are simplified lines between named places, not ships&#39; tracks. Measure in MapMaker gives miles. The lesson fits one 90-minute block or two shorter periods.</p><p class=\"mml-prose mml-muted\">Materials, ways to prepare and how every lesson works are on <a href=\"/pages/how-these-lessons-work\">How these lessons work</a>.</p><h3>Discussion questions</h3><ol><li>Canada was automatically at war when Britain declared war. What does that tell you about what it meant to be part of an empire in 1914?</li><li>More than 1.5 million men served in the Indian Army. Why do you think the First World War is often told as a European war?</li><li>The Egyptian Labour Corps pop-up says that in 1918 a British adviser reported “pure compulsion” in recruiting. What sources would you want to read to check that, and why might records of it be hard to find?</li><li>What would this map look like if it were made in 1918 by one of the empires? What might it leave out or add?</li></ol><h3>Support and stretch</h3><ul><li><strong>Support:</strong> Give students a table with the columns Place, Empire, Who went or what was sent, Where to, and Date, and do questions 1 and 2 together from the front.</li><li><strong>Stretch:</strong> Choose one route and find out more from the source named in its pop-up. Then write the pop-up you would add for a country or colony the map leaves out, with a source.</li></ul><h3>Common misunderstandings</h3><ul><li><strong>“The First World War was fought only in Europe, by Europeans.”</strong> The pop-ups show fighting in Samoa, China, East Africa, the South Atlantic and Mesopotamia, and soldiers and workers from India, Africa, China, the Caribbean, the Pacific and the Americas.</li><li><strong>“Colonies chose to join the war.”</strong> When Britain declared war, its dominions and colonies were at war too (the Quebec pop-up says Canada was automatically at war). Colonies were not asked.</li><li><strong>“A line on the map shows exactly how people traveled.”</strong> Each route&#39;s About this line note says which stops are documented; the line between them is drawn for the map.</li><li><strong>“Only the Allies drew people from their colonies.”</strong> Germany&#39;s force in East Africa was mostly African askari soldiers, and the Ottoman Empire called up its men in August 1914. The map has fewer Central Powers routes, which question 6 asks about.</li></ul><h3>Key words</h3><ul class=\"mml-words\"><li>empire</li><li>colony</li><li>dominion</li><li>protectorate</li><li>mobilization</li><li>home front</li><li>blockade</li></ul><h3>Further reading</h3><ul><li><a href=\"https://www.iwm.org.uk/history/first-world-war/participation/india\" target=\"_blank\" rel=\"noopener\">India and the First World War<span class=\"mml-sr\"> (opens in a new tab)</span></a> <span class=\"mml-muted\">(Imperial War Museums)</span></li><li><a href=\"https://blog.nationalarchives.gov.uk/chinese-labour-corps-western-front-2\" target=\"_blank\" rel=\"noopener\">Chinese Labour Corps on the Western Front<span class=\"mml-sr\"> (opens in a new tab)</span></a> <span class=\"mml-muted\">(The National Archives (UK))</span></li><li><a href=\"https://www.cheminsdememoire.gouv.fr/en/node/303\" target=\"_blank\" rel=\"noopener\">History of the Senegalese tirailleurs<span class=\"mml-sr\"> (opens in a new tab)</span></a> <span class=\"mml-muted\">(Chemins de mémoire (French Ministry of the Armed Forces))</span></li></ul><h3>Answers</h3><p class=\"mml-prose\">Where to find each answer on the map and what to accept are kept off this page, so it can be shared with students: <a href=\"/pages/empires-and-mobilization-1914-1918-teacher\">answer notes</a> (web page) or <a href=\"{{SHEET:empires-and-mobilization-1914-1918:teacher}}\">Download Word (teacher notes)</a>. The answer page also has a rubric for the answer to the compelling question and a model answer.</p></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     },
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c6s6hpd00",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml\"><a class=\"mml-anchor\" id=\"empires-and-mobilization-1914-1918-about-this-map\"></a><h2>About this map</h2><p class=\"mml-prose\">This map shows the world in 1914, colored by the empire that ruled each place, with 35 places and 19 routes from the First World War. Squares are countries joining the war, circles are fighting, and diamonds are people and places supporting the war. Lines show soldiers, workers and supplies on the move; they are simplified and join named places. Large places are named from the region bookmarks; zoom in for the rest. Every layer is on when the map opens, at the whole world.</p><p class=\"mml-prose\">Each layer names its source, so you can check where the information comes from.</p><div class=\"mml-tablewrap\"><table><thead><tr><th scope=\"col\">Layer</th><th scope=\"col\">What it shows</th><th scope=\"col\">Source</th></tr></thead><tbody><tr><th scope=\"row\">Places in the war</th><td><span class=\"mml-ph\">What it shows: </span>35 places: squares for countries joining the war, circles for fighting, diamonds for soldiers, workers, supplies and home fronts. The pop-up gives the date, a summary, the empires involved, the place in 1914 and today, what the point stands for, and the sources.</td><td><span class=\"mml-ph\">Source: </span>Compiled for this map from museum, archive and government history sources named in each pop-up, including the Imperial War Museums, The National Archives (UK), NZHistory and Chemins de mémoire.</td></tr><tr><th scope=\"row\">Routes: soldiers, workers and supplies (simplified)</th><td><span class=\"mml-ph\">What it shows: </span>19 routes: solid lines for soldiers, dashed lines for workers and a dash-dot line for supplies, each with an arrow at the end. The pop-up gives the dates, a summary, the empires involved, which stops are documented and the sources.</td><td><span class=\"mml-ph\">Source: </span>Compiled for this map from the sources named in each pop-up; the lines are drawn for the map and are not ships&#39; tracks.</td></tr><tr><th scope=\"row\">Countries and colonies in 1914</th><td><span class=\"mml-ph\">What it shows: </span>Countries and colonies as they were in 1914, colored by who ruled them. The pop-up gives the 1914 name and status, and says where the source layer used a later or wrong name.</td><td><span class=\"mml-ph\">Source: </span>University of Minnesota, Historical National Boundaries, 1914 (CC BY 3.0 US), with names and rulers written for this map.</td></tr></tbody></table></div><p><strong>Bookmarks:</strong> The world; Europe and the Mediterranean; Africa and the Indian Ocean; The Middle East and India; East Asia; Australia and New Zealand; Samoa and the Cook Islands; The Americas and the Atlantic.</p></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     },
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c5y7omg00",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml\"><h2>How-to videos</h2><p class=\"mml-prose\">Short videos on the MapMaker Educator Support Hub for the tools this lesson uses.</p><ul class=\"mml-cards\"><li><a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/navigating-mapmaker\" target=\"_blank\" rel=\"noopener\"><span class=\"mml-card-title\">Navigating MapMaker</span><span class=\"mml-card-text\">For: Bookmarks</span><span class=\"mml-sr\"> (opens in a new tab)</span></a></li><li><a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data\" target=\"_blank\" rel=\"noopener\"><span class=\"mml-card-title\">Explore Layers and Data</span><span class=\"mml-card-text\">For: Pop-ups, Legend</span><span class=\"mml-sr\"> (opens in a new tab)</span></a></li><li><a href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/measure-with-mapmaker\" target=\"_blank\" rel=\"noopener\"><span class=\"mml-card-title\">Measure with MapMaker</span><span class=\"mml-card-text\">For: Measure</span><span class=\"mml-sr\"> (opens in a new tab)</span></a></li></ul></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     },
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "ca3gcjj00",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml\"><h2>Make your own questions</h2><h3>Ask Vera</h3><p class=\"mml-prose\">Vera, the Support Hub’s AI assistant, has this lesson’s map, bookmarks, layers and questions, but not the answers. Open her with this lesson already named, then ask for easier or harder questions, a short quiz, questions for your own state’s standards, or questions in another language.</p><p class=\"mml-actions\"><a class=\"mml-btn\" href=\"https://jsawle.github.io/Vera/vera_canvas_lab.html?lesson=empires-and-mobilization-1914-1918&amp;title=Empires%20at%20War%3A%20Mobilizing%20the%20World%2C%201914%E2%80%931918\" target=\"_blank\" rel=\"noopener\">Ask Vera about this lesson<span class=\"mml-sr\"> (opens in a new tab)</span></a></p><h3>Prompt for your own AI</h3><p class=\"mml-prose\">If your school uses a different AI tool, copy the prompt below and paste it in, then add what you want. It lists this map’s layers, pop-ups and bookmarks and tells the tool not to invent any, so its questions stay answerable in MapMaker.</p></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       },
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "iframe-card",
+           "settings": {
+            "cardId": "c3jaey900",
+            "src": "https://jsawle.github.io/lessons/resources/prompt.html?id=empires-and-mobilization-1914-1918&lessons=mapmaker",
+            "height": "300",
+            "scrollable": true,
+            "shareable": false,
+            "mobileShareable": false,
+            "shareableOnHover": false,
+            "mobileShareableOnHover": false,
+            "title": "Prompt for your own AI: Empires at War: Mobilizing the World, 1914–1918"
+           }
+          },
+          "width": 12
+         }
+        ]
+       },
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c687abf00",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml\"><p class=\"mml-prose mml-muted\">Questions from Vera or another AI tool aren’t reviewed like this lesson. Each one should be answerable from the map; if one isn’t, please tell us using Report a problem.</p></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     },
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c5e8h8i00",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml\"><h2>Report a problem</h2><p class=\"mml-prose\">Found a mistake on the map, in the questions or on the student sheet? Tell the MapMaker team. We check every report and fix the map or the lesson.</p><p class=\"mml-actions\"><a class=\"mml-btn\" href=\"https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/feedback?lesson=empires-and-mobilization-1914-1918\" target=\"_blank\" rel=\"noopener\">Report a problem<span class=\"mml-sr\"> (opens in a new tab)</span></a></p></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     },
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c5o82xh00",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml mml-foot\"><h2>About this page</h2><p>The National Geographic Society and Esri make this content available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) licence, except as noted. The licence excludes the National Geographic and Esri logos (the words National Geographic with the yellow border logo, and the Esri globe and letters) and any images included in the content. The logos and images may not be removed, altered or changed. Map data: credited to each source under About this map.</p><p class=\"mml-muted\">Google Classroom is a trademark of Google LLC. Use of this trademark is subject to <a href=\"https://www.google.com/permissions/\" target=\"_blank\" rel=\"noopener\">Google Brand Permissions<span class=\"mml-sr\"> (opens in a new tab)</span></a>.</p><p>This page is built from one lesson file: <a href=\"https://github.com/jsawle/lessons/blob/main/resources/lessons/empires-and-mobilization-1914-1918.json\" target=\"_blank\" rel=\"noopener\"><code>empires-and-mobilization-1914-1918.json</code><span class=\"mml-sr\"> (opens in a new tab)</span></a>. Edit the file, not this page; the page is rebuilt from it.</p><div class=\"mml-tablewrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">Version</th></tr></thead><tbody><tr><th scope=\"row\">MapMaker resource pages</th><td><span class=\"mml-ph\">Version: </span>0.25.1</td></tr><tr><th scope=\"row\">Page renderer</th><td><span class=\"mml-ph\">Version: </span>3.8</td></tr><tr><th scope=\"row\">Word sheet builder</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Lesson file format</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Checker</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Assistant knowledge builder</th><td><span class=\"mml-ph\">Version: </span>1.6</td></tr><tr><th scope=\"row\">AI prompt builder</th><td><span class=\"mml-ph\">Version: </span>1.2</td></tr><tr><th scope=\"row\">Hub page builder</th><td><span class=\"mml-ph\">Version: </span>3.11</td></tr><tr><th scope=\"row\">Map pictures</th><td><span class=\"mml-ph\">Version: </span>1.0</td></tr><tr><th scope=\"row\">This lesson&#39;s content</th><td><span class=\"mml-ph\">Version: </span>0.1.2</td></tr></tbody></table></div></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     }
+    ]
+   }
+  },
+  {
    "slug": "somme-1916-trench-map",
    "kind": "lesson",
    "lessonId": "somme-1916-trench-map",
@@ -11385,6 +11843,228 @@
    }
   },
   {
+   "slug": "empires-and-mobilization-1914-1918-teacher",
+   "kind": "teacher",
+   "lessonId": "empires-and-mobilization-1914-1918",
+   "title": "Answer notes: Empires at War: Mobilizing the World, 1914–1918",
+   "summary": "Where to find each answer on the map and what to accept, for the MapMaker lesson Empires at War: Mobilizing the World, 1914–1918. For teachers.",
+   "tags": [
+    "MapMaker",
+    "Teacher notes",
+    "World History",
+    "Grade 9-10",
+    "The First World War and the peace"
+   ],
+   "courses": [
+    "World History"
+   ],
+   "contentVersion": "0.1.2",
+   "layout": {
+    "sections": [
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c1mymb4x0",
+            "schemaVersion": 2.1,
+            "markdown": "<style>.mml{font-family:\"Avenir Next\",Avenir,\"Segoe UI\",Helvetica,Arial,sans-serif;color:#141414;font-size:17px;line-height:1.6;max-width:72rem;margin:0 auto;padding:6px 0}.mml a{color:#145447;text-decoration:underline;text-underline-offset:.18em}.mml a:hover{color:#0E3D34}.mml a:focus-visible{outline:3px solid #1A6B5C;outline-offset:2px}.mml h1{font-size:2.4rem;line-height:1.15;font-weight:700;margin:.15em 0 .3em;color:#141414}.mml h2{display:inline-block;font-size:1.6rem;line-height:1.2;font-weight:700;margin:0 0 .6em;padding-bottom:.25em;border-bottom:3px solid #1A6B5C;color:#141414}.mml h3{font-size:1.15rem;line-height:1.3;font-weight:700;margin:1em 0 .35em;color:#141414}.mml p{margin:0 0 .7em}.mml ul,.mml ol{margin:0 0 .8em;padding-left:1.3em}.mml li{margin:0 0 .3em}.mml code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em}.mml-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.mml .mml-anchor{display:block;height:0;scroll-margin-top:96px}.mml-hero{background:#F3F3F3;border-top:4px solid #1A6B5C;border-radius:4px;padding:26px 24px 18px}.mml-crumbs{font-size:.95rem;color:#4A4A4A}.mml-summary{font-size:1.15rem;max-width:46rem}.mml-herogrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(16rem,22rem);gap:1.2em 2em;align-items:start}.mml-pic img{display:block;width:100%;height:auto;border:1px solid #D4D4D4;border-radius:4px;background:#fff}.mml .mml-piclink{display:block;text-decoration:none}.mml-pic p{font-size:.85rem;margin:.3em 0 0}@media (max-width:760px){.mml-herogrid{grid-template-columns:1fr}.mml-pic{max-width:22rem}}.mml .mml-facts{list-style:none;padding:0;margin:.4em 0 1em;display:flex;flex-wrap:wrap;gap:.4em 1.8em}.mml-facts li{display:flex;flex-direction:column;margin:0}.mml-k{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.07em;color:#4A4A4A;font-weight:700}.mml-v{font-weight:600}.mml-actions{display:flex;flex-wrap:wrap;gap:.6em;margin:.3em 0 .9em}.mml .mml-btn{display:inline-block;font-weight:600;line-height:1.25;padding:.65em 1em;border-radius:4px;border:2px solid #1A6B5C;background:#fff;color:#145447;text-decoration:none!important}.mml .mml-btn:hover{background:#E6F2EF;color:#0E3D34}.mml .mml-primary{background:#1A6B5C;border-color:#1A6B5C;color:#fff}.mml .mml-primary:hover{background:#145447;border-color:#145447;color:#fff}.mml-chip{display:inline-block;font-size:.8rem;font-weight:600;padding:.1em .6em;border-radius:999px;border:1px solid #D4D4D4;background:#fff}.mml-notice{background:#FDF2E6;border:1px solid #F2C48D;border-left:8px solid #C97A00;border-radius:4px;padding:.8em 1.1em;margin:0 0 1em;color:#141414}.mml .mml-std{list-style:none;padding:0;margin:0;display:inline}.mml .mml-std li{display:inline;margin:0}.mml .mml-std li+li::before{content:\" · \";color:#4A4A4A}.mml .mml-unit{display:block;font-size:1.65rem;line-height:1.2;font-weight:800;color:#0E3D34;margin:1.6em 0 .6em;padding:0 0 .3em .6em;border:0;border-left:8px solid #1A6B5C;border-bottom:2px solid #D4D4D4}.mml .mml-unit:first-child{margin-top:.4em}.mml-ans{border:1px solid #D4D4D4;border-radius:4px;padding:.85em 1.1em .5em;margin:0 0 .9em}.mml-ans h3{margin:0 0 .4em}.mml-ans .mml-k{margin-top:.5em}.mml-ok{background:#E8F4EA;color:#1F6B2B;border-color:#AED6B5}.mml-open{background:#FBEAE8;color:#A3261B;border-color:#F1B9B3}.mml-muted{color:#4A4A4A}.mml-prose{max-width:46rem}.mml-tablewrap{border:1px solid #D4D4D4;border-radius:4px;margin:0 0 1em}.mml table{border-collapse:collapse;width:100%;font-size:.96rem;margin:0}.mml th,.mml td{text-align:left;vertical-align:top;padding:.6em .8em;border-bottom:1px solid #D4D4D4;overflow-wrap:break-word;color:#141414}.mml th code{white-space:nowrap}.mml-ph{display:none}.mml thead th{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:#4A4A4A;background:#F3F3F3}.mml tr:last-child th,.mml tr:last-child td{border-bottom:0}.mml-cq{border:1px solid #D4D4D4;border-left:8px solid #1A6B5C;border-radius:4px;padding:1em 1.2em;margin:0 0 1em;background:#fff}.mml-exemplar{border:1px solid #D4D4D4;border-left:8px solid #35AC46;border-radius:4px;padding:.6em 1.2em;margin:0 0 1em;background:#fff}.mml-cq .mml-q{font-size:1.3rem;font-weight:700;line-height:1.35;margin:.2em 0 0}.mml .mml-qs{list-style:none;padding:0;margin:0 0 1em;counter-reset:mmlq}.mml-qs>li{counter-increment:mmlq;position:relative;border:1px solid #D4D4D4;border-radius:4px;padding:.85em 1.1em .5em 3.4em;margin:0 0 .9em}.mml-qs>li::before{content:counter(mmlq);position:absolute;left:.9em;top:.85em;width:1.9em;height:1.9em;line-height:1.9em;text-align:center;border-radius:50%;background:#1A6B5C;color:#fff;font-weight:700}.mml-qs h3{margin:.1em 0 .3em}.mml-tools{font-size:.95rem}.mml-core{background:#E6F2EF;color:#0E3D34;border-color:#9CCFC4}.mml-qs h3 .mml-chip{font-size:.75rem;vertical-align:middle;margin-left:.3em}.mml .mml-steps{margin:.2em 0 .7em;padding-left:1.4em;font-size:.97rem}.mml .mml-steps li{margin:0 0 .2em}.mml-sheet{border:1px solid #D4D4D4;border-radius:4px;padding:1.2em 1.4em .6em;max-width:46rem;box-shadow:0 1px 3px rgba(0,0,0,.06);background:#fff}.mml-sheet ol{padding-left:1.4em}.mml-sheet h4{font-size:1.05rem;line-height:1.3;font-weight:700;margin:1em 0 .3em;color:#141414}.mml-sheet .mml-tip{background:#F3F3F3;border-radius:4px;padding:.5em .75em}.mml-sheet .mml-sheetlabel{display:inline;font-weight:700;color:#145447;margin:0}.mml-sheet .mml-sheetsteps{margin:.1em 0 .4em;padding-left:1.4em}.mml-sheet .mml-sheetsteps li{margin:0}.mml-blank{display:inline-block;min-width:6em;border-bottom:1px solid #4A4A4A}.mml .mml-words{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.45em}.mml-words li{border:1px solid #D4D4D4;border-radius:4px;padding:.1em .6em;font-weight:600;margin:0}.mml .mml-cards{list-style:none;padding:0;margin:0 0 1em;display:flex;flex-wrap:wrap;gap:1em}.mml-cards>li{flex:1 1 15rem;min-width:0;margin:0}.mml .mml-cards a{display:block;height:100%;border:1px solid #D4D4D4;border-top:4px solid #1A6B5C;border-radius:4px;padding:.9em 1em;text-decoration:none!important;color:#141414}.mml .mml-cards a:hover{box-shadow:0 4px 14px rgba(0,0,0,.12)}.mml-card-title{display:block;font-weight:700;font-size:1.05rem;color:#145447;text-decoration:underline}.mml-card-text{display:block;color:#4A4A4A;font-size:.95rem}.mml .mml-lessons{list-style:none;padding:0;margin:0 0 1.4em;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em}.mml-lessons>li{display:flex;flex-direction:column;min-height:16rem;border:1px solid #D4D4D4;border-top:4px solid #1A6B5C;border-radius:4px;padding:.9em 1.1em .9em;margin:0;background:#fff;transition:transform .2s ease,box-shadow .2s ease,border-top-width .2s ease}.mml-lessons>li:hover,.mml-lessons>li:focus-within{transform:translateY(-4px);box-shadow:0 8px 22px rgba(0,0,0,.14);border-top-width:8px}.mml-lessons>li:hover h3 a,.mml-lessons>li:focus-within h3 a{color:#0E3D34}.mml .mml-lessons h3{display:block;border:0;font-size:1.3rem;line-height:1.25;font-weight:800;margin:.1em 0 .35em;padding:0}.mml .mml-lessons h3 a{text-decoration:none}.mml .mml-lessons h3 a:hover,.mml .mml-lessons h3 a:focus-visible{text-decoration:underline}.mml-lessons .mml-sum{flex:1;margin-bottom:.4em}@media (max-width:900px){.mml .mml-lessons{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.mml .mml-lessons{grid-template-columns:1fr}.mml-lessons>li{min-height:0}}@media (prefers-reduced-motion:reduce){.mml-lessons>li{transition:none}.mml-lessons>li:hover{transform:none}}.mml-foot{background:#0E3D34;color:#fff;border-radius:4px;padding:20px 24px 16px;font-size:.92rem}.mml.mml-foot p{color:#fff}.mml.mml-foot a{color:#fff}.mml.mml-foot h2{display:block;color:#fff;font-size:1.05rem;border:0;padding:0;margin:0 0 .5em}.mml-foot .mml-tablewrap{border-color:#4E8A7E;max-width:32rem}.mml.mml-foot table,.mml.mml-foot tr,.mml.mml-foot th,.mml.mml-foot td{background:#0E3D34!important;color:#fff!important}.mml.mml-foot th,.mml.mml-foot td{border-bottom:1px solid #4E8A7E;padding:.3em .6em}.mml.mml-foot thead th{background:#082A23!important;color:#fff!important}@media (max-width:640px){.mml h1{font-size:1.9rem}.mml-hero{padding:20px 16px 14px}.mml .mml-qs>li{padding-left:3em}.mml-foot{padding:16px}.mml table,.mml tbody,.mml tr,.mml th,.mml td{display:block;width:auto}.mml thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.mml tr{border-bottom:1px solid #D4D4D4;padding:.45em 0}.mml tr:last-child{border-bottom:0}.mml th,.mml td{border:0;padding:.2em .8em}.mml-ph{display:inline;font-weight:700}}@media print{.mml-actions,.mml-foot{display:none}}</style><div class=\"mml mml-hero\"><p class=\"mml-crumbs\"><a href=\"/pages/world-history-lessons\">Lessons</a> › <a href=\"/pages/empires-and-mobilization-1914-1918\">Empires at War: Mobilizing the World, 1914–1918</a></p><h1>Answer notes: Empires at War: Mobilizing the World, 1914–1918</h1><div class=\"mml-notice\"><strong>For teachers.</strong> This page holds the answers and what to accept. With students, share the lesson page or the map, not this page.</div><ul class=\"mml-facts\"><li><span class=\"mml-k\">Grade</span><span class=\"mml-v\">9-10</span></li><li><span class=\"mml-k\">Time</span><span class=\"mml-v\">About 75 minutes over two class periods: questions 1 to 3, then 4 to 6 and the big question</span></li><li><span class=\"mml-k\">Topic</span><span class=\"mml-v\">The First World War and the peace <span class=\"mml-muted\">(also fits: Industrialization and imperialism)</span></span></li><li><span class=\"mml-k\">Student login</span><span class=\"mml-v\">Not needed to explore the map</span></li><li><span class=\"mml-k\">Standards</span><span class=\"mml-v\"><ul class=\"mml-std\"><li><code>C3 D2.His.1.9-12</code></li><li><code>C3 D2.His.10.9-12</code></li><li><code>CA HSS-10.5.2</code></li><li><code>CA HSS-10.5.4</code></li><li><code>AP World KC-6.2.IV.A.i</code></li><li><code>NY 10.5a</code></li></ul></span></li></ul><p class=\"mml-actions\"><a class=\"mml-btn mml-primary\" href=\"https://mpmkr.maps.arcgis.com/apps/instant/atlas/index.html?appid=0cd1cdee853c413a84bfe4b9a6931f0d&amp;webmap=b05e59619e574d0aa56fc6106daa85fc\" target=\"_blank\" rel=\"noopener\">Open in MapMaker<span class=\"mml-sr\"> (opens in a new tab)</span></a> <a class=\"mml-btn\" href=\"/pages/empires-and-mobilization-1914-1918\">Lesson page</a> <a class=\"mml-btn\" href=\"{{SHEET:empires-and-mobilization-1914-1918:teacher}}\">Download Word (teacher notes)</a></p></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     },
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c1mompfy0",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml\"><h2>Answer notes</h2><div class=\"mml-cq\"><span class=\"mml-k\">Compelling question</span><p class=\"mml-q\">How did empires turn a war that began in Europe into a world war?</p></div><div class=\"mml-ans\"><h3>1. Notice: the empires of 1914</h3><p class=\"mml-muted\">Use the legend and the 1914 colors to find which empires ruled land outside Europe, and read who ruled four places.</p><p><span class=\"mml-k\">Where to find it on the map</span>Countries and colonies in 1914 pop-ups: British India (British India, including the princely states), Kamerun (German colony), French North and West Africa (French: Algeria, French West Africa and the Sahara), Korea (Chosen) (Japanese colony since 1910).</p><p><span class=\"mml-k\">Accept answers that</span>(a) The British Empire and the French Empire. (b) British India: the British Empire; Kamerun: the German Empire; French North and West Africa: the French Empire; Korea: the Japanese Empire. (c) Austria-Hungary, or the Russian Empire, whose lands were joined on to its home region; the Ottoman Empire also had no overseas colonies.</p><p><span class=\"mml-k\">Notes</span>Pink and blue cover large parts of Africa, Asia and the Americas. Germany&#39;s colonies are in Africa and the Pacific; Japan&#39;s are Korea and Taiwan.</p></div><div class=\"mml-ans\"><h3>2. How the war spread</h3><p class=\"mml-muted\">Read the squares for countries joining the war and three fights far from Europe, and put them in order.</p><p><span class=\"mml-k\">Where to find it on the map</span>Places in the war pop-ups: Sarajevo, 28 June 1914; Vienna, 28 July 1914; Tokyo, 23 August 1914; Constantinople, 3 August to 29 October 1914 (mobilized in August, entered the war at the end of October); Washington, D.C., 6 April 1917; Apia, 29 August 1914; Qingdao, autumn 1914, fell in November; Falkland Islands, 8 December 1914.</p><p><span class=\"mml-k\">Accept answers that</span>(a) Sarajevo, June 28, 1914; Austria-Hungary, July 28, 1914; Japan, August 23, 1914; the Ottoman Empire, end of October 1914 (it mobilized on August 3); the United States, April 6, 1917. (b) Samoa about two months (August 29, 1914); Qingdao about four or five months (fell in November 1914); the Falklands about five months (December 8, 1914). (c) Japan was Britain&#39;s ally and wanted Germany&#39;s leased territory at Qingdao; Germany ignored its demand to give it up.</p><p><span class=\"mml-k\">Notes</span>Within six months of Sarajevo there was fighting in the Pacific, China, East Africa and the South Atlantic.</p></div><div class=\"mml-ans\"><h3>3. Soldiers from the empires</h3><p class=\"mml-muted\">Follow the solid lines, read where soldiers came from and where they went, and measure one journey.</p><p><span class=\"mml-k\">Where to find it on the map</span>Places in the war and Routes pop-ups: Punjab, about 1.5 million in the Indian Army, just over half of Indian soldiers in 1914 from the Punjab, to Neuve-Chapelle and Mesopotamia; Dakar, 161,250 tirailleurs sénégalais recruited, about 134,000 fought at the Dardanelles and on the Western Front; Quebec, 30,617 sailed for England on 3 October 1914; Kingston, more than 15,000 in the British West Indies Regiment, battalions in Egypt and Palestine; Albany, 38 transports with about 21,500 Australians and 8,500 New Zealanders to Alexandria, then Gallipoli. Measure: about 3,800 miles (6,100 km).</p><p><span class=\"mml-k\">Accept answers that</span>(a) Any four, for example: the Punjab, British Empire, to France and Mesopotamia; Dakar, French Empire, to France and the Dardanelles; Quebec, British Empire (Canada), to England and France; Kingston, British Empire, to Egypt and Palestine; Australia and New Zealand, British Empire, to Egypt and Gallipoli; Djibouti, French Empire, to Verdun; Rarotonga, British Empire (New Zealand), to Egypt. (b) About 3,800 miles; accept 3,600 to 4,000. (c) Soldiers went by sea, through the Suez Canal and the Mediterranean, because there was no direct way over land.</p><p><span class=\"mml-k\">Notes</span>The route note says the line is simplified and does not show the ports used; it still shows that soldiers from India went by sea around Arabia.</p></div><div class=\"mml-ans\"><h3>4. Workers and supplies</h3><p class=\"mml-muted\">Follow the dashed lines for workers and the dash-dot line for supplies, and read what work people did.</p><p><span class=\"mml-k\">Where to find it on the map</span>Weihaiwei: about 95,500 Chinese workers for the British by the end of 1918, building ports, unloading ships and moving stores. Route: after Germany restarted unrestricted submarine warfare in 1917, later groups crossed the Pacific, went by train across Canada and on by ship. Mauritius: more than 1,500 men in Mesopotamia as drivers, dockworkers, carpenters and cooks. Seychelles: the Carrier Corps carried supplies in East Africa and lost 341 men. Egypt: 237,407 joined the Egyptian Labour Corps between March 1917 and June 1918. Martinique: soldiers, rum and sugar.</p><p><span class=\"mml-k\">Accept answers that</span>(a) China: building ports, unloading ships and moving stores behind the Western Front; Mauritius: drivers, dockworkers, carpenters and cooks in Mesopotamia; the Seychelles: carrying supplies in East Africa; Egypt: labor in Palestine, Mesopotamia, France and elsewhere. (b) German submarines made the long sea route dangerous after Germany restarted unrestricted submarine warfare in 1917. (c) Rum and sugar (and soldiers).</p><p><span class=\"mml-k\">Notes</span>The Egyptian Labour Corps pop-up also says that as volunteers ran short, officials leaned on village headmen to meet recruiting targets, and that in 1918 a British adviser reported “pure compulsion”.</p></div><div class=\"mml-ans\"><h3>5. Both sides of the war</h3><p class=\"mml-muted\">Compare places from the Central Powers&#39; side with places from the Allied side: two home fronts and the end of the war in East Africa.</p><p><span class=\"mml-k\">Where to find it on the map</span>London: from May 1917 the state backed public kitchens selling cheap meals; rationing was extended in early 1918. Berlin: the British blockade cut food supplies; rationing from 1915; in winter 1916 to 1917 the potato harvest was half the usual size and people were given turnips. Constantinople: men aged 20 to 45 called up on 3 August 1914. Abercorn: 155 Europeans and 1,168 African askari laid down their arms on 25 November 1918, two weeks after the war ended in Europe.</p><p><span class=\"mml-k\">Accept answers that</span>(a) Both had shortages and rationing; Germany&#39;s were worse because of the British blockade (the turnip winter of 1916 to 1917), while Britain opened cheap public kitchens from 1917. (b) Men aged 20 to 45. (c) 155 Europeans and 1,168 African askari soldiers, on November 25, 1918, two weeks after the Armistice.</p><p><span class=\"mml-k\">Notes</span>Most soldiers in the German force in East Africa were Africans; the memorial at Abercorn remembers 1,467 carriers from Northern Rhodesia who died serving the British side.</p></div><div class=\"mml-ans\"><h3>6. Question the map</h3><p class=\"mml-muted\">Look at how the map was made: a corrected name, a simplified route, and which side&#39;s routes it shows.</p><p><span class=\"mml-k\">Where to find it on the map</span>The Gambia pop-up: In 1914: British colony and protectorate. The source layer calls this “Senegal”, but its outline is the Gambia. Routes: About this line, for example The stops are documented; the lines between them are drawn for the map.</p><p><span class=\"mml-k\">Accept answers that</span>(a) Senegal; the source layer used the wrong name, and other names on old maps can be from a later date (for example Russian Federation, or Turkey for the Ottoman Empire), so a historical map has to be checked. (b) It tells you where people or supplies started and ended, the dates, and which stops are documented; it does not show the exact route, the ships, or how many people traveled. (c) Reasons: the Allies controlled the seas and blockaded Germany; the map&#39;s makers chose these examples; the Central Powers had fewer colonies and lost most of them early. Things to find out: how Germany, Austria-Hungary and the Ottoman Empire raised soldiers and workers, for example the Ottoman call-up or the askari in East Africa.</p><p><span class=\"mml-k\">Notes</span>The item description says Russia, the largest army of the war, has only three stories: a good prompt for what else students would add.</p></div><h3>Answering the compelling question</h3><p class=\"mml-prose\">Students answer the compelling question with evidence from at least three continents on the map. Accept answers that explain how countries joined (alliances and declarations from Sarajevo to Washington), how fighting reached colonies and leased ports (Samoa, Qingdao, Tanga, the Falklands), and how empires drew soldiers, workers and supplies from their colonies and dominions (India, West Africa, the Caribbean, Canada, Australia and New Zealand, China, Egypt), with dates and numbers from the pop-ups. Strong answers include the Central Powers&#39; side and say what the map leaves out.</p></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     },
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c1men3qz0",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml\"><h2>Assessing the answer</h2><p class=\"mml-prose\">One way to assess the answer to the compelling question: the rubric every lesson shares (four criteria, four levels), with this lesson's own line on what counts as map evidence, and a model answer at the top level. Use it as it is, adapt it, or use your own.</p><p class=\"mml-prose\"><span class=\"mml-k\">Map evidence in this lesson</span>Strong answers use the 1914 colors (British, French, German and Japanese colonies), dates from the squares (Sarajevo, June 28, 1914; Japan, August 23, 1914; the United States, April 6, 1917), at least one fight far from Europe (Samoa, Qingdao or the Falklands), at least two soldier routes and one worker route with numbers from the pop-ups, and at least one place from the Central Powers&#39; side.</p><div class=\"mml-tablewrap\"><table><thead><tr><th scope=\"col\">Criterion</th><th scope=\"col\">1 Beginning</th><th scope=\"col\">2 Developing</th><th scope=\"col\">3 Secure</th><th scope=\"col\">4 Strong</th></tr></thead><tbody><tr><th scope=\"row\">Claim</th><td><span class=\"mml-ph\">1 Beginning: </span>No clear answer to the big question, or restates the question.</td><td><span class=\"mml-ph\">2 Developing: </span>Gives an answer, but it is vague or only partly about the big question.</td><td><span class=\"mml-ph\">3 Secure: </span>Gives a clear answer to the big question.</td><td><span class=\"mml-ph\">4 Strong: </span>Gives a clear answer and says how far it holds (for example, where or when it does not).</td></tr><tr><th scope=\"row\">Map evidence</th><td><span class=\"mml-ph\">1 Beginning: </span>No evidence from the map, or evidence that is not on the map.</td><td><span class=\"mml-ph\">2 Developing: </span>One piece of evidence from the map, or evidence that is not specific (no names, dates or numbers).</td><td><span class=\"mml-ph\">3 Secure: </span>Specific evidence from at least two layers or places on the map: named features, dates, numbers or distances read from pop-ups, the legend or Measure.</td><td><span class=\"mml-ph\">4 Strong: </span>Specific evidence from at least two layers or places, chosen to fit the claim, with the layer or feature named so a reader could find it.</td></tr><tr><th scope=\"row\">Geographic reasoning</th><td><span class=\"mml-ph\">1 Beginning: </span>Lists facts without connecting them to the answer.</td><td><span class=\"mml-ph\">2 Developing: </span>Connects some evidence to the answer, but the link is not explained.</td><td><span class=\"mml-ph\">3 Secure: </span>Explains how the evidence supports the answer, including where things happened and why there.</td><td><span class=\"mml-ph\">4 Strong: </span>Explains where and why, and notes a pattern, a change over time or a connection between layers.</td></tr><tr><th scope=\"row\">Accuracy</th><td><span class=\"mml-ph\">1 Beginning: </span>Several facts do not match the map.</td><td><span class=\"mml-ph\">2 Developing: </span>Mostly matches the map, with one or two mistakes.</td><td><span class=\"mml-ph\">3 Secure: </span>Dates, places, winners, numbers and distances match the map.</td><td><span class=\"mml-ph\">4 Strong: </span>Everything matches the map, and the answer says where on the map it came from.</td></tr></tbody></table></div><h3>A model answer (level 4)</h3><div class=\"mml-exemplar\"><p class=\"mml-prose\">The war began with the assassination in Sarajevo on June 28, 1914, and Austria-Hungary declared war on Serbia a month later. Empires spread it fast. Japan, Britain&#39;s ally, declared war on Germany on August 23 and took Germany&#39;s port at Qingdao, New Zealand took German Samoa on August 29, and a German squadron was beaten off the Falklands in December. Empires also drew in their colonies: about 1.5 million men served in the Indian Army, France recruited 161,250 West African soldiers, and more than 15,000 volunteers from the Caribbean joined the British West Indies Regiment. Workers came too, like the 95,500 Chinese workers behind the Western Front. The Central Powers mobilized as well: the Ottoman Empire called up men aged 20 to 45. The map shows examples, not everything.</p></div></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     },
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c1m4ni200",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml\"><h2>Standards</h2><div class=\"mml-tablewrap\"><table><thead><tr><th scope=\"col\">Code</th><th scope=\"col\">Framework</th><th scope=\"col\">Standard</th></tr></thead><tbody><tr><th scope=\"row\"><code>C3 D2.His.1.9-12</code></th><td><span class=\"mml-ph\">Framework: </span>C3 Framework</td><td><span class=\"mml-ph\">Standard: </span>Evaluate how historical events and developments were shaped by unique circumstances of time and place as well as broader historical contexts.</td></tr><tr><th scope=\"row\"><code>C3 D2.His.10.9-12</code></th><td><span class=\"mml-ph\">Framework: </span>C3 Framework</td><td><span class=\"mml-ph\">Standard: </span>Detect possible limitations in various kinds of historical evidence and differing secondary interpretations.</td></tr><tr><th scope=\"row\"><code>CA HSS-10.5.2</code></th><td><span class=\"mml-ph\">Framework: </span>California</td><td><span class=\"mml-ph\">Standard: </span>Examine the principal theaters of battle, major turning points, and the importance of geographic factors in military decisions and outcomes (e.g., topography, waterways, distance, climate) (partial: theaters outside Europe).</td></tr><tr><th scope=\"row\"><code>CA HSS-10.5.4</code></th><td><span class=\"mml-ph\">Framework: </span>California</td><td><span class=\"mml-ph\">Standard: </span>Understand the nature of the war and its human costs (military and civilian) on all sides of the conflict, including how colonial peoples contributed to the war effort.</td></tr><tr><th scope=\"row\"><code>AP World KC-6.2.IV.A.i</code></th><td><span class=\"mml-ph\">Framework: </span>AP</td><td><span class=\"mml-ph\">Standard: </span>Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies) for the purpose of waging war (Topic 7.3, Conducting World War I).</td></tr><tr><th scope=\"row\"><code>NY 10.5a</code></th><td><span class=\"mml-ph\">Framework: </span>NY</td><td><span class=\"mml-ph\">Standard: </span>International competition, fueled by nationalism, imperialism, and militarism along with shifts in the balance of power and alliances, led to world wars (partial: imperialism).</td></tr></tbody></table></div><p class=\"mml-muted\">National frameworks first, then state examples. For your own state's standards, ask Vera or use the prompt under Make your own questions.</p></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     },
+     {
+      "containment": "fixed",
+      "isFooter": false,
+      "style": {
+       "background": {
+        "isFile": false,
+        "isUrl": true,
+        "state": "",
+        "display": {},
+        "transparency": 0,
+        "position": {
+         "x": "center",
+         "y": "center"
+        },
+        "color": "transparent"
+       },
+       "rowLayout": "box"
+      },
+      "rows": [
+       {
+        "cards": [
+         {
+          "component": {
+           "name": "markdown-card",
+           "settings": {
+            "cardId": "c1o2kpwt0",
+            "schemaVersion": 2.1,
+            "markdown": "<div class=\"mml mml-foot\"><h2>About this page</h2><p>The National Geographic Society and Esri make this content available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) licence, except as noted. The licence excludes the National Geographic and Esri logos (the words National Geographic with the yellow border logo, and the Esri globe and letters) and any images included in the content. The logos and images may not be removed, altered or changed. Map data: credited to each source under About this map.</p><p class=\"mml-muted\">Google Classroom is a trademark of Google LLC. Use of this trademark is subject to <a href=\"https://www.google.com/permissions/\" target=\"_blank\" rel=\"noopener\">Google Brand Permissions<span class=\"mml-sr\"> (opens in a new tab)</span></a>.</p><p>This page is built from one lesson file: <a href=\"https://github.com/jsawle/lessons/blob/main/resources/lessons/empires-and-mobilization-1914-1918.json\" target=\"_blank\" rel=\"noopener\"><code>empires-and-mobilization-1914-1918.json</code><span class=\"mml-sr\"> (opens in a new tab)</span></a>. Edit the file, not this page; the page is rebuilt from it.</p><div class=\"mml-tablewrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">Version</th></tr></thead><tbody><tr><th scope=\"row\">MapMaker resource pages</th><td><span class=\"mml-ph\">Version: </span>0.25.1</td></tr><tr><th scope=\"row\">Page renderer</th><td><span class=\"mml-ph\">Version: </span>3.8</td></tr><tr><th scope=\"row\">Word sheet builder</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Lesson file format</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Checker</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Assistant knowledge builder</th><td><span class=\"mml-ph\">Version: </span>1.6</td></tr><tr><th scope=\"row\">AI prompt builder</th><td><span class=\"mml-ph\">Version: </span>1.2</td></tr><tr><th scope=\"row\">Hub page builder</th><td><span class=\"mml-ph\">Version: </span>3.11</td></tr><tr><th scope=\"row\">Map pictures</th><td><span class=\"mml-ph\">Version: </span>1.0</td></tr><tr><th scope=\"row\">This lesson&#39;s content</th><td><span class=\"mml-ph\">Version: </span>0.1.2</td></tr></tbody></table></div></div>"
+           }
+          },
+          "width": 12
+         }
+        ]
+       }
+      ],
+      "visibility": {
+       "access": "default",
+       "groups": []
+      }
+     }
+    ]
+   }
+  },
+  {
    "slug": "somme-1916-trench-map-teacher",
    "kind": "teacher",
    "lessonId": "somme-1916-trench-map",
@@ -12344,6 +13024,45 @@
    "fileName": "first-world-war-in-africa-student-sheet-en.docx",
    "url": "https://jsawle.github.io/lessons/resources/dist/mapmaker/sheets/first-world-war-in-africa-student-sheet-en.docx",
    "contentVersion": "0.3.2"
+  },
+  {
+   "course": "World History",
+   "key": "empires-and-mobilization-1914-1918:teacher",
+   "keyword": "mmlSheet-empires-and-mobilization-1914-1918-teacher",
+   "lessonId": "empires-and-mobilization-1914-1918",
+   "lang": "en",
+   "kind": "teacher",
+   "title": "Empires at War: Mobilizing the World, 1914–1918: Teacher notes (English)",
+   "snippet": "Teacher notes for the MapMaker lesson Empires at War: Mobilizing the World, 1914–1918: where to find each answer on the map, what to accept, common misunderstandings, key words and standards. For teachers.",
+   "description": "<p>Teacher notes for the MapMaker lesson <strong>Empires at War: Mobilizing the World, 1914–1918</strong> (World History, grade 9-10): where to find each answer on the map, what to accept, common misunderstandings, key words and standards. For teachers; share the lesson page or the map with students, not this file.</p><p>Lesson content version 0.1.2. Map: <a href=\"https://mpmkr.maps.arcgis.com/apps/instant/atlas/index.html?appid=0cd1cdee853c413a84bfe4b9a6931f0d&amp;webmap=b05e59619e574d0aa56fc6106daa85fc\">open in MapMaker</a>.</p><p>The National Geographic Society and Esri make this content available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) licence, except as noted. The licence excludes the National Geographic and Esri logos (the words National Geographic with the yellow border logo, and the Esri globe and letters) and any images included in the content. The logos and images may not be removed, altered or changed.</p>",
+   "tags": [
+    "MapMaker",
+    "Teacher notes",
+    "World History",
+    "English"
+   ],
+   "fileName": "empires-and-mobilization-1914-1918-teacher-notes-en.docx",
+   "url": "https://jsawle.github.io/lessons/resources/dist/mapmaker/sheets/empires-and-mobilization-1914-1918-teacher-notes-en.docx",
+   "contentVersion": "0.1.2"
+  },
+  {
+   "course": "World History",
+   "key": "empires-and-mobilization-1914-1918:en",
+   "keyword": "mmlSheet-empires-and-mobilization-1914-1918-en",
+   "lessonId": "empires-and-mobilization-1914-1918",
+   "lang": "en",
+   "title": "Empires at War: Mobilizing the World, 1914–1918: Student sheet (English)",
+   "snippet": "Student sheet for the MapMaker lesson Empires at War: Mobilizing the World, 1914–1918. Word document you can edit, print or open in Google Docs.",
+   "description": "<p>Student sheet for the MapMaker lesson <strong>Empires at War: Mobilizing the World, 1914–1918</strong> (World History, grade 9-10).</p><p>Lesson content version 0.1.2. Map: <a href=\"https://mpmkr.maps.arcgis.com/apps/instant/atlas/index.html?appid=0cd1cdee853c413a84bfe4b9a6931f0d&amp;webmap=b05e59619e574d0aa56fc6106daa85fc\">open in MapMaker</a>.</p><p>The National Geographic Society and Esri make this content available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) licence, except as noted. The licence excludes the National Geographic and Esri logos (the words National Geographic with the yellow border logo, and the Esri globe and letters) and any images included in the content. The logos and images may not be removed, altered or changed.</p>",
+   "tags": [
+    "MapMaker",
+    "Student sheet",
+    "World History",
+    "English"
+   ],
+   "fileName": "empires-and-mobilization-1914-1918-student-sheet-en.docx",
+   "url": "https://jsawle.github.io/lessons/resources/dist/mapmaker/sheets/empires-and-mobilization-1914-1918-student-sheet-en.docx",
+   "contentVersion": "0.1.2"
   },
   {
    "course": "World History",
