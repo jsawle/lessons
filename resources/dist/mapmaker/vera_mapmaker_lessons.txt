@@ -490,7 +490,7 @@ How to use this file: each lesson below has its own MapMaker map. When a teacher
 **Standards:** C3 D2.His.2.9-12; C3 D2.His.1.9-12; TX 113.42(b)(10)(B); FL SS.912.W.7.2; CA HSS-10.5.2; CA HSS-10.5.3; VA WHII.8.c.
 **How-to pages for the tools this lesson uses:** [Navigating MapMaker](https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/navigating-mapmaker); [Explore Layers and Data](https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data); [Measure with MapMaker](https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/measure-with-mapmaker).
 **Languages:** student sheets in English.
-**Lesson content version:** 0.2.1, updated 2026-11-30.
+**Lesson content version:** 0.2.2, updated 2026-11-30.
 
 ### A World War: Fighting in Africa, 1914–1918
 **Lesson ID:** first-world-war-in-africa
@@ -518,15 +518,15 @@ How to use this file: each lesson below has its own MapMaker map. When a teacher
 2. The first weeks: Togoland and Kamerun On the map: Open the Togoland and Kamerun bookmark. Click the circles in Togoland: the Action at Chra and the Surrender of Kamina wireless station. They are close together, so use the pop-up arrows. Click the Surrender of Mora, in the north of Kamerun. Answer: (a) When was the Action at Chra, and who fought? (b) How did the war in Togoland end, and when? (c) When did the fighting in Kamerun end? (d) Why might a wireless (radio) station matter in a world war?
 3. South West Africa: a dominion at war On the map: Open the German South West Africa bookmark. Click the Battle of Sandfontein, the Capture of Windhoek and the German surrender at Khorab. Click the Union of South Africa and read its status in 1914. Answer: (a) Which country fought Germany here? (b) What was its status in 1914? (c) When did the German forces here surrender?
 4. East Africa: the longest campaign On the map: Open the East and Central Africa bookmark and the legend. The color of each circle is the year the fighting began. Click the Battle of Tanga and read who fought on each side. Find the circles for 1916, 1917 and 1918 and click some of each. Note the colony each was in in 1914. Click the German surrender at Abercorn. Answer: (a) Who fought on each side at Tanga? (b) Using the colors, describe where the fighting moved from 1914 to 1918, naming 1914 colonies. (c) When and where did the German force surrender, and how does that date compare with the Armistice of November 11, 1918?
-5. Risings against colonial rule On the map: Open the legend and find the symbol for a rising against colonial rule. Open the North and West Africa bookmark. Click the three diamonds. Open the East and Central Africa bookmark. Click the Chilembwe Rising. Answer: (a) For each rising, who rose against whom, and in which 1914 colony? (b) Which pop-ups connect a rising to the war itself, and how? (c) Why might a war be a time when people rise against colonial rule?
+5. Risings against colonial rule On the map: Open the legend and find the symbol for a rising against colonial rule. Open the North and West Africa bookmark. Click the three diamonds. Open the East and Central Africa bookmark. Click the Chilembwe Rising. Answer: (a) For each rising, who rose against whom, and in which 1914 colony? (b) Which pop-ups connect a rising to the war itself, and how? (c) In 1914 John Chilembwe wrote, "We understand that we have been invited to shed our innocent blood in this world's war." What was he protesting, and how does it help explain his rising?
 6. Question the map On the map: Click four fights in Africa and read the line Today it is in. Read Before you start again, about the carriers. Answer: (a) Name four countries today where fighting on this map happened. (b) The map shows battles. Why aren't the carriers on it? Name two other things about the war in Africa that a map of battles leaves out.
 **Closing reflection already in this lesson:** Before this lesson, where would you have said the First World War was fought? What would you add now?
 **Answers:** not in this file. The answers are on the lesson's teacher page, for teachers only; do not give answers to the questions above, and do not write student material that contains them.
 **Key words:** colony, protectorate, dominion, askari, carrier, conscription.
-**Standards:** C3 D2.His.1.9-12; C3 D2.His.10.9-12; CA HSS-10.5.4; CA HSS-10.5.2; NY 10.5a.
+**Standards:** C3 D2.His.1.9-12; C3 D2.His.10.9-12; CA HSS-10.5.4; CA HSS-10.5.2; NY 10.5a; AP World KC-6.2.IV.A.i.
 **How-to pages for the tools this lesson uses:** [Navigating MapMaker](https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/navigating-mapmaker); [Explore Layers and Data](https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data).
 **Languages:** student sheets in English.
-**Lesson content version:** 0.2.0, updated 2026-11-30.
+**Lesson content version:** 0.3.0, updated 2026-11-30.
 
 ### The Somme, 1916: Reading a Trench Map
 **Lesson ID:** somme-1916-trench-map
@@ -556,7 +556,7 @@ How to use this file: each lesson below has its own MapMaker map. When a teacher
 **Closing reflection already in this lesson:** How did reading a map made during the battle change how you think about the Somme?
 **Answers:** not in this file. The answers are on the lesson's teacher page, for teachers only; do not give answers to the questions above, and do not write student material that contains them.
 **Key words:** trench, front line, offensive, attrition, casualty, scale.
-**Standards:** C3 D2.His.10.9-12; C3 D2.His.11.9-12; TX 113.42(b)(10)(B); FL SS.912.W.7.2; CA HSS-10.5.2; NY 10.5b; VA WHII.8.c.
+**Standards:** C3 D2.His.10.9-12; C3 D2.His.11.9-12; TX 113.42(b)(10)(B); FL SS.912.W.7.2; CA HSS-10.5.2; NY 10.5b; VA WHII.8.c; AP World KC-6.1.III.C.i.
 **How-to pages for the tools this lesson uses:** [Navigating MapMaker](https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/navigating-mapmaker); [Measure with MapMaker](https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/measure-with-mapmaker); [Explore Layers and Data](https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data).
 **Languages:** student sheets in English.
-**Lesson content version:** 0.2.0, updated 2026-11-30.
+**Lesson content version:** 0.2.1, updated 2026-11-30.
