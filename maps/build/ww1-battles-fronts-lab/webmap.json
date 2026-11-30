@@ -3,8 +3,8 @@
   {
    "id": "lyr38e28eec152",
    "title": "Countries and colonies, August 1914",
-   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_borders_1914_v0_1_0/FeatureServer/0",
-   "itemId": "7739b353a7db41768349c54e2c675457",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_borders_1914_v0_2_0/FeatureServer/0",
+   "itemId": "6120147b4c284687bfa1ae267f5f1665",
    "layerType": "ArcGISFeatureLayer",
    "visibility": true,
    "opacity": 1,
@@ -70,7 +70,9 @@
        "repeatLabel": false
       }
      ]
-    }
+    },
+    "minScale": 0,
+    "maxScale": 0
    },
    "popupInfo": {
     "title": "{Name1914}",
