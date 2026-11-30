@@ -7056,7 +7056,7 @@
    "courses": [
     "World History"
    ],
-   "contentVersion": "0.3.1",
+   "contentVersion": "0.3.2",
    "layout": {
     "sections": [
      {
@@ -7482,7 +7482,7 @@
            "settings": {
             "cardId": "co5djp300",
             "schemaVersion": 2.1,
-            "markdown": "<div class=\"mml mml-foot\"><h2>About this page</h2><p>Esri makes this content available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) licence, except as noted. The licence excludes the Esri logo (the Esri globe and letters) and any images included in the content. The logo and images may not be removed, altered or changed. Map data: credited to each source under About this map.</p><p class=\"mml-muted\">Google Classroom is a trademark of Google LLC. Use of this trademark is subject to <a href=\"https://www.google.com/permissions/\" target=\"_blank\" rel=\"noopener\">Google Brand Permissions<span class=\"mml-sr\"> (opens in a new tab)</span></a>.</p><p>This page is built from one lesson file: <a href=\"https://github.com/jsawle/lessons/blob/main/resources/lessons/first-world-war-in-africa.json\" target=\"_blank\" rel=\"noopener\"><code>first-world-war-in-africa.json</code><span class=\"mml-sr\"> (opens in a new tab)</span></a>. Edit the file, not this page; the page is rebuilt from it.</p><div class=\"mml-tablewrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">Version</th></tr></thead><tbody><tr><th scope=\"row\">Lesson resource pages</th><td><span class=\"mml-ph\">Version: </span>0.25.1</td></tr><tr><th scope=\"row\">Page renderer</th><td><span class=\"mml-ph\">Version: </span>3.8</td></tr><tr><th scope=\"row\">Word sheet builder</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Lesson file format</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Checker</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Assistant knowledge builder</th><td><span class=\"mml-ph\">Version: </span>1.6</td></tr><tr><th scope=\"row\">AI prompt builder</th><td><span class=\"mml-ph\">Version: </span>1.2</td></tr><tr><th scope=\"row\">Hub page builder</th><td><span class=\"mml-ph\">Version: </span>3.11</td></tr><tr><th scope=\"row\">Map pictures</th><td><span class=\"mml-ph\">Version: </span>1.0</td></tr><tr><th scope=\"row\">This lesson&#39;s content</th><td><span class=\"mml-ph\">Version: </span>0.3.1</td></tr></tbody></table></div></div>"
+            "markdown": "<div class=\"mml mml-foot\"><h2>About this page</h2><p>Esri makes this content available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) licence, except as noted. The licence excludes the Esri logo (the Esri globe and letters) and any images included in the content. The logo and images may not be removed, altered or changed. Map data: credited to each source under About this map.</p><p class=\"mml-muted\">Google Classroom is a trademark of Google LLC. Use of this trademark is subject to <a href=\"https://www.google.com/permissions/\" target=\"_blank\" rel=\"noopener\">Google Brand Permissions<span class=\"mml-sr\"> (opens in a new tab)</span></a>.</p><p>This page is built from one lesson file: <a href=\"https://github.com/jsawle/lessons/blob/main/resources/lessons/first-world-war-in-africa.json\" target=\"_blank\" rel=\"noopener\"><code>first-world-war-in-africa.json</code><span class=\"mml-sr\"> (opens in a new tab)</span></a>. Edit the file, not this page; the page is rebuilt from it.</p><div class=\"mml-tablewrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">Version</th></tr></thead><tbody><tr><th scope=\"row\">Lesson resource pages</th><td><span class=\"mml-ph\">Version: </span>0.25.1</td></tr><tr><th scope=\"row\">Page renderer</th><td><span class=\"mml-ph\">Version: </span>3.8</td></tr><tr><th scope=\"row\">Word sheet builder</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Lesson file format</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Checker</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Assistant knowledge builder</th><td><span class=\"mml-ph\">Version: </span>1.6</td></tr><tr><th scope=\"row\">AI prompt builder</th><td><span class=\"mml-ph\">Version: </span>1.2</td></tr><tr><th scope=\"row\">Hub page builder</th><td><span class=\"mml-ph\">Version: </span>3.11</td></tr><tr><th scope=\"row\">Map pictures</th><td><span class=\"mml-ph\">Version: </span>1.0</td></tr><tr><th scope=\"row\">This lesson&#39;s content</th><td><span class=\"mml-ph\">Version: </span>0.3.2</td></tr></tbody></table></div></div>"
            }
           },
           "width": 12
@@ -11064,7 +11064,7 @@
    "courses": [
     "World History"
    ],
-   "contentVersion": "0.3.1",
+   "contentVersion": "0.3.2",
    "layout": {
     "sections": [
      {
@@ -11254,7 +11254,7 @@
            "settings": {
             "cardId": "c1yziwhb0",
             "schemaVersion": 2.1,
-            "markdown": "<div class=\"mml mml-foot\"><h2>About this page</h2><p>Esri makes this content available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) licence, except as noted. The licence excludes the Esri logo (the Esri globe and letters) and any images included in the content. The logo and images may not be removed, altered or changed. Map data: credited to each source under About this map.</p><p class=\"mml-muted\">Google Classroom is a trademark of Google LLC. Use of this trademark is subject to <a href=\"https://www.google.com/permissions/\" target=\"_blank\" rel=\"noopener\">Google Brand Permissions<span class=\"mml-sr\"> (opens in a new tab)</span></a>.</p><p>This page is built from one lesson file: <a href=\"https://github.com/jsawle/lessons/blob/main/resources/lessons/first-world-war-in-africa.json\" target=\"_blank\" rel=\"noopener\"><code>first-world-war-in-africa.json</code><span class=\"mml-sr\"> (opens in a new tab)</span></a>. Edit the file, not this page; the page is rebuilt from it.</p><div class=\"mml-tablewrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">Version</th></tr></thead><tbody><tr><th scope=\"row\">Lesson resource pages</th><td><span class=\"mml-ph\">Version: </span>0.25.1</td></tr><tr><th scope=\"row\">Page renderer</th><td><span class=\"mml-ph\">Version: </span>3.8</td></tr><tr><th scope=\"row\">Word sheet builder</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Lesson file format</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Checker</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Assistant knowledge builder</th><td><span class=\"mml-ph\">Version: </span>1.6</td></tr><tr><th scope=\"row\">AI prompt builder</th><td><span class=\"mml-ph\">Version: </span>1.2</td></tr><tr><th scope=\"row\">Hub page builder</th><td><span class=\"mml-ph\">Version: </span>3.11</td></tr><tr><th scope=\"row\">Map pictures</th><td><span class=\"mml-ph\">Version: </span>1.0</td></tr><tr><th scope=\"row\">This lesson&#39;s content</th><td><span class=\"mml-ph\">Version: </span>0.3.1</td></tr></tbody></table></div></div>"
+            "markdown": "<div class=\"mml mml-foot\"><h2>About this page</h2><p>Esri makes this content available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) licence, except as noted. The licence excludes the Esri logo (the Esri globe and letters) and any images included in the content. The logo and images may not be removed, altered or changed. Map data: credited to each source under About this map.</p><p class=\"mml-muted\">Google Classroom is a trademark of Google LLC. Use of this trademark is subject to <a href=\"https://www.google.com/permissions/\" target=\"_blank\" rel=\"noopener\">Google Brand Permissions<span class=\"mml-sr\"> (opens in a new tab)</span></a>.</p><p>This page is built from one lesson file: <a href=\"https://github.com/jsawle/lessons/blob/main/resources/lessons/first-world-war-in-africa.json\" target=\"_blank\" rel=\"noopener\"><code>first-world-war-in-africa.json</code><span class=\"mml-sr\"> (opens in a new tab)</span></a>. Edit the file, not this page; the page is rebuilt from it.</p><div class=\"mml-tablewrap\"><table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">Version</th></tr></thead><tbody><tr><th scope=\"row\">Lesson resource pages</th><td><span class=\"mml-ph\">Version: </span>0.25.1</td></tr><tr><th scope=\"row\">Page renderer</th><td><span class=\"mml-ph\">Version: </span>3.8</td></tr><tr><th scope=\"row\">Word sheet builder</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Lesson file format</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Checker</th><td><span class=\"mml-ph\">Version: </span>1.10</td></tr><tr><th scope=\"row\">Assistant knowledge builder</th><td><span class=\"mml-ph\">Version: </span>1.6</td></tr><tr><th scope=\"row\">AI prompt builder</th><td><span class=\"mml-ph\">Version: </span>1.2</td></tr><tr><th scope=\"row\">Hub page builder</th><td><span class=\"mml-ph\">Version: </span>3.11</td></tr><tr><th scope=\"row\">Map pictures</th><td><span class=\"mml-ph\">Version: </span>1.0</td></tr><tr><th scope=\"row\">This lesson&#39;s content</th><td><span class=\"mml-ph\">Version: </span>0.3.2</td></tr></tbody></table></div></div>"
            }
           },
           "width": 12
@@ -12164,7 +12164,7 @@
    "kind": "teacher",
    "title": "A World War: Fighting in Africa, 1914–1918: Teacher notes (English)",
    "snippet": "Teacher notes for the lesson A World War: Fighting in Africa, 1914–1918: where to find each answer on the map, what to accept, common misunderstandings, key words and standards. For teachers.",
-   "description": "<p>Teacher notes for the lesson <strong>A World War: Fighting in Africa, 1914–1918</strong> (World History, grade 9-10): where to find each answer on the map, what to accept, common misunderstandings, key words and standards. For teachers; share the lesson page or the map with students, not this file.</p><p>Lesson content version 0.3.1. Map: <a href=\"https://www.arcgis.com/apps/instant/atlas/index.html?appid=0cd1cdee853c413a84bfe4b9a6931f0d&amp;webmap=c3a661fa52a24cd189ebc7d0227815c7\">open the map</a>.</p><p>Esri makes this content available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) licence, except as noted. The licence excludes the Esri logo (the Esri globe and letters) and any images included in the content. The logo and images may not be removed, altered or changed.</p>",
+   "description": "<p>Teacher notes for the lesson <strong>A World War: Fighting in Africa, 1914–1918</strong> (World History, grade 9-10): where to find each answer on the map, what to accept, common misunderstandings, key words and standards. For teachers; share the lesson page or the map with students, not this file.</p><p>Lesson content version 0.3.2. Map: <a href=\"https://www.arcgis.com/apps/instant/atlas/index.html?appid=0cd1cdee853c413a84bfe4b9a6931f0d&amp;webmap=c3a661fa52a24cd189ebc7d0227815c7\">open the map</a>.</p><p>Esri makes this content available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) licence, except as noted. The licence excludes the Esri logo (the Esri globe and letters) and any images included in the content. The logo and images may not be removed, altered or changed.</p>",
    "tags": [
     "Teacher notes",
     "World History",
@@ -12172,7 +12172,7 @@
    ],
    "fileName": "first-world-war-in-africa-teacher-notes-en.docx",
    "url": "https://jsawle.github.io/lessons/resources/dist/sheets/first-world-war-in-africa-teacher-notes-en.docx",
-   "contentVersion": "0.3.1"
+   "contentVersion": "0.3.2"
   },
   {
    "course": "World History",
@@ -12182,7 +12182,7 @@
    "lang": "en",
    "title": "A World War: Fighting in Africa, 1914–1918: Student sheet (English)",
    "snippet": "Student sheet for the lesson A World War: Fighting in Africa, 1914–1918. Word document you can edit, print or open in Google Docs.",
-   "description": "<p>Student sheet for the lesson <strong>A World War: Fighting in Africa, 1914–1918</strong> (World History, grade 9-10).</p><p>Lesson content version 0.3.1. Map: <a href=\"https://www.arcgis.com/apps/instant/atlas/index.html?appid=0cd1cdee853c413a84bfe4b9a6931f0d&amp;webmap=c3a661fa52a24cd189ebc7d0227815c7\">open the map</a>.</p><p>Esri makes this content available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) licence, except as noted. The licence excludes the Esri logo (the Esri globe and letters) and any images included in the content. The logo and images may not be removed, altered or changed.</p>",
+   "description": "<p>Student sheet for the lesson <strong>A World War: Fighting in Africa, 1914–1918</strong> (World History, grade 9-10).</p><p>Lesson content version 0.3.2. Map: <a href=\"https://www.arcgis.com/apps/instant/atlas/index.html?appid=0cd1cdee853c413a84bfe4b9a6931f0d&amp;webmap=c3a661fa52a24cd189ebc7d0227815c7\">open the map</a>.</p><p>Esri makes this content available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) licence, except as noted. The licence excludes the Esri logo (the Esri globe and letters) and any images included in the content. The logo and images may not be removed, altered or changed.</p>",
    "tags": [
     "Student sheet",
     "World History",
@@ -12190,7 +12190,7 @@
    ],
    "fileName": "first-world-war-in-africa-student-sheet-en.docx",
    "url": "https://jsawle.github.io/lessons/resources/dist/sheets/first-world-war-in-africa-student-sheet-en.docx",
-   "contentVersion": "0.3.1"
+   "contentVersion": "0.3.2"
   },
   {
    "course": "World History",
