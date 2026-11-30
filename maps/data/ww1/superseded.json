@@ -1,6 +1,6 @@
 {
  "format": "Superseded items 1.0",
- "note": "WWI lab data items replaced by front lines 0.6.0 and battles 0.3.0 (29 November 2026). Checked 29 Nov: none of Si_Claudius's public web maps uses them; the lab map v0.8 uses only the replacements.",
+ "note": "WWI lab data items replaced by front lines 0.6.0 and battles 0.3.0 (29 November 2026). Checked 29 Nov: none of Si_Claudius's public web maps uses them; the lab map v0.8 uses only the replacements. Borders 0.1 added 30 Nov 2026 (replaced by 0.2, used by maps 0.10.1 and 0.2.1).",
  "items": [
   {
    "id": "5669cf738dd24d6d9f4184e84c3516ad",
@@ -36,6 +36,11 @@
    "id": "e8555557277a43d7aacb09f0dfcfe668",
    "title": "LAB: First World War battles, Western Front and Africa (data for lessons) v0.2",
    "replacedBy": "3efe135048004e31a9222c5172a7b50f"
+  },
+  {
+   "id": "7739b353a7db41768349c54e2c675457",
+   "title": "LAB: Countries and colonies, August 1914, Europe, Africa and the Middle East (data for lessons) v0.1",
+   "replacedBy": "6120147b4c284687bfa1ae267f5f1665"
   }
  ]
 }
