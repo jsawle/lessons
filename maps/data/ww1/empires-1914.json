@@ -9,35 +9,35 @@
  "classes": [
   {
    "empire": "British Empire",
-   "color": "#E69F00"
+   "color": "#E8899A"
   },
   {
    "empire": "French Empire",
-   "color": "#56B4E9"
+   "color": "#7FA8D8"
   },
   {
    "empire": "German Empire",
-   "color": "#CC79A7"
+   "color": "#A88A6A"
   },
   {
    "empire": "Russian Empire",
-   "color": "#009E73"
+   "color": "#9CC783"
   },
   {
    "empire": "Ottoman Empire",
-   "color": "#F0E442"
+   "color": "#EBD66E"
   },
   {
    "empire": "Austria-Hungary",
-   "color": "#D55E00"
+   "color": "#F0A84A"
   },
   {
    "empire": "Japanese Empire",
-   "color": "#0072B2"
+   "color": "#B39AD6"
   },
   {
    "empire": "Other empires and their colonies",
-   "color": "#9A9A9A"
+   "color": "#B4B4B4"
   },
   {
    "empire": "Independent countries",

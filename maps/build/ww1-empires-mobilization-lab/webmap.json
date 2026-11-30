@@ -23,10 +23,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          230,
-          159,
-          0,
-          120
+          232,
+          137,
+          154,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -48,10 +48,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          86,
-          180,
-          233,
-          120
+          127,
+          168,
+          216,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -73,10 +73,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          204,
-          121,
-          167,
-          120
+          168,
+          138,
+          106,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -98,10 +98,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          0,
-          158,
-          115,
-          120
+          156,
+          199,
+          131,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -123,10 +123,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          240,
-          228,
-          66,
-          120
+          235,
+          214,
+          110,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -148,10 +148,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          213,
-          94,
-          0,
-          120
+          240,
+          168,
+          74,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -173,10 +173,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          0,
-          114,
-          178,
-          120
+          179,
+          154,
+          214,
+          165
          ],
          "outline": {
           "type": "esriSLS",
@@ -198,10 +198,10 @@
          "type": "esriSFS",
          "style": "esriSFSSolid",
          "color": [
-          154,
-          154,
-          154,
-          120
+          180,
+          180,
+          180,
+          165
          ],
          "outline": {
           "type": "esriSLS",
