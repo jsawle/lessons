@@ -2,7 +2,7 @@
  "$schema": "../schema/lesson.schema.json",
  "formatVersion": "1.10",
  "id": "first-world-war-in-africa",
- "contentVersion": "0.3.1",
+ "contentVersion": "0.3.2",
  "status": "draft",
  "updated": "2026-11-30",
  "reviewed": null,
@@ -71,10 +71,10 @@
   },
   {
    "where": "Year colors and labels",
-   "note": "Persona review, 30 November 2026: the five year colors include two blues and a dark gray that are hard to tell apart, for color-blind students and on a projector. Map 0.3.0 adds the year to each name label (for example Battle of Tanga, 1914); the year is also in every pop-up. Until it is published, students check the year in the pop-up.",
-   "status": "open",
+   "note": "Persona review, 30 November 2026: the five year colors include two blues and a dark gray that are hard to tell apart, for color-blind students and on a projector. Map 0.3.0 adds the year to each name label (for example Battle of Tanga, 1914); the year is also in every pop-up. Until it is published, students check the year in the pop-up. Fixed: map 0.3.0 and later (published 30 November 2026, now 0.4.0) put the year in every fighting label.",
+   "status": "fixed",
    "date": "2026-11-30",
-   "studentVisible": true
+   "studentVisible": false
   },
   {
    "where": "Pop-ups for the Chilembwe Rising and the Siege of Agadez",
