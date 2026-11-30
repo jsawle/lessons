@@ -2,10 +2,10 @@
  "tool": "Map builder 1.11",
  "spec": "maps/specs/ww1-battles-fronts-lab.json",
  "specId": "ww1-battles-fronts-lab",
- "specVersion": "0.10.0",
- "built": "2026-11-29T22:17:44Z",
- "webmapFingerprint": "de36bfa1305ff82f2129e7ae5e99f2e45fc89022",
- "itemFingerprint": "2645930d74a470976e982ac64e415a9d986b35ac",
+ "specVersion": "0.10.1",
+ "built": "2026-11-30T10:33:30Z",
+ "webmapFingerprint": "42beef335787f6c9386f06a38b29f49fdaf9b1b0",
+ "itemFingerprint": "b1b3a1dac328ce4f9c280e7e2cc1085bfa16e8a8",
  "checked": [
   "basemap is public and not CARTO",
   "every source layer is readable and every field the spec uses exists",
@@ -15,9 +15,9 @@
  "tested": {
   "tool": "Map test 1.3",
   "sdk": "5.2",
-  "when": "2026-11-29T22:24:06Z",
+  "when": "2026-11-30T10:40:07Z",
   "timeZone": "America/Chicago",
-  "webmapFingerprint": "de36bfa1305ff82f2129e7ae5e99f2e45fc89022",
+  "webmapFingerprint": "42beef335787f6c9386f06a38b29f49fdaf9b1b0",
   "pass": true,
   "checks": [
    {
