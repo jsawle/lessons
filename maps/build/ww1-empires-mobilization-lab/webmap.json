@@ -1,0 +1,760 @@
+{
+ "operationalLayers": [
+  {
+   "id": "lyra876c9e06fa",
+   "title": "Countries and colonies in 1914",
+   "url": "https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/Historic_National_Boundaries_NEW/FeatureServer/6",
+   "itemId": "85e35d64d67f425c94ebca45dad6568a",
+   "layerType": "ArcGISFeatureLayer",
+   "visibility": true,
+   "opacity": 1,
+   "showLabels": true,
+   "layerDefinition": {
+    "drawingInfo": {
+     "renderer": {
+      "type": "uniqueValue",
+      "valueExpression": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'Aden', 'British Empire',\n  'Anglo-Egyptian Sudan', 'British Empire',\n  'Anguilla', 'British Empire',\n  'Aruba', 'Other empires and their colonies',\n  'Ascension Island', 'British Empire',\n  'Australia', 'British Empire',\n  'Austria - Hungary', 'Austria-Hungary',\n  'Azores', 'Other empires and their colonies',\n  'Bahamas', 'British Empire',\n  'Baker Island', 'Other empires and their colonies',\n  'Barbados', 'British Empire',\n  'Bechuanaland', 'British Empire',\n  'Belgian Congo', 'Other empires and their colonies',\n  'Belgium', 'Other empires and their colonies',\n  'Bermuda', 'British Empire',\n  'Bonaire', 'Other empires and their colonies',\n  'British Burma', 'British Empire',\n  'British East Africa', 'British Empire',\n  'British Guyana', 'British Empire',\n  'British Honduras', 'British Empire',\n  'British Malaya', 'British Empire',\n  'British Somaliland', 'British Empire',\n  'British Virgin Islands', 'British Empire',\n  'Cabo Verde', 'Other empires and their colonies',\n  'Cameroons', 'German Empire',\n  'Canary Island', 'Other empires and their colonies',\n  'Caroline Islands', 'German Empire',\n  'Cayman Islands', 'British Empire',\n  'Ceylon', 'British Empire',\n  'Chagos Islands', 'British Empire',\n  'Chosen (Korea)', 'Japanese Empire',\n  'Christmas Island', 'British Empire',\n  'Cocos Islands', 'British Empire',\n  'Comoros', 'French Empire',\n  'Cook Islands', 'British Empire',\n  'Curacao', 'Other empires and their colonies',\n  'Cyprus', 'British Empire',\n  'Denmark', 'Other empires and their colonies',\n  'Dominica', 'British Empire',\n  'Dominion of Canada', 'British Empire',\n  'Dutch East Indies', 'Other empires and their colonies',\n  'Dutch Guiana', 'Other empires and their colonies',\n  'Egypt', 'British Empire',\n  'Ellice Island', 'British Empire',\n  'Eritrea', 'Other empires and their colonies',\n  'Falkland Islands', 'British Empire',\n  'Faroe Islands', 'Other empires and their colonies',\n  'Fiji', 'British Empire',\n  'Finland', 'Russian Empire',\n  'Formosa (Japan)', 'Japanese Empire',\n  'France', 'French Empire',\n  'French Guiana', 'French Empire',\n  'French Guinea', 'Other empires and their colonies',\n  'French Indo China', 'French Empire',\n  'French Somaliland', 'French Empire',\n  'French Southern Territories', 'French Empire',\n  'French Sudan', 'French Empire',\n  'French equatorial Africa', 'French Empire',\n  'German East Africa', 'German Empire',\n  'German New Guinea', 'German Empire',\n  'German Samoa Island', 'Other empires and their colonies',\n  'German South west Africa', 'German Empire',\n  'Germany', 'German Empire',\n  'Gibraltar', 'British Empire',\n  'Gilbert Islands', 'British Empire',\n  'Glorioso Islands', 'French Empire',\n  'Gold Coast', 'British Empire',\n  'Greenland', 'Other empires and their colonies',\n  'Grenada', 'British Empire',\n  'Guadeloupe', 'French Empire',\n  'Guam', 'Other empires and their colonies',\n  'Guernsey', 'British Empire',\n  'Hong Kong', 'British Empire',\n  'Howland Island', 'Other empires and their colonies',\n  'Iceland', 'Other empires and their colonies',\n  'India', 'British Empire',\n  'Ireland', 'British Empire',\n  'Isle of Man', 'British Empire',\n  'Italian Somaliland', 'Other empires and their colonies',\n  'Italy', 'Other empires and their colonies',\n  'Jamaica', 'British Empire',\n  'Japan', 'Japanese Empire',\n  'Jarvis Island', 'Other empires and their colonies',\n  'Jersey', 'British Empire',\n  'Juan De Nova Island', 'French Empire',\n  'Macao', 'Other empires and their colonies',\n  'Madagascar', 'French Empire',\n  'Madeira', 'Other empires and their colonies',\n  'Maldives', 'British Empire',\n  'Malta', 'British Empire',\n  'Marshall Islands', 'German Empire',\n  'Martinique', 'French Empire',\n  'Mauritius', 'British Empire',\n  'Mayotte', 'French Empire',\n  'Midway Islands', 'Other empires and their colonies',\n  'Morocco', 'French Empire',\n  'Nauru', 'German Empire',\n  'Netherlands', 'Other empires and their colonies',\n  'New Caledonia', 'French Empire',\n  'New Hebrides Island', 'Other empires and their colonies',\n  'New Zealand', 'British Empire',\n  'Nigeria', 'British Empire',\n  'Niue', 'British Empire',\n  'Norfolk Island', 'British Empire',\n  'Northern Mariana Islands', 'German Empire',\n  'Nyasaland', 'British Empire',\n  'Pelew', 'German Empire',\n  'Philippines', 'Other empires and their colonies',\n  'Pitcairn', 'British Empire',\n  'Portugal', 'Other empires and their colonies',\n  'Portuguese East Africa', 'Other empires and their colonies',\n  'Portuguese Timor', 'Other empires and their colonies',\n  'Portuguese West Africa', 'Other empires and their colonies',\n  'Puerto Rico', 'Other empires and their colonies',\n  'Rhodesia', 'British Empire',\n  'Rio De Oro', 'Other empires and their colonies',\n  'Rio Muni', 'Other empires and their colonies',\n  'Russian Federation', 'Russian Empire',\n  'Réunion', 'French Empire',\n  'Saba', 'Other empires and their colonies',\n  'Saint Lucia', 'British Empire',\n  'Saint Vincent and the Grenadines', 'British Empire',\n  'Samoa', 'German Empire',\n  'Senegal', 'British Empire',\n  'Seychelles', 'British Empire',\n  'Sierra Leone', 'British Empire',\n  'Singapore', 'British Empire',\n  'Solomon Islands', 'British Empire',\n  'South Africa', 'British Empire',\n  'South Georgia and South Sandwich Islands', 'British Empire',\n  'Spain', 'Other empires and their colonies',\n  'Spanish  Morocco', 'Other empires and their colonies',\n  'St. Christopher Islands', 'British Empire',\n  'St. Thomas Island', 'Other empires and their colonies',\n  'Sydney Miquelon Island', 'French Empire',\n  'Territory Of Alaska', 'Other empires and their colonies',\n  'Territory of Hawaii', 'Other empires and their colonies',\n  'Territory of Papua', 'British Empire',\n  'Togo', 'German Empire',\n  'Tokelau', 'British Empire',\n  'Tonga', 'British Empire',\n  'Trinidad', 'British Empire',\n  'Tripoli', 'Other empires and their colonies',\n  'Tuamotu Archipelago', 'French Empire',\n  'Tunis', 'French Empire',\n  'Turkey', 'Ottoman Empire',\n  'US Virgin Islands', 'Other empires and their colonies',\n  'Uganda', 'British Empire',\n  'United Kingdom', 'British Empire',\n  'United States', 'Other empires and their colonies',\n  'Wake Island', 'Other empires and their colonies',\n  'Wallis and Futuna', 'French Empire',\n  'Independent countries');",
+      "valueExpressionTitle": "Ruled by in 1914",
+      "uniqueValueInfos": [
+       {
+        "value": "British Empire",
+        "label": "British Empire",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          230,
+          159,
+          0,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "French Empire",
+        "label": "French Empire",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          86,
+          180,
+          233,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "German Empire",
+        "label": "German Empire",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          204,
+          121,
+          167,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "Russian Empire",
+        "label": "Russian Empire",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          0,
+          158,
+          115,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "Ottoman Empire",
+        "label": "Ottoman Empire",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          240,
+          228,
+          66,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "Austria-Hungary",
+        "label": "Austria-Hungary",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          213,
+          94,
+          0,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "Japanese Empire",
+        "label": "Japanese Empire",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          0,
+          114,
+          178,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "Other empires and their colonies",
+        "label": "Other empires and their colonies",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          154,
+          154,
+          154,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "Independent countries",
+        "label": "Independent countries, or not ruled by any country",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       }
+      ]
+     },
+     "labelingInfo": [
+      {
+       "labelExpressionInfo": {
+        "expression": "var n = Trim($feature.NAME);\nvar s = Decode(n,\n  'Abyssinia', 'Abyssinia (Ethiopia)',\n  'Aden', 'Aden and its protectorate|British',\n  'Anglo-Egyptian Sudan', 'Anglo-Egyptian Sudan|British',\n  'Anguilla', 'Anguilla|British',\n  'Arabia', 'Central Arabia',\n  'Aruba', 'Aruba|Dutch',\n  'Ascension Island', 'Ascension Island|British',\n  'Australia', 'Australia|British',\n  'Austria - Hungary', 'Austria-Hungary',\n  'Azores', 'Azores|Portuguese',\n  'Bahamas', 'Bahamas|British',\n  'Baker Island', 'Baker Island|U.S.',\n  'Barbados', 'Barbados|British',\n  'Bechuanaland', 'Bechuanaland|British',\n  'Belgian Congo', 'Belgian Congo|Belgian',\n  'Bermuda', 'Bermuda|British',\n  'Bonaire', 'Bonaire|Dutch',\n  'British Burma', 'Burma|British',\n  'British East Africa', 'British East Africa|British',\n  'British Guyana', 'British Guiana|British',\n  'British Honduras', 'British Honduras|British',\n  'British Malaya', 'British Malaya and North Borneo|British',\n  'British Somaliland', 'British Somaliland|British',\n  'British Virgin Islands', 'British Virgin Islands|British',\n  'Cabo Verde', 'Cape Verde|Portuguese',\n  'Cameroons', 'Kamerun|German',\n  'Canary Island', 'Canary Islands|Spanish',\n  'Caroline Islands', 'Caroline Islands|German',\n  'Cayman Islands', 'Cayman Islands|British',\n  'Ceylon', 'Ceylon|British',\n  'Chagos Islands', 'Chagos Islands|British',\n  'Chosen (Korea)', 'Korea (Chosen)|Japanese',\n  'Christmas Island', 'Christmas Island|British',\n  'Cocos Islands', 'Cocos (Keeling) Islands|British',\n  'Comoros', 'Comoros|French',\n  'Cook Islands', 'Cook Islands|British',\n  'Curacao', 'Curaçao|Dutch',\n  'Cyprus', 'Cyprus|British',\n  'Dominica', 'Dominica|British',\n  'Dominion of Canada', 'Canada|British',\n  'Dutch East Indies', 'Dutch East Indies|Dutch',\n  'Dutch Guiana', 'Dutch Guiana (Suriname)|Dutch',\n  'Egypt', 'Egypt|British',\n  'Ellice Island', 'Ellice Islands|British',\n  'Eritrea', 'Eritrea|Italian',\n  'Falkland Islands', 'Falkland Islands|British',\n  'Faroe Islands', 'Faroe Islands|Danish',\n  'Fiji', 'Fiji|British',\n  'Finland', 'Finland|Russian',\n  'Formosa (Japan)', 'Taiwan (Formosa)|Japanese',\n  'French Guiana', 'French Guiana|French',\n  'French Guinea', 'Portuguese Guinea|Portuguese',\n  'French Indo China', 'French Indochina|French',\n  'French Somaliland', 'French Somaliland|French',\n  'French Southern Territories', 'Kerguelen Islands|French',\n  'French Sudan', 'French North and West Africa|French',\n  'French equatorial Africa', 'French Equatorial Africa (part)|French',\n  'German East Africa', 'German East Africa|German',\n  'German New Guinea', 'German New Guinea|German',\n  'German Samoa Island', 'Tutuila, American Samoa|U.S.',\n  'German South west Africa', 'German South West Africa|German',\n  'Gibraltar', 'Gibraltar|British',\n  'Gilbert Islands', 'Gilbert Islands|British',\n  'Glorioso Islands', 'Glorioso Islands|French',\n  'Gold Coast', 'Gold Coast|British',\n  'Greenland', 'Greenland|Danish',\n  'Grenada', 'Grenada|British',\n  'Guadeloupe', 'Guadeloupe|French',\n  'Guam', 'Guam|U.S.',\n  'Guernsey', 'Guernsey|British',\n  'Heard Island and McDonald Islands', 'Heard Island',\n  'Hong Kong', 'Hong Kong|British',\n  'Howland Island', 'Howland Island|U.S.',\n  'Iceland', 'Iceland|Danish',\n  'India', 'British India|British',\n  'Ireland', 'Ireland|British',\n  'Isle of Man', 'Isle of Man|British',\n  'Italian Somaliland', 'Italian Somaliland|Italian',\n  'Jamaica', 'Jamaica|British',\n  'Jarvis Island', 'Jarvis Island|U.S.',\n  'Jersey', 'Jersey|British',\n  'Juan De Nova Island', 'Juan de Nova Island|French',\n  'Macao', 'Macau|Portuguese',\n  'Madagascar', 'Madagascar|French',\n  'Madeira', 'Madeira|Portuguese',\n  'Maldives', 'Maldive Islands|British',\n  'Malta', 'Malta|British',\n  'Marshall Islands', 'Marshall Islands|German',\n  'Martinique', 'Martinique|French',\n  'Mauritius', 'Mauritius|British',\n  'Mayotte', 'Mayotte|French',\n  'Midway Islands', 'Midway Islands|U.S.',\n  'Morocco', 'Morocco|French',\n  'Nauru', 'Nauru|German',\n  'New Caledonia', 'New Caledonia|French',\n  'New Hebrides Island', 'New Hebrides|British and French',\n  'New Zealand', 'New Zealand|British',\n  'Nigeria', 'Nigeria|British',\n  'Niue', 'Niue|British',\n  'Norfolk Island', 'Norfolk Island|British',\n  'Northern Mariana Islands', 'Mariana Islands|German',\n  'Nyasaland', 'Nyasaland|British',\n  'Oman', 'Muscat and Oman',\n  'Pelew', 'Palau|German',\n  'Philippines', 'Philippines|U.S.',\n  'Pitcairn', 'Pitcairn Islands|British',\n  'Portuguese East Africa', 'Mozambique (Portuguese East Africa)|Portuguese',\n  'Portuguese Timor', 'Portuguese Timor|Portuguese',\n  'Portuguese West Africa', 'Angola (Portuguese West Africa)|Portuguese',\n  'Puerto Rico', 'Puerto Rico|U.S.',\n  'Rhodesia', 'Rhodesia|British',\n  'Rio De Oro', 'Río de Oro (Spanish Sahara)|Spanish',\n  'Rio Muni', 'Río Muni (Spanish Guinea)|Spanish',\n  'Rumania', 'Romania',\n  'Russian Federation', 'Russian Empire',\n  'Réunion', 'Réunion|French',\n  'Saba', 'Saba|Dutch',\n  'Saint Lucia', 'St Lucia|British',\n  'Saint Vincent and the Grenadines', 'St Vincent|British',\n  'Samoa', 'German Samoa|German',\n  'Senegal', 'The Gambia|British',\n  'Seychelles', 'Seychelles|British',\n  'Sierra Leone', 'Sierra Leone|British',\n  'Singapore', 'Singapore|British',\n  'Solomon Islands', 'British Solomon Islands|British',\n  'South Africa', 'Union of South Africa|British',\n  'South Georgia and South Sandwich Islands', 'South Georgia|British',\n  'Spanish  Morocco', 'Spanish Morocco and Ifni|Spanish',\n  'St. Christopher Islands', 'St Kitts, Nevis and Antigua|British',\n  'St. Thomas Island', 'São Tomé and Príncipe|Portuguese',\n  'Sydney Miquelon Island', 'Saint-Pierre and Miquelon|French',\n  'Territory Of Alaska', 'Alaska|U.S.',\n  'Territory of Hawaii', 'Hawaii|U.S.',\n  'Territory of Papua', 'Territory of Papua|British',\n  'Togo', 'Togoland|German',\n  'Tokelau', 'Tokelau (Union Islands)|British',\n  'Tonga', 'Tonga|British',\n  'Trinidad', 'Trinidad and Tobago|British',\n  'Tripoli', 'Libya|Italian',\n  'Tuamotu Archipelago', 'French Polynesia (Tuamotu Islands)|French',\n  'Tunis', 'Tunisia|French',\n  'Turkey', 'Ottoman Empire',\n  'US Virgin Islands', 'Danish West Indies|Danish',\n  'Uganda', 'Uganda|British',\n  'Wake Island', 'Wake Island|U.S.',\n  'Wallis and Futuna', 'Wallis and Futuna|French',\n  n);\nvar p = Split(s, '|');\nreturn IIf(Count(p) > 1, p[0] + TextFormatting.NewLine + '(' + p[1] + ')', s);"
+       },
+       "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         60,
+         60,
+         60,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 8,
+         "weight": "normal"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         179
+        ],
+        "haloSize": 1
+       },
+       "minScale": 25000000,
+       "maxScale": 0,
+       "repeatLabel": false
+      }
+     ]
+    },
+    "definitionExpression": "NAME <> 'Antarctica'",
+    "minScale": 0,
+    "maxScale": 0
+   },
+   "popupInfo": {
+    "title": "{expression/name}",
+    "popupElements": [
+     {
+      "type": "text",
+      "text": "<p><b>In 1914:</b> {expression/status}.</p><p><i>{expression/note}</i></p><p><i>Borders simplified, from the University of Minnesota's Historical National Boundaries (1914), which draws on two atlases of 1914.</i></p>"
+     }
+    ],
+    "showAttachments": false,
+    "fieldInfos": [],
+    "expressionInfos": [
+     {
+      "name": "name",
+      "title": "Name in 1914",
+      "returnType": "string",
+      "expression": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'Abyssinia', 'Abyssinia (Ethiopia)',\n  'Aden', 'Aden and its protectorate',\n  'Arabia', 'Central Arabia',\n  'Austria - Hungary', 'Austria-Hungary',\n  'British Burma', 'Burma',\n  'British Guyana', 'British Guiana',\n  'British Malaya', 'British Malaya and North Borneo',\n  'Cabo Verde', 'Cape Verde',\n  'Cameroons', 'Kamerun',\n  'Canary Island', 'Canary Islands',\n  'Chosen (Korea)', 'Korea (Chosen)',\n  'Cocos Islands', 'Cocos (Keeling) Islands',\n  'Curacao', 'Curaçao',\n  'Dominion of Canada', 'Canada',\n  'Dutch Guiana', 'Dutch Guiana (Suriname)',\n  'Ellice Island', 'Ellice Islands',\n  'Formosa (Japan)', 'Taiwan (Formosa)',\n  'French Guinea', 'Portuguese Guinea',\n  'French Indo China', 'French Indochina',\n  'French Southern Territories', 'Kerguelen Islands',\n  'French Sudan', 'French North and West Africa',\n  'French equatorial Africa', 'French Equatorial Africa (part)',\n  'German Samoa Island', 'Tutuila, American Samoa',\n  'German South west Africa', 'German South West Africa',\n  'Heard Island and McDonald Islands', 'Heard Island',\n  'India', 'British India',\n  'Juan De Nova Island', 'Juan de Nova Island',\n  'Macao', 'Macau',\n  'Maldives', 'Maldive Islands',\n  'New Hebrides Island', 'New Hebrides',\n  'Northern Mariana Islands', 'Mariana Islands',\n  'Oman', 'Muscat and Oman',\n  'Pelew', 'Palau',\n  'Pitcairn', 'Pitcairn Islands',\n  'Portuguese East Africa', 'Mozambique (Portuguese East Africa)',\n  'Portuguese West Africa', 'Angola (Portuguese West Africa)',\n  'Rio De Oro', 'Río de Oro (Spanish Sahara)',\n  'Rio Muni', 'Río Muni (Spanish Guinea)',\n  'Rumania', 'Romania',\n  'Russian Federation', 'Russian Empire',\n  'Saint Lucia', 'St Lucia',\n  'Saint Vincent and the Grenadines', 'St Vincent',\n  'Samoa', 'German Samoa',\n  'Senegal', 'The Gambia',\n  'Solomon Islands', 'British Solomon Islands',\n  'South Africa', 'Union of South Africa',\n  'South Georgia and South Sandwich Islands', 'South Georgia',\n  'Spanish  Morocco', 'Spanish Morocco and Ifni',\n  'St. Christopher Islands', 'St Kitts, Nevis and Antigua',\n  'St. Thomas Island', 'São Tomé and Príncipe',\n  'Sydney Miquelon Island', 'Saint-Pierre and Miquelon',\n  'Territory Of Alaska', 'Alaska',\n  'Territory of Hawaii', 'Hawaii',\n  'Togo', 'Togoland',\n  'Tokelau', 'Tokelau (Union Islands)',\n  'Trinidad', 'Trinidad and Tobago',\n  'Tripoli', 'Libya',\n  'Tuamotu Archipelago', 'French Polynesia (Tuamotu Islands)',\n  'Tunis', 'Tunisia',\n  'Turkey', 'Ottoman Empire',\n  'US Virgin Islands', 'Danish West Indies',\n  n);"
+     },
+     {
+      "name": "status",
+      "title": "Who ruled it",
+      "returnType": "string",
+      "expression": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'Abyssinia', 'Independent',\n  'Aden', 'British',\n  'Afghanistan', 'Independent',\n  'Albania', 'Independent since 1912',\n  'Andorra', 'Independent',\n  'Anglo-Egyptian Sudan', 'Ruled by Britain, jointly in name with Egypt',\n  'Anguilla', 'British colony',\n  'Antarctica', 'Not part of the map: hidden',\n  'Arabia', 'Ruled by independent Arab rulers; this layer does not show their borders',\n  'Argentina', 'Independent',\n  'Aruba', 'Dutch colony',\n  'Ascension Island', 'British',\n  'Australia', 'Dominion of the British Empire',\n  'Austria - Hungary', 'Independent country, made up of the Austrian Empire and the Kingdom of Hungary',\n  'Azores', 'Part of Portugal',\n  'Bahamas', 'British colony',\n  'Baker Island', 'U.S.',\n  'Barbados', 'British colony',\n  'Bechuanaland', 'British protectorate',\n  'Belgian Congo', 'Belgian colony',\n  'Belgium', 'Independent country with a colony',\n  'Bermuda', 'British colony',\n  'Bhutan', 'Independent',\n  'Bolivia', 'Independent',\n  'Bonaire', 'Dutch colony',\n  'Bouvet Island', 'Uninhabited island',\n  'Brazil', 'Independent',\n  'British Burma', 'Part of British India',\n  'British East Africa', 'British protectorate',\n  'British Guyana', 'British colony',\n  'British Honduras', 'British colony',\n  'British Malaya', 'British colonies and protectorates',\n  'British Somaliland', 'British protectorate',\n  'British Virgin Islands', 'British colony',\n  'Bulgaria', 'Independent; joined the Central Powers in 1915',\n  'Cabo Verde', 'Portuguese colony',\n  'Cameroons', 'German colony',\n  'Canary Island', 'Part of Spain',\n  'Caroline Islands', 'German (part of German New Guinea)',\n  'Cayman Islands', 'British (governed with Jamaica)',\n  'Ceylon', 'British colony',\n  'Chagos Islands', 'British',\n  'Chile', 'Independent',\n  'China', 'Independent republic; Germany, Britain and other powers held leased ports such as Qingdao and Weihaiwei',\n  'Chosen (Korea)', 'Japanese colony since 1910',\n  'Christmas Island', 'British',\n  'Cocos Islands', 'British',\n  'Colombia', 'Independent',\n  'Comoros', 'French',\n  'Cook Islands', 'Ruled by New Zealand',\n  'Costa Rica', 'Independent',\n  'Cuba', 'Independent',\n  'Curacao', 'Dutch colony',\n  'Cyprus', 'Run by Britain since 1878; Britain annexed it in November 1914',\n  'Denmark', 'Independent country with colonies; neutral in the war',\n  'Dominica', 'British colony',\n  'Dominican Republic', 'Independent',\n  'Dominion of Canada', 'Dominion of the British Empire',\n  'Dutch East Indies', 'Dutch colony',\n  'Dutch Guiana', 'Dutch colony',\n  'Ecuador', 'Independent',\n  'Egypt', 'Under British control; made a British protectorate in December 1914',\n  'El Salvador', 'Independent',\n  'Ellice Island', 'British (Gilbert and Ellice Islands)',\n  'Eritrea', 'Italian colony',\n  'Falkland Islands', 'British colony',\n  'Faroe Islands', 'Danish',\n  'Fiji', 'British colony',\n  'Finland', 'Grand Duchy of Finland, part of the Russian Empire',\n  'Formosa (Japan)', 'Japanese colony since 1895',\n  'France', 'Independent country, at the centre of the French Empire',\n  'French Guiana', 'French colony',\n  'French Guinea', 'Portuguese colony',\n  'French Indo China', 'French colony and protectorates',\n  'French Somaliland', 'French colony',\n  'French Southern Territories', 'French',\n  'French Sudan', 'French: Algeria, French West Africa and the Sahara, drawn as one area',\n  'French equatorial Africa', 'French colonies',\n  'German East Africa', 'German colony',\n  'German New Guinea', 'German colony',\n  'German Samoa Island', 'U.S. territory',\n  'German South west Africa', 'German colony',\n  'Germany', 'Independent country, at the centre of the German Empire',\n  'Gibraltar', 'British colony',\n  'Gilbert Islands', 'British (Gilbert and Ellice Islands)',\n  'Glorioso Islands', 'French',\n  'Gold Coast', 'British colony',\n  'Greece', 'Independent',\n  'Greenland', 'Danish colony',\n  'Grenada', 'British colony',\n  'Guadeloupe', 'French colony',\n  'Guam', 'U.S. territory',\n  'Guatemala', 'Independent',\n  'Guernsey', 'British Crown dependency',\n  'Haiti', 'Independent',\n  'Heard Island and McDonald Islands', 'Uninhabited island',\n  'Honduras', 'Independent',\n  'Hong Kong', 'British colony',\n  'Howland Island', 'U.S.',\n  'Iceland', 'Danish (Iceland had home rule)',\n  'India', 'British India, including the princely states',\n  'Ireland', 'Part of the United Kingdom',\n  'Isle of Man', 'British Crown dependency',\n  'Italian Somaliland', 'Italian colony',\n  'Italy', 'Independent country with colonies; neutral until it joined the war in May 1915',\n  'Jamaica', 'British colony',\n  'Jan Mayen', 'Uninhabited island',\n  'Japan', 'Independent country, at the centre of the Japanese Empire',\n  'Jarvis Island', 'U.S.',\n  'Jersey', 'British Crown dependency',\n  'Juan De Nova Island', 'French',\n  'Liberia', 'Independent',\n  'Liechtenstein', 'Independent',\n  'Luxembourg', 'Independent; occupied by Germany from August 1914',\n  'Macao', 'Portuguese colony',\n  'Madagascar', 'French colony',\n  'Madeira', 'Part of Portugal',\n  'Maldives', 'British protectorate',\n  'Malta', 'British colony',\n  'Marshall Islands', 'German (part of German New Guinea)',\n  'Martinique', 'French colony',\n  'Mauritius', 'British colony',\n  'Mayotte', 'French',\n  'Mexico', 'Independent',\n  'Midway Islands', 'U.S.',\n  'Monaco', 'Independent',\n  'Montenegro', 'Independent',\n  'Morocco', 'French protectorate since 1912',\n  'Nauru', 'German (part of German New Guinea)',\n  'Nepal', 'Independent',\n  'Netherlands', 'Independent country with colonies; neutral in the war',\n  'New Caledonia', 'French colony',\n  'New Hebrides Island', 'Ruled jointly by Britain and France',\n  'New Zealand', 'Dominion of the British Empire',\n  'Nicaragua', 'Independent',\n  'Nigeria', 'British colony and protectorate',\n  'Niue', 'Ruled by New Zealand',\n  'Norfolk Island', 'Ruled by Australia',\n  'Northern Mariana Islands', 'German (part of German New Guinea)',\n  'Norway', 'Independent; neutral in the war',\n  'Nyasaland', 'British protectorate',\n  'Oman', 'Independent sultanate',\n  'Panama', 'Independent',\n  'Paraguay', 'Independent',\n  'Pelew', 'German (part of German New Guinea)',\n  'Persia', 'Independent',\n  'Peru', 'Independent',\n  'Philippines', 'U.S. territory',\n  'Pitcairn', 'British',\n  'Portugal', 'Independent country with colonies; joined the war in 1916',\n  'Portuguese East Africa', 'Portuguese colony',\n  'Portuguese Timor', 'Portuguese colony',\n  'Portuguese West Africa', 'Portuguese colony',\n  'Puerto Rico', 'U.S. territory',\n  'Rhodesia', 'Run by the British South Africa Company',\n  'Rio De Oro', 'Spanish colony',\n  'Rio Muni', 'Spanish colony',\n  'Rumania', 'Independent; joined the Allies in 1916',\n  'Russian Federation', 'Independent country, at the centre of the Russian Empire',\n  'Réunion', 'French colony',\n  'Saba', 'Dutch colony',\n  'Saint Lucia', 'British colony',\n  'Saint Vincent and the Grenadines', 'British colony',\n  'Samoa', 'German colony',\n  'San Marino', 'Independent',\n  'Senegal', 'British colony and protectorate',\n  'Serbia', 'Independent',\n  'Seychelles', 'British colony',\n  'Siam', 'Independent',\n  'Sierra Leone', 'British colony and protectorate',\n  'Singapore', 'British colony (Straits Settlements)',\n  'Solomon Islands', 'British protectorate',\n  'South Africa', 'Dominion of the British Empire',\n  'South Georgia and South Sandwich Islands', 'British (Falkland Islands Dependencies)',\n  'Spain', 'Independent country with colonies; neutral in the war',\n  'Spanish  Morocco', 'Spanish',\n  'St. Christopher Islands', 'British colonies',\n  'St. Thomas Island', 'Portuguese colony',\n  'Svalbard', 'Not ruled by any country in 1914',\n  'Sweden', 'Independent; neutral in the war',\n  'Switzerland', 'Independent; neutral in the war',\n  'Sydney Miquelon Island', 'French colony',\n  'Territory Of Alaska', 'U.S. territory',\n  'Territory of Hawaii', 'U.S. territory',\n  'Territory of Papua', 'Ruled by Australia',\n  'Togo', 'German colony',\n  'Tokelau', 'British',\n  'Tonga', 'British protectorate',\n  'Trinidad', 'British colony',\n  'Tripoli', 'Italian colony since 1912',\n  'Tuamotu Archipelago', 'French colony',\n  'Tunis', 'French protectorate',\n  'Turkey', 'Independent country; its lands stretched from Constantinople to Mesopotamia, Syria, Palestine and the Red Sea coast',\n  'US Virgin Islands', 'Danish colony; sold to the United States in 1917',\n  'Uganda', 'British protectorate',\n  'United Kingdom', 'Independent country, at the centre of the British Empire',\n  'United States', 'Independent country with overseas territories; neutral until April 1917',\n  'Uruguay', 'Independent',\n  'Venezuela', 'Independent',\n  'Wake Island', 'U.S.',\n  'Wallis and Futuna', 'French protectorate',\n  '');"
+     },
+     {
+      "name": "note",
+      "title": "Name corrected",
+      "returnType": "string",
+      "expression": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'French Guinea', 'The source layer calls this “French Guinea”, but its outline is Portuguese Guinea (today Guinea-Bissau).',\n  'French Sudan', 'The source layer calls this “French Sudan”, but its outline covers Algeria and most of French West Africa.',\n  'German Samoa Island', 'The source layer calls this “German Samoa Island”, but its outline is Tutuila, which was American Samoa.',\n  'Russian Federation', 'The source layer calls this “Russian Federation”, but that name dates from after 1991.',\n  'Samoa', 'The source layer calls this “Samoa”, but its outline is the western islands (Upolu and Savai’i), which were German Samoa.',\n  'Senegal', 'The source layer calls this “Senegal”, but its outline is the Gambia.',\n  'Turkey', 'The source layer calls this “Turkey”, but in 1914 this was the Ottoman Empire.',\n  'US Virgin Islands', 'The source layer calls this “US Virgin Islands”, but that name dates from after 1917.',\n  '');"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lyr40e1b24eb5a",
+   "title": "Routes: soldiers, workers and supplies (simplified)",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_mobilization_routes_v0_1_0/FeatureServer/0",
+   "itemId": "68c02e7a4fec4bb5b085c49712236ed5",
+   "layerType": "ArcGISFeatureLayer",
+   "visibility": true,
+   "opacity": 1,
+   "layerDefinition": {
+    "drawingInfo": {
+     "renderer": {
+      "type": "uniqueValue",
+      "field1": "What",
+      "uniqueValueInfos": [
+       {
+        "value": "Soldiers",
+        "label": "Soldiers",
+        "symbol": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          8,
+          48,
+          107,
+          255
+         ],
+         "width": 2.5,
+         "marker": {
+          "style": "arrow",
+          "placement": "end"
+         }
+        }
+       },
+       {
+        "value": "Workers",
+        "label": "Workers",
+        "symbol": {
+         "type": "esriSLS",
+         "style": "esriSLSDash",
+         "color": [
+          127,
+          59,
+          8,
+          255
+         ],
+         "width": 2.5,
+         "marker": {
+          "style": "arrow",
+          "placement": "end"
+         }
+        }
+       },
+       {
+        "value": "Supplies",
+        "label": "Supplies",
+        "symbol": {
+         "type": "esriSLS",
+         "style": "esriSLSDashDot",
+         "color": [
+          0,
+          68,
+          27,
+          255
+         ],
+         "width": 2.5,
+         "marker": {
+          "style": "arrow",
+          "placement": "end"
+         }
+        }
+       }
+      ]
+     }
+    },
+    "minScale": 0
+   },
+   "popupInfo": {
+    "title": "{Name}",
+    "popupElements": [
+     {
+      "type": "text",
+      "text": "<p><b>{What}: {WhenText}</b></p><p>From {FromPlace} to {ToPlace}.</p><p>{Summary}</p><p><b>Empires involved:</b> {Empires}</p><p><i>About this line: {RouteNote}</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/more}</p>"
+     }
+    ],
+    "showAttachments": false,
+    "fieldInfos": [],
+    "expressionInfos": [
+     {
+      "name": "more",
+      "title": "More sources",
+      "returnType": "string",
+      "expression": "var a = [];\nif (!IsEmpty($feature.Source2)) { Push(a, $feature.Source2); }\nif (!IsEmpty($feature.Source3)) { Push(a, $feature.Source3); }\nreturn IIf(Count(a) == 0, '', '; also ' + Concatenate(a, '; '));"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lyr8767eab2f2a",
+   "title": "Places in the war",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_mobilization_places_v0_1_0/FeatureServer/0",
+   "itemId": "da4a22f29a4b408fb5f371c98a6a1e26",
+   "layerType": "ArcGISFeatureLayer",
+   "visibility": true,
+   "opacity": 1,
+   "showLabels": true,
+   "layerDefinition": {
+    "drawingInfo": {
+     "renderer": {
+      "type": "uniqueValue",
+      "field1": "Kind",
+      "uniqueValueInfos": [
+       {
+        "value": "Joining the war",
+        "label": "Joining the war",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSSquare",
+         "color": [
+          94,
+          60,
+          153,
+          255
+         ],
+         "size": 12,
+         "angle": 0,
+         "xoffset": 0,
+         "yoffset": 0,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           255,
+           255,
+           255,
+           255
+          ],
+          "width": 1.5
+         }
+        }
+       },
+       {
+        "value": "Fighting",
+        "label": "Fighting",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSCircle",
+         "color": [
+          178,
+          24,
+          43,
+          255
+         ],
+         "size": 12,
+         "angle": 0,
+         "xoffset": 0,
+         "yoffset": 0,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           255,
+           255,
+           255,
+           255
+          ],
+          "width": 1.5
+         }
+        }
+       },
+       {
+        "value": "Supporting the war",
+        "label": "Supporting the war: soldiers, workers, supplies, home fronts",
+        "symbol": {
+         "type": "esriSMS",
+         "style": "esriSMSDiamond",
+         "color": [
+          1,
+          102,
+          94,
+          255
+         ],
+         "size": 14,
+         "angle": 0,
+         "xoffset": 0,
+         "yoffset": 0,
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           255,
+           255,
+           255,
+           255
+          ],
+          "width": 1.5
+         }
+        }
+       }
+      ]
+     },
+     "labelingInfo": [
+      {
+       "labelExpressionInfo": {
+        "expression": "$feature.Label"
+       },
+       "labelPlacement": "esriServerPointLabelPlacementCenterRight",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         26,
+         26,
+         26,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "bold"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 60000000,
+       "maxScale": 0,
+       "repeatLabel": false,
+       "where": "PlaceId NOT IN ('P10','P19','P20')"
+      },
+      {
+       "labelExpressionInfo": {
+        "expression": "$feature.Label"
+       },
+       "labelPlacement": "esriServerPointLabelPlacementCenterLeft",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         26,
+         26,
+         26,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "bold"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 60000000,
+       "maxScale": 0,
+       "repeatLabel": false,
+       "where": "PlaceId IN ('P10','P19','P20')"
+      }
+     ]
+    },
+    "minScale": 0
+   },
+   "popupInfo": {
+    "title": "{Name}",
+    "popupElements": [
+     {
+      "type": "text",
+      "text": "<p><b>{Kind}: {WhenText}</b></p><p>{Summary}</p><p><b>Empires involved:</b> {Empires}</p><p><b>In 1914:</b> {Place1914}. <b>Today:</b> {Today}.</p><p><i>The point marks {LocationNote}</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/more}</p>"
+     }
+    ],
+    "showAttachments": false,
+    "fieldInfos": [],
+    "expressionInfos": [
+     {
+      "name": "more",
+      "title": "More sources",
+      "returnType": "string",
+      "expression": "var a = [];\nif (!IsEmpty($feature.Source2)) { Push(a, $feature.Source2); }\nif (!IsEmpty($feature.Source3)) { Push(a, $feature.Source3); }\nreturn IIf(Count(a) == 0, '', '; also ' + Concatenate(a, '; '));"
+     }
+    ]
+   }
+  }
+ ],
+ "baseMap": {
+  "title": "Modern Antique",
+  "baseMapLayers": [
+   {
+    "id": "basec527aa8b",
+    "title": "World Hillshade",
+    "opacity": 1,
+    "visibility": true,
+    "layerType": "ArcGISTiledMapServiceLayer",
+    "url": "https://services.arcgisonline.com/arcgis/rest/services/Elevation/World_Hillshade/MapServer",
+    "itemId": "1b243539f4514b6ba35e7d995890db1d"
+   },
+   {
+    "id": "base6e149572",
+    "title": "Modern Antique (no Labels)",
+    "opacity": 1,
+    "visibility": true,
+    "layerType": "VectorTileLayer",
+    "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/545f2e839f624600bbb092c3ad998bb8/resources/styles/root.json",
+    "itemId": "545f2e839f624600bbb092c3ad998bb8",
+    "blendMode": "multiply"
+   }
+  ]
+ },
+ "spatialReference": {
+  "wkid": 102100,
+  "latestWkid": 3857
+ },
+ "authoringApp": "Map builder",
+ "authoringAppVersion": "1.11",
+ "version": "2.31",
+ "initialState": {
+  "viewpoint": {
+   "targetGeometry": {
+    "xmin": -16697923.6,
+    "ymin": -6982997.9,
+    "xmax": 18367716.0,
+    "ymax": 9349764.2,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  }
+ },
+ "bookmarks": [
+  {
+   "name": "The world",
+   "extent": {
+    "xmin": -16697923.6,
+    "ymin": -6982997.9,
+    "xmax": 18367716.0,
+    "ymax": 9349764.2,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "Europe and the Mediterranean",
+   "extent": {
+    "xmin": -1335833.9,
+    "ymin": 3248973.8,
+    "xmax": 5009377.1,
+    "ymax": 8859142.8,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "Africa and the Indian Ocean",
+   "extent": {
+    "xmin": -2226389.8,
+    "ymin": -4300621.4,
+    "xmax": 7347086.4,
+    "ymax": 2511525.2,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "The Middle East and India",
+   "extent": {
+    "xmin": 2671667.8,
+    "ymin": 893463.8,
+    "xmax": 9128198.2,
+    "ymax": 5465442.2,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "East Asia",
+   "extent": {
+    "xmin": 11131949.1,
+    "ymin": 1689200.1,
+    "xmax": 16697923.6,
+    "ymax": 6446275.8,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "Australia and New Zealand",
+   "extent": {
+    "xmin": 12245144.0,
+    "ymin": -6106854.8,
+    "xmax": 20037508.3,
+    "ymax": -893463.8,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "Samoa and the Cook Islands",
+   "extent": {
+    "xmin": -19592230.4,
+    "ymin": -2875744.6,
+    "xmax": -17254521.1,
+    "ymax": -1118890.0,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "The Americas and the Atlantic",
+   "extent": {
+    "xmin": -11131949.1,
+    "ymin": 557305.3,
+    "xmax": 0.0,
+    "ymax": 7558415.7,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  }
+ ]
+}
