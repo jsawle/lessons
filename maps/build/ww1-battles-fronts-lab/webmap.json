@@ -87,6 +87,96 @@
    }
   },
   {
+   "id": "lyr97183c15b9b",
+   "title": "Towns",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_towns_v0_1_0/FeatureServer/0",
+   "itemId": "851572f613ef49c4be716f81748a5160",
+   "layerType": "ArcGISFeatureLayer",
+   "visibility": true,
+   "opacity": 1,
+   "showLabels": true,
+   "layerDefinition": {
+    "drawingInfo": {
+     "renderer": {
+      "type": "simple",
+      "symbol": {
+       "type": "esriSMS",
+       "style": "esriSMSSquare",
+       "color": [
+        26,
+        26,
+        26,
+        255
+       ],
+       "size": 6,
+       "angle": 0,
+       "xoffset": 0,
+       "yoffset": 0,
+       "outline": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+         255,
+         255,
+         255,
+         255
+        ],
+        "width": 1
+       }
+      },
+      "label": "Town"
+     },
+     "labelingInfo": [
+      {
+       "labelExpressionInfo": {
+        "expression": "$feature.Label"
+       },
+       "labelPlacement": "esriServerPointLabelPlacementCenterRight",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         26,
+         26,
+         26,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 9,
+         "weight": "normal"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         230
+        ],
+        "haloSize": 1.5
+       },
+       "minScale": 15000000,
+       "maxScale": 0,
+       "repeatLabel": false
+      }
+     ]
+    },
+    "minScale": 15000000,
+    "maxScale": 0
+   },
+   "popupInfo": {
+    "title": "{Label}",
+    "popupElements": [
+     {
+      "type": "text",
+      "text": "<p>A town used as a landmark for finding places and measuring.</p><p>In 1914 it was in {In1914}. Today it is in {Today}.</p>"
+     }
+    ],
+    "showAttachments": false,
+    "fieldInfos": []
+   }
+  },
+  {
    "id": "lyr19630839f8b",
    "title": "Fighting in earlier months",
    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_4_0/FeatureServer/0",

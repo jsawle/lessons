@@ -2,7 +2,7 @@
  "$schema": "../schema/lesson.schema.json",
  "formatVersion": "1.10",
  "id": "western-front-1914-1918",
- "contentVersion": "0.2.0",
+ "contentVersion": "0.2.1",
  "status": "draft",
  "updated": "2026-11-30",
  "reviewed": null,
@@ -66,10 +66,10 @@
  "knownIssues": [
   {
    "where": "Towns layer",
-   "note": "The questions measure to Paris, Saint-Quentin, Amiens and Mons, which the antique basemap does not label at the Western Front zoom (persona review, 30 November 2026). The Towns layer (data ww1-towns 0.1.0, maps/data/ww1/towns.py) is built but not yet published or added to the map; until it is, students can find a town with Search (magnifier, top left), which zooms in close.",
-   "status": "open",
+   "note": "The questions measure to Paris, Saint-Quentin, Amiens and Mons, which the antique basemap does not label at the Western Front zoom (persona review, 30 November 2026). Fixed in map 0.12.0: a Towns layer (data ww1-towns 0.1.0, 851572f6..., public) names twelve towns from the Western Front zoom inwards. Where a fighting label covers a town name (Amiens at the April 1918 stop), zooming in shows it.",
+   "status": "fixed",
    "date": "2026-11-30",
-   "studentVisible": true
+   "studentVisible": false
   },
   {
    "where": "Map and layers",
@@ -87,10 +87,10 @@
   },
   {
    "where": "Bookmarks",
-   "note": "The Atlas app ignores the date saved in a bookmark: opening the six dated bookmarks (for example April 1918: German spring attacks) moves the map but not the slider. Map 0.11.0 removes them; until it is published they are in the map and should not be used. The lesson uses only the six place bookmarks.",
-   "status": "open",
+   "note": "The Atlas app ignores the date saved in a bookmark: opening the six dated bookmarks (for example April 1918: German spring attacks) moves the map but not the slider. Map 0.11.0 removes them; until it is published they are in the map and should not be used. The lesson uses only the six place bookmarks. Map 0.11.0 was published on 30 November 2026.",
+   "status": "fixed",
    "date": "2026-11-30",
-   "studentVisible": true
+   "studentVisible": false
   },
   {
    "where": "Fighting this month",

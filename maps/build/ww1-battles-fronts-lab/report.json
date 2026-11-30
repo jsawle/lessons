@@ -2,10 +2,10 @@
  "tool": "Map builder 1.11",
  "spec": "maps/specs/ww1-battles-fronts-lab.json",
  "specId": "ww1-battles-fronts-lab",
- "specVersion": "0.11.0",
- "built": "2026-11-30T12:16:23Z",
- "webmapFingerprint": "dbf1008e4d9b06ab4410ce939caf3c2910aab9e1",
- "itemFingerprint": "b1ad4324d5fe7d92ed146d13dd44fc0cc53cac2d",
+ "specVersion": "0.12.0",
+ "built": "2026-11-30T13:10:30Z",
+ "webmapFingerprint": "ec4effb6d25679ab14b7b73251d61e8c5cc889e2",
+ "itemFingerprint": "b8aeaec67df593aff666117598416138d540910b",
  "checked": [
   "basemap is public and not CARTO",
   "every source layer is readable and every field the spec uses exists",
@@ -15,9 +15,9 @@
  "tested": {
   "tool": "Map test 1.3",
   "sdk": "5.2",
-  "when": "2026-11-30T12:22:28Z",
+  "when": "2026-11-30T13:17:09Z",
   "timeZone": "America/Chicago",
-  "webmapFingerprint": "dbf1008e4d9b06ab4410ce939caf3c2910aab9e1",
+  "webmapFingerprint": "ec4effb6d25679ab14b7b73251d61e8c5cc889e2",
   "pass": true,
   "checks": [
    {
@@ -102,6 +102,11 @@
    },
    {
     "name": "borders-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "towns-western-front",
     "pass": true,
     "failures": []
    }

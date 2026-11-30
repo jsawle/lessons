@@ -2,7 +2,7 @@
  "tool": "Map test 1.3",
  "timeZone": "America/Chicago",
  "sdk": "ArcGIS Maps SDK for JavaScript 5.2",
- "webmapFingerprint": "dbf1008e4d9b06ab4410ce939caf3c2910aab9e1",
+ "webmapFingerprint": "ec4effb6d25679ab14b7b73251d61e8c5cc889e2",
  "results": [
   {
    "name": "aug-1914",
@@ -138,6 +138,14 @@
    "pass": true,
    "failures": [],
    "popup": "German East Africa\n\nIn August 1914: German colony.\n\nToday: Tanzania (mainland), Rwanda and Burundi.\n\nBorders simplified, from CShapes 2.0 (ETH Zurich).",
+   "legend": null
+  },
+  {
+   "name": "towns-western-front",
+   "question": "The Western Front bookmark names the towns the lessons measure to",
+   "pass": true,
+   "failures": [],
+   "popup": null,
    "legend": null
   }
  ]
