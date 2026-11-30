@@ -1,4 +1,4 @@
-# World Wars gallery 1.0: one MapMaker link per world war map, and a Gallery Instant App that shows them.
+# World Wars gallery 1.1: one MapMaker link per world war map, and a Gallery Instant App that shows them.
 # Paste this whole file into one ArcGIS Notebook cell in the GIS for Schools organization, signed in as an
 # administrator (GIS-4-Schools). Run it with DRY_RUN = True, read the plan, then set DRY_RUN = False and run it again.
 #
@@ -13,6 +13,10 @@
 #      World Cultures and Geography gallery (989c5af5...), sorted by title.
 # Nothing is shared publicly: the links and the app are shared with the organization, like the group (the CShapes
 # borders in five of the maps still wait on ETH Zurich's permission). Running it again updates instead of duplicating.
+#
+# 1.1 (30 Nov 2026): adds the rebuilt empires and mobilization map (b05e5961...), and takes the link to the
+#   experimental map it replaces (ff65a32c..., made with another AI model) out of the group. That link item and the
+#   web map are kept, not deleted; the web map stays in 'World War 1 and 2 content'.
 
 DRY_RUN = True
 REMOVE_ORIGINALS = True
@@ -36,15 +40,18 @@ MAPS = [
     ("eac534f5a87b4209a4b0aacbb9fa70e0", "maps/build/europe-borders-ww2-soviet-lab/test/annexed-jan-1941.jpg"),
     ("7f2606600450480d87a34d1ac6b26b74", None),
     ("c3a661fa52a24cd189ebc7d0227815c7", "resources/assets/screenshots/first-world-war-in-africa.jpg"),
-    ("ff65a32cb3a7496ab07105b24f4ea30d", None),
+    ("b05e59619e574d0aa56fc6106daa85fc", "maps/build/ww1-empires-mobilization-lab/test/world.jpg"),
 ]
+
+# Web maps whose MapMaker links come out of the gallery group (the link items are kept, not deleted).
+RETIRE = ["ff65a32cb3a7496ab07105b24f4ea30d"]
 
 import json, os, re, tempfile, urllib.request
 from arcgis.gis import GIS
 
 gis = GIS("home")
 me = gis.users.me
-print(f"World Wars gallery 1.0 | signed in as {me.username} ({me.role}) | {'DRY RUN' if DRY_RUN else 'CHANGING THINGS'}")
+print(f"World Wars gallery 1.1 | signed in as {me.username} ({me.role}) | {'DRY RUN' if DRY_RUN else 'CHANGING THINGS'}")
 
 
 def share_level(item, level):
@@ -130,6 +137,13 @@ if grp is not None:
         if not DRY_RUN:
             for i in originals:
                 leave_group(i, grp)
+    in_group = {i.id for i in content}
+    for wid in RETIRE:
+        old = mine.get(f"{MAPMAKER}&webmap={wid}")
+        if old is not None and old.id in in_group:
+            print(f"  take out of the group: the link {old.title!r} ({old.id}); the item is kept")
+            if not DRY_RUN:
+                leave_group(old, grp)
     if not DRY_RUN:
         have = {i.id for i in grp.content(max_items=500)}
         for item in links:

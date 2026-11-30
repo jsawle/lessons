@@ -1,0 +1,47 @@
+[
+ {
+  "map": "map",
+  "where": "ottoman-popup, russia-popup",
+  "what": "The Russian Empire and the Ottoman Empire are each called an 'Independent country, at the centre of the ... Empire'.",
+  "why": "Technically true, but it reads as if the empire were a country next to its empire. My students mix up state and empire already.",
+  "severity": "minor",
+  "suggest": "Say 'The country at the centre of the Russian Empire', and for the Ottoman Empire describe its lands.",
+  "needsLiveMap": false
+ },
+ {
+  "map": "map",
+  "where": "Item page: Questions students could explore",
+  "what": "'Why are almost all the long routes on this map Allied ones?' The map's makers chose the routes, so the answer is partly 'because of what was put on the map'.",
+  "why": "I want students to question the source, not treat the selection as the evidence. As written, the question invites a confident answer the map can't support on its own.",
+  "severity": "slows it down",
+  "suggest": "Ask what the map shows mostly Allied routes for, what might explain it (navies, blockade), and what students would need to find out about the Central Powers' side.",
+  "needsLiveMap": false
+ },
+ {
+  "map": "map",
+  "where": "All views; Places in the war",
+  "what": "Russia, the largest army of 1914, has no story at all. Neither does Italy, or the Eastern Front.",
+  "why": "A map about how empires mobilized that leaves out the Russian Empire gives a lopsided picture of 1914; students will ask.",
+  "severity": "slows it down",
+  "suggest": "Add Russia's mobilization in July 1914 and the 1916 revolt in Central Asia against labour conscription, both with sources; or say in Limits which empires the map has no stories for.",
+  "needsLiveMap": false
+ },
+ {
+  "map": "map",
+  "where": "Every pop-up; gambia-popup",
+  "what": "Each place names its source, and the border pop-ups say where the source layer's own name was wrong.",
+  "why": "That is the sourcing habit I want students to see. It also stops modern names sneaking onto a 1914 map.",
+  "severity": "works",
+  "suggest": "Keep it.",
+  "needsLiveMap": false
+ },
+ {
+  "map": "map",
+  "where": "world, africa, east-asia",
+  "what": "Global: the Pacific, Asia, Africa, the Caribbean and Canada all have stories, not only Europe.",
+  "why": "Fits AP World 7.3 and the 'global war' framing my textbook only gestures at.",
+  "severity": "works",
+  "suggest": "Keep it.",
+  "needsLiveMap": false
+ }
+]

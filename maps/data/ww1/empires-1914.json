@@ -1,5 +1,5 @@
 {
- "about": "1914 names and rulers for the University of Minnesota Historical National Boundaries 1914 layer, which this map uses as it is (it is not copied). The source layer has only a NAME field; some names are from after 1914 ('Russian Federation') and a few belong to a different outline ('Senegal' is the Gambia). This table gives each NAME the place's 1914 name, the empire that ruled it, and a short status, written for this map from general knowledge of the period and checked against the outlines; not yet checked by a historian. Each entry with a 'note' corrects the source layer's name.",
+ "about": "1914 names and rulers for the University of Minnesota Historical National Boundaries 1914 layer, which this map uses as it is (it is not copied). The source layer has only a NAME field; some names are from after 1914 ('Russian Federation') and a few belong to a different outline ('Senegal' is the Gambia). This table gives each NAME the place's 1914 name, the empire that ruled it, and a short status, written for this map from general knowledge of the period and checked against the outlines; not yet checked by a historian. Each entry with a 'note' corrects the source layer's name. 'largeLabel' marks the 45 largest outlines, whose names show from the region views; the rest show when zoomed in further.",
  "source": {
   "item": "85e35d64d67f425c94ebca45dad6568a",
   "url": "https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/Historic_National_Boundaries_NEW/FeatureServer/6",
@@ -9,35 +9,35 @@
  "classes": [
   {
    "empire": "British Empire",
-   "color": "#E8899A"
+   "color": "#E57F93"
   },
   {
    "empire": "French Empire",
-   "color": "#7FA8D8"
+   "color": "#6F9CD6"
   },
   {
    "empire": "German Empire",
-   "color": "#A88A6A"
+   "color": "#8A6A4C"
   },
   {
    "empire": "Russian Empire",
-   "color": "#9CC783"
+   "color": "#7DB866"
   },
   {
    "empire": "Ottoman Empire",
-   "color": "#EBD66E"
+   "color": "#F2E27A"
   },
   {
    "empire": "Austria-Hungary",
-   "color": "#F0A84A"
+   "color": "#E0892E"
   },
   {
    "empire": "Japanese Empire",
-   "color": "#B39AD6"
+   "color": "#5A4A9A"
   },
   {
    "empire": "Other empires and their colonies",
-   "color": "#B4B4B4"
+   "color": "#CDCDCD"
   },
   {
    "empire": "Independent countries",
@@ -48,7 +48,7 @@
   "United Kingdom": {
    "name": "United Kingdom",
    "empire": "British Empire",
-   "status": "Independent country, at the centre of the British Empire"
+   "status": "The country at the centre of the British Empire"
   },
   "Ireland": {
    "name": "Ireland",
@@ -88,12 +88,14 @@
   "Egypt": {
    "name": "Egypt",
    "empire": "British Empire",
-   "status": "Under British control; made a British protectorate in December 1914"
+   "status": "Under British control; made a British protectorate in December 1914",
+   "largeLabel": true
   },
   "Anglo-Egyptian Sudan": {
    "name": "Anglo-Egyptian Sudan",
    "empire": "British Empire",
-   "status": "Ruled by Britain, jointly in name with Egypt"
+   "status": "Ruled by Britain, jointly in name with Egypt",
+   "largeLabel": true
   },
   "Aden": {
    "name": "Aden and its protectorate",
@@ -103,7 +105,8 @@
   "India": {
    "name": "British India",
    "empire": "British Empire",
-   "status": "British India, including the princely states"
+   "status": "British India, including the princely states",
+   "largeLabel": true
   },
   "Ceylon": {
    "name": "Ceylon",
@@ -113,7 +116,8 @@
   "British Burma": {
    "name": "Burma",
    "empire": "British Empire",
-   "status": "Part of British India"
+   "status": "Part of British India",
+   "largeLabel": true
   },
   "British Malaya": {
    "name": "British Malaya and North Borneo",
@@ -133,7 +137,7 @@
   "Maldives": {
    "name": "Maldive Islands",
    "empire": "British Empire",
-   "status": "British protectorate"
+   "status": "British protectorate: under British protection and control"
   },
   "Chagos Islands": {
    "name": "Chagos Islands",
@@ -153,12 +157,13 @@
   "Australia": {
    "name": "Australia",
    "empire": "British Empire",
-   "status": "Dominion of the British Empire"
+   "status": "Dominion of the British Empire: it ran its own affairs, but was at war when Britain was",
+   "largeLabel": true
   },
   "New Zealand": {
    "name": "New Zealand",
    "empire": "British Empire",
-   "status": "Dominion of the British Empire"
+   "status": "Dominion of the British Empire: it ran its own affairs, but was at war when Britain was"
   },
   "Territory of Papua": {
    "name": "Territory of Papua",
@@ -178,12 +183,12 @@
   "Tonga": {
    "name": "Tonga",
    "empire": "British Empire",
-   "status": "British protectorate"
+   "status": "British protectorate: under British protection and control"
   },
   "Solomon Islands": {
    "name": "British Solomon Islands",
    "empire": "British Empire",
-   "status": "British protectorate"
+   "status": "British protectorate: under British protection and control"
   },
   "Gilbert Islands": {
    "name": "Gilbert Islands",
@@ -218,7 +223,8 @@
   "Dominion of Canada": {
    "name": "Canada",
    "empire": "British Empire",
-   "status": "Dominion of the British Empire"
+   "status": "Dominion of the British Empire: it ran its own affairs, but was at war when Britain was",
+   "largeLabel": true
   },
   "Bermuda": {
    "name": "Bermuda",
@@ -313,37 +319,41 @@
   "South Africa": {
    "name": "Union of South Africa",
    "empire": "British Empire",
-   "status": "Dominion of the British Empire"
+   "status": "Dominion of the British Empire: it ran its own affairs, but was at war when Britain was",
+   "largeLabel": true
   },
   "Bechuanaland": {
    "name": "Bechuanaland",
    "empire": "British Empire",
-   "status": "British protectorate"
+   "status": "British protectorate: under British protection and control",
+   "largeLabel": true
   },
   "Rhodesia": {
    "name": "Rhodesia",
    "empire": "British Empire",
-   "status": "Run by the British South Africa Company"
+   "status": "Run by the British South Africa Company",
+   "largeLabel": true
   },
   "Nyasaland": {
    "name": "Nyasaland",
    "empire": "British Empire",
-   "status": "British protectorate"
+   "status": "British protectorate: under British protection and control"
   },
   "British East Africa": {
    "name": "British East Africa",
    "empire": "British Empire",
-   "status": "British protectorate"
+   "status": "British protectorate: under British protection and control",
+   "largeLabel": true
   },
   "Uganda": {
    "name": "Uganda",
    "empire": "British Empire",
-   "status": "British protectorate"
+   "status": "British protectorate: under British protection and control"
   },
   "British Somaliland": {
    "name": "British Somaliland",
    "empire": "British Empire",
-   "status": "British protectorate"
+   "status": "British protectorate: under British protection and control"
   },
   "Gold Coast": {
    "name": "Gold Coast",
@@ -353,7 +363,8 @@
   "Nigeria": {
    "name": "Nigeria",
    "empire": "British Empire",
-   "status": "British colony and protectorate"
+   "status": "British colony and protectorate",
+   "largeLabel": true
   },
   "Sierra Leone": {
    "name": "Sierra Leone",
@@ -379,17 +390,18 @@
   "France": {
    "name": "France",
    "empire": "French Empire",
-   "status": "Independent country, at the centre of the French Empire"
+   "status": "The country at the centre of the French Empire",
+   "largeLabel": true
   },
   "Morocco": {
    "name": "Morocco",
    "empire": "French Empire",
-   "status": "French protectorate since 1912"
+   "status": "French protectorate since 1912: under French protection and control"
   },
   "Tunis": {
    "name": "Tunisia",
    "empire": "French Empire",
-   "status": "French protectorate"
+   "status": "French protectorate: under French protection and control"
   },
   "French Somaliland": {
    "name": "French Somaliland",
@@ -399,7 +411,8 @@
   "Madagascar": {
    "name": "Madagascar",
    "empire": "French Empire",
-   "status": "French colony"
+   "status": "French colony",
+   "largeLabel": true
   },
   "Comoros": {
    "name": "Comoros",
@@ -434,7 +447,8 @@
   "French Indo China": {
    "name": "French Indochina",
    "empire": "French Empire",
-   "status": "French colony and protectorates"
+   "status": "French colony and protectorates",
+   "largeLabel": true
   },
   "New Caledonia": {
    "name": "New Caledonia",
@@ -444,7 +458,7 @@
   "Wallis and Futuna": {
    "name": "Wallis and Futuna",
    "empire": "French Empire",
-   "status": "French protectorate"
+   "status": "French protectorate: under French protection and control"
   },
   "Tuamotu Archipelago": {
    "name": "French Polynesia (Tuamotu Islands)",
@@ -474,33 +488,39 @@
   "French equatorial Africa": {
    "name": "French Equatorial Africa (part)",
    "empire": "French Empire",
-   "status": "French colonies"
+   "status": "French colonies",
+   "largeLabel": true
   },
   "French Sudan": {
    "name": "French North and West Africa",
    "empire": "French Empire",
    "status": "French: Algeria, French West Africa and the Sahara, drawn as one area",
-   "note": "its outline covers Algeria and most of French West Africa"
+   "note": "its outline covers Algeria and most of French West Africa",
+   "largeLabel": true
   },
   "Germany": {
    "name": "Germany",
    "empire": "German Empire",
-   "status": "Independent country, at the centre of the German Empire"
+   "status": "The country at the centre of the German Empire",
+   "largeLabel": true
   },
   "German East Africa": {
    "name": "German East Africa",
    "empire": "German Empire",
-   "status": "German colony"
+   "status": "German colony",
+   "largeLabel": true
   },
   "German South west Africa": {
    "name": "German South West Africa",
    "empire": "German Empire",
-   "status": "German colony"
+   "status": "German colony",
+   "largeLabel": true
   },
   "Cameroons": {
    "name": "Kamerun",
    "empire": "German Empire",
-   "status": "German colony"
+   "status": "German colony",
+   "largeLabel": true
   },
   "Togo": {
    "name": "Togoland",
@@ -546,8 +566,9 @@
   "Russian Federation": {
    "name": "Russian Empire",
    "empire": "Russian Empire",
-   "status": "Independent country, at the centre of the Russian Empire",
-   "note": "that name dates from after 1991"
+   "status": "The country at the centre of the Russian Empire",
+   "note": "that name dates from after 1991",
+   "largeLabel": true
   },
   "Finland": {
    "name": "Finland",
@@ -557,18 +578,20 @@
   "Turkey": {
    "name": "Ottoman Empire",
    "empire": "Ottoman Empire",
-   "status": "Independent country; its lands stretched from Constantinople to Mesopotamia, Syria, Palestine and the Red Sea coast",
-   "note": "in 1914 this was the Ottoman Empire"
+   "status": "The Ottoman Empire: its lands stretched from Constantinople to Mesopotamia, Syria, Palestine and the Red Sea coast",
+   "note": "in 1914 this was the Ottoman Empire",
+   "largeLabel": true
   },
   "Austria - Hungary": {
    "name": "Austria-Hungary",
    "empire": "Austria-Hungary",
-   "status": "Independent country, made up of the Austrian Empire and the Kingdom of Hungary"
+   "status": "An empire made up of the Austrian Empire and the Kingdom of Hungary",
+   "largeLabel": true
   },
   "Japan": {
    "name": "Japan",
    "empire": "Japanese Empire",
-   "status": "Independent country, at the centre of the Japanese Empire"
+   "status": "The country at the centre of the Japanese Empire"
   },
   "Chosen (Korea)": {
    "name": "Korea (Chosen)",
@@ -588,7 +611,8 @@
   "Tripoli": {
    "name": "Libya",
    "empire": "Other empires and their colonies",
-   "status": "Italian colony since 1912"
+   "status": "Italian colony since 1912",
+   "largeLabel": true
   },
   "Eritrea": {
    "name": "Eritrea",
@@ -608,7 +632,8 @@
   "Belgian Congo": {
    "name": "Belgian Congo",
    "empire": "Other empires and their colonies",
-   "status": "Belgian colony"
+   "status": "Belgian colony",
+   "largeLabel": true
   },
   "Netherlands": {
    "name": "Netherlands",
@@ -618,7 +643,8 @@
   "Dutch East Indies": {
    "name": "Dutch East Indies",
    "empire": "Other empires and their colonies",
-   "status": "Dutch colony"
+   "status": "Dutch colony",
+   "largeLabel": true
   },
   "Dutch Guiana": {
    "name": "Dutch Guiana (Suriname)",
@@ -673,12 +699,14 @@
   "Portuguese West Africa": {
    "name": "Angola (Portuguese West Africa)",
    "empire": "Other empires and their colonies",
-   "status": "Portuguese colony"
+   "status": "Portuguese colony",
+   "largeLabel": true
   },
   "Portuguese East Africa": {
    "name": "Mozambique (Portuguese East Africa)",
    "empire": "Other empires and their colonies",
-   "status": "Portuguese colony"
+   "status": "Portuguese colony",
+   "largeLabel": true
   },
   "Portuguese Timor": {
    "name": "Portuguese Timor",
@@ -733,17 +761,20 @@
   "Greenland": {
    "name": "Greenland",
    "empire": "Other empires and their colonies",
-   "status": "Danish colony"
+   "status": "Danish colony",
+   "largeLabel": true
   },
   "United States": {
    "name": "United States",
    "empire": "Other empires and their colonies",
-   "status": "Independent country with overseas territories; neutral until April 1917"
+   "status": "Independent country with overseas territories; neutral until April 1917",
+   "largeLabel": true
   },
   "Territory Of Alaska": {
    "name": "Alaska",
    "empire": "Other empires and their colonies",
-   "status": "U.S. territory"
+   "status": "U.S. territory",
+   "largeLabel": true
   },
   "Territory of Hawaii": {
    "name": "Hawaii",
@@ -886,12 +917,14 @@
   "Persia": {
    "name": "Persia",
    "empire": "Independent countries",
-   "status": "Independent"
+   "status": "Independent",
+   "largeLabel": true
   },
   "Afghanistan": {
    "name": "Afghanistan",
    "empire": "Independent countries",
-   "status": "Independent"
+   "status": "Independent",
+   "largeLabel": true
   },
   "Nepal": {
    "name": "Nepal",
@@ -906,12 +939,14 @@
   "Siam": {
    "name": "Siam",
    "empire": "Independent countries",
-   "status": "Independent"
+   "status": "Independent",
+   "largeLabel": true
   },
   "China": {
    "name": "China",
    "empire": "Independent countries",
-   "status": "Independent republic; Germany, Britain and other powers held leased ports such as Qingdao and Weihaiwei"
+   "status": "Independent republic; Germany, Britain and other powers held leased ports such as Qingdao and Weihaiwei",
+   "largeLabel": true
   },
   "Oman": {
    "name": "Muscat and Oman",
@@ -921,12 +956,14 @@
   "Arabia": {
    "name": "Central Arabia",
    "empire": "Independent countries",
-   "status": "Ruled by independent Arab rulers; this layer does not show their borders"
+   "status": "Ruled by independent Arab rulers; this layer does not show their borders",
+   "largeLabel": true
   },
   "Abyssinia": {
    "name": "Abyssinia (Ethiopia)",
    "empire": "Independent countries",
-   "status": "Independent"
+   "status": "Independent",
+   "largeLabel": true
   },
   "Liberia": {
    "name": "Liberia",
@@ -936,7 +973,8 @@
   "Mexico": {
    "name": "Mexico",
    "empire": "Independent countries",
-   "status": "Independent"
+   "status": "Independent",
+   "largeLabel": true
   },
   "Guatemala": {
    "name": "Guatemala",
@@ -986,12 +1024,14 @@
   "Colombia": {
    "name": "Colombia",
    "empire": "Independent countries",
-   "status": "Independent"
+   "status": "Independent",
+   "largeLabel": true
   },
   "Venezuela": {
    "name": "Venezuela",
    "empire": "Independent countries",
-   "status": "Independent"
+   "status": "Independent",
+   "largeLabel": true
   },
   "Ecuador": {
    "name": "Ecuador",
@@ -1001,17 +1041,20 @@
   "Peru": {
    "name": "Peru",
    "empire": "Independent countries",
-   "status": "Independent"
+   "status": "Independent",
+   "largeLabel": true
   },
   "Bolivia": {
    "name": "Bolivia",
    "empire": "Independent countries",
-   "status": "Independent"
+   "status": "Independent",
+   "largeLabel": true
   },
   "Brazil": {
    "name": "Brazil",
    "empire": "Independent countries",
-   "status": "Independent"
+   "status": "Independent",
+   "largeLabel": true
   },
   "Paraguay": {
    "name": "Paraguay",
@@ -1026,12 +1069,14 @@
   "Argentina": {
    "name": "Argentina",
    "empire": "Independent countries",
-   "status": "Independent"
+   "status": "Independent",
+   "largeLabel": true
   },
   "Chile": {
    "name": "Chile",
    "empire": "Independent countries",
-   "status": "Independent"
+   "status": "Independent",
+   "largeLabel": true
   },
   "Svalbard": {
    "name": "Svalbard",

@@ -10,6 +10,10 @@ empires-1914.json). This script reads empires-1914.json and writes four Arcade e
   - the pop-up title and status (the 1914 name, and who ruled it),
   - the pop-up note where the source layer's own name is wrong for 1914.
 
+Labels come in two classes: the outlines marked "largeLabel" in empires-1914.json are named from LARGE_MIN_SCALE
+(the region views), the rest from SMALL_MIN_SCALE (zoomed in further). 1.1 added the two classes, so names show at the
+region bookmarks, where empire colours alone are hard to tell apart with red-green colour vision deficiency.
+
 Before it writes anything it reads every NAME from the live layer and refuses if a name has no entry in the table
 or the table has a name the layer doesn't (so a change to the source layer is caught here, not in a classroom).
   python3 maps/data/ww1/empires_1914.py maps/specs/<spec>.json
@@ -17,10 +21,11 @@ or the table has a name the layer doesn't (so a change to the source layer is ca
 import json, sys, urllib.parse, urllib.request
 from pathlib import Path
 
-VERSION = "1.0"
+VERSION = "1.1"
 ROOT = Path(__file__).resolve().parents[3]
 T = json.loads((ROOT / "maps/data/ww1/empires-1914.json").read_text(encoding="utf-8"))
 LAYER = "Countries and colonies in 1914"
+LARGE_MIN_SCALE, SMALL_MIN_SCALE = 80000000, 25000000
 ADJ = {"British Empire": "British", "French Empire": "French", "German Empire": "German", "Russian Empire": "Russian", "Japanese Empire": "Japanese"}
 OTHER_ADJ = [("Italian", "Italian"), ("Belgian", "Belgian"), ("Dutch", "Dutch"), ("Portuguese", "Portuguese"), ("Portugal", "Portuguese"),
              ("Spanish", "Spanish"), ("Spain", "Spanish"), ("Danish", "Danish"), ("U.S.", "U.S."), ("Britain and France", "British and French")]
@@ -46,13 +51,14 @@ def label_of(e):
 
 
 def live_names():
+    """Trimmed NAME -> NAME exactly as stored (a few have trailing spaces, which a label class's where clause must match)."""
     url = T["source"]["url"] + "/query?" + urllib.parse.urlencode({"where": "1=1", "outFields": "NAME", "returnGeometry": "false", "f": "json"})
     d = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"Referer": "https://www.arcgis.com/"}), timeout=60).read())
-    return {f["attributes"]["NAME"].strip() for f in d["features"]}
+    return {f["attributes"]["NAME"].strip(): f["attributes"]["NAME"] for f in d["features"]}
 
 
 def main(spec_path):
-    names = live_names(); table = T["names"]
+    raw = live_names(); names = set(raw); table = T["names"]
     problems = [f"the layer has {n!r}, which empires-1914.json doesn't" for n in sorted(names - set(table))]
     problems += [f"empires-1914.json has {n!r}, which the layer doesn't" for n in sorted(set(table) - names)]
     classes = [c["empire"] for c in T["classes"]]
@@ -71,7 +77,10 @@ def main(spec_path):
     lyr = next((l for l in spec["layers"] if l["title"] == LAYER), None)
     if lyr is None: sys.exit(f"Not written: the spec has no layer {LAYER!r}")
     r = lyr["symbol"]["renderer"]; r["valueExpression"] = expr["empire"]
-    lyr["labels"]["expression"] = expr["label"]
+    base = dict(lyr["labels"][0] if isinstance(lyr["labels"], list) else lyr["labels"]); base.pop("where", None); base["expression"] = expr["label"]
+    big = ", ".join("'" + raw[n].replace("'", "''") + "'" for n, e in items if e.get("largeLabel"))
+    lyr["labels"] = [dict(base, where=f"NAME IN ({big})", minScale=LARGE_MIN_SCALE),
+                     dict(base, where=f"NAME NOT IN ({big})", minScale=SMALL_MIN_SCALE)]
     ex = lyr["popup"]["expressions"]
     ex["name"]["arcade"] = expr["name"]; ex["status"]["arcade"] = expr["status"]; ex["note"]["arcade"] = expr["note"]
     lyr["lookup"] = f"Written by Empires 1914 lookup {VERSION} from maps/data/ww1/empires-1914.json ({len(table)} names)."

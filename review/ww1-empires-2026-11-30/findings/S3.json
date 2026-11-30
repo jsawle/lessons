@@ -1,0 +1,20 @@
+[
+ {
+  "map": "map",
+  "where": "europe and africa, red-green simulation; legend 'Countries and colonies in 1914'",
+  "what": "British pink, German brown, Russian green and the grey for other empires all look like the same khaki. Ottoman yellow and Austria-Hungary orange look the same. Only French blue and Japanese violet stand out, and those two look alike in the legend. At these views there are no country names to help, because the names only appear when zoomed in further.",
+  "why": "The colours are the whole point of the map ('which empire ruled this?'). In Africa I can't tell British from German colonies without clicking every one.",
+  "severity": "stops the use",
+  "suggest": "Show the 1914 names (with their ruler) at the region bookmarks, not only when zoomed in further, and choose colours that differ in lightness as well as hue.",
+  "needsLiveMap": false
+ },
+ {
+  "map": "map",
+  "where": "All views, red-green simulation",
+  "what": "The three kinds of place have different shapes, and soldiers, workers and supplies have different line patterns.",
+  "why": "I can tell those apart without colour.",
+  "severity": "works",
+  "suggest": "Keep it.",
+  "needsLiveMap": false
+ }
+]

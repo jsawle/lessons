@@ -1,0 +1,38 @@
+[
+ {
+  "map": "map",
+  "where": "Title; legend 'Ruled by in 1914'",
+  "what": "'Mobilization' in the title, and 'Ruled by in 1914' in the legend, which doesn't sound like a sentence.",
+  "why": "I don't know what mobilization means, and I have to read the legend twice.",
+  "severity": "slows it down",
+  "suggest": "Explain mobilization in one short line; call the legend 'Who ruled it in 1914'.",
+  "needsLiveMap": false
+ },
+ {
+  "map": "map",
+  "where": "tanga-popup",
+  "what": "'The point marks The port of Tanga' has a capital letter in the middle of the sentence.",
+  "why": "It looks like a mistake, so I trust the rest less.",
+  "severity": "minor",
+  "suggest": "Fix the sentence.",
+  "needsLiveMap": false
+ },
+ {
+  "map": "map",
+  "where": "Border pop-ups (protectorate, dominion)",
+  "what": "Words like 'protectorate' and 'dominion' with no explanation.",
+  "why": "I can't tell how a protectorate is different from a colony.",
+  "severity": "slows it down",
+  "suggest": "Add a few plain words after each, for example 'a dominion: it ran its own affairs, but went to war when Britain did'.",
+  "needsLiveMap": false
+ },
+ {
+  "map": "map",
+  "where": "Legend, places",
+  "what": "Squares, circles and diamonds, with words, and each pop-up starts with what kind of place it is and when.",
+  "why": "I can tell what I clicked without reading everything.",
+  "severity": "works",
+  "suggest": "Keep it.",
+  "needsLiveMap": false
+ }
+]
