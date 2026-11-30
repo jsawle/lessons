@@ -41,6 +41,58 @@ Settled 29 Nov 2026 (data 0.3.0):
 - 0.2.0: every area that reaches into the map's extent is kept whole (0.1.0 cut them at the edge, which drew straight lines across Russia and the Arctic in Map Viewer); Norway and Iceland added.
 - `borders_1914.py` 1.1 builds it; it refuses an area without an entry and an entry without an area.
 
+## Empires and mobilization: places and routes (`mobilization.json`, layers ww1-mobilization-places and -routes 0.1.0)
+
+Rebuilt 30 Nov 2026 from the experimental map made with another AI model (GIS-4-Schools `ff65a32c`), whose 31 features were stored inside the web map. Every fact was re-checked against the source named in its record; the source pages were read through web search and fetch on 30 Nov (the workspace can't reach most of them directly).
+
+- **Kept, with corrections:**
+  - Cook Islanders served from October 1915, not 1916; they never reached France.
+  - The Mauritius Labour Battalion's dates are given as "during the war", because the Mauritius Museums Council panel gives two different dates.
+  - The Falklands battle now cites National Records of Scotland. The National WWI Museum's interactive map couldn't be read.
+  - Martinique now cites the Académie de la Martinique. The France TV article couldn't be read.
+- **Dropped or replaced:**
+  - Réunion "served as a naval base for Allied forces" (no source found). Replaced with the general mobilization of 2 August 1914 (Archives départementales de La Réunion) and about 15,000 men called up (Ministère des Armées).
+  - The Mémoire des hommes record of one Somali soldier. Replaced with 1914-1918-online, Somalia.
+  - The separate points for the convoy ports (Wellington, Albany, Alexandria). The routes carry them.
+- **Added:**
+  - Chinese Labour Corps (The National Archives, UK)
+  - tirailleurs sénégalais (Chemins de mémoire)
+  - British West Indies Regiment (The National Archives, UK; Imperial War Museums)
+  - Egyptian Labour Corps (Anderson, IJMES 2017; Ruiz, Georgetown)
+  - Canada's first contingent (Parks Canada; The National Archives, UK)
+  - the first AEF convoy (ABMC; American Legion; 1914-1918-online)
+  - the Ottoman mobilization (1914-1918-online)
+  - Germany's turnip winter (Deutsches Historisches Museum)
+  - the German askari at Abercorn (DHM; CWGC)
+- **Dates:** text only (`WhenText`), no date fields. The day-level dates in the old map weren't all in its sources.
+- **Positions:**
+  - Natural Earth populated places (public domain) for 27 of the 29 places.
+  - Neuve-Chapelle uses the battles layer's GeoNames point.
+  - Anzac Cove uses the CWGC position of Beach Cemetery, at the south end of the cove.
+  - Valcartier is shown at Quebec City, and Hoboken at New York harbor. Each pop-up says what its point stands for.
+- **Routes:** simplified lines through named places, drawn for the map. Each `RouteNote` says which stops are documented. A one-off check against Natural Earth land (50 m) on 30 Nov found no sea route crossing land except at ports, the Suez Canal, and the overland legs the notes describe (India to the coast, the Tigris, the rail line across Canada, rail across England).
+- **Not used:** Wikipedia, Wikiwand, Britannica, History.com.
+- **Open checks:**
+  - The Egyptian Labour Corps "used force" rests on Ruiz (Georgetown) and the IJMES abstract; read the IJMES article itself.
+  - The Egyptian Labour Corps in France (R14) rests on The Long, Long Trail, a well-sourced private site; find a museum or archive source.
+  - The American Legion article is the source for the first sailing from Hoboken on 14 June 1917; ABMC confirms the convoy but not the port.
+
+## 1914 names and rulers for the University of Minnesota borders (`empires-1914.json`)
+
+- **Borders:** University of Minnesota, Historical National Boundaries, 1914 layer (item `85e35d64…`, sublayer 6), built from the Rand McNally New Library Atlas (1914) and Bartholomew's Atlas of Economic Geography (1914). Licence CC BY 3.0 US on the University's item and in its data repository readme. Older catalogue records (GMU, UWM) carry a stricter statement: re-release only with permission. Because of that, the map uses the University's own service as published. Nothing is copied.
+- **Names and rulers:** the layer has only `NAME`. `empires-1914.json` gives each of its 201 names a 1914 name, a ruler and a status. These were written for this map from general knowledge of the period and checked against each outline, but not yet checked by a historian. `empires_1914.py` (Empires 1914 lookup 1.0) turns the table into the map's Arcade and refuses to write if the live layer's names and the table differ.
+- **Source names corrected:**
+  - "Russian Federation" → Russian Empire
+  - "Turkey" → Ottoman Empire
+  - "Senegal" is the outline of the Gambia
+  - "French Guinea" is Portuguese Guinea
+  - "French Sudan" covers Algeria and most of French West Africa
+  - "Samoa" is German Samoa, and "German Samoa Island" is American Samoa (Tutuila)
+  - "US Virgin Islands" → Danish West Indies
+
+  Each correction is shown in the pop-up.
+- **Not separated in the source:** Newfoundland (inside Canada), the German lease at Qingdao and the British lease at Weihaiwei (inside China), and the Arabian rulers (one "Central Arabia" area).
+
 ## Western Front lines (`western-front-lines.json`, data 0.7.0)
 
 | Line | Shows (time slider) | Source | Rights | Accuracy |

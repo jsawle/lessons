@@ -1,0 +1,2218 @@
+{
+ "about": "Places and routes for the First World War empires and mobilization map. Rebuilt on 30 November 2026 from an experimental map made with another AI model (GIS-4-Schools item ff65a32c), keeping its stories where a source confirmed them and adding stories it lacked (the Chinese Labour Corps, West African and Somali tirailleurs, the British West Indies Regiment, the Egyptian Labour Corps, Canada, the AEF, and the German and Ottoman side). Every fact comes from the source named in its record; the summaries are written for this layer. Coordinates are town or harbour centres typed from the sources' place names (see LocationNote); routes are simplified sea and rail lines between named places (see RouteNote). Not used: Wikipedia, Wikidata or Britannica.",
+ "sources": {
+  "IWM_INDIA": {
+   "name": "Imperial War Museums, India and the First World War",
+   "url": "https://www.iwm.org.uk/history/first-world-war/participation/india"
+  },
+  "IWM_CAUSES": {
+   "name": "Imperial War Museums, How the world went to war in 1914",
+   "url": "https://www.iwm.org.uk/history/how-the-world-went-to-war-in-1914"
+  },
+  "IWM_BWIR": {
+   "name": "Imperial War Museums, The story of the British West Indies Regiment",
+   "url": "https://www.iwm.org.uk/history/the-story-of-the-british-west-indies-regiment-in-the-first-world-war"
+  },
+  "NZH_SARAJEVO": {
+   "name": "NZHistory (Ministry for Culture and Heritage), Assassination of Archduke Franz Ferdinand",
+   "url": "https://nzhistory.govt.nz/page/assassination-archduke-ferdinand"
+  },
+  "NZH_SAMOA": {
+   "name": "NZHistory, Capture of German Samoa",
+   "url": "https://nzhistory.govt.nz/war/capture-of-samoa"
+  },
+  "NZH_MAINBODY": {
+   "name": "NZHistory, Main Body of NZEF sails to war",
+   "url": "https://nzhistory.govt.nz/page/main-body-nzef-sails-war"
+  },
+  "NZH_RAROTONGA": {
+   "name": "NZHistory, The Rarotongan Company",
+   "url": "https://nzhistory.govt.nz/war/pacific-islanders-nzef/rarotongans"
+  },
+  "OL_OTTOMAN_MOB": {
+   "name": "1914-1918-online, Mobilization (Ottoman Empire/Middle East), Charalampos Minasidis",
+   "url": "https://encyclopedia.1914-1918-online.net/article/mobilization-ottoman-empiremiddle-east/"
+  },
+  "OL_OTTOMAN_WAR": {
+   "name": "1914-1918-online, Warfare 1914-1918 (Ottoman Empire/Middle East)",
+   "url": "https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-ottoman-empiremiddle-east/"
+  },
+  "OL_QINGDAO": {
+   "name": "1914-1918-online, Qingdao, Siege of/German-Japanese War",
+   "url": "https://encyclopedia.1914-1918-online.net/article/qingdao-siege-ofgerman-japanese-war/"
+  },
+  "OL_SOMALIA": {
+   "name": "1914-1918-online, Somalia, Massimo Zaccaria",
+   "url": "https://encyclopedia.1914-1918-online.net/article/somalia/"
+  },
+  "OL_AEF": {
+   "name": "1914-1918-online, Warfare 1917-1918 (USA)",
+   "url": "https://encyclopedia.1914-1918-online.net/article/warfare_1917-1918_usa"
+  },
+  "NAM_TSINGTAO": {
+   "name": "National Army Museum, Siege of Tsingtao",
+   "url": "https://www.nam.ac.uk/explore/siege-tsingtao"
+  },
+  "NAM_EAFRICA": {
+   "name": "National Army Museum, East Africa campaign",
+   "url": "https://www.nam.ac.uk/explore/east-africa-campaign"
+  },
+  "DOCSTEACH_WAR": {
+   "name": "National Archives (US), DocsTeach: Joint Resolution Declaring a State of War Between Germany and the United States",
+   "url": "https://www.docsteach.org/documents/document/declaring-war-germany"
+  },
+  "NRS_FALKLANDS": {
+   "name": "National Records of Scotland, Battle of the Falkland Islands 1914",
+   "url": "https://nrscotland.gov.uk/research/learning/first-world-war/battle-of-the-falkland-islands-1914"
+  },
+  "DVA_GALLIPOLI": {
+   "name": "Australian Department of Veterans' Affairs, Anzac Portal: Gallipoli Campaign 1915",
+   "url": "https://anzacportal.dva.gov.au/wars-and-missions/ww1/where-australians-served/gallipoli"
+  },
+  "DVA_CONVOY": {
+   "name": "Australian Department of Veterans' Affairs, Anzac Portal: First convoy of Australian troops in World War I",
+   "url": "https://anzacportal.dva.gov.au/wars-and-missions/ww1/where-australians-served/first-convoy"
+  },
+  "DHM_EAFRICA": {
+   "name": "Deutsches Historisches Museum, LeMO: Krieg in Ostafrika",
+   "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/ostafrika"
+  },
+  "DHM_TURNIP": {
+   "name": "Deutsches Historisches Museum, LeMO: Der Kohlrübenwinter 1916/17",
+   "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/alltagsleben/kohlruebenwinter-191617.html"
+  },
+  "CWGC_ABERCORN": {
+   "name": "Commonwealth War Graves Commission, Abercorn Memorial",
+   "url": "https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/4005065/"
+  },
+  "CWGC_DAR": {
+   "name": "Commonwealth War Graves Commission, Dar es Salaam African Memorial",
+   "url": "https://www.cwgc.org/find-a-cemetery/cemetery/142504"
+  },
+  "CWGC_MONTFLEURI": {
+   "name": "Commonwealth War Graves Commission, Mont-Fleuri Memorial",
+   "url": "https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/142303"
+  },
+  "MMC_MAURITIUS": {
+   "name": "Mauritius Museums Council, Mauritius Labour Battalion (WWI)",
+   "url": "https://mauritiusmuseums.govmu.org/mauritiusmuseums/?page_id=4239"
+  },
+  "ACMART_WARS": {
+   "name": "Académie de la Martinique, Les deux guerres mondiales (teaching resource)",
+   "url": "https://site.ac-martinique.fr/wp-content/uploads/sites/15/2019/03/Les-deux-guerres-mondiales.pdf"
+  },
+  "ADR_SERIE_R": {
+   "name": "Archives départementales de La Réunion, Affaires militaires (1815-1947), série R",
+   "url": "https://www.departement974.fr/sites-culturels/index.php/Télécharger-document/509-R-Affaires-militaires-et-gendarmerie.html"
+  },
+  "MINARM_CREOLES": {
+   "name": "Ministère des Armées, Destins créoles (booklet)",
+   "url": "https://prod-site-internet-minarm-admin.cloud.defense.gouv.fr/sites/default/files/mission-liberation/LIVRET%20DESTINS%20CREOLES.pdf"
+  },
+  "GAZETTE_KITCHENS": {
+   "name": "The Gazette, National kitchens: communal dining in wartime",
+   "url": "https://www.thegazette.co.uk/all-notices/content/100292"
+  },
+  "TNA_CLC": {
+   "name": "The National Archives (UK) blog, Chinese Labour Corps on the Western Front",
+   "url": "https://blog.nationalarchives.gov.uk/chinese-labour-corps-western-front-2"
+  },
+  "CDM_TIRAILLEURS": {
+   "name": "Chemins de mémoire (French Ministry of the Armed Forces), History of the Senegalese tirailleurs",
+   "url": "https://www.cheminsdememoire.gouv.fr/en/node/303"
+  },
+  "CDM_COLONIAL": {
+   "name": "Chemins de mémoire (French Ministry of the Armed Forces), The French colonial army, 1914-18",
+   "url": "https://www.cheminsdememoire.gouv.fr/en/french-colonial-army-1914-18"
+  },
+  "TNA_CARIBBEAN": {
+   "name": "The National Archives (UK), First World War military records relating to the Caribbean",
+   "url": "https://www.nationalarchives.gov.uk/windrush-75/first-world-war-military-records-relating-to-the-caribbean/"
+  },
+  "IJMES_ELC": {
+   "name": "Kyle J. Anderson, The Egyptian Labor Corps: Workers, Peasants, and the State in World War I, International Journal of Middle East Studies (Cambridge University Press), 2017",
+   "url": "https://www.cambridge.org/core/product/345E2D975EFD18631263DD1385EDB599"
+  },
+  "LLT_ELC": {
+   "name": "The Long, Long Trail, Egyptian Labour Corps in France",
+   "url": "https://www.longlongtrail.co.uk/army/regiments-and-corps/the-labour-corps-of-1917-1918/egyptian-labour-corps-in-france/"
+  },
+  "PARKS_CEF": {
+   "name": "Parks Canada, Mobilizing the Canadian Expeditionary Force for War in 1914",
+   "url": "https://parks.canada.ca/culture/cseh-twih/202340"
+  },
+  "TNA_CANADA": {
+   "name": "The National Archives (UK), Canada: overview of records",
+   "url": "https://www.nationalarchives.gov.uk/north-america/canada/"
+  },
+  "ABMC_SHIPS": {
+   "name": "American Battle Monuments Commission, Remembering World War I: American troop ships first arrive in France",
+   "url": "https://abmc.gov/news-events/news/remembering-world-war-i-american-troop-ships-first-arrive-france"
+  },
+  "LEGION_FIRST": {
+   "name": "The American Legion, First over there (March 2017)",
+   "url": "https://www.legion.org/information-center/news/magazine/2017/march/first-over-there"
+  },
+  "IWM_GALLIPOLI": {
+   "name": "Imperial War Museums, What you need to know about the Gallipoli campaign",
+   "url": "https://www.iwm.org.uk/history/first-world-war/gallipoli/what-you-need-to-know-about-the-gallipoli-campaign"
+  },
+  "IWM_BWIR_PART": {
+   "name": "Imperial War Museums, British West Indies Regiment",
+   "url": "https://www.iwm.org.uk/history/first-world-war/participation/british-west-indies-regiment"
+  },
+  "GTOWN_ELC": {
+   "name": "Mario Ruiz, The Egyptian Labor Corps (NEH summer scholars project, Georgetown University)",
+   "url": "https://blogs.commons.georgetown.edu/world-war-i-in-the-middle-east/seminar-participants/neh-summer-scholars-2012/web-projects/mario-ruiz-the-egyptian-labor-corps/"
+  },
+  "NZH_CANADA": {
+   "name": "NZHistory, Dominion of Canada",
+   "url": "https://nzhistory.govt.nz/war/canada-facts"
+  }
+ },
+ "places": [
+  {
+   "id": "P01",
+   "kind": "Joining the war",
+   "name": "Assassination in Sarajevo",
+   "label": "Sarajevo",
+   "when": "28 June 1914",
+   "place1914": "Sarajevo, Bosnia-Herzegovina (Austria-Hungary)",
+   "today": "Bosnia and Herzegovina",
+   "empires": "Austria-Hungary",
+   "lon": 18.383,
+   "lat": 43.85002,
+   "summary": "Archduke Franz Ferdinand, heir to the throne of Austria-Hungary, and his wife Sophie were shot in Sarajevo. A month later Austria-Hungary declared war on Serbia, and Europe's alliances turned that war into a wider one.",
+   "locationNote": "Centre of Sarajevo.",
+   "sources": [
+    "NZH_SARAJEVO"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Sarajevo"
+  },
+  {
+   "id": "P02",
+   "kind": "Joining the war",
+   "name": "Austria-Hungary declares war on Serbia",
+   "label": "Vienna",
+   "when": "28 July 1914",
+   "place1914": "Vienna, Austria-Hungary",
+   "today": "Austria",
+   "empires": "Austria-Hungary",
+   "lon": 16.36469,
+   "lat": 48.20196,
+   "summary": "Backed by Germany, Austria-Hungary declared war on Serbia. Russia supported Serbia, which drew in France. Germany declared war on Russia on 1 August and on France on 3 August, and Britain joined on 4 August.",
+   "locationNote": "Vienna, the capital of Austria-Hungary, stands for the government that made the decision.",
+   "sources": [
+    "IWM_CAUSES",
+    "NZH_SARAJEVO"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Vienna"
+  },
+  {
+   "id": "P03",
+   "kind": "Joining the war",
+   "name": "Japan declares war on Germany",
+   "label": "Tokyo",
+   "when": "23 August 1914",
+   "place1914": "Tokyo, Japan",
+   "today": "Japan",
+   "empires": "Japanese Empire",
+   "lon": 139.74946,
+   "lat": 35.68696,
+   "summary": "Japan, an ally of Britain, told Germany to give up its leased territory at Qingdao in China. Germany ignored the demand, and Japan declared war. The war in Europe had become a war in Asia and the Pacific too.",
+   "locationNote": "Tokyo, Japan's capital, stands for the government that declared war.",
+   "sources": [
+    "OL_QINGDAO"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Tokyo"
+  },
+  {
+   "id": "P04",
+   "kind": "Joining the war",
+   "name": "The Ottoman Empire mobilizes and enters the war",
+   "label": "Constantinople",
+   "when": "3 August to 29 October 1914",
+   "place1914": "Constantinople, Ottoman Empire",
+   "today": "Türkiye (Istanbul)",
+   "empires": "Ottoman Empire",
+   "lon": 28.97428,
+   "lat": 41.0176,
+   "summary": "The Ottoman Empire called up its men aged 20 to 45 on 3 August 1914, before it had joined the war. It entered the war at the end of October, when its warships bombarded Russian ports on the Black Sea. The fronts at Gallipoli and in Mesopotamia followed.",
+   "locationNote": "Constantinople (today Istanbul), the Ottoman capital.",
+   "sources": [
+    "OL_OTTOMAN_MOB",
+    "OL_OTTOMAN_WAR"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Istanbul"
+  },
+  {
+   "id": "P05",
+   "kind": "Joining the war",
+   "name": "The United States declares war on Germany",
+   "label": "Washington, D.C.",
+   "when": "6 April 1917",
+   "place1914": "Washington, D.C., United States",
+   "today": "United States",
+   "empires": "United States",
+   "lon": -77.01136,
+   "lat": 38.90149,
+   "summary": "President Woodrow Wilson asked Congress to declare war on Germany, and both houses voted for it. On 6 April 1917 he signed the joint resolution, and the United States entered the war.",
+   "locationNote": "Washington, D.C.",
+   "sources": [
+    "DOCSTEACH_WAR"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Washington, D.C."
+  },
+  {
+   "id": "P06",
+   "kind": "Fighting",
+   "name": "New Zealand takes German Samoa",
+   "label": "Apia",
+   "when": "29 August 1914",
+   "place1914": "Apia, German Samoa",
+   "today": "Samoa",
+   "empires": "British Empire (New Zealand) against the German Empire",
+   "lon": -171.7686,
+   "lat": -13.83572,
+   "summary": "About 1,400 New Zealand soldiers landed at Apia to take the German colony's radio station, which could signal to the German fleet. There was no resistance, and New Zealand ruled Samoa for many years afterward.",
+   "locationNote": "Apia harbor.",
+   "sources": [
+    "NZH_SAMOA"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Apia"
+  },
+  {
+   "id": "P07",
+   "kind": "Fighting",
+   "name": "Siege of Qingdao (Tsingtao)",
+   "label": "Qingdao",
+   "when": "Autumn 1914; it fell in November",
+   "place1914": "Qingdao, German-leased territory in China",
+   "today": "China",
+   "empires": "Japanese Empire and British Empire against the German Empire",
+   "lon": 120.32806,
+   "lat": 36.09193,
+   "summary": "Japanese troops, with some British soldiers, besieged Germany's naval base on the coast of China. It fell in November 1914 after a two-month siege.",
+   "locationNote": "The port of Qingdao, not the siege lines.",
+   "sources": [
+    "NAM_TSINGTAO",
+    "OL_QINGDAO"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Qingdao"
+  },
+  {
+   "id": "P08",
+   "kind": "Fighting",
+   "name": "Battle of Tanga",
+   "label": "Tanga",
+   "when": "November 1914",
+   "place1914": "Tanga, German East Africa",
+   "today": "Tanzania",
+   "empires": "British Empire (Indian Army) against the German Empire (askari)",
+   "lon": 39.09001,
+   "lat": -5.07004,
+   "summary": "Indian Army troops landed to capture the port of Tanga, but German colonial forces, mostly African askari soldiers, defeated them. The German commander, Paul von Lettow-Vorbeck, went on to fight in East Africa for the rest of the war.",
+   "locationNote": "The port of Tanga, not the battlefield.",
+   "sources": [
+    "IWM_INDIA",
+    "NAM_EAFRICA"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Tanga"
+  },
+  {
+   "id": "P09",
+   "kind": "Fighting",
+   "name": "Battle of the Falkland Islands",
+   "label": "Falkland Islands",
+   "when": "8 December 1914",
+   "place1914": "Off the Falkland Islands (British colony), South Atlantic",
+   "today": "Falkland Islands (British Overseas Territory)",
+   "empires": "British Empire against the German Empire",
+   "lon": -57.84997,
+   "lat": -51.70001,
+   "summary": "A German squadron from the Pacific under Admiral von Spee, which had beaten a British force off Chile five weeks earlier, came to raid the islands. A British squadron under Admiral Sturdee was waiting and won.",
+   "locationNote": "Port Stanley, which the German ships came to attack; the battle was fought at sea.",
+   "sources": [
+    "NRS_FALKLANDS"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Stanley"
+  },
+  {
+   "id": "P10",
+   "kind": "Fighting",
+   "name": "Landings at Gallipoli",
+   "label": "Gallipoli",
+   "when": "25 April 1915 to 9 January 1916",
+   "place1914": "Gallipoli peninsula, Ottoman Empire",
+   "today": "Türkiye",
+   "empires": "British Empire and French Empire against the Ottoman Empire",
+   "lon": 26.27639,
+   "lat": 40.23299,
+   "summary": "Allied troops landed on the Gallipoli peninsula in the Ottoman Empire. British, French, British Indian, Australian, Newfoundland and New Zealand units fought there. The campaign failed, and the last Allied troops left in January 1916.",
+   "locationNote": "Anzac Cove, one of the landing places (its southern point, Hell Spit).",
+   "sources": [
+    "DVA_GALLIPOLI",
+    "IWM_GALLIPOLI",
+    "IWM_INDIA"
+   ],
+   "positionBasis": "CWGC, Beach Cemetery, Anzac (GPS on the cemetery page), at the southern point of Anzac Cove"
+  },
+  {
+   "id": "P11",
+   "kind": "Fighting",
+   "name": "Indian troops at Neuve-Chapelle",
+   "label": "Neuve-Chapelle",
+   "when": "March 1915",
+   "place1914": "Neuve-Chapelle, France",
+   "today": "France",
+   "empires": "British Empire against the German Empire",
+   "lon": 2.78196,
+   "lat": 50.58582,
+   "summary": "Indian troops reached the Western Front in October 1914 and by the end of that year made up a third of the British forces there. In the attack at Neuve-Chapelle in March 1915, Indian infantry were up to half of the attacking force.",
+   "locationNote": "The village of Neuve-Chapelle.",
+   "sources": [
+    "IWM_INDIA"
+   ],
+   "positionBasis": "GeoNames 2990589 (CC BY 4.0), the same point as the battles layer"
+  },
+  {
+   "id": "P12",
+   "kind": "Fighting",
+   "name": "Capture of Baghdad",
+   "label": "Baghdad",
+   "when": "11 March 1917",
+   "place1914": "Baghdad, Ottoman Empire",
+   "today": "Iraq",
+   "empires": "British Empire (mostly Indian Army) against the Ottoman Empire",
+   "lon": 44.39192,
+   "lat": 33.34059,
+   "summary": "Indian and British forces fought the Ottoman Empire in Mesopotamia for the whole war. After a defeat at Kut in 1916, they captured Baghdad on 11 March 1917.",
+   "locationNote": "Centre of Baghdad.",
+   "sources": [
+    "IWM_INDIA"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Baghdad"
+  },
+  {
+   "id": "P13",
+   "kind": "Fighting",
+   "name": "German forces in East Africa lay down their arms",
+   "label": "Abercorn",
+   "when": "25 November 1918",
+   "place1914": "Abercorn, Northern Rhodesia (British)",
+   "today": "Zambia (Mbala)",
+   "empires": "German Empire against the British Empire",
+   "lon": 31.37001,
+   "lat": -8.84004,
+   "summary": "Lettow-Vorbeck's force, by now 155 Europeans and 1,168 African askari soldiers, kept fighting until news of the Armistice reached it, and laid down its arms at Abercorn two weeks after the war ended in Europe. A memorial there remembers 1,467 carriers from Northern Rhodesia who died serving the British side.",
+   "locationNote": "Abercorn, today Mbala.",
+   "sources": [
+    "DHM_EAFRICA",
+    "CWGC_ABERCORN"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Mbala"
+  },
+  {
+   "id": "P14",
+   "kind": "Supporting the war",
+   "name": "Punjab: soldiers and supplies from India",
+   "label": "Punjab (Lahore)",
+   "when": "1914 to 1918",
+   "place1914": "Lahore, Punjab, British India",
+   "today": "Pakistan",
+   "empires": "British Empire",
+   "lon": 74.34808,
+   "lat": 31.56192,
+   "summary": "About 1.5 million men served in the Indian Army in the war, and just over half of Indian soldiers in 1914 came from the Punjab. India also sent iron, manganese, grain, cotton, horses and mules, and gave Britain 100 million pounds.",
+   "locationNote": "Lahore stands for the Punjab as a whole.",
+   "sources": [
+    "IWM_INDIA"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Lahore"
+  },
+  {
+   "id": "P15",
+   "kind": "Supporting the war",
+   "name": "Dar es Salaam: a supply base for the East Africa campaign",
+   "label": "Dar es Salaam",
+   "when": "1914 to 1918",
+   "place1914": "Dar es Salaam, German East Africa",
+   "today": "Tanzania",
+   "empires": "British Empire",
+   "lon": 39.2664,
+   "lat": -6.79807,
+   "summary": "After British forces captured Dar es Salaam in September 1916, supplies and tens of thousands of men passed through the city on their way to the campaign. Thousands of East Africans died there, many of them carriers and labourers.",
+   "locationNote": "Dar es Salaam stands for a campaign fought across a large region.",
+   "sources": [
+    "CWGC_DAR"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Dar es Salaam"
+  },
+  {
+   "id": "P16",
+   "kind": "Supporting the war",
+   "name": "The Mauritius Labour Battalion",
+   "label": "Mauritius",
+   "when": "During the war",
+   "place1914": "Port Louis, Mauritius (British)",
+   "today": "Mauritius",
+   "empires": "British Empire",
+   "lon": 57.49999,
+   "lat": -20.16664,
+   "summary": "More than 1,500 men from Mauritius served in a labour battalion in Mesopotamia, as drivers, dockworkers, carpenters and cooks. About 60 died of illness, and many are buried in Basra.",
+   "locationNote": "Port Louis stands for the whole island.",
+   "sources": [
+    "MMC_MAURITIUS"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Port Louis"
+  },
+  {
+   "id": "P17",
+   "kind": "Supporting the war",
+   "name": "The Seychelles Carrier Corps",
+   "label": "Seychelles",
+   "when": "During the war",
+   "place1914": "Victoria, Seychelles (British)",
+   "today": "Seychelles",
+   "empires": "British Empire",
+   "lon": 55.44999,
+   "lat": -4.61663,
+   "summary": "The Seychelles Carrier Corps was raised to carry supplies in East Africa. It lost 341 men to the enemy or to sickness. A memorial in Victoria names the 289 who have no known grave.",
+   "locationNote": "Victoria, the capital, where the memorial stands.",
+   "sources": [
+    "CWGC_MONTFLEURI"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Victoria"
+  },
+  {
+   "id": "P18",
+   "kind": "Supporting the war",
+   "name": "Martinique: soldiers, rum and sugar",
+   "label": "Martinique",
+   "when": "1914 to 1918",
+   "place1914": "Fort-de-France, Martinique (French)",
+   "today": "France (Martinique)",
+   "empires": "French Empire",
+   "lon": -61.08003,
+   "lat": 14.61041,
+   "summary": "Martinique, a French colony in the Caribbean, sent soldiers to fight for France, and rum and sugar for the war effort.",
+   "locationNote": "Fort-de-France stands for the whole island.",
+   "sources": [
+    "ACMART_WARS"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Fort-de-France"
+  },
+  {
+   "id": "P19",
+   "kind": "Supporting the war",
+   "name": "Réunion mobilizes",
+   "label": "Réunion",
+   "when": "From 2 August 1914",
+   "place1914": "Saint-Denis, Réunion (French)",
+   "today": "France (Réunion)",
+   "empires": "French Empire",
+   "lon": 55.44808,
+   "lat": -20.87889,
+   "summary": "General mobilization was proclaimed on Réunion, a French island in the Indian Ocean, on 2 August 1914, as in France. About 15,000 men from the island were called up during the war.",
+   "locationNote": "Saint-Denis stands for the whole island.",
+   "sources": [
+    "ADR_SERIE_R",
+    "MINARM_CREOLES"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): St.-Denis"
+  },
+  {
+   "id": "P20",
+   "kind": "Supporting the war",
+   "name": "Britain's national kitchens",
+   "label": "London",
+   "when": "From May 1917",
+   "place1914": "London, United Kingdom",
+   "today": "United Kingdom",
+   "empires": "British Empire",
+   "lon": -0.11867,
+   "lat": 51.50194,
+   "summary": "From May 1917 the British state backed public kitchens that sold cheap meals. Queen Mary opened the first near Westminster Bridge in London. Food rationing was extended in early 1918.",
+   "locationNote": "London; the first kitchen was on Westminster Bridge Road.",
+   "sources": [
+    "GAZETTE_KITCHENS"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): London"
+  },
+  {
+   "id": "P21",
+   "kind": "Supporting the war",
+   "name": "Germany's turnip winter",
+   "label": "Berlin",
+   "when": "Winter 1916 to 1917",
+   "place1914": "Berlin, Germany",
+   "today": "Germany",
+   "empires": "German Empire",
+   "lon": 13.3996,
+   "lat": 52.52376,
+   "summary": "The British naval blockade cut Germany's food supplies, and food was rationed from 1915. In the winter of 1916 to 1917 the potato harvest was only half the usual size, and people were given turnips instead. Germans remembered it as the turnip winter.",
+   "locationNote": "Berlin stands for German cities; the shortages were worst there.",
+   "sources": [
+    "DHM_TURNIP"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Berlin"
+  },
+  {
+   "id": "P22",
+   "kind": "Supporting the war",
+   "name": "Recruiting the Chinese Labour Corps",
+   "label": "Weihaiwei",
+   "when": "From October 1916",
+   "place1914": "Weihaiwei, British-leased territory in China",
+   "today": "China (Weihai)",
+   "empires": "British Empire and French Empire",
+   "lon": 122.09998,
+   "lat": 37.49997,
+   "summary": "Britain recruited Chinese workers at Weihaiwei from October 1916 to work behind the Western Front. By the end of 1918 about 95,500 worked for the British, building ports, unloading ships and moving stores. France had signed its own contract for 50,000 Chinese workers in 1916.",
+   "locationNote": "Weihaiwei, the British recruiting depot.",
+   "sources": [
+    "TNA_CLC"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Weihai"
+  },
+  {
+   "id": "P23",
+   "kind": "Supporting the war",
+   "name": "Recruiting the tirailleurs sénégalais",
+   "label": "Dakar",
+   "when": "1914 to 1918",
+   "place1914": "Dakar, French West Africa",
+   "today": "Senegal",
+   "empires": "French Empire",
+   "lon": -17.47508,
+   "lat": 14.71778,
+   "summary": "France recruited 161,250 West African soldiers, known as tirailleurs sénégalais, from across French West Africa. About 134,000 fought, at the Dardanelles and on the Western Front, at Verdun and the Somme in 1916 and on the Aisne in 1917.",
+   "locationNote": "Dakar stands for recruiting across French West Africa, not only Senegal.",
+   "sources": [
+    "CDM_TIRAILLEURS"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Dakar"
+  },
+  {
+   "id": "P24",
+   "kind": "Supporting the war",
+   "name": "Somali tirailleurs",
+   "label": "Djibouti",
+   "when": "1916 to 1918",
+   "place1914": "Djibouti, French Somaliland",
+   "today": "Djibouti",
+   "empires": "French Empire",
+   "lon": 43.148,
+   "lat": 11.59501,
+   "summary": "In 1916 French officials in Djibouti raised a battalion of Somali tirailleurs, the only unit from the Horn of Africa on the Western Front. It fought at Verdun and on the Chemin des Dames and lost 490 men.",
+   "locationNote": "The town of Djibouti.",
+   "sources": [
+    "OL_SOMALIA"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Djibouti"
+  },
+  {
+   "id": "P25",
+   "kind": "Supporting the war",
+   "name": "The British West Indies Regiment",
+   "label": "Kingston",
+   "when": "1915 to 1918",
+   "place1914": "Kingston, Jamaica (British)",
+   "today": "Jamaica",
+   "empires": "British Empire",
+   "lon": -76.76743,
+   "lat": 17.97708,
+   "summary": "More than 15,000 volunteers from Britain's Caribbean colonies formed the British West Indies Regiment. Several of its battalions served in Egypt and Palestine; others served in Europe and Africa. 185 were killed in action and 1,071 died of sickness.",
+   "locationNote": "Kingston stands for all of Britain's Caribbean colonies.",
+   "sources": [
+    "TNA_CARIBBEAN",
+    "IWM_BWIR",
+    "IWM_BWIR_PART"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Kingston"
+  },
+  {
+   "id": "P26",
+   "kind": "Supporting the war",
+   "name": "The Egyptian Labour Corps",
+   "label": "Egypt",
+   "when": "1914 to 1918",
+   "place1914": "Cairo, Egypt (under British control)",
+   "today": "Egypt",
+   "empires": "British Empire",
+   "lon": 31.24802,
+   "lat": 30.05191,
+   "summary": "Britain recruited hundreds of thousands of Egyptian workers and peasants. Between March 1917 and June 1918 alone, 237,407 men joined the Egyptian Labour Corps, working in Palestine, Mesopotamia, France and elsewhere. As volunteers ran short, local officials used force to meet the quotas.",
+   "locationNote": "Cairo stands for recruiting across Egypt, mostly in the countryside.",
+   "sources": [
+    "IJMES_ELC",
+    "GTOWN_ELC"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Cairo"
+  },
+  {
+   "id": "P27",
+   "kind": "Supporting the war",
+   "name": "Canada's first contingent",
+   "label": "Quebec (Valcartier)",
+   "when": "August to October 1914",
+   "place1914": "Valcartier camp, Quebec, Canada",
+   "today": "Canada",
+   "empires": "British Empire (Canada)",
+   "lon": -71.24561,
+   "lat": 46.83997,
+   "summary": "When Britain declared war, Canada, a dominion of the British Empire, was automatically at war too. Volunteers gathered at a new camp at Valcartier, and on 3 October 1914 30,617 of them sailed for England.",
+   "locationNote": "Quebec City; the Valcartier camp was a few kilometres north of the city.",
+   "sources": [
+    "PARKS_CEF"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Québec"
+  },
+  {
+   "id": "P28",
+   "kind": "Supporting the war",
+   "name": "The American Expeditionary Forces sail",
+   "label": "New York (Hoboken)",
+   "when": "From 14 June 1917",
+   "place1914": "Hoboken, New Jersey, United States",
+   "today": "United States",
+   "empires": "United States",
+   "lon": -73.99572,
+   "lat": 40.72156,
+   "summary": "The first troop ships sailed from Hoboken on 14 June 1917. By November 1918 more than two million American soldiers had been shipped to Europe.",
+   "locationNote": "New York harbor; Hoboken, where the first ships sailed from, is on the New Jersey side of the harbor.",
+   "sources": [
+    "LEGION_FIRST",
+    "OL_AEF"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): New York"
+  },
+  {
+   "id": "P29",
+   "kind": "Supporting the war",
+   "name": "Cook Islanders volunteer",
+   "label": "Rarotonga",
+   "when": "1915 to 1918",
+   "place1914": "Rarotonga, Cook Islands (New Zealand)",
+   "today": "Cook Islands",
+   "empires": "British Empire (New Zealand)",
+   "lon": -159.78544,
+   "lat": -21.19623,
+   "summary": "Cook Islanders left Rarotonga in groups from October 1915 to serve in the Rarotongan Company, 280 men in all. In Sinai and Palestine they unloaded supplies from boats on the coast and carried ammunition to the front.",
+   "locationNote": "Avarua, on Rarotonga.",
+   "sources": [
+    "NZH_RAROTONGA"
+   ],
+   "positionBasis": "Natural Earth populated places (public domain): Avarua"
+  }
+ ],
+ "routes": [
+  {
+   "id": "R01",
+   "what": "Soldiers",
+   "name": "New Zealand's Main Body sails to war",
+   "from": "Wellington",
+   "to": "Albany, via Hobart",
+   "when": "From 16 October 1914",
+   "empires": "British Empire (New Zealand)",
+   "summary": "About 8,500 men and nearly 4,000 horses left Wellington in 10 troopships with four warships. They called at Hobart and joined the Australian troopships at Albany.",
+   "routeNote": "The stops are documented; the line between them is drawn for the map, not a ship's track.",
+   "sources": [
+    "NZH_MAINBODY"
+   ],
+   "path": [
+    [
+     174.78,
+     -41.29
+    ],
+    [
+     174.82,
+     -41.4
+    ],
+    [
+     174.55,
+     -41.3
+    ],
+    [
+     174.45,
+     -40.95
+    ],
+    [
+     173.5,
+     -40.3
+    ],
+    [
+     170.0,
+     -40.5
+    ],
+    [
+     160.0,
+     -42.0
+    ],
+    [
+     150.0,
+     -43.5
+    ],
+    [
+     148.2,
+     -43.5
+    ],
+    [
+     147.5,
+     -43.35
+    ],
+    [
+     147.35,
+     -43.05
+    ],
+    [
+     147.33,
+     -42.88
+    ],
+    [
+     147.35,
+     -43.05
+    ],
+    [
+     147.5,
+     -43.5
+    ],
+    [
+     146.5,
+     -44.2
+    ],
+    [
+     144.0,
+     -43.6
+    ],
+    [
+     140.0,
+     -41.0
+    ],
+    [
+     130.0,
+     -37.0
+    ],
+    [
+     122.0,
+     -36.0
+    ],
+    [
+     117.95,
+     -35.12
+    ],
+    [
+     117.89,
+     -35.03
+    ]
+   ]
+  },
+  {
+   "id": "R02",
+   "what": "Soldiers",
+   "name": "The first Australian and New Zealand convoy",
+   "from": "Albany",
+   "to": "Alexandria, via Colombo",
+   "when": "1 November to 3 December 1914",
+   "empires": "British Empire (Australia and New Zealand)",
+   "summary": "38 transports carried about 21,500 Australians, 8,500 New Zealanders and 12,000 horses. The convoy stopped at Colombo and docked at Alexandria on 3 December. The troops trained in camps near Cairo.",
+   "routeNote": "Albany, Colombo and Alexandria are documented; the line through the Red Sea and the Suez Canal is drawn for the map.",
+   "sources": [
+    "DVA_CONVOY"
+   ],
+   "path": [
+    [
+     117.89,
+     -35.03
+    ],
+    [
+     117.95,
+     -35.12
+    ],
+    [
+     117.6,
+     -35.4
+    ],
+    [
+     114.5,
+     -35.5
+    ],
+    [
+     108.0,
+     -25.0
+    ],
+    [
+     97.0,
+     -10.0
+    ],
+    [
+     88.0,
+     0.0
+    ],
+    [
+     81.0,
+     5.5
+    ],
+    [
+     80.5,
+     5.7
+    ],
+    [
+     79.7,
+     6.4
+    ],
+    [
+     79.85,
+     6.93
+    ],
+    [
+     79.7,
+     6.4
+    ],
+    [
+     76.5,
+     7.0
+    ],
+    [
+     65.0,
+     11.0
+    ],
+    [
+     52.0,
+     12.5
+    ],
+    [
+     45.0,
+     12.4
+    ],
+    [
+     43.4,
+     12.6
+    ],
+    [
+     42.5,
+     14.5
+    ],
+    [
+     40.0,
+     18.0
+    ],
+    [
+     38.3,
+     21.0
+    ],
+    [
+     36.8,
+     23.5
+    ],
+    [
+     35.5,
+     25.5
+    ],
+    [
+     34.3,
+     27.4
+    ],
+    [
+     33.4,
+     28.3
+    ],
+    [
+     32.6,
+     29.6
+    ],
+    [
+     32.55,
+     29.95
+    ],
+    [
+     32.35,
+     30.6
+    ],
+    [
+     32.3,
+     31.26
+    ],
+    [
+     31.5,
+     31.75
+    ],
+    [
+     30.5,
+     31.7
+    ],
+    [
+     29.89,
+     31.2
+    ]
+   ]
+  },
+  {
+   "id": "R03",
+   "what": "Soldiers",
+   "name": "From Egypt to the Gallipoli landings",
+   "from": "Alexandria",
+   "to": "Anzac Cove, via Lemnos",
+   "when": "April 1915",
+   "empires": "British Empire (Australia and New Zealand)",
+   "summary": "After training in Egypt, the Australian and New Zealand Army Corps gathered at the Greek island of Lemnos and practised landings there. They landed at Anzac Cove on 25 April 1915.",
+   "routeNote": "Lemnos and Anzac Cove are documented; the sea line is drawn for the map.",
+   "sources": [
+    "DVA_GALLIPOLI"
+   ],
+   "path": [
+    [
+     29.89,
+     31.2
+    ],
+    [
+     28.0,
+     33.5
+    ],
+    [
+     26.8,
+     35.5
+    ],
+    [
+     25.8,
+     37.5
+    ],
+    [
+     25.6,
+     38.5
+    ],
+    [
+     25.27,
+     39.85
+    ],
+    [
+     25.9,
+     40.1
+    ],
+    [
+     26.27639,
+     40.23299
+    ]
+   ]
+  },
+  {
+   "id": "R04",
+   "what": "Soldiers",
+   "name": "Indian soldiers to the Western Front",
+   "from": "Punjab",
+   "to": "Neuve-Chapelle",
+   "when": "From October 1914",
+   "empires": "British Empire (India)",
+   "summary": "Indian troops arrived in time to help hold the line at Ypres in October 1914, and fought at Neuve-Chapelle in March 1915.",
+   "routeNote": "A simplified link from a recruiting region to a battle. It does not show the ports used or a real voyage.",
+   "sources": [
+    "IWM_INDIA"
+   ],
+   "path": [
+    [
+     74.34808,
+     31.56192
+    ],
+    [
+     70.0,
+     28.0
+    ],
+    [
+     67.0,
+     24.8
+    ],
+    [
+     65.0,
+     22.0
+    ],
+    [
+     56.0,
+     14.0
+    ],
+    [
+     51.0,
+     12.5
+    ],
+    [
+     45.0,
+     12.4
+    ],
+    [
+     43.4,
+     12.6
+    ],
+    [
+     42.5,
+     14.5
+    ],
+    [
+     40.0,
+     18.0
+    ],
+    [
+     38.3,
+     21.0
+    ],
+    [
+     36.8,
+     23.5
+    ],
+    [
+     35.5,
+     25.5
+    ],
+    [
+     34.3,
+     27.4
+    ],
+    [
+     33.4,
+     28.3
+    ],
+    [
+     32.6,
+     29.6
+    ],
+    [
+     32.55,
+     29.95
+    ],
+    [
+     32.35,
+     30.6
+    ],
+    [
+     32.3,
+     31.26
+    ],
+    [
+     31.8,
+     31.7
+    ],
+    [
+     28.0,
+     33.5
+    ],
+    [
+     20.0,
+     36.5
+    ],
+    [
+     15.5,
+     36.0
+    ],
+    [
+     11.8,
+     37.3
+    ],
+    [
+     8.0,
+     38.6
+    ],
+    [
+     7.5,
+     40.5
+    ],
+    [
+     5.4,
+     43.25
+    ],
+    [
+     4.8,
+     45.7
+    ],
+    [
+     2.35,
+     48.85
+    ],
+    [
+     2.78196,
+     50.58582
+    ]
+   ]
+  },
+  {
+   "id": "R05",
+   "what": "Soldiers",
+   "name": "Indian soldiers to Mesopotamia",
+   "from": "Punjab",
+   "to": "Baghdad, via Basra",
+   "when": "From November 1914",
+   "empires": "British Empire (India)",
+   "summary": "The Mesopotamia campaign began when an Indian Army brigade landed at Fao on 5 November 1914. Indian and British forces fought their way up the rivers, were defeated at Kut in 1916 and captured Baghdad in March 1917.",
+   "routeNote": "A simplified link from a recruiting region to the front along the Tigris. It does not show the ports used or a real voyage.",
+   "sources": [
+    "IWM_INDIA",
+    "OL_OTTOMAN_WAR"
+   ],
+   "path": [
+    [
+     74.34808,
+     31.56192
+    ],
+    [
+     70.0,
+     28.0
+    ],
+    [
+     67.0,
+     24.8
+    ],
+    [
+     62.0,
+     24.0
+    ],
+    [
+     58.0,
+     25.0
+    ],
+    [
+     57.0,
+     25.9
+    ],
+    [
+     56.6,
+     26.35
+    ],
+    [
+     55.5,
+     26.3
+    ],
+    [
+     53.5,
+     26.8
+    ],
+    [
+     51.5,
+     27.6
+    ],
+    [
+     49.6,
+     29.0
+    ],
+    [
+     48.9,
+     29.75
+    ],
+    [
+     47.82,
+     30.5
+    ],
+    [
+     47.15,
+     31.84
+    ],
+    [
+     45.82,
+     32.5
+    ],
+    [
+     44.39192,
+     33.34059
+    ]
+   ]
+  },
+  {
+   "id": "R06",
+   "what": "Workers",
+   "name": "Mauritian workers to Mesopotamia",
+   "from": "Mauritius",
+   "to": "Basra",
+   "when": "During the war",
+   "empires": "British Empire",
+   "summary": "More than 1,500 men of the Mauritius Labour Battalion worked in Mesopotamia as drivers, dockworkers, carpenters and cooks.",
+   "routeNote": "A simplified link between the island and the port where many are buried; not a real voyage.",
+   "sources": [
+    "MMC_MAURITIUS"
+   ],
+   "path": [
+    [
+     57.49999,
+     -20.16664
+    ],
+    [
+     60.0,
+     -10.0
+    ],
+    [
+     62.0,
+     5.0
+    ],
+    [
+     62.0,
+     21.0
+    ],
+    [
+     59.0,
+     24.5
+    ],
+    [
+     58.0,
+     25.0
+    ],
+    [
+     57.0,
+     25.9
+    ],
+    [
+     56.6,
+     26.35
+    ],
+    [
+     55.5,
+     26.3
+    ],
+    [
+     53.5,
+     26.8
+    ],
+    [
+     51.5,
+     27.6
+    ],
+    [
+     49.6,
+     29.0
+    ],
+    [
+     48.9,
+     29.75
+    ],
+    [
+     47.82,
+     30.5
+    ]
+   ]
+  },
+  {
+   "id": "R07",
+   "what": "Workers",
+   "name": "Seychellois carriers to East Africa",
+   "from": "Seychelles",
+   "to": "East Africa (Dar es Salaam)",
+   "when": "During the war",
+   "empires": "British Empire",
+   "summary": "The Seychelles Carrier Corps carried supplies for the British in East Africa and lost 341 men to the enemy or to sickness.",
+   "routeNote": "A simplified link; Dar es Salaam stands for the whole East African campaign.",
+   "sources": [
+    "CWGC_MONTFLEURI"
+   ],
+   "path": [
+    [
+     55.44999,
+     -4.61663
+    ],
+    [
+     48.0,
+     -6.0
+    ],
+    [
+     42.0,
+     -6.5
+    ],
+    [
+     39.2664,
+     -6.79807
+    ]
+   ]
+  },
+  {
+   "id": "R08",
+   "what": "Supplies",
+   "name": "Rum and sugar from Martinique",
+   "from": "Martinique",
+   "to": "France",
+   "when": "1914 to 1918",
+   "empires": "French Empire",
+   "summary": "Martinique sent rum and sugar to France for the war effort.",
+   "routeNote": "A simplified link. The source does not name a French port; the line ends at Bordeaux only to reach France.",
+   "sources": [
+    "ACMART_WARS"
+   ],
+   "path": [
+    [
+     -61.08003,
+     14.61041
+    ],
+    [
+     -55.0,
+     20.0
+    ],
+    [
+     -40.0,
+     30.0
+    ],
+    [
+     -20.0,
+     40.0
+    ],
+    [
+     -8.0,
+     45.5
+    ],
+    [
+     -1.25,
+     45.6
+    ],
+    [
+     -0.58,
+     44.84
+    ]
+   ]
+  },
+  {
+   "id": "R09",
+   "what": "Soldiers",
+   "name": "Cook Islanders to Egypt",
+   "from": "Rarotonga",
+   "to": "Suez, via Auckland",
+   "when": "1915 to 1916",
+   "empires": "British Empire (New Zealand)",
+   "summary": "Cook Islanders sailed from Rarotonga to Auckland to train, then to Suez. The second group of 120 left Rarotonga in July 1916 and sailed for Suez in November 1916.",
+   "routeNote": "Rarotonga, Auckland and Suez are documented; the line between them is drawn for the map.",
+   "sources": [
+    "NZH_RAROTONGA"
+   ],
+   "path": [
+    [
+     -159.78544,
+     -21.19623
+    ],
+    [
+     -170.0,
+     -28.0
+    ],
+    [
+     -180.0,
+     -34.5
+    ],
+    [
+     180.0,
+     -34.5
+    ],
+    [
+     176.0,
+     -35.8
+    ],
+    [
+     175.4,
+     -36.4
+    ],
+    [
+     174.78,
+     -36.84
+    ],
+    [
+     175.2,
+     -36.3
+    ],
+    [
+     174.9,
+     -35.3
+    ],
+    [
+     174.0,
+     -34.2
+    ],
+    [
+     172.0,
+     -33.8
+    ],
+    [
+     165.0,
+     -35.0
+    ],
+    [
+     155.0,
+     -38.0
+    ],
+    [
+     148.0,
+     -44.0
+    ],
+    [
+     146.5,
+     -44.2
+    ],
+    [
+     144.0,
+     -43.6
+    ],
+    [
+     140.0,
+     -41.0
+    ],
+    [
+     130.0,
+     -37.0
+    ],
+    [
+     122.0,
+     -36.0
+    ],
+    [
+     117.0,
+     -36.0
+    ],
+    [
+     114.5,
+     -35.5
+    ],
+    [
+     108.0,
+     -25.0
+    ],
+    [
+     97.0,
+     -10.0
+    ],
+    [
+     88.0,
+     0.0
+    ],
+    [
+     81.0,
+     5.5
+    ],
+    [
+     80.5,
+     5.7
+    ],
+    [
+     79.7,
+     6.4
+    ],
+    [
+     76.5,
+     7.0
+    ],
+    [
+     65.0,
+     11.0
+    ],
+    [
+     52.0,
+     12.5
+    ],
+    [
+     45.0,
+     12.4
+    ],
+    [
+     43.4,
+     12.6
+    ],
+    [
+     42.5,
+     14.5
+    ],
+    [
+     40.0,
+     18.0
+    ],
+    [
+     38.3,
+     21.0
+    ],
+    [
+     36.8,
+     23.5
+    ],
+    [
+     35.5,
+     25.5
+    ],
+    [
+     34.3,
+     27.4
+    ],
+    [
+     33.4,
+     28.3
+    ],
+    [
+     32.6,
+     29.6
+    ],
+    [
+     32.55,
+     29.95
+    ]
+   ]
+  },
+  {
+   "id": "R10",
+   "what": "Soldiers",
+   "name": "Somali tirailleurs to France",
+   "from": "Djibouti",
+   "to": "Fréjus",
+   "when": "1916",
+   "empires": "French Empire",
+   "summary": "The Somali battalion raised in 1916 went to France, where colonial battalions trained at the depots of Fréjus and Saint-Raphaël. It went into battle at Verdun in October 1916.",
+   "routeNote": "A simplified sea line through the Suez Canal; not a ship's track.",
+   "sources": [
+    "OL_SOMALIA",
+    "CDM_COLONIAL"
+   ],
+   "path": [
+    [
+     43.148,
+     11.59501
+    ],
+    [
+     43.4,
+     11.75
+    ],
+    [
+     43.55,
+     12.35
+    ],
+    [
+     43.3,
+     12.75
+    ],
+    [
+     42.5,
+     14.5
+    ],
+    [
+     40.0,
+     18.0
+    ],
+    [
+     38.3,
+     21.0
+    ],
+    [
+     36.8,
+     23.5
+    ],
+    [
+     35.5,
+     25.5
+    ],
+    [
+     34.3,
+     27.4
+    ],
+    [
+     33.4,
+     28.3
+    ],
+    [
+     32.6,
+     29.6
+    ],
+    [
+     32.55,
+     29.95
+    ],
+    [
+     32.35,
+     30.6
+    ],
+    [
+     32.3,
+     31.26
+    ],
+    [
+     31.8,
+     31.7
+    ],
+    [
+     28.0,
+     33.5
+    ],
+    [
+     20.0,
+     36.5
+    ],
+    [
+     15.5,
+     36.0
+    ],
+    [
+     11.8,
+     37.3
+    ],
+    [
+     8.0,
+     38.6
+    ],
+    [
+     7.5,
+     40.5
+    ],
+    [
+     7.0,
+     42.5
+    ],
+    [
+     6.74,
+     43.43
+    ]
+   ]
+  },
+  {
+   "id": "R11",
+   "what": "Soldiers",
+   "name": "West African tirailleurs to France",
+   "from": "Dakar",
+   "to": "Fréjus",
+   "when": "1914 to 1918",
+   "empires": "French Empire",
+   "summary": "Many West African battalions trained at the depots of Fréjus and Saint-Raphaël in the south of France before going to the front.",
+   "routeNote": "A simplified sea line; it does not show ports or a ship's track.",
+   "sources": [
+    "CDM_COLONIAL",
+    "CDM_TIRAILLEURS"
+   ],
+   "path": [
+    [
+     -17.47508,
+     14.71778
+    ],
+    [
+     -19.0,
+     20.0
+    ],
+    [
+     -19.0,
+     27.0
+    ],
+    [
+     -14.0,
+     33.0
+    ],
+    [
+     -9.5,
+     35.9
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -2.0,
+     36.4
+    ],
+    [
+     3.0,
+     38.5
+    ],
+    [
+     5.5,
+     41.0
+    ],
+    [
+     6.74,
+     43.43
+    ]
+   ]
+  },
+  {
+   "id": "R12",
+   "what": "Workers",
+   "name": "The Chinese Labour Corps crosses Canada",
+   "from": "Weihaiwei",
+   "to": "Noyelles-sur-Mer, via Canada and Britain",
+   "when": "1917 to 1918",
+   "empires": "British Empire",
+   "summary": "After Germany restarted unrestricted submarine warfare in 1917, later groups of Chinese workers crossed the Pacific to William Head on Vancouver Island, went by train across Canada to Halifax, by ship to Liverpool or Plymouth, and on to the Chinese Labour Corps depot at Noyelles-sur-Mer in France.",
+   "routeNote": "The stops are documented; the lines between them are drawn for the map. The rail line across Canada is simplified.",
+   "sources": [
+    "TNA_CLC"
+   ],
+   "path": [
+    [
+     122.09998,
+     37.49997
+    ],
+    [
+     122.3,
+     37.6
+    ],
+    [
+     122.9,
+     37.5
+    ],
+    [
+     123.5,
+     35.0
+    ],
+    [
+     126.3,
+     32.8
+    ],
+    [
+     128.0,
+     31.0
+    ],
+    [
+     130.5,
+     29.8
+    ],
+    [
+     132.0,
+     30.5
+    ],
+    [
+     133.5,
+     32.0
+    ],
+    [
+     140.0,
+     34.5
+    ],
+    [
+     150.0,
+     40.0
+    ],
+    [
+     165.0,
+     45.0
+    ],
+    [
+     180.0,
+     48.5
+    ],
+    [
+     -180.0,
+     48.5
+    ],
+    [
+     -160.0,
+     50.0
+    ],
+    [
+     -140.0,
+     50.0
+    ],
+    [
+     -126.0,
+     48.4
+    ],
+    [
+     -123.47,
+     48.34
+    ],
+    [
+     -123.12,
+     49.28
+    ],
+    [
+     -121.0,
+     49.3
+    ],
+    [
+     -114.07,
+     51.05
+    ],
+    [
+     -97.14,
+     49.9
+    ],
+    [
+     -89.25,
+     48.4
+    ],
+    [
+     -79.4,
+     46.3
+    ],
+    [
+     -73.57,
+     45.5
+    ],
+    [
+     -66.0,
+     45.3
+    ],
+    [
+     -63.58,
+     44.65
+    ],
+    [
+     -62.0,
+     44.4
+    ],
+    [
+     -58.0,
+     45.2
+    ],
+    [
+     -52.5,
+     46.2
+    ],
+    [
+     -50.0,
+     47.0
+    ],
+    [
+     -30.0,
+     51.0
+    ],
+    [
+     -12.0,
+     51.0
+    ],
+    [
+     -8.0,
+     51.2
+    ],
+    [
+     -6.0,
+     51.8
+    ],
+    [
+     -5.4,
+     52.5
+    ],
+    [
+     -5.0,
+     53.2
+    ],
+    [
+     -4.8,
+     53.5
+    ],
+    [
+     -3.4,
+     53.55
+    ],
+    [
+     -3.0,
+     53.42
+    ],
+    [
+     -2.24,
+     53.48
+    ],
+    [
+     -0.12,
+     51.5
+    ],
+    [
+     1.18,
+     51.08
+    ],
+    [
+     1.55,
+     50.73
+    ],
+    [
+     1.71,
+     50.18
+    ]
+   ]
+  },
+  {
+   "id": "R13",
+   "what": "Soldiers",
+   "name": "West Indian volunteers to Egypt",
+   "from": "Jamaica",
+   "to": "Egypt",
+   "when": "From 1916",
+   "empires": "British Empire",
+   "summary": "Several battalions of the British West Indies Regiment served in Egypt and Palestine against the Ottoman Empire.",
+   "routeNote": "A simplified link from Britain's Caribbean colonies to Egypt; not a real voyage.",
+   "sources": [
+    "IWM_BWIR"
+   ],
+   "path": [
+    [
+     -76.76743,
+     17.97708
+    ],
+    [
+     -76.2,
+     17.75
+    ],
+    [
+     -74.5,
+     19.9
+    ],
+    [
+     -72.0,
+     21.5
+    ],
+    [
+     -60.0,
+     28.0
+    ],
+    [
+     -40.0,
+     34.0
+    ],
+    [
+     -20.0,
+     36.0
+    ],
+    [
+     -9.5,
+     36.0
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     0.0,
+     37.2
+    ],
+    [
+     5.0,
+     37.5
+    ],
+    [
+     10.5,
+     37.6
+    ],
+    [
+     12.0,
+     36.8
+    ],
+    [
+     15.5,
+     36.0
+    ],
+    [
+     20.0,
+     35.0
+    ],
+    [
+     25.0,
+     33.8
+    ],
+    [
+     29.89,
+     31.2
+    ]
+   ]
+  },
+  {
+   "id": "R14",
+   "what": "Workers",
+   "name": "Egyptian workers to France",
+   "from": "Egypt",
+   "to": "Boulogne",
+   "when": "1917",
+   "empires": "British Empire",
+   "summary": "Companies of the Egyptian Labour Corps worked in France in 1917, behind the British front and in the ports, unloading ships at Boulogne.",
+   "routeNote": "A simplified sea line from Egypt to the French port where they were photographed at work; not a real voyage.",
+   "sources": [
+    "LLT_ELC"
+   ],
+   "path": [
+    [
+     29.89,
+     31.2
+    ],
+    [
+     25.0,
+     33.8
+    ],
+    [
+     20.0,
+     35.0
+    ],
+    [
+     15.5,
+     36.0
+    ],
+    [
+     12.0,
+     36.8
+    ],
+    [
+     10.5,
+     37.6
+    ],
+    [
+     5.0,
+     37.5
+    ],
+    [
+     0.0,
+     37.2
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -9.8,
+     37.0
+    ],
+    [
+     -10.0,
+     43.5
+    ],
+    [
+     -5.5,
+     48.3
+    ],
+    [
+     -2.0,
+     50.0
+    ],
+    [
+     1.0,
+     50.4
+    ],
+    [
+     1.6,
+     50.73
+    ]
+   ]
+  },
+  {
+   "id": "R15",
+   "what": "Soldiers",
+   "name": "Canada's first contingent crosses the Atlantic",
+   "from": "Quebec",
+   "to": "Plymouth",
+   "when": "3 to 14 October 1914",
+   "empires": "British Empire (Canada)",
+   "summary": "30,617 Canadian soldiers sailed for England in a convoy of 30 liners escorted by the Royal Navy. They reached Plymouth on 14 October and trained on Salisbury Plain.",
+   "routeNote": "Quebec, Gaspé Bay and Plymouth are documented; the sea line is drawn for the map.",
+   "sources": [
+    "PARKS_CEF",
+    "TNA_CANADA",
+    "NZH_CANADA"
+   ],
+   "path": [
+    [
+     -71.24561,
+     46.83997
+    ],
+    [
+     -70.8,
+     47.05
+    ],
+    [
+     -70.0,
+     47.5
+    ],
+    [
+     -69.5,
+     47.95
+    ],
+    [
+     -68.0,
+     48.9
+    ],
+    [
+     -66.5,
+     49.35
+    ],
+    [
+     -64.8,
+     49.5
+    ],
+    [
+     -64.0,
+     49.0
+    ],
+    [
+     -64.0,
+     48.75
+    ],
+    [
+     -64.3,
+     48.82
+    ],
+    [
+     -64.0,
+     48.6
+    ],
+    [
+     -60.0,
+     47.6
+    ],
+    [
+     -59.5,
+     47.0
+    ],
+    [
+     -56.0,
+     46.2
+    ],
+    [
+     -52.5,
+     46.2
+    ],
+    [
+     -35.0,
+     48.0
+    ],
+    [
+     -15.0,
+     49.5
+    ],
+    [
+     -5.5,
+     49.9
+    ],
+    [
+     -4.14,
+     50.36
+    ]
+   ]
+  },
+  {
+   "id": "R16",
+   "what": "Soldiers",
+   "name": "The first American troop ships",
+   "from": "Hoboken",
+   "to": "Saint-Nazaire",
+   "when": "June 1917",
+   "empires": "United States",
+   "summary": "The first American convoy was ordered to Brest, but German submarines off the port sent it to Saint-Nazaire instead. More than two million American soldiers followed by November 1918.",
+   "routeNote": "Hoboken and Saint-Nazaire are documented; the sea line is drawn for the map.",
+   "sources": [
+    "ABMC_SHIPS",
+    "LEGION_FIRST",
+    "OL_AEF"
+   ],
+   "path": [
+    [
+     -73.99572,
+     40.72156
+    ],
+    [
+     -73.9,
+     40.55
+    ],
+    [
+     -73.5,
+     40.4
+    ],
+    [
+     -60.0,
+     42.0
+    ],
+    [
+     -35.0,
+     45.0
+    ],
+    [
+     -15.0,
+     47.0
+    ],
+    [
+     -4.5,
+     47.2
+    ],
+    [
+     -2.4,
+     47.2
+    ],
+    [
+     -2.2,
+     47.27
+    ]
+   ]
+  }
+ ]
+}

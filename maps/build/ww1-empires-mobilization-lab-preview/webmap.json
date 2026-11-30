@@ -1,0 +1,7246 @@
+{
+ "operationalLayers": [
+  {
+   "id": "lyra876c9e06fa",
+   "title": "Countries and colonies in 1914",
+   "url": "https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/Historic_National_Boundaries_NEW/FeatureServer/6",
+   "itemId": "85e35d64d67f425c94ebca45dad6568a",
+   "layerType": "ArcGISFeatureLayer",
+   "visibility": true,
+   "opacity": 1,
+   "showLabels": true,
+   "layerDefinition": {
+    "drawingInfo": {
+     "renderer": {
+      "type": "uniqueValue",
+      "valueExpression": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'Aden', 'British Empire',\n  'Anglo-Egyptian Sudan', 'British Empire',\n  'Anguilla', 'British Empire',\n  'Aruba', 'Other empires and their colonies',\n  'Ascension Island', 'British Empire',\n  'Australia', 'British Empire',\n  'Austria - Hungary', 'Austria-Hungary',\n  'Azores', 'Other empires and their colonies',\n  'Bahamas', 'British Empire',\n  'Baker Island', 'Other empires and their colonies',\n  'Barbados', 'British Empire',\n  'Bechuanaland', 'British Empire',\n  'Belgian Congo', 'Other empires and their colonies',\n  'Belgium', 'Other empires and their colonies',\n  'Bermuda', 'British Empire',\n  'Bonaire', 'Other empires and their colonies',\n  'British Burma', 'British Empire',\n  'British East Africa', 'British Empire',\n  'British Guyana', 'British Empire',\n  'British Honduras', 'British Empire',\n  'British Malaya', 'British Empire',\n  'British Somaliland', 'British Empire',\n  'British Virgin Islands', 'British Empire',\n  'Cabo Verde', 'Other empires and their colonies',\n  'Cameroons', 'German Empire',\n  'Canary Island', 'Other empires and their colonies',\n  'Caroline Islands', 'German Empire',\n  'Cayman Islands', 'British Empire',\n  'Ceylon', 'British Empire',\n  'Chagos Islands', 'British Empire',\n  'Chosen (Korea)', 'Japanese Empire',\n  'Christmas Island', 'British Empire',\n  'Cocos Islands', 'British Empire',\n  'Comoros', 'French Empire',\n  'Cook Islands', 'British Empire',\n  'Curacao', 'Other empires and their colonies',\n  'Cyprus', 'British Empire',\n  'Denmark', 'Other empires and their colonies',\n  'Dominica', 'British Empire',\n  'Dominion of Canada', 'British Empire',\n  'Dutch East Indies', 'Other empires and their colonies',\n  'Dutch Guiana', 'Other empires and their colonies',\n  'Egypt', 'British Empire',\n  'Ellice Island', 'British Empire',\n  'Eritrea', 'Other empires and their colonies',\n  'Falkland Islands', 'British Empire',\n  'Faroe Islands', 'Other empires and their colonies',\n  'Fiji', 'British Empire',\n  'Finland', 'Russian Empire',\n  'Formosa (Japan)', 'Japanese Empire',\n  'France', 'French Empire',\n  'French Guiana', 'French Empire',\n  'French Guinea', 'Other empires and their colonies',\n  'French Indo China', 'French Empire',\n  'French Somaliland', 'French Empire',\n  'French Southern Territories', 'French Empire',\n  'French Sudan', 'French Empire',\n  'French equatorial Africa', 'French Empire',\n  'German East Africa', 'German Empire',\n  'German New Guinea', 'German Empire',\n  'German Samoa Island', 'Other empires and their colonies',\n  'German South west Africa', 'German Empire',\n  'Germany', 'German Empire',\n  'Gibraltar', 'British Empire',\n  'Gilbert Islands', 'British Empire',\n  'Glorioso Islands', 'French Empire',\n  'Gold Coast', 'British Empire',\n  'Greenland', 'Other empires and their colonies',\n  'Grenada', 'British Empire',\n  'Guadeloupe', 'French Empire',\n  'Guam', 'Other empires and their colonies',\n  'Guernsey', 'British Empire',\n  'Hong Kong', 'British Empire',\n  'Howland Island', 'Other empires and their colonies',\n  'Iceland', 'Other empires and their colonies',\n  'India', 'British Empire',\n  'Ireland', 'British Empire',\n  'Isle of Man', 'British Empire',\n  'Italian Somaliland', 'Other empires and their colonies',\n  'Italy', 'Other empires and their colonies',\n  'Jamaica', 'British Empire',\n  'Japan', 'Japanese Empire',\n  'Jarvis Island', 'Other empires and their colonies',\n  'Jersey', 'British Empire',\n  'Juan De Nova Island', 'French Empire',\n  'Macao', 'Other empires and their colonies',\n  'Madagascar', 'French Empire',\n  'Madeira', 'Other empires and their colonies',\n  'Maldives', 'British Empire',\n  'Malta', 'British Empire',\n  'Marshall Islands', 'German Empire',\n  'Martinique', 'French Empire',\n  'Mauritius', 'British Empire',\n  'Mayotte', 'French Empire',\n  'Midway Islands', 'Other empires and their colonies',\n  'Morocco', 'French Empire',\n  'Nauru', 'German Empire',\n  'Netherlands', 'Other empires and their colonies',\n  'New Caledonia', 'French Empire',\n  'New Hebrides Island', 'Other empires and their colonies',\n  'New Zealand', 'British Empire',\n  'Nigeria', 'British Empire',\n  'Niue', 'British Empire',\n  'Norfolk Island', 'British Empire',\n  'Northern Mariana Islands', 'German Empire',\n  'Nyasaland', 'British Empire',\n  'Pelew', 'German Empire',\n  'Philippines', 'Other empires and their colonies',\n  'Pitcairn', 'British Empire',\n  'Portugal', 'Other empires and their colonies',\n  'Portuguese East Africa', 'Other empires and their colonies',\n  'Portuguese Timor', 'Other empires and their colonies',\n  'Portuguese West Africa', 'Other empires and their colonies',\n  'Puerto Rico', 'Other empires and their colonies',\n  'Rhodesia', 'British Empire',\n  'Rio De Oro', 'Other empires and their colonies',\n  'Rio Muni', 'Other empires and their colonies',\n  'Russian Federation', 'Russian Empire',\n  'Réunion', 'French Empire',\n  'Saba', 'Other empires and their colonies',\n  'Saint Lucia', 'British Empire',\n  'Saint Vincent and the Grenadines', 'British Empire',\n  'Samoa', 'German Empire',\n  'Senegal', 'British Empire',\n  'Seychelles', 'British Empire',\n  'Sierra Leone', 'British Empire',\n  'Singapore', 'British Empire',\n  'Solomon Islands', 'British Empire',\n  'South Africa', 'British Empire',\n  'South Georgia and South Sandwich Islands', 'British Empire',\n  'Spain', 'Other empires and their colonies',\n  'Spanish  Morocco', 'Other empires and their colonies',\n  'St. Christopher Islands', 'British Empire',\n  'St. Thomas Island', 'Other empires and their colonies',\n  'Sydney Miquelon Island', 'French Empire',\n  'Territory Of Alaska', 'Other empires and their colonies',\n  'Territory of Hawaii', 'Other empires and their colonies',\n  'Territory of Papua', 'British Empire',\n  'Togo', 'German Empire',\n  'Tokelau', 'British Empire',\n  'Tonga', 'British Empire',\n  'Trinidad', 'British Empire',\n  'Tripoli', 'Other empires and their colonies',\n  'Tuamotu Archipelago', 'French Empire',\n  'Tunis', 'French Empire',\n  'Turkey', 'Ottoman Empire',\n  'US Virgin Islands', 'Other empires and their colonies',\n  'Uganda', 'British Empire',\n  'United Kingdom', 'British Empire',\n  'United States', 'Other empires and their colonies',\n  'Wake Island', 'Other empires and their colonies',\n  'Wallis and Futuna', 'French Empire',\n  'Independent countries');",
+      "valueExpressionTitle": "Ruled by in 1914",
+      "uniqueValueInfos": [
+       {
+        "value": "British Empire",
+        "label": "British Empire",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          230,
+          159,
+          0,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "French Empire",
+        "label": "French Empire",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          86,
+          180,
+          233,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "German Empire",
+        "label": "German Empire",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          204,
+          121,
+          167,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "Russian Empire",
+        "label": "Russian Empire",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          0,
+          158,
+          115,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "Ottoman Empire",
+        "label": "Ottoman Empire",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          240,
+          228,
+          66,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "Austria-Hungary",
+        "label": "Austria-Hungary",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          213,
+          94,
+          0,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "Japanese Empire",
+        "label": "Japanese Empire",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          0,
+          114,
+          178,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "Other empires and their colonies",
+        "label": "Other empires and their colonies",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          154,
+          154,
+          154,
+          120
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       },
+       {
+        "value": "Independent countries",
+        "label": "Independent countries, or not ruled by any country",
+        "symbol": {
+         "type": "esriSFS",
+         "style": "esriSFSSolid",
+         "color": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+           110,
+           110,
+           110,
+           170
+          ],
+          "width": 0.6
+         }
+        }
+       }
+      ]
+     },
+     "labelingInfo": [
+      {
+       "labelExpressionInfo": {
+        "expression": "var n = Trim($feature.NAME);\nvar s = Decode(n,\n  'Abyssinia', 'Abyssinia (Ethiopia)',\n  'Aden', 'Aden and its protectorate|British',\n  'Anglo-Egyptian Sudan', 'Anglo-Egyptian Sudan|British',\n  'Anguilla', 'Anguilla|British',\n  'Arabia', 'Central Arabia',\n  'Aruba', 'Aruba|Dutch',\n  'Ascension Island', 'Ascension Island|British',\n  'Australia', 'Australia|British',\n  'Austria - Hungary', 'Austria-Hungary',\n  'Azores', 'Azores|Portuguese',\n  'Bahamas', 'Bahamas|British',\n  'Baker Island', 'Baker Island|U.S.',\n  'Barbados', 'Barbados|British',\n  'Bechuanaland', 'Bechuanaland|British',\n  'Belgian Congo', 'Belgian Congo|Belgian',\n  'Bermuda', 'Bermuda|British',\n  'Bonaire', 'Bonaire|Dutch',\n  'British Burma', 'Burma|British',\n  'British East Africa', 'British East Africa|British',\n  'British Guyana', 'British Guiana|British',\n  'British Honduras', 'British Honduras|British',\n  'British Malaya', 'British Malaya and North Borneo|British',\n  'British Somaliland', 'British Somaliland|British',\n  'British Virgin Islands', 'British Virgin Islands|British',\n  'Cabo Verde', 'Cape Verde|Portuguese',\n  'Cameroons', 'Kamerun|German',\n  'Canary Island', 'Canary Islands|Spanish',\n  'Caroline Islands', 'Caroline Islands|German',\n  'Cayman Islands', 'Cayman Islands|British',\n  'Ceylon', 'Ceylon|British',\n  'Chagos Islands', 'Chagos Islands|British',\n  'Chosen (Korea)', 'Korea (Chosen)|Japanese',\n  'Christmas Island', 'Christmas Island|British',\n  'Cocos Islands', 'Cocos (Keeling) Islands|British',\n  'Comoros', 'Comoros|French',\n  'Cook Islands', 'Cook Islands|British',\n  'Curacao', 'Curaçao|Dutch',\n  'Cyprus', 'Cyprus|British',\n  'Dominica', 'Dominica|British',\n  'Dominion of Canada', 'Canada|British',\n  'Dutch East Indies', 'Dutch East Indies|Dutch',\n  'Dutch Guiana', 'Dutch Guiana (Suriname)|Dutch',\n  'Egypt', 'Egypt|British',\n  'Ellice Island', 'Ellice Islands|British',\n  'Eritrea', 'Eritrea|Italian',\n  'Falkland Islands', 'Falkland Islands|British',\n  'Faroe Islands', 'Faroe Islands|Danish',\n  'Fiji', 'Fiji|British',\n  'Finland', 'Finland|Russian',\n  'Formosa (Japan)', 'Taiwan (Formosa)|Japanese',\n  'French Guiana', 'French Guiana|French',\n  'French Guinea', 'Portuguese Guinea|Portuguese',\n  'French Indo China', 'French Indochina|French',\n  'French Somaliland', 'French Somaliland|French',\n  'French Southern Territories', 'Kerguelen Islands|French',\n  'French Sudan', 'French North and West Africa|French',\n  'French equatorial Africa', 'French Equatorial Africa (part)|French',\n  'German East Africa', 'German East Africa|German',\n  'German New Guinea', 'German New Guinea|German',\n  'German Samoa Island', 'Tutuila, American Samoa|U.S.',\n  'German South west Africa', 'German South West Africa|German',\n  'Gibraltar', 'Gibraltar|British',\n  'Gilbert Islands', 'Gilbert Islands|British',\n  'Glorioso Islands', 'Glorioso Islands|French',\n  'Gold Coast', 'Gold Coast|British',\n  'Greenland', 'Greenland|Danish',\n  'Grenada', 'Grenada|British',\n  'Guadeloupe', 'Guadeloupe|French',\n  'Guam', 'Guam|U.S.',\n  'Guernsey', 'Guernsey|British',\n  'Heard Island and McDonald Islands', 'Heard Island',\n  'Hong Kong', 'Hong Kong|British',\n  'Howland Island', 'Howland Island|U.S.',\n  'Iceland', 'Iceland|Danish',\n  'India', 'British India|British',\n  'Ireland', 'Ireland|British',\n  'Isle of Man', 'Isle of Man|British',\n  'Italian Somaliland', 'Italian Somaliland|Italian',\n  'Jamaica', 'Jamaica|British',\n  'Jarvis Island', 'Jarvis Island|U.S.',\n  'Jersey', 'Jersey|British',\n  'Juan De Nova Island', 'Juan de Nova Island|French',\n  'Macao', 'Macau|Portuguese',\n  'Madagascar', 'Madagascar|French',\n  'Madeira', 'Madeira|Portuguese',\n  'Maldives', 'Maldive Islands|British',\n  'Malta', 'Malta|British',\n  'Marshall Islands', 'Marshall Islands|German',\n  'Martinique', 'Martinique|French',\n  'Mauritius', 'Mauritius|British',\n  'Mayotte', 'Mayotte|French',\n  'Midway Islands', 'Midway Islands|U.S.',\n  'Morocco', 'Morocco|French',\n  'Nauru', 'Nauru|German',\n  'New Caledonia', 'New Caledonia|French',\n  'New Hebrides Island', 'New Hebrides|British and French',\n  'New Zealand', 'New Zealand|British',\n  'Nigeria', 'Nigeria|British',\n  'Niue', 'Niue|British',\n  'Norfolk Island', 'Norfolk Island|British',\n  'Northern Mariana Islands', 'Mariana Islands|German',\n  'Nyasaland', 'Nyasaland|British',\n  'Oman', 'Muscat and Oman',\n  'Pelew', 'Palau|German',\n  'Philippines', 'Philippines|U.S.',\n  'Pitcairn', 'Pitcairn Islands|British',\n  'Portuguese East Africa', 'Mozambique (Portuguese East Africa)|Portuguese',\n  'Portuguese Timor', 'Portuguese Timor|Portuguese',\n  'Portuguese West Africa', 'Angola (Portuguese West Africa)|Portuguese',\n  'Puerto Rico', 'Puerto Rico|U.S.',\n  'Rhodesia', 'Rhodesia|British',\n  'Rio De Oro', 'Río de Oro (Spanish Sahara)|Spanish',\n  'Rio Muni', 'Río Muni (Spanish Guinea)|Spanish',\n  'Rumania', 'Romania',\n  'Russian Federation', 'Russian Empire',\n  'Réunion', 'Réunion|French',\n  'Saba', 'Saba|Dutch',\n  'Saint Lucia', 'St Lucia|British',\n  'Saint Vincent and the Grenadines', 'St Vincent|British',\n  'Samoa', 'German Samoa|German',\n  'Senegal', 'The Gambia|British',\n  'Seychelles', 'Seychelles|British',\n  'Sierra Leone', 'Sierra Leone|British',\n  'Singapore', 'Singapore|British',\n  'Solomon Islands', 'British Solomon Islands|British',\n  'South Africa', 'Union of South Africa|British',\n  'South Georgia and South Sandwich Islands', 'South Georgia|British',\n  'Spanish  Morocco', 'Spanish Morocco and Ifni|Spanish',\n  'St. Christopher Islands', 'St Kitts, Nevis and Antigua|British',\n  'St. Thomas Island', 'São Tomé and Príncipe|Portuguese',\n  'Sydney Miquelon Island', 'Saint-Pierre and Miquelon|French',\n  'Territory Of Alaska', 'Alaska|U.S.',\n  'Territory of Hawaii', 'Hawaii|U.S.',\n  'Territory of Papua', 'Territory of Papua|British',\n  'Togo', 'Togoland|German',\n  'Tokelau', 'Tokelau (Union Islands)|British',\n  'Tonga', 'Tonga|British',\n  'Trinidad', 'Trinidad and Tobago|British',\n  'Tripoli', 'Libya|Italian',\n  'Tuamotu Archipelago', 'French Polynesia (Tuamotu Islands)|French',\n  'Tunis', 'Tunisia|French',\n  'Turkey', 'Ottoman Empire',\n  'US Virgin Islands', 'Danish West Indies|Danish',\n  'Uganda', 'Uganda|British',\n  'Wake Island', 'Wake Island|U.S.',\n  'Wallis and Futuna', 'Wallis and Futuna|French',\n  n);\nvar p = Split(s, '|');\nreturn IIf(Count(p) > 1, p[0] + TextFormatting.NewLine + '(' + p[1] + ')', s);"
+       },
+       "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+       "symbol": {
+        "type": "esriTS",
+        "color": [
+         60,
+         60,
+         60,
+         255
+        ],
+        "font": {
+         "family": "Noto Sans",
+         "size": 8,
+         "weight": "normal"
+        },
+        "horizontalAlignment": "center",
+        "verticalAlignment": "baseline",
+        "haloColor": [
+         255,
+         255,
+         255,
+         179
+        ],
+        "haloSize": 1
+       },
+       "minScale": 25000000,
+       "maxScale": 0,
+       "repeatLabel": false
+      }
+     ]
+    },
+    "definitionExpression": "NAME <> 'Antarctica'",
+    "minScale": 0,
+    "maxScale": 0
+   },
+   "popupInfo": {
+    "title": "{expression/name}",
+    "popupElements": [
+     {
+      "type": "text",
+      "text": "<p><b>In 1914:</b> {expression/status}.</p><p><i>{expression/note}</i></p><p><i>Borders simplified, from the University of Minnesota's Historical National Boundaries (1914), which draws on two atlases of 1914.</i></p>"
+     }
+    ],
+    "showAttachments": false,
+    "fieldInfos": [],
+    "expressionInfos": [
+     {
+      "name": "name",
+      "title": "Name in 1914",
+      "returnType": "string",
+      "expression": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'Abyssinia', 'Abyssinia (Ethiopia)',\n  'Aden', 'Aden and its protectorate',\n  'Arabia', 'Central Arabia',\n  'Austria - Hungary', 'Austria-Hungary',\n  'British Burma', 'Burma',\n  'British Guyana', 'British Guiana',\n  'British Malaya', 'British Malaya and North Borneo',\n  'Cabo Verde', 'Cape Verde',\n  'Cameroons', 'Kamerun',\n  'Canary Island', 'Canary Islands',\n  'Chosen (Korea)', 'Korea (Chosen)',\n  'Cocos Islands', 'Cocos (Keeling) Islands',\n  'Curacao', 'Curaçao',\n  'Dominion of Canada', 'Canada',\n  'Dutch Guiana', 'Dutch Guiana (Suriname)',\n  'Ellice Island', 'Ellice Islands',\n  'Formosa (Japan)', 'Taiwan (Formosa)',\n  'French Guinea', 'Portuguese Guinea',\n  'French Indo China', 'French Indochina',\n  'French Southern Territories', 'Kerguelen Islands',\n  'French Sudan', 'French North and West Africa',\n  'French equatorial Africa', 'French Equatorial Africa (part)',\n  'German Samoa Island', 'Tutuila, American Samoa',\n  'German South west Africa', 'German South West Africa',\n  'Heard Island and McDonald Islands', 'Heard Island',\n  'India', 'British India',\n  'Juan De Nova Island', 'Juan de Nova Island',\n  'Macao', 'Macau',\n  'Maldives', 'Maldive Islands',\n  'New Hebrides Island', 'New Hebrides',\n  'Northern Mariana Islands', 'Mariana Islands',\n  'Oman', 'Muscat and Oman',\n  'Pelew', 'Palau',\n  'Pitcairn', 'Pitcairn Islands',\n  'Portuguese East Africa', 'Mozambique (Portuguese East Africa)',\n  'Portuguese West Africa', 'Angola (Portuguese West Africa)',\n  'Rio De Oro', 'Río de Oro (Spanish Sahara)',\n  'Rio Muni', 'Río Muni (Spanish Guinea)',\n  'Rumania', 'Romania',\n  'Russian Federation', 'Russian Empire',\n  'Saint Lucia', 'St Lucia',\n  'Saint Vincent and the Grenadines', 'St Vincent',\n  'Samoa', 'German Samoa',\n  'Senegal', 'The Gambia',\n  'Solomon Islands', 'British Solomon Islands',\n  'South Africa', 'Union of South Africa',\n  'South Georgia and South Sandwich Islands', 'South Georgia',\n  'Spanish  Morocco', 'Spanish Morocco and Ifni',\n  'St. Christopher Islands', 'St Kitts, Nevis and Antigua',\n  'St. Thomas Island', 'São Tomé and Príncipe',\n  'Sydney Miquelon Island', 'Saint-Pierre and Miquelon',\n  'Territory Of Alaska', 'Alaska',\n  'Territory of Hawaii', 'Hawaii',\n  'Togo', 'Togoland',\n  'Tokelau', 'Tokelau (Union Islands)',\n  'Trinidad', 'Trinidad and Tobago',\n  'Tripoli', 'Libya',\n  'Tuamotu Archipelago', 'French Polynesia (Tuamotu Islands)',\n  'Tunis', 'Tunisia',\n  'Turkey', 'Ottoman Empire',\n  'US Virgin Islands', 'Danish West Indies',\n  n);"
+     },
+     {
+      "name": "status",
+      "title": "Who ruled it",
+      "returnType": "string",
+      "expression": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'Abyssinia', 'Independent',\n  'Aden', 'British',\n  'Afghanistan', 'Independent',\n  'Albania', 'Independent since 1912',\n  'Andorra', 'Independent',\n  'Anglo-Egyptian Sudan', 'Ruled by Britain, jointly in name with Egypt',\n  'Anguilla', 'British colony',\n  'Antarctica', 'Not part of the map: hidden',\n  'Arabia', 'Ruled by independent Arab rulers; this layer does not show their borders',\n  'Argentina', 'Independent',\n  'Aruba', 'Dutch colony',\n  'Ascension Island', 'British',\n  'Australia', 'Dominion of the British Empire',\n  'Austria - Hungary', 'Independent country, made up of the Austrian Empire and the Kingdom of Hungary',\n  'Azores', 'Part of Portugal',\n  'Bahamas', 'British colony',\n  'Baker Island', 'U.S.',\n  'Barbados', 'British colony',\n  'Bechuanaland', 'British protectorate',\n  'Belgian Congo', 'Belgian colony',\n  'Belgium', 'Independent country with a colony',\n  'Bermuda', 'British colony',\n  'Bhutan', 'Independent',\n  'Bolivia', 'Independent',\n  'Bonaire', 'Dutch colony',\n  'Bouvet Island', 'Uninhabited island',\n  'Brazil', 'Independent',\n  'British Burma', 'Part of British India',\n  'British East Africa', 'British protectorate',\n  'British Guyana', 'British colony',\n  'British Honduras', 'British colony',\n  'British Malaya', 'British colonies and protectorates',\n  'British Somaliland', 'British protectorate',\n  'British Virgin Islands', 'British colony',\n  'Bulgaria', 'Independent; joined the Central Powers in 1915',\n  'Cabo Verde', 'Portuguese colony',\n  'Cameroons', 'German colony',\n  'Canary Island', 'Part of Spain',\n  'Caroline Islands', 'German (part of German New Guinea)',\n  'Cayman Islands', 'British (governed with Jamaica)',\n  'Ceylon', 'British colony',\n  'Chagos Islands', 'British',\n  'Chile', 'Independent',\n  'China', 'Independent republic; Germany, Britain and other powers held leased ports such as Qingdao and Weihaiwei',\n  'Chosen (Korea)', 'Japanese colony since 1910',\n  'Christmas Island', 'British',\n  'Cocos Islands', 'British',\n  'Colombia', 'Independent',\n  'Comoros', 'French',\n  'Cook Islands', 'Ruled by New Zealand',\n  'Costa Rica', 'Independent',\n  'Cuba', 'Independent',\n  'Curacao', 'Dutch colony',\n  'Cyprus', 'Run by Britain since 1878; Britain annexed it in November 1914',\n  'Denmark', 'Independent country with colonies; neutral in the war',\n  'Dominica', 'British colony',\n  'Dominican Republic', 'Independent',\n  'Dominion of Canada', 'Dominion of the British Empire',\n  'Dutch East Indies', 'Dutch colony',\n  'Dutch Guiana', 'Dutch colony',\n  'Ecuador', 'Independent',\n  'Egypt', 'Under British control; made a British protectorate in December 1914',\n  'El Salvador', 'Independent',\n  'Ellice Island', 'British (Gilbert and Ellice Islands)',\n  'Eritrea', 'Italian colony',\n  'Falkland Islands', 'British colony',\n  'Faroe Islands', 'Danish',\n  'Fiji', 'British colony',\n  'Finland', 'Grand Duchy of Finland, part of the Russian Empire',\n  'Formosa (Japan)', 'Japanese colony since 1895',\n  'France', 'Independent country, at the centre of the French Empire',\n  'French Guiana', 'French colony',\n  'French Guinea', 'Portuguese colony',\n  'French Indo China', 'French colony and protectorates',\n  'French Somaliland', 'French colony',\n  'French Southern Territories', 'French',\n  'French Sudan', 'French: Algeria, French West Africa and the Sahara, drawn as one area',\n  'French equatorial Africa', 'French colonies',\n  'German East Africa', 'German colony',\n  'German New Guinea', 'German colony',\n  'German Samoa Island', 'U.S. territory',\n  'German South west Africa', 'German colony',\n  'Germany', 'Independent country, at the centre of the German Empire',\n  'Gibraltar', 'British colony',\n  'Gilbert Islands', 'British (Gilbert and Ellice Islands)',\n  'Glorioso Islands', 'French',\n  'Gold Coast', 'British colony',\n  'Greece', 'Independent',\n  'Greenland', 'Danish colony',\n  'Grenada', 'British colony',\n  'Guadeloupe', 'French colony',\n  'Guam', 'U.S. territory',\n  'Guatemala', 'Independent',\n  'Guernsey', 'British Crown dependency',\n  'Haiti', 'Independent',\n  'Heard Island and McDonald Islands', 'Uninhabited island',\n  'Honduras', 'Independent',\n  'Hong Kong', 'British colony',\n  'Howland Island', 'U.S.',\n  'Iceland', 'Danish (Iceland had home rule)',\n  'India', 'British India, including the princely states',\n  'Ireland', 'Part of the United Kingdom',\n  'Isle of Man', 'British Crown dependency',\n  'Italian Somaliland', 'Italian colony',\n  'Italy', 'Independent country with colonies; neutral until it joined the war in May 1915',\n  'Jamaica', 'British colony',\n  'Jan Mayen', 'Uninhabited island',\n  'Japan', 'Independent country, at the centre of the Japanese Empire',\n  'Jarvis Island', 'U.S.',\n  'Jersey', 'British Crown dependency',\n  'Juan De Nova Island', 'French',\n  'Liberia', 'Independent',\n  'Liechtenstein', 'Independent',\n  'Luxembourg', 'Independent; occupied by Germany from August 1914',\n  'Macao', 'Portuguese colony',\n  'Madagascar', 'French colony',\n  'Madeira', 'Part of Portugal',\n  'Maldives', 'British protectorate',\n  'Malta', 'British colony',\n  'Marshall Islands', 'German (part of German New Guinea)',\n  'Martinique', 'French colony',\n  'Mauritius', 'British colony',\n  'Mayotte', 'French',\n  'Mexico', 'Independent',\n  'Midway Islands', 'U.S.',\n  'Monaco', 'Independent',\n  'Montenegro', 'Independent',\n  'Morocco', 'French protectorate since 1912',\n  'Nauru', 'German (part of German New Guinea)',\n  'Nepal', 'Independent',\n  'Netherlands', 'Independent country with colonies; neutral in the war',\n  'New Caledonia', 'French colony',\n  'New Hebrides Island', 'Ruled jointly by Britain and France',\n  'New Zealand', 'Dominion of the British Empire',\n  'Nicaragua', 'Independent',\n  'Nigeria', 'British colony and protectorate',\n  'Niue', 'Ruled by New Zealand',\n  'Norfolk Island', 'Ruled by Australia',\n  'Northern Mariana Islands', 'German (part of German New Guinea)',\n  'Norway', 'Independent; neutral in the war',\n  'Nyasaland', 'British protectorate',\n  'Oman', 'Independent sultanate',\n  'Panama', 'Independent',\n  'Paraguay', 'Independent',\n  'Pelew', 'German (part of German New Guinea)',\n  'Persia', 'Independent',\n  'Peru', 'Independent',\n  'Philippines', 'U.S. territory',\n  'Pitcairn', 'British',\n  'Portugal', 'Independent country with colonies; joined the war in 1916',\n  'Portuguese East Africa', 'Portuguese colony',\n  'Portuguese Timor', 'Portuguese colony',\n  'Portuguese West Africa', 'Portuguese colony',\n  'Puerto Rico', 'U.S. territory',\n  'Rhodesia', 'Run by the British South Africa Company',\n  'Rio De Oro', 'Spanish colony',\n  'Rio Muni', 'Spanish colony',\n  'Rumania', 'Independent; joined the Allies in 1916',\n  'Russian Federation', 'Independent country, at the centre of the Russian Empire',\n  'Réunion', 'French colony',\n  'Saba', 'Dutch colony',\n  'Saint Lucia', 'British colony',\n  'Saint Vincent and the Grenadines', 'British colony',\n  'Samoa', 'German colony',\n  'San Marino', 'Independent',\n  'Senegal', 'British colony and protectorate',\n  'Serbia', 'Independent',\n  'Seychelles', 'British colony',\n  'Siam', 'Independent',\n  'Sierra Leone', 'British colony and protectorate',\n  'Singapore', 'British colony (Straits Settlements)',\n  'Solomon Islands', 'British protectorate',\n  'South Africa', 'Dominion of the British Empire',\n  'South Georgia and South Sandwich Islands', 'British (Falkland Islands Dependencies)',\n  'Spain', 'Independent country with colonies; neutral in the war',\n  'Spanish  Morocco', 'Spanish',\n  'St. Christopher Islands', 'British colonies',\n  'St. Thomas Island', 'Portuguese colony',\n  'Svalbard', 'Not ruled by any country in 1914',\n  'Sweden', 'Independent; neutral in the war',\n  'Switzerland', 'Independent; neutral in the war',\n  'Sydney Miquelon Island', 'French colony',\n  'Territory Of Alaska', 'U.S. territory',\n  'Territory of Hawaii', 'U.S. territory',\n  'Territory of Papua', 'Ruled by Australia',\n  'Togo', 'German colony',\n  'Tokelau', 'British',\n  'Tonga', 'British protectorate',\n  'Trinidad', 'British colony',\n  'Tripoli', 'Italian colony since 1912',\n  'Tuamotu Archipelago', 'French colony',\n  'Tunis', 'French protectorate',\n  'Turkey', 'Independent country; its lands stretched from Constantinople to Mesopotamia, Syria, Palestine and the Red Sea coast',\n  'US Virgin Islands', 'Danish colony; sold to the United States in 1917',\n  'Uganda', 'British protectorate',\n  'United Kingdom', 'Independent country, at the centre of the British Empire',\n  'United States', 'Independent country with overseas territories; neutral until April 1917',\n  'Uruguay', 'Independent',\n  'Venezuela', 'Independent',\n  'Wake Island', 'U.S.',\n  'Wallis and Futuna', 'French protectorate',\n  '');"
+     },
+     {
+      "name": "note",
+      "title": "Name corrected",
+      "returnType": "string",
+      "expression": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'French Guinea', 'The source layer calls this “French Guinea”, but its outline is Portuguese Guinea (today Guinea-Bissau).',\n  'French Sudan', 'The source layer calls this “French Sudan”, but its outline covers Algeria and most of French West Africa.',\n  'German Samoa Island', 'The source layer calls this “German Samoa Island”, but its outline is Tutuila, which was American Samoa.',\n  'Russian Federation', 'The source layer calls this “Russian Federation”, but that name dates from after 1991.',\n  'Samoa', 'The source layer calls this “Samoa”, but its outline is the western islands (Upolu and Savai’i), which were German Samoa.',\n  'Senegal', 'The source layer calls this “Senegal”, but its outline is the Gambia.',\n  'Turkey', 'The source layer calls this “Turkey”, but in 1914 this was the Ottoman Empire.',\n  'US Virgin Islands', 'The source layer calls this “US Virgin Islands”, but that name dates from after 1917.',\n  '');"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lyr40e1b24eb5a",
+   "title": "Routes: soldiers, workers and supplies (simplified)",
+   "layerType": "ArcGISFeatureLayer",
+   "visibility": true,
+   "opacity": 1,
+   "featureCollection": {
+    "layers": [
+     {
+      "layerDefinition": {
+       "drawingInfo": {
+        "renderer": {
+         "type": "uniqueValue",
+         "field1": "What",
+         "uniqueValueInfos": [
+          {
+           "value": "Soldiers",
+           "label": "Soldiers",
+           "symbol": {
+            "type": "esriSLS",
+            "style": "esriSLSSolid",
+            "color": [
+             8,
+             48,
+             107,
+             255
+            ],
+            "width": 2.5,
+            "marker": {
+             "style": "arrow",
+             "placement": "end"
+            }
+           }
+          },
+          {
+           "value": "Workers",
+           "label": "Workers",
+           "symbol": {
+            "type": "esriSLS",
+            "style": "esriSLSDash",
+            "color": [
+             127,
+             59,
+             8,
+             255
+            ],
+            "width": 2.5,
+            "marker": {
+             "style": "arrow",
+             "placement": "end"
+            }
+           }
+          },
+          {
+           "value": "Supplies",
+           "label": "Supplies",
+           "symbol": {
+            "type": "esriSLS",
+            "style": "esriSLSDashDot",
+            "color": [
+             0,
+             68,
+             27,
+             255
+            ],
+            "width": 2.5,
+            "marker": {
+             "style": "arrow",
+             "placement": "end"
+            }
+           }
+          }
+         ]
+        }
+       },
+       "minScale": 0,
+       "name": "Routes: soldiers, workers and supplies (simplified)",
+       "geometryType": "esriGeometryPolyline",
+       "objectIdField": "OBJECTID",
+       "fields": [
+        {
+         "name": "OBJECTID",
+         "type": "esriFieldTypeOID",
+         "alias": "OBJECTID"
+        },
+        {
+         "name": "RouteId",
+         "type": "esriFieldTypeString",
+         "alias": "RouteId",
+         "length": 4000
+        },
+        {
+         "name": "Name",
+         "type": "esriFieldTypeString",
+         "alias": "Name",
+         "length": 4000
+        },
+        {
+         "name": "What",
+         "type": "esriFieldTypeString",
+         "alias": "What",
+         "length": 4000
+        },
+        {
+         "name": "FromPlace",
+         "type": "esriFieldTypeString",
+         "alias": "FromPlace",
+         "length": 4000
+        },
+        {
+         "name": "ToPlace",
+         "type": "esriFieldTypeString",
+         "alias": "ToPlace",
+         "length": 4000
+        },
+        {
+         "name": "WhenText",
+         "type": "esriFieldTypeString",
+         "alias": "WhenText",
+         "length": 4000
+        },
+        {
+         "name": "Empires",
+         "type": "esriFieldTypeString",
+         "alias": "Empires",
+         "length": 4000
+        },
+        {
+         "name": "Summary",
+         "type": "esriFieldTypeString",
+         "alias": "Summary",
+         "length": 4000
+        },
+        {
+         "name": "RouteNote",
+         "type": "esriFieldTypeString",
+         "alias": "RouteNote",
+         "length": 4000
+        },
+        {
+         "name": "Source1",
+         "type": "esriFieldTypeString",
+         "alias": "Source1",
+         "length": 4000
+        },
+        {
+         "name": "Source1Url",
+         "type": "esriFieldTypeString",
+         "alias": "Source1Url",
+         "length": 4000
+        },
+        {
+         "name": "Source2",
+         "type": "esriFieldTypeString",
+         "alias": "Source2",
+         "length": 4000
+        },
+        {
+         "name": "Source2Url",
+         "type": "esriFieldTypeString",
+         "alias": "Source2Url",
+         "length": 4000
+        },
+        {
+         "name": "Source3",
+         "type": "esriFieldTypeString",
+         "alias": "Source3",
+         "length": 4000
+        },
+        {
+         "name": "Source3Url",
+         "type": "esriFieldTypeString",
+         "alias": "Source3Url",
+         "length": 4000
+        },
+        {
+         "name": "DataVersion",
+         "type": "esriFieldTypeString",
+         "alias": "DataVersion",
+         "length": 4000
+        }
+       ],
+       "spatialReference": {
+        "wkid": 4326
+       },
+       "type": "Feature Layer"
+      },
+      "featureSet": {
+       "geometryType": "esriGeometryPolyline",
+       "features": [
+        {
+         "attributes": {
+          "OBJECTID": 1,
+          "RouteId": "R01",
+          "Name": "New Zealand's Main Body sails to war",
+          "What": "Soldiers",
+          "FromPlace": "Wellington",
+          "ToPlace": "Albany, via Hobart",
+          "WhenText": "From 16 October 1914",
+          "Empires": "British Empire (New Zealand)",
+          "Summary": "About 8,500 men and nearly 4,000 horses left Wellington in 10 troopships with four warships. They called at Hobart and joined the Australian troopships at Albany.",
+          "RouteNote": "The stops are documented; the line between them is drawn for the map, not a ship's track.",
+          "Source1": "NZHistory, Main Body of NZEF sails to war",
+          "Source1Url": "https://nzhistory.govt.nz/page/main-body-nzef-sails-war",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             174.78,
+             -41.29
+            ],
+            [
+             174.82,
+             -41.4
+            ],
+            [
+             174.55,
+             -41.3
+            ],
+            [
+             174.45,
+             -40.95
+            ],
+            [
+             173.5,
+             -40.3
+            ],
+            [
+             172.3333,
+             -40.3667
+            ],
+            [
+             171.1667,
+             -40.4333
+            ],
+            [
+             170.0,
+             -40.5
+            ],
+            [
+             169.0,
+             -40.65
+            ],
+            [
+             168.0,
+             -40.8
+            ],
+            [
+             167.0,
+             -40.95
+            ],
+            [
+             166.0,
+             -41.1
+            ],
+            [
+             165.0,
+             -41.25
+            ],
+            [
+             164.0,
+             -41.4
+            ],
+            [
+             163.0,
+             -41.55
+            ],
+            [
+             162.0,
+             -41.7
+            ],
+            [
+             161.0,
+             -41.85
+            ],
+            [
+             160.0,
+             -42.0
+            ],
+            [
+             159.0,
+             -42.15
+            ],
+            [
+             158.0,
+             -42.3
+            ],
+            [
+             157.0,
+             -42.45
+            ],
+            [
+             156.0,
+             -42.6
+            ],
+            [
+             155.0,
+             -42.75
+            ],
+            [
+             154.0,
+             -42.9
+            ],
+            [
+             153.0,
+             -43.05
+            ],
+            [
+             152.0,
+             -43.2
+            ],
+            [
+             151.0,
+             -43.35
+            ],
+            [
+             150.0,
+             -43.5
+            ],
+            [
+             148.2,
+             -43.5
+            ],
+            [
+             147.5,
+             -43.35
+            ],
+            [
+             147.35,
+             -43.05
+            ],
+            [
+             147.33,
+             -42.88
+            ],
+            [
+             147.35,
+             -43.05
+            ],
+            [
+             147.5,
+             -43.5
+            ],
+            [
+             146.5,
+             -44.2
+            ],
+            [
+             145.25,
+             -43.9
+            ],
+            [
+             144.0,
+             -43.6
+            ],
+            [
+             143.0,
+             -42.95
+            ],
+            [
+             142.0,
+             -42.3
+            ],
+            [
+             141.0,
+             -41.65
+            ],
+            [
+             140.0,
+             -41.0
+            ],
+            [
+             139.0,
+             -40.6
+            ],
+            [
+             138.0,
+             -40.2
+            ],
+            [
+             137.0,
+             -39.8
+            ],
+            [
+             136.0,
+             -39.4
+            ],
+            [
+             135.0,
+             -39.0
+            ],
+            [
+             134.0,
+             -38.6
+            ],
+            [
+             133.0,
+             -38.2
+            ],
+            [
+             132.0,
+             -37.8
+            ],
+            [
+             131.0,
+             -37.4
+            ],
+            [
+             130.0,
+             -37.0
+            ],
+            [
+             129.0,
+             -36.875
+            ],
+            [
+             128.0,
+             -36.75
+            ],
+            [
+             127.0,
+             -36.625
+            ],
+            [
+             126.0,
+             -36.5
+            ],
+            [
+             125.0,
+             -36.375
+            ],
+            [
+             124.0,
+             -36.25
+            ],
+            [
+             123.0,
+             -36.125
+            ],
+            [
+             122.0,
+             -36.0
+            ],
+            [
+             120.9875,
+             -35.78
+            ],
+            [
+             119.975,
+             -35.56
+            ],
+            [
+             118.9625,
+             -35.34
+            ],
+            [
+             117.95,
+             -35.12
+            ],
+            [
+             117.89,
+             -35.03
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 2,
+          "RouteId": "R02",
+          "Name": "The first Australian and New Zealand convoy",
+          "What": "Soldiers",
+          "FromPlace": "Albany",
+          "ToPlace": "Alexandria, via Colombo",
+          "WhenText": "1 November to 3 December 1914",
+          "Empires": "British Empire (Australia and New Zealand)",
+          "Summary": "38 transports carried about 21,500 Australians, 8,500 New Zealanders and 12,000 horses. The convoy stopped at Colombo and docked at Alexandria on 3 December. The troops trained in camps near Cairo.",
+          "RouteNote": "Albany, Colombo and Alexandria are documented; the line through the Red Sea and the Suez Canal is drawn for the map.",
+          "Source1": "Australian Department of Veterans' Affairs, Anzac Portal: First convoy of Australian troops in World War I",
+          "Source1Url": "https://anzacportal.dva.gov.au/wars-and-missions/ww1/where-australians-served/first-convoy",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             117.89,
+             -35.03
+            ],
+            [
+             117.95,
+             -35.12
+            ],
+            [
+             117.6,
+             -35.4
+            ],
+            [
+             116.5667,
+             -35.4333
+            ],
+            [
+             115.5333,
+             -35.4667
+            ],
+            [
+             114.5,
+             -35.5
+            ],
+            [
+             113.85,
+             -34.45
+            ],
+            [
+             113.2,
+             -33.4
+            ],
+            [
+             112.55,
+             -32.35
+            ],
+            [
+             111.9,
+             -31.3
+            ],
+            [
+             111.25,
+             -30.25
+            ],
+            [
+             110.6,
+             -29.2
+            ],
+            [
+             109.95,
+             -28.15
+            ],
+            [
+             109.3,
+             -27.1
+            ],
+            [
+             108.65,
+             -26.05
+            ],
+            [
+             108.0,
+             -25.0
+            ],
+            [
+             107.2667,
+             -24.0
+            ],
+            [
+             106.5333,
+             -23.0
+            ],
+            [
+             105.8,
+             -22.0
+            ],
+            [
+             105.0667,
+             -21.0
+            ],
+            [
+             104.3333,
+             -20.0
+            ],
+            [
+             103.6,
+             -19.0
+            ],
+            [
+             102.8667,
+             -18.0
+            ],
+            [
+             102.1333,
+             -17.0
+            ],
+            [
+             101.4,
+             -16.0
+            ],
+            [
+             100.6667,
+             -15.0
+            ],
+            [
+             99.9333,
+             -14.0
+            ],
+            [
+             99.2,
+             -13.0
+            ],
+            [
+             98.4667,
+             -12.0
+            ],
+            [
+             97.7333,
+             -11.0
+            ],
+            [
+             97.0,
+             -10.0
+            ],
+            [
+             96.1,
+             -9.0
+            ],
+            [
+             95.2,
+             -8.0
+            ],
+            [
+             94.3,
+             -7.0
+            ],
+            [
+             93.4,
+             -6.0
+            ],
+            [
+             92.5,
+             -5.0
+            ],
+            [
+             91.6,
+             -4.0
+            ],
+            [
+             90.7,
+             -3.0
+            ],
+            [
+             89.8,
+             -2.0
+            ],
+            [
+             88.9,
+             -1.0
+            ],
+            [
+             88.0,
+             0.0
+            ],
+            [
+             87.0,
+             0.7857
+            ],
+            [
+             86.0,
+             1.5714
+            ],
+            [
+             85.0,
+             2.3571
+            ],
+            [
+             84.0,
+             3.1429
+            ],
+            [
+             83.0,
+             3.9286
+            ],
+            [
+             82.0,
+             4.7143
+            ],
+            [
+             81.0,
+             5.5
+            ],
+            [
+             80.5,
+             5.7
+            ],
+            [
+             79.7,
+             6.4
+            ],
+            [
+             79.85,
+             6.93
+            ],
+            [
+             79.7,
+             6.4
+            ],
+            [
+             78.6333,
+             6.6
+            ],
+            [
+             77.5667,
+             6.8
+            ],
+            [
+             76.5,
+             7.0
+            ],
+            [
+             75.4545,
+             7.3636
+            ],
+            [
+             74.4091,
+             7.7273
+            ],
+            [
+             73.3636,
+             8.0909
+            ],
+            [
+             72.3182,
+             8.4545
+            ],
+            [
+             71.2727,
+             8.8182
+            ],
+            [
+             70.2273,
+             9.1818
+            ],
+            [
+             69.1818,
+             9.5455
+            ],
+            [
+             68.1364,
+             9.9091
+            ],
+            [
+             67.0909,
+             10.2727
+            ],
+            [
+             66.0455,
+             10.6364
+            ],
+            [
+             65.0,
+             11.0
+            ],
+            [
+             64.0,
+             11.1154
+            ],
+            [
+             63.0,
+             11.2308
+            ],
+            [
+             62.0,
+             11.3462
+            ],
+            [
+             61.0,
+             11.4615
+            ],
+            [
+             60.0,
+             11.5769
+            ],
+            [
+             59.0,
+             11.6923
+            ],
+            [
+             58.0,
+             11.8077
+            ],
+            [
+             57.0,
+             11.9231
+            ],
+            [
+             56.0,
+             12.0385
+            ],
+            [
+             55.0,
+             12.1538
+            ],
+            [
+             54.0,
+             12.2692
+            ],
+            [
+             53.0,
+             12.3846
+            ],
+            [
+             52.0,
+             12.5
+            ],
+            [
+             51.0,
+             12.4857
+            ],
+            [
+             50.0,
+             12.4714
+            ],
+            [
+             49.0,
+             12.4571
+            ],
+            [
+             48.0,
+             12.4429
+            ],
+            [
+             47.0,
+             12.4286
+            ],
+            [
+             46.0,
+             12.4143
+            ],
+            [
+             45.0,
+             12.4
+            ],
+            [
+             43.4,
+             12.6
+            ],
+            [
+             42.5,
+             14.5
+            ],
+            [
+             41.6667,
+             15.6667
+            ],
+            [
+             40.8333,
+             16.8333
+            ],
+            [
+             40.0,
+             18.0
+            ],
+            [
+             39.4333,
+             19.0
+            ],
+            [
+             38.8667,
+             20.0
+            ],
+            [
+             38.3,
+             21.0
+            ],
+            [
+             37.55,
+             22.25
+            ],
+            [
+             36.8,
+             23.5
+            ],
+            [
+             36.15,
+             24.5
+            ],
+            [
+             35.5,
+             25.5
+            ],
+            [
+             34.3,
+             27.4
+            ],
+            [
+             33.4,
+             28.3
+            ],
+            [
+             32.6,
+             29.6
+            ],
+            [
+             32.55,
+             29.95
+            ],
+            [
+             32.35,
+             30.6
+            ],
+            [
+             32.3,
+             31.26
+            ],
+            [
+             31.5,
+             31.75
+            ],
+            [
+             30.5,
+             31.7
+            ],
+            [
+             29.89,
+             31.2
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 3,
+          "RouteId": "R03",
+          "Name": "From Egypt to the Gallipoli landings",
+          "What": "Soldiers",
+          "FromPlace": "Alexandria",
+          "ToPlace": "Anzac Cove, via Lemnos",
+          "WhenText": "April 1915",
+          "Empires": "British Empire (Australia and New Zealand)",
+          "Summary": "After training in Egypt, the Australian and New Zealand Army Corps gathered at the Greek island of Lemnos and practised landings there. They landed at Anzac Cove on 25 April 1915.",
+          "RouteNote": "Lemnos and Anzac Cove are documented; the sea line is drawn for the map.",
+          "Source1": "Australian Department of Veterans' Affairs, Anzac Portal: Gallipoli Campaign 1915",
+          "Source1Url": "https://anzacportal.dva.gov.au/wars-and-missions/ww1/where-australians-served/gallipoli",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             29.89,
+             31.2
+            ],
+            [
+             28.945,
+             32.35
+            ],
+            [
+             28.0,
+             33.5
+            ],
+            [
+             27.4,
+             34.5
+            ],
+            [
+             26.8,
+             35.5
+            ],
+            [
+             26.3,
+             36.5
+            ],
+            [
+             25.8,
+             37.5
+            ],
+            [
+             25.6,
+             38.5
+            ],
+            [
+             25.27,
+             39.85
+            ],
+            [
+             25.9,
+             40.1
+            ],
+            [
+             26.2764,
+             40.233
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 4,
+          "RouteId": "R04",
+          "Name": "Indian soldiers to the Western Front",
+          "What": "Soldiers",
+          "FromPlace": "Punjab",
+          "ToPlace": "Neuve-Chapelle",
+          "WhenText": "From October 1914",
+          "Empires": "British Empire (India)",
+          "Summary": "Indian troops arrived in time to help hold the line at Ypres in October 1914, and fought at Neuve-Chapelle in March 1915.",
+          "RouteNote": "A simplified link from a recruiting region to a battle. It does not show the ports used or a real voyage.",
+          "Source1": "Imperial War Museums, India and the First World War",
+          "Source1Url": "https://www.iwm.org.uk/history/first-world-war/participation/india",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             74.34808,
+             31.56192
+            ],
+            [
+             73.2611,
+             30.6714
+            ],
+            [
+             72.174,
+             29.781
+            ],
+            [
+             71.087,
+             28.8905
+            ],
+            [
+             70.0,
+             28.0
+            ],
+            [
+             69.0,
+             26.9333
+            ],
+            [
+             68.0,
+             25.8667
+            ],
+            [
+             67.0,
+             24.8
+            ],
+            [
+             66.0,
+             23.4
+            ],
+            [
+             65.0,
+             22.0
+            ],
+            [
+             64.0,
+             21.1111
+            ],
+            [
+             63.0,
+             20.2222
+            ],
+            [
+             62.0,
+             19.3333
+            ],
+            [
+             61.0,
+             18.4444
+            ],
+            [
+             60.0,
+             17.5556
+            ],
+            [
+             59.0,
+             16.6667
+            ],
+            [
+             58.0,
+             15.7778
+            ],
+            [
+             57.0,
+             14.8889
+            ],
+            [
+             56.0,
+             14.0
+            ],
+            [
+             55.0,
+             13.7
+            ],
+            [
+             54.0,
+             13.4
+            ],
+            [
+             53.0,
+             13.1
+            ],
+            [
+             52.0,
+             12.8
+            ],
+            [
+             51.0,
+             12.5
+            ],
+            [
+             50.0,
+             12.4833
+            ],
+            [
+             49.0,
+             12.4667
+            ],
+            [
+             48.0,
+             12.45
+            ],
+            [
+             47.0,
+             12.4333
+            ],
+            [
+             46.0,
+             12.4167
+            ],
+            [
+             45.0,
+             12.4
+            ],
+            [
+             43.4,
+             12.6
+            ],
+            [
+             42.5,
+             14.5
+            ],
+            [
+             41.6667,
+             15.6667
+            ],
+            [
+             40.8333,
+             16.8333
+            ],
+            [
+             40.0,
+             18.0
+            ],
+            [
+             39.4333,
+             19.0
+            ],
+            [
+             38.8667,
+             20.0
+            ],
+            [
+             38.3,
+             21.0
+            ],
+            [
+             37.55,
+             22.25
+            ],
+            [
+             36.8,
+             23.5
+            ],
+            [
+             36.15,
+             24.5
+            ],
+            [
+             35.5,
+             25.5
+            ],
+            [
+             34.3,
+             27.4
+            ],
+            [
+             33.4,
+             28.3
+            ],
+            [
+             32.6,
+             29.6
+            ],
+            [
+             32.55,
+             29.95
+            ],
+            [
+             32.35,
+             30.6
+            ],
+            [
+             32.3,
+             31.26
+            ],
+            [
+             31.8,
+             31.7
+            ],
+            [
+             30.5333,
+             32.3
+            ],
+            [
+             29.2667,
+             32.9
+            ],
+            [
+             28.0,
+             33.5
+            ],
+            [
+             27.0,
+             33.875
+            ],
+            [
+             26.0,
+             34.25
+            ],
+            [
+             25.0,
+             34.625
+            ],
+            [
+             24.0,
+             35.0
+            ],
+            [
+             23.0,
+             35.375
+            ],
+            [
+             22.0,
+             35.75
+            ],
+            [
+             21.0,
+             36.125
+            ],
+            [
+             20.0,
+             36.5
+            ],
+            [
+             18.875,
+             36.375
+            ],
+            [
+             17.75,
+             36.25
+            ],
+            [
+             16.625,
+             36.125
+            ],
+            [
+             15.5,
+             36.0
+            ],
+            [
+             14.2667,
+             36.4333
+            ],
+            [
+             13.0333,
+             36.8667
+            ],
+            [
+             11.8,
+             37.3
+            ],
+            [
+             10.5333,
+             37.7333
+            ],
+            [
+             9.2667,
+             38.1667
+            ],
+            [
+             8.0,
+             38.6
+            ],
+            [
+             7.5,
+             40.5
+            ],
+            [
+             6.45,
+             41.875
+            ],
+            [
+             5.4,
+             43.25
+            ],
+            [
+             5.1,
+             44.475
+            ],
+            [
+             4.8,
+             45.7
+            ],
+            [
+             3.9833,
+             46.75
+            ],
+            [
+             3.1667,
+             47.8
+            ],
+            [
+             2.35,
+             48.85
+            ],
+            [
+             2.782,
+             50.5858
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 5,
+          "RouteId": "R05",
+          "Name": "Indian soldiers to Mesopotamia",
+          "What": "Soldiers",
+          "FromPlace": "Punjab",
+          "ToPlace": "Baghdad, via Basra",
+          "WhenText": "From November 1914",
+          "Empires": "British Empire (India)",
+          "Summary": "The Mesopotamia campaign began when an Indian Army brigade landed at Fao on 5 November 1914. Indian and British forces fought their way up the rivers, were defeated at Kut in 1916 and captured Baghdad in March 1917.",
+          "RouteNote": "A simplified link from a recruiting region to the front along the Tigris. It does not show the ports used or a real voyage.",
+          "Source1": "Imperial War Museums, India and the First World War",
+          "Source1Url": "https://www.iwm.org.uk/history/first-world-war/participation/india",
+          "Source2": "1914-1918-online, Warfare 1914-1918 (Ottoman Empire/Middle East)",
+          "Source2Url": "https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-ottoman-empiremiddle-east/",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             74.34808,
+             31.56192
+            ],
+            [
+             73.2611,
+             30.6714
+            ],
+            [
+             72.174,
+             29.781
+            ],
+            [
+             71.087,
+             28.8905
+            ],
+            [
+             70.0,
+             28.0
+            ],
+            [
+             69.0,
+             26.9333
+            ],
+            [
+             68.0,
+             25.8667
+            ],
+            [
+             67.0,
+             24.8
+            ],
+            [
+             66.0,
+             24.64
+            ],
+            [
+             65.0,
+             24.48
+            ],
+            [
+             64.0,
+             24.32
+            ],
+            [
+             63.0,
+             24.16
+            ],
+            [
+             62.0,
+             24.0
+            ],
+            [
+             61.0,
+             24.25
+            ],
+            [
+             60.0,
+             24.5
+            ],
+            [
+             59.0,
+             24.75
+            ],
+            [
+             58.0,
+             25.0
+            ],
+            [
+             57.0,
+             25.9
+            ],
+            [
+             56.6,
+             26.35
+            ],
+            [
+             55.5,
+             26.3
+            ],
+            [
+             54.5,
+             26.55
+            ],
+            [
+             53.5,
+             26.8
+            ],
+            [
+             52.5,
+             27.2
+            ],
+            [
+             51.5,
+             27.6
+            ],
+            [
+             49.6,
+             29.0
+            ],
+            [
+             48.9,
+             29.75
+            ],
+            [
+             47.82,
+             30.5
+            ],
+            [
+             47.15,
+             31.84
+            ],
+            [
+             45.82,
+             32.5
+            ],
+            [
+             44.3919,
+             33.3406
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 6,
+          "RouteId": "R06",
+          "Name": "Mauritian workers to Mesopotamia",
+          "What": "Workers",
+          "FromPlace": "Mauritius",
+          "ToPlace": "Basra",
+          "WhenText": "During the war",
+          "Empires": "British Empire",
+          "Summary": "More than 1,500 men of the Mauritius Labour Battalion worked in Mesopotamia as drivers, dockworkers, carpenters and cooks.",
+          "RouteNote": "A simplified link between the island and the port where many are buried; not a real voyage.",
+          "Source1": "Mauritius Museums Council, Mauritius Labour Battalion (WWI)",
+          "Source1Url": "https://mauritiusmuseums.govmu.org/mauritiusmuseums/?page_id=4239",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             57.49999,
+             -20.16664
+            ],
+            [
+             57.75,
+             -19.15
+            ],
+            [
+             58.0,
+             -18.1333
+            ],
+            [
+             58.25,
+             -17.1166
+            ],
+            [
+             58.5,
+             -16.1
+            ],
+            [
+             58.75,
+             -15.0833
+            ],
+            [
+             59.0,
+             -14.0667
+            ],
+            [
+             59.25,
+             -13.05
+            ],
+            [
+             59.5,
+             -12.0333
+            ],
+            [
+             59.75,
+             -11.0167
+            ],
+            [
+             60.0,
+             -10.0
+            ],
+            [
+             60.1333,
+             -9.0
+            ],
+            [
+             60.2667,
+             -8.0
+            ],
+            [
+             60.4,
+             -7.0
+            ],
+            [
+             60.5333,
+             -6.0
+            ],
+            [
+             60.6667,
+             -5.0
+            ],
+            [
+             60.8,
+             -4.0
+            ],
+            [
+             60.9333,
+             -3.0
+            ],
+            [
+             61.0667,
+             -2.0
+            ],
+            [
+             61.2,
+             -1.0
+            ],
+            [
+             61.3333,
+             0.0
+            ],
+            [
+             61.4667,
+             1.0
+            ],
+            [
+             61.6,
+             2.0
+            ],
+            [
+             61.7333,
+             3.0
+            ],
+            [
+             61.8667,
+             4.0
+            ],
+            [
+             62.0,
+             5.0
+            ],
+            [
+             62.0,
+             6.0
+            ],
+            [
+             62.0,
+             7.0
+            ],
+            [
+             62.0,
+             8.0
+            ],
+            [
+             62.0,
+             9.0
+            ],
+            [
+             62.0,
+             10.0
+            ],
+            [
+             62.0,
+             11.0
+            ],
+            [
+             62.0,
+             12.0
+            ],
+            [
+             62.0,
+             13.0
+            ],
+            [
+             62.0,
+             14.0
+            ],
+            [
+             62.0,
+             15.0
+            ],
+            [
+             62.0,
+             16.0
+            ],
+            [
+             62.0,
+             17.0
+            ],
+            [
+             62.0,
+             18.0
+            ],
+            [
+             62.0,
+             19.0
+            ],
+            [
+             62.0,
+             20.0
+            ],
+            [
+             62.0,
+             21.0
+            ],
+            [
+             61.0,
+             22.1667
+            ],
+            [
+             60.0,
+             23.3333
+            ],
+            [
+             59.0,
+             24.5
+            ],
+            [
+             58.0,
+             25.0
+            ],
+            [
+             57.0,
+             25.9
+            ],
+            [
+             56.6,
+             26.35
+            ],
+            [
+             55.5,
+             26.3
+            ],
+            [
+             54.5,
+             26.55
+            ],
+            [
+             53.5,
+             26.8
+            ],
+            [
+             52.5,
+             27.2
+            ],
+            [
+             51.5,
+             27.6
+            ],
+            [
+             49.6,
+             29.0
+            ],
+            [
+             48.9,
+             29.75
+            ],
+            [
+             47.82,
+             30.5
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 7,
+          "RouteId": "R07",
+          "Name": "Seychellois carriers to East Africa",
+          "What": "Workers",
+          "FromPlace": "Seychelles",
+          "ToPlace": "East Africa (Dar es Salaam)",
+          "WhenText": "During the war",
+          "Empires": "British Empire",
+          "Summary": "The Seychelles Carrier Corps carried supplies for the British in East Africa and lost 341 men to the enemy or to sickness.",
+          "RouteNote": "A simplified link; Dar es Salaam stands for the whole East African campaign.",
+          "Source1": "Commonwealth War Graves Commission, Mont-Fleuri Memorial",
+          "Source1Url": "https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/142303",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             55.44999,
+             -4.61663
+            ],
+            [
+             54.3857,
+             -4.8143
+            ],
+            [
+             53.3214,
+             -5.0119
+            ],
+            [
+             52.2571,
+             -5.2095
+            ],
+            [
+             51.1929,
+             -5.4071
+            ],
+            [
+             50.1286,
+             -5.6048
+            ],
+            [
+             49.0643,
+             -5.8024
+            ],
+            [
+             48.0,
+             -6.0
+            ],
+            [
+             47.0,
+             -6.0833
+            ],
+            [
+             46.0,
+             -6.1667
+            ],
+            [
+             45.0,
+             -6.25
+            ],
+            [
+             44.0,
+             -6.3333
+            ],
+            [
+             43.0,
+             -6.4167
+            ],
+            [
+             42.0,
+             -6.5
+            ],
+            [
+             40.6332,
+             -6.649
+            ],
+            [
+             39.2664,
+             -6.7981
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 8,
+          "RouteId": "R08",
+          "Name": "Rum and sugar from Martinique",
+          "What": "Supplies",
+          "FromPlace": "Martinique",
+          "ToPlace": "France",
+          "WhenText": "1914 to 1918",
+          "Empires": "French Empire",
+          "Summary": "Martinique sent rum and sugar to France for the war effort.",
+          "RouteNote": "A simplified link. The source does not name a French port; the line ends at Bordeaux only to reach France.",
+          "Source1": "Académie de la Martinique, Les deux guerres mondiales (teaching resource)",
+          "Source1Url": "https://site.ac-martinique.fr/wp-content/uploads/sites/15/2019/03/Les-deux-guerres-mondiales.pdf",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             -61.08003,
+             14.61041
+            ],
+            [
+             -60.0667,
+             15.5087
+            ],
+            [
+             -59.0534,
+             16.4069
+            ],
+            [
+             -58.04,
+             17.3052
+            ],
+            [
+             -57.0267,
+             18.2035
+            ],
+            [
+             -56.0133,
+             19.1017
+            ],
+            [
+             -55.0,
+             20.0
+            ],
+            [
+             -54.0,
+             20.6667
+            ],
+            [
+             -53.0,
+             21.3333
+            ],
+            [
+             -52.0,
+             22.0
+            ],
+            [
+             -51.0,
+             22.6667
+            ],
+            [
+             -50.0,
+             23.3333
+            ],
+            [
+             -49.0,
+             24.0
+            ],
+            [
+             -48.0,
+             24.6667
+            ],
+            [
+             -47.0,
+             25.3333
+            ],
+            [
+             -46.0,
+             26.0
+            ],
+            [
+             -45.0,
+             26.6667
+            ],
+            [
+             -44.0,
+             27.3333
+            ],
+            [
+             -43.0,
+             28.0
+            ],
+            [
+             -42.0,
+             28.6667
+            ],
+            [
+             -41.0,
+             29.3333
+            ],
+            [
+             -40.0,
+             30.0
+            ],
+            [
+             -39.0,
+             30.5
+            ],
+            [
+             -38.0,
+             31.0
+            ],
+            [
+             -37.0,
+             31.5
+            ],
+            [
+             -36.0,
+             32.0
+            ],
+            [
+             -35.0,
+             32.5
+            ],
+            [
+             -34.0,
+             33.0
+            ],
+            [
+             -33.0,
+             33.5
+            ],
+            [
+             -32.0,
+             34.0
+            ],
+            [
+             -31.0,
+             34.5
+            ],
+            [
+             -30.0,
+             35.0
+            ],
+            [
+             -29.0,
+             35.5
+            ],
+            [
+             -28.0,
+             36.0
+            ],
+            [
+             -27.0,
+             36.5
+            ],
+            [
+             -26.0,
+             37.0
+            ],
+            [
+             -25.0,
+             37.5
+            ],
+            [
+             -24.0,
+             38.0
+            ],
+            [
+             -23.0,
+             38.5
+            ],
+            [
+             -22.0,
+             39.0
+            ],
+            [
+             -21.0,
+             39.5
+            ],
+            [
+             -20.0,
+             40.0
+            ],
+            [
+             -19.0,
+             40.4583
+            ],
+            [
+             -18.0,
+             40.9167
+            ],
+            [
+             -17.0,
+             41.375
+            ],
+            [
+             -16.0,
+             41.8333
+            ],
+            [
+             -15.0,
+             42.2917
+            ],
+            [
+             -14.0,
+             42.75
+            ],
+            [
+             -13.0,
+             43.2083
+            ],
+            [
+             -12.0,
+             43.6667
+            ],
+            [
+             -11.0,
+             44.125
+            ],
+            [
+             -10.0,
+             44.5833
+            ],
+            [
+             -9.0,
+             45.0417
+            ],
+            [
+             -8.0,
+             45.5
+            ],
+            [
+             -6.875,
+             45.5167
+            ],
+            [
+             -5.75,
+             45.5333
+            ],
+            [
+             -4.625,
+             45.55
+            ],
+            [
+             -3.5,
+             45.5667
+            ],
+            [
+             -2.375,
+             45.5833
+            ],
+            [
+             -1.25,
+             45.6
+            ],
+            [
+             -0.58,
+             44.84
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 9,
+          "RouteId": "R09",
+          "Name": "Cook Islanders to Egypt",
+          "What": "Soldiers",
+          "FromPlace": "Rarotonga",
+          "ToPlace": "Suez, via Auckland",
+          "WhenText": "1915 to 1916",
+          "Empires": "British Empire (New Zealand)",
+          "Summary": "Cook Islanders sailed from Rarotonga to Auckland to train, then to Suez. The second group of 120 left Rarotonga in July 1916 and sailed for Suez in November 1916.",
+          "RouteNote": "Rarotonga, Auckland and Suez are documented; the line between them is drawn for the map.",
+          "Source1": "NZHistory, The Rarotongan Company",
+          "Source1Url": "https://nzhistory.govt.nz/war/pacific-islanders-nzef/rarotongans",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             -159.78544,
+             -21.19623
+            ],
+            [
+             -160.8069,
+             -21.8766
+            ],
+            [
+             -161.8284,
+             -22.557
+            ],
+            [
+             -162.8498,
+             -23.2374
+            ],
+            [
+             -163.8713,
+             -23.9177
+            ],
+            [
+             -164.8927,
+             -24.5981
+            ],
+            [
+             -165.9142,
+             -25.2785
+            ],
+            [
+             -166.9356,
+             -25.9589
+            ],
+            [
+             -167.9571,
+             -26.6392
+            ],
+            [
+             -168.9785,
+             -27.3196
+            ],
+            [
+             -170.0,
+             -28.0
+            ],
+            [
+             -171.0,
+             -28.65
+            ],
+            [
+             -172.0,
+             -29.3
+            ],
+            [
+             -173.0,
+             -29.95
+            ],
+            [
+             -174.0,
+             -30.6
+            ],
+            [
+             -175.0,
+             -31.25
+            ],
+            [
+             -176.0,
+             -31.9
+            ],
+            [
+             -177.0,
+             -32.55
+            ],
+            [
+             -178.0,
+             -33.2
+            ],
+            [
+             -179.0,
+             -33.85
+            ],
+            [
+             -180.0,
+             -34.5
+            ]
+           ],
+           [
+            [
+             180.0,
+             -34.5
+            ],
+            [
+             179.0,
+             -34.825
+            ],
+            [
+             178.0,
+             -35.15
+            ],
+            [
+             177.0,
+             -35.475
+            ],
+            [
+             176.0,
+             -35.8
+            ],
+            [
+             175.4,
+             -36.4
+            ],
+            [
+             174.78,
+             -36.84
+            ],
+            [
+             175.2,
+             -36.3
+            ],
+            [
+             174.9,
+             -35.3
+            ],
+            [
+             174.0,
+             -34.2
+            ],
+            [
+             173.0,
+             -34.0
+            ],
+            [
+             172.0,
+             -33.8
+            ],
+            [
+             171.0,
+             -33.9714
+            ],
+            [
+             170.0,
+             -34.1429
+            ],
+            [
+             169.0,
+             -34.3143
+            ],
+            [
+             168.0,
+             -34.4857
+            ],
+            [
+             167.0,
+             -34.6571
+            ],
+            [
+             166.0,
+             -34.8286
+            ],
+            [
+             165.0,
+             -35.0
+            ],
+            [
+             164.0,
+             -35.3
+            ],
+            [
+             163.0,
+             -35.6
+            ],
+            [
+             162.0,
+             -35.9
+            ],
+            [
+             161.0,
+             -36.2
+            ],
+            [
+             160.0,
+             -36.5
+            ],
+            [
+             159.0,
+             -36.8
+            ],
+            [
+             158.0,
+             -37.1
+            ],
+            [
+             157.0,
+             -37.4
+            ],
+            [
+             156.0,
+             -37.7
+            ],
+            [
+             155.0,
+             -38.0
+            ],
+            [
+             154.0,
+             -38.8571
+            ],
+            [
+             153.0,
+             -39.7143
+            ],
+            [
+             152.0,
+             -40.5714
+            ],
+            [
+             151.0,
+             -41.4286
+            ],
+            [
+             150.0,
+             -42.2857
+            ],
+            [
+             149.0,
+             -43.1429
+            ],
+            [
+             148.0,
+             -44.0
+            ],
+            [
+             146.5,
+             -44.2
+            ],
+            [
+             145.25,
+             -43.9
+            ],
+            [
+             144.0,
+             -43.6
+            ],
+            [
+             143.0,
+             -42.95
+            ],
+            [
+             142.0,
+             -42.3
+            ],
+            [
+             141.0,
+             -41.65
+            ],
+            [
+             140.0,
+             -41.0
+            ],
+            [
+             139.0,
+             -40.6
+            ],
+            [
+             138.0,
+             -40.2
+            ],
+            [
+             137.0,
+             -39.8
+            ],
+            [
+             136.0,
+             -39.4
+            ],
+            [
+             135.0,
+             -39.0
+            ],
+            [
+             134.0,
+             -38.6
+            ],
+            [
+             133.0,
+             -38.2
+            ],
+            [
+             132.0,
+             -37.8
+            ],
+            [
+             131.0,
+             -37.4
+            ],
+            [
+             130.0,
+             -37.0
+            ],
+            [
+             129.0,
+             -36.875
+            ],
+            [
+             128.0,
+             -36.75
+            ],
+            [
+             127.0,
+             -36.625
+            ],
+            [
+             126.0,
+             -36.5
+            ],
+            [
+             125.0,
+             -36.375
+            ],
+            [
+             124.0,
+             -36.25
+            ],
+            [
+             123.0,
+             -36.125
+            ],
+            [
+             122.0,
+             -36.0
+            ],
+            [
+             121.0,
+             -36.0
+            ],
+            [
+             120.0,
+             -36.0
+            ],
+            [
+             119.0,
+             -36.0
+            ],
+            [
+             118.0,
+             -36.0
+            ],
+            [
+             117.0,
+             -36.0
+            ],
+            [
+             115.75,
+             -35.75
+            ],
+            [
+             114.5,
+             -35.5
+            ],
+            [
+             113.85,
+             -34.45
+            ],
+            [
+             113.2,
+             -33.4
+            ],
+            [
+             112.55,
+             -32.35
+            ],
+            [
+             111.9,
+             -31.3
+            ],
+            [
+             111.25,
+             -30.25
+            ],
+            [
+             110.6,
+             -29.2
+            ],
+            [
+             109.95,
+             -28.15
+            ],
+            [
+             109.3,
+             -27.1
+            ],
+            [
+             108.65,
+             -26.05
+            ],
+            [
+             108.0,
+             -25.0
+            ],
+            [
+             107.2667,
+             -24.0
+            ],
+            [
+             106.5333,
+             -23.0
+            ],
+            [
+             105.8,
+             -22.0
+            ],
+            [
+             105.0667,
+             -21.0
+            ],
+            [
+             104.3333,
+             -20.0
+            ],
+            [
+             103.6,
+             -19.0
+            ],
+            [
+             102.8667,
+             -18.0
+            ],
+            [
+             102.1333,
+             -17.0
+            ],
+            [
+             101.4,
+             -16.0
+            ],
+            [
+             100.6667,
+             -15.0
+            ],
+            [
+             99.9333,
+             -14.0
+            ],
+            [
+             99.2,
+             -13.0
+            ],
+            [
+             98.4667,
+             -12.0
+            ],
+            [
+             97.7333,
+             -11.0
+            ],
+            [
+             97.0,
+             -10.0
+            ],
+            [
+             96.1,
+             -9.0
+            ],
+            [
+             95.2,
+             -8.0
+            ],
+            [
+             94.3,
+             -7.0
+            ],
+            [
+             93.4,
+             -6.0
+            ],
+            [
+             92.5,
+             -5.0
+            ],
+            [
+             91.6,
+             -4.0
+            ],
+            [
+             90.7,
+             -3.0
+            ],
+            [
+             89.8,
+             -2.0
+            ],
+            [
+             88.9,
+             -1.0
+            ],
+            [
+             88.0,
+             0.0
+            ],
+            [
+             87.0,
+             0.7857
+            ],
+            [
+             86.0,
+             1.5714
+            ],
+            [
+             85.0,
+             2.3571
+            ],
+            [
+             84.0,
+             3.1429
+            ],
+            [
+             83.0,
+             3.9286
+            ],
+            [
+             82.0,
+             4.7143
+            ],
+            [
+             81.0,
+             5.5
+            ],
+            [
+             80.5,
+             5.7
+            ],
+            [
+             79.7,
+             6.4
+            ],
+            [
+             78.6333,
+             6.6
+            ],
+            [
+             77.5667,
+             6.8
+            ],
+            [
+             76.5,
+             7.0
+            ],
+            [
+             75.4545,
+             7.3636
+            ],
+            [
+             74.4091,
+             7.7273
+            ],
+            [
+             73.3636,
+             8.0909
+            ],
+            [
+             72.3182,
+             8.4545
+            ],
+            [
+             71.2727,
+             8.8182
+            ],
+            [
+             70.2273,
+             9.1818
+            ],
+            [
+             69.1818,
+             9.5455
+            ],
+            [
+             68.1364,
+             9.9091
+            ],
+            [
+             67.0909,
+             10.2727
+            ],
+            [
+             66.0455,
+             10.6364
+            ],
+            [
+             65.0,
+             11.0
+            ],
+            [
+             64.0,
+             11.1154
+            ],
+            [
+             63.0,
+             11.2308
+            ],
+            [
+             62.0,
+             11.3462
+            ],
+            [
+             61.0,
+             11.4615
+            ],
+            [
+             60.0,
+             11.5769
+            ],
+            [
+             59.0,
+             11.6923
+            ],
+            [
+             58.0,
+             11.8077
+            ],
+            [
+             57.0,
+             11.9231
+            ],
+            [
+             56.0,
+             12.0385
+            ],
+            [
+             55.0,
+             12.1538
+            ],
+            [
+             54.0,
+             12.2692
+            ],
+            [
+             53.0,
+             12.3846
+            ],
+            [
+             52.0,
+             12.5
+            ],
+            [
+             51.0,
+             12.4857
+            ],
+            [
+             50.0,
+             12.4714
+            ],
+            [
+             49.0,
+             12.4571
+            ],
+            [
+             48.0,
+             12.4429
+            ],
+            [
+             47.0,
+             12.4286
+            ],
+            [
+             46.0,
+             12.4143
+            ],
+            [
+             45.0,
+             12.4
+            ],
+            [
+             43.4,
+             12.6
+            ],
+            [
+             42.5,
+             14.5
+            ],
+            [
+             41.6667,
+             15.6667
+            ],
+            [
+             40.8333,
+             16.8333
+            ],
+            [
+             40.0,
+             18.0
+            ],
+            [
+             39.4333,
+             19.0
+            ],
+            [
+             38.8667,
+             20.0
+            ],
+            [
+             38.3,
+             21.0
+            ],
+            [
+             37.55,
+             22.25
+            ],
+            [
+             36.8,
+             23.5
+            ],
+            [
+             36.15,
+             24.5
+            ],
+            [
+             35.5,
+             25.5
+            ],
+            [
+             34.3,
+             27.4
+            ],
+            [
+             33.4,
+             28.3
+            ],
+            [
+             32.6,
+             29.6
+            ],
+            [
+             32.55,
+             29.95
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 10,
+          "RouteId": "R10",
+          "Name": "Somali tirailleurs to France",
+          "What": "Soldiers",
+          "FromPlace": "Djibouti",
+          "ToPlace": "Fréjus",
+          "WhenText": "1916",
+          "Empires": "French Empire",
+          "Summary": "The Somali battalion raised in 1916 went to France, where colonial battalions trained at the depots of Fréjus and Saint-Raphaël. It went into battle at Verdun in October 1916.",
+          "RouteNote": "A simplified sea line through the Suez Canal; not a ship's track.",
+          "Source1": "1914-1918-online, Somalia, Massimo Zaccaria",
+          "Source1Url": "https://encyclopedia.1914-1918-online.net/article/somalia/",
+          "Source2": "Chemins de mémoire (French Ministry of the Armed Forces), The French colonial army, 1914-18",
+          "Source2Url": "https://www.cheminsdememoire.gouv.fr/en/french-colonial-army-1914-18",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             43.148,
+             11.59501
+            ],
+            [
+             43.4,
+             11.75
+            ],
+            [
+             43.55,
+             12.35
+            ],
+            [
+             43.3,
+             12.75
+            ],
+            [
+             42.5,
+             14.5
+            ],
+            [
+             41.6667,
+             15.6667
+            ],
+            [
+             40.8333,
+             16.8333
+            ],
+            [
+             40.0,
+             18.0
+            ],
+            [
+             39.4333,
+             19.0
+            ],
+            [
+             38.8667,
+             20.0
+            ],
+            [
+             38.3,
+             21.0
+            ],
+            [
+             37.55,
+             22.25
+            ],
+            [
+             36.8,
+             23.5
+            ],
+            [
+             36.15,
+             24.5
+            ],
+            [
+             35.5,
+             25.5
+            ],
+            [
+             34.3,
+             27.4
+            ],
+            [
+             33.4,
+             28.3
+            ],
+            [
+             32.6,
+             29.6
+            ],
+            [
+             32.55,
+             29.95
+            ],
+            [
+             32.35,
+             30.6
+            ],
+            [
+             32.3,
+             31.26
+            ],
+            [
+             31.8,
+             31.7
+            ],
+            [
+             30.5333,
+             32.3
+            ],
+            [
+             29.2667,
+             32.9
+            ],
+            [
+             28.0,
+             33.5
+            ],
+            [
+             27.0,
+             33.875
+            ],
+            [
+             26.0,
+             34.25
+            ],
+            [
+             25.0,
+             34.625
+            ],
+            [
+             24.0,
+             35.0
+            ],
+            [
+             23.0,
+             35.375
+            ],
+            [
+             22.0,
+             35.75
+            ],
+            [
+             21.0,
+             36.125
+            ],
+            [
+             20.0,
+             36.5
+            ],
+            [
+             18.875,
+             36.375
+            ],
+            [
+             17.75,
+             36.25
+            ],
+            [
+             16.625,
+             36.125
+            ],
+            [
+             15.5,
+             36.0
+            ],
+            [
+             14.2667,
+             36.4333
+            ],
+            [
+             13.0333,
+             36.8667
+            ],
+            [
+             11.8,
+             37.3
+            ],
+            [
+             10.5333,
+             37.7333
+            ],
+            [
+             9.2667,
+             38.1667
+            ],
+            [
+             8.0,
+             38.6
+            ],
+            [
+             7.5,
+             40.5
+            ],
+            [
+             7.25,
+             41.5
+            ],
+            [
+             7.0,
+             42.5
+            ],
+            [
+             6.74,
+             43.43
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 11,
+          "RouteId": "R11",
+          "Name": "West African tirailleurs to France",
+          "What": "Soldiers",
+          "FromPlace": "Dakar",
+          "ToPlace": "Fréjus",
+          "WhenText": "1914 to 1918",
+          "Empires": "French Empire",
+          "Summary": "Many West African battalions trained at the depots of Fréjus and Saint-Raphaël in the south of France before going to the front.",
+          "RouteNote": "A simplified sea line; it does not show ports or a ship's track.",
+          "Source1": "Chemins de mémoire (French Ministry of the Armed Forces), The French colonial army, 1914-18",
+          "Source1Url": "https://www.cheminsdememoire.gouv.fr/en/french-colonial-army-1914-18",
+          "Source2": "Chemins de mémoire (French Ministry of the Armed Forces), History of the Senegalese tirailleurs",
+          "Source2Url": "https://www.cheminsdememoire.gouv.fr/en/node/303",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             -17.47508,
+             14.71778
+            ],
+            [
+             -17.7801,
+             15.7742
+            ],
+            [
+             -18.085,
+             16.8307
+            ],
+            [
+             -18.39,
+             17.8871
+            ],
+            [
+             -18.695,
+             18.9436
+            ],
+            [
+             -19.0,
+             20.0
+            ],
+            [
+             -19.0,
+             21.0
+            ],
+            [
+             -19.0,
+             22.0
+            ],
+            [
+             -19.0,
+             23.0
+            ],
+            [
+             -19.0,
+             24.0
+            ],
+            [
+             -19.0,
+             25.0
+            ],
+            [
+             -19.0,
+             26.0
+            ],
+            [
+             -19.0,
+             27.0
+            ],
+            [
+             -18.1667,
+             28.0
+            ],
+            [
+             -17.3333,
+             29.0
+            ],
+            [
+             -16.5,
+             30.0
+            ],
+            [
+             -15.6667,
+             31.0
+            ],
+            [
+             -14.8333,
+             32.0
+            ],
+            [
+             -14.0,
+             33.0
+            ],
+            [
+             -12.875,
+             33.725
+            ],
+            [
+             -11.75,
+             34.45
+            ],
+            [
+             -10.625,
+             35.175
+            ],
+            [
+             -9.5,
+             35.9
+            ],
+            [
+             -8.2,
+             35.9167
+            ],
+            [
+             -6.9,
+             35.9333
+            ],
+            [
+             -5.6,
+             35.95
+            ],
+            [
+             -4.4,
+             36.1
+            ],
+            [
+             -3.2,
+             36.25
+            ],
+            [
+             -2.0,
+             36.4
+            ],
+            [
+             -1.0,
+             36.82
+            ],
+            [
+             0.0,
+             37.24
+            ],
+            [
+             1.0,
+             37.66
+            ],
+            [
+             2.0,
+             38.08
+            ],
+            [
+             3.0,
+             38.5
+            ],
+            [
+             4.25,
+             39.75
+            ],
+            [
+             5.5,
+             41.0
+            ],
+            [
+             6.12,
+             42.215
+            ],
+            [
+             6.74,
+             43.43
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 12,
+          "RouteId": "R12",
+          "Name": "The Chinese Labour Corps crosses Canada",
+          "What": "Workers",
+          "FromPlace": "Weihaiwei",
+          "ToPlace": "Noyelles-sur-Mer, via Canada and Britain",
+          "WhenText": "1917 to 1918",
+          "Empires": "British Empire",
+          "Summary": "After Germany restarted unrestricted submarine warfare in 1917, later groups of Chinese workers crossed the Pacific to William Head on Vancouver Island, went by train across Canada to Halifax, by ship to Liverpool or Plymouth, and on to the Chinese Labour Corps depot at Noyelles-sur-Mer in France.",
+          "RouteNote": "The stops are documented; the lines between them are drawn for the map. The rail line across Canada is simplified.",
+          "Source1": "The National Archives (UK) blog, Chinese Labour Corps on the Western Front",
+          "Source1Url": "https://blog.nationalarchives.gov.uk/chinese-labour-corps-western-front-2",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             122.09998,
+             37.49997
+            ],
+            [
+             122.3,
+             37.6
+            ],
+            [
+             122.9,
+             37.5
+            ],
+            [
+             123.2,
+             36.25
+            ],
+            [
+             123.5,
+             35.0
+            ],
+            [
+             124.9,
+             33.9
+            ],
+            [
+             126.3,
+             32.8
+            ],
+            [
+             128.0,
+             31.0
+            ],
+            [
+             129.25,
+             30.4
+            ],
+            [
+             130.5,
+             29.8
+            ],
+            [
+             132.0,
+             30.5
+            ],
+            [
+             133.5,
+             32.0
+            ],
+            [
+             134.5833,
+             32.4167
+            ],
+            [
+             135.6667,
+             32.8333
+            ],
+            [
+             136.75,
+             33.25
+            ],
+            [
+             137.8333,
+             33.6667
+            ],
+            [
+             138.9167,
+             34.0833
+            ],
+            [
+             140.0,
+             34.5
+            ],
+            [
+             141.0,
+             35.05
+            ],
+            [
+             142.0,
+             35.6
+            ],
+            [
+             143.0,
+             36.15
+            ],
+            [
+             144.0,
+             36.7
+            ],
+            [
+             145.0,
+             37.25
+            ],
+            [
+             146.0,
+             37.8
+            ],
+            [
+             147.0,
+             38.35
+            ],
+            [
+             148.0,
+             38.9
+            ],
+            [
+             149.0,
+             39.45
+            ],
+            [
+             150.0,
+             40.0
+            ],
+            [
+             151.0,
+             40.3333
+            ],
+            [
+             152.0,
+             40.6667
+            ],
+            [
+             153.0,
+             41.0
+            ],
+            [
+             154.0,
+             41.3333
+            ],
+            [
+             155.0,
+             41.6667
+            ],
+            [
+             156.0,
+             42.0
+            ],
+            [
+             157.0,
+             42.3333
+            ],
+            [
+             158.0,
+             42.6667
+            ],
+            [
+             159.0,
+             43.0
+            ],
+            [
+             160.0,
+             43.3333
+            ],
+            [
+             161.0,
+             43.6667
+            ],
+            [
+             162.0,
+             44.0
+            ],
+            [
+             163.0,
+             44.3333
+            ],
+            [
+             164.0,
+             44.6667
+            ],
+            [
+             165.0,
+             45.0
+            ],
+            [
+             166.0,
+             45.2333
+            ],
+            [
+             167.0,
+             45.4667
+            ],
+            [
+             168.0,
+             45.7
+            ],
+            [
+             169.0,
+             45.9333
+            ],
+            [
+             170.0,
+             46.1667
+            ],
+            [
+             171.0,
+             46.4
+            ],
+            [
+             172.0,
+             46.6333
+            ],
+            [
+             173.0,
+             46.8667
+            ],
+            [
+             174.0,
+             47.1
+            ],
+            [
+             175.0,
+             47.3333
+            ],
+            [
+             176.0,
+             47.5667
+            ],
+            [
+             177.0,
+             47.8
+            ],
+            [
+             178.0,
+             48.0333
+            ],
+            [
+             179.0,
+             48.2667
+            ],
+            [
+             180.0,
+             48.5
+            ]
+           ],
+           [
+            [
+             -180.0,
+             48.5
+            ],
+            [
+             -179.0,
+             48.575
+            ],
+            [
+             -178.0,
+             48.65
+            ],
+            [
+             -177.0,
+             48.725
+            ],
+            [
+             -176.0,
+             48.8
+            ],
+            [
+             -175.0,
+             48.875
+            ],
+            [
+             -174.0,
+             48.95
+            ],
+            [
+             -173.0,
+             49.025
+            ],
+            [
+             -172.0,
+             49.1
+            ],
+            [
+             -171.0,
+             49.175
+            ],
+            [
+             -170.0,
+             49.25
+            ],
+            [
+             -169.0,
+             49.325
+            ],
+            [
+             -168.0,
+             49.4
+            ],
+            [
+             -167.0,
+             49.475
+            ],
+            [
+             -166.0,
+             49.55
+            ],
+            [
+             -165.0,
+             49.625
+            ],
+            [
+             -164.0,
+             49.7
+            ],
+            [
+             -163.0,
+             49.775
+            ],
+            [
+             -162.0,
+             49.85
+            ],
+            [
+             -161.0,
+             49.925
+            ],
+            [
+             -160.0,
+             50.0
+            ],
+            [
+             -159.0,
+             50.0
+            ],
+            [
+             -158.0,
+             50.0
+            ],
+            [
+             -157.0,
+             50.0
+            ],
+            [
+             -156.0,
+             50.0
+            ],
+            [
+             -155.0,
+             50.0
+            ],
+            [
+             -154.0,
+             50.0
+            ],
+            [
+             -153.0,
+             50.0
+            ],
+            [
+             -152.0,
+             50.0
+            ],
+            [
+             -151.0,
+             50.0
+            ],
+            [
+             -150.0,
+             50.0
+            ],
+            [
+             -149.0,
+             50.0
+            ],
+            [
+             -148.0,
+             50.0
+            ],
+            [
+             -147.0,
+             50.0
+            ],
+            [
+             -146.0,
+             50.0
+            ],
+            [
+             -145.0,
+             50.0
+            ],
+            [
+             -144.0,
+             50.0
+            ],
+            [
+             -143.0,
+             50.0
+            ],
+            [
+             -142.0,
+             50.0
+            ],
+            [
+             -141.0,
+             50.0
+            ],
+            [
+             -140.0,
+             50.0
+            ],
+            [
+             -139.0,
+             49.8857
+            ],
+            [
+             -138.0,
+             49.7714
+            ],
+            [
+             -137.0,
+             49.6571
+            ],
+            [
+             -136.0,
+             49.5429
+            ],
+            [
+             -135.0,
+             49.4286
+            ],
+            [
+             -134.0,
+             49.3143
+            ],
+            [
+             -133.0,
+             49.2
+            ],
+            [
+             -132.0,
+             49.0857
+            ],
+            [
+             -131.0,
+             48.9714
+            ],
+            [
+             -130.0,
+             48.8571
+            ],
+            [
+             -129.0,
+             48.7429
+            ],
+            [
+             -128.0,
+             48.6286
+            ],
+            [
+             -127.0,
+             48.5143
+            ],
+            [
+             -126.0,
+             48.4
+            ],
+            [
+             -124.735,
+             48.37
+            ],
+            [
+             -123.47,
+             48.34
+            ],
+            [
+             -123.12,
+             49.28
+            ],
+            [
+             -122.06,
+             49.29
+            ],
+            [
+             -121.0,
+             49.3
+            ],
+            [
+             -119.845,
+             49.5917
+            ],
+            [
+             -118.69,
+             49.8833
+            ],
+            [
+             -117.535,
+             50.175
+            ],
+            [
+             -116.38,
+             50.4667
+            ],
+            [
+             -115.225,
+             50.7583
+            ],
+            [
+             -114.07,
+             51.05
+            ],
+            [
+             -113.0119,
+             50.9781
+            ],
+            [
+             -111.9537,
+             50.9062
+            ],
+            [
+             -110.8956,
+             50.8344
+            ],
+            [
+             -109.8375,
+             50.7625
+            ],
+            [
+             -108.7794,
+             50.6906
+            ],
+            [
+             -107.7212,
+             50.6187
+            ],
+            [
+             -106.6631,
+             50.5469
+            ],
+            [
+             -105.605,
+             50.475
+            ],
+            [
+             -104.5469,
+             50.4031
+            ],
+            [
+             -103.4887,
+             50.3312
+            ],
+            [
+             -102.4306,
+             50.2594
+            ],
+            [
+             -101.3725,
+             50.1875
+            ],
+            [
+             -100.3144,
+             50.1156
+            ],
+            [
+             -99.2562,
+             50.0437
+            ],
+            [
+             -98.1981,
+             49.9719
+            ],
+            [
+             -97.14,
+             49.9
+            ],
+            [
+             -96.0129,
+             49.6857
+            ],
+            [
+             -94.8857,
+             49.4714
+            ],
+            [
+             -93.7586,
+             49.2571
+            ],
+            [
+             -92.6314,
+             49.0429
+            ],
+            [
+             -91.5043,
+             48.8286
+            ],
+            [
+             -90.3771,
+             48.6143
+            ],
+            [
+             -89.25,
+             48.4
+            ],
+            [
+             -88.1556,
+             48.1667
+            ],
+            [
+             -87.0611,
+             47.9333
+            ],
+            [
+             -85.9667,
+             47.7
+            ],
+            [
+             -84.8722,
+             47.4667
+            ],
+            [
+             -83.7778,
+             47.2333
+            ],
+            [
+             -82.6833,
+             47.0
+            ],
+            [
+             -81.5889,
+             46.7667
+            ],
+            [
+             -80.4944,
+             46.5333
+            ],
+            [
+             -79.4,
+             46.3
+            ],
+            [
+             -78.234,
+             46.14
+            ],
+            [
+             -77.068,
+             45.98
+            ],
+            [
+             -75.902,
+             45.82
+            ],
+            [
+             -74.736,
+             45.66
+            ],
+            [
+             -73.57,
+             45.5
+            ],
+            [
+             -72.4886,
+             45.4714
+            ],
+            [
+             -71.4071,
+             45.4429
+            ],
+            [
+             -70.3257,
+             45.4143
+            ],
+            [
+             -69.2443,
+             45.3857
+            ],
+            [
+             -68.1629,
+             45.3571
+            ],
+            [
+             -67.0814,
+             45.3286
+            ],
+            [
+             -66.0,
+             45.3
+            ],
+            [
+             -64.79,
+             44.975
+            ],
+            [
+             -63.58,
+             44.65
+            ],
+            [
+             -62.0,
+             44.4
+            ],
+            [
+             -61.0,
+             44.6
+            ],
+            [
+             -60.0,
+             44.8
+            ],
+            [
+             -59.0,
+             45.0
+            ],
+            [
+             -58.0,
+             45.2
+            ],
+            [
+             -56.9,
+             45.4
+            ],
+            [
+             -55.8,
+             45.6
+            ],
+            [
+             -54.7,
+             45.8
+            ],
+            [
+             -53.6,
+             46.0
+            ],
+            [
+             -52.5,
+             46.2
+            ],
+            [
+             -51.25,
+             46.6
+            ],
+            [
+             -50.0,
+             47.0
+            ],
+            [
+             -49.0,
+             47.2
+            ],
+            [
+             -48.0,
+             47.4
+            ],
+            [
+             -47.0,
+             47.6
+            ],
+            [
+             -46.0,
+             47.8
+            ],
+            [
+             -45.0,
+             48.0
+            ],
+            [
+             -44.0,
+             48.2
+            ],
+            [
+             -43.0,
+             48.4
+            ],
+            [
+             -42.0,
+             48.6
+            ],
+            [
+             -41.0,
+             48.8
+            ],
+            [
+             -40.0,
+             49.0
+            ],
+            [
+             -39.0,
+             49.2
+            ],
+            [
+             -38.0,
+             49.4
+            ],
+            [
+             -37.0,
+             49.6
+            ],
+            [
+             -36.0,
+             49.8
+            ],
+            [
+             -35.0,
+             50.0
+            ],
+            [
+             -34.0,
+             50.2
+            ],
+            [
+             -33.0,
+             50.4
+            ],
+            [
+             -32.0,
+             50.6
+            ],
+            [
+             -31.0,
+             50.8
+            ],
+            [
+             -30.0,
+             51.0
+            ],
+            [
+             -29.0,
+             51.0
+            ],
+            [
+             -28.0,
+             51.0
+            ],
+            [
+             -27.0,
+             51.0
+            ],
+            [
+             -26.0,
+             51.0
+            ],
+            [
+             -25.0,
+             51.0
+            ],
+            [
+             -24.0,
+             51.0
+            ],
+            [
+             -23.0,
+             51.0
+            ],
+            [
+             -22.0,
+             51.0
+            ],
+            [
+             -21.0,
+             51.0
+            ],
+            [
+             -20.0,
+             51.0
+            ],
+            [
+             -19.0,
+             51.0
+            ],
+            [
+             -18.0,
+             51.0
+            ],
+            [
+             -17.0,
+             51.0
+            ],
+            [
+             -16.0,
+             51.0
+            ],
+            [
+             -15.0,
+             51.0
+            ],
+            [
+             -14.0,
+             51.0
+            ],
+            [
+             -13.0,
+             51.0
+            ],
+            [
+             -12.0,
+             51.0
+            ],
+            [
+             -11.0,
+             51.05
+            ],
+            [
+             -10.0,
+             51.1
+            ],
+            [
+             -9.0,
+             51.15
+            ],
+            [
+             -8.0,
+             51.2
+            ],
+            [
+             -7.0,
+             51.5
+            ],
+            [
+             -6.0,
+             51.8
+            ],
+            [
+             -5.4,
+             52.5
+            ],
+            [
+             -5.0,
+             53.2
+            ],
+            [
+             -4.8,
+             53.5
+            ],
+            [
+             -3.4,
+             53.55
+            ],
+            [
+             -3.0,
+             53.42
+            ],
+            [
+             -2.24,
+             53.48
+            ],
+            [
+             -1.18,
+             52.49
+            ],
+            [
+             -0.12,
+             51.5
+            ],
+            [
+             1.18,
+             51.08
+            ],
+            [
+             1.55,
+             50.73
+            ],
+            [
+             1.71,
+             50.18
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 13,
+          "RouteId": "R13",
+          "Name": "West Indian volunteers to Egypt",
+          "What": "Soldiers",
+          "FromPlace": "Jamaica",
+          "ToPlace": "Egypt",
+          "WhenText": "From 1916",
+          "Empires": "British Empire",
+          "Summary": "Several battalions of the British West Indies Regiment served in Egypt and Palestine against the Ottoman Empire.",
+          "RouteNote": "A simplified link from Britain's Caribbean colonies to Egypt; not a real voyage.",
+          "Source1": "Imperial War Museums, The story of the British West Indies Regiment",
+          "Source1Url": "https://www.iwm.org.uk/history/the-story-of-the-british-west-indies-regiment-in-the-first-world-war",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             -76.76743,
+             17.97708
+            ],
+            [
+             -76.2,
+             17.75
+            ],
+            [
+             -75.35,
+             18.825
+            ],
+            [
+             -74.5,
+             19.9
+            ],
+            [
+             -73.25,
+             20.7
+            ],
+            [
+             -72.0,
+             21.5
+            ],
+            [
+             -71.0,
+             22.0417
+            ],
+            [
+             -70.0,
+             22.5833
+            ],
+            [
+             -69.0,
+             23.125
+            ],
+            [
+             -68.0,
+             23.6667
+            ],
+            [
+             -67.0,
+             24.2083
+            ],
+            [
+             -66.0,
+             24.75
+            ],
+            [
+             -65.0,
+             25.2917
+            ],
+            [
+             -64.0,
+             25.8333
+            ],
+            [
+             -63.0,
+             26.375
+            ],
+            [
+             -62.0,
+             26.9167
+            ],
+            [
+             -61.0,
+             27.4583
+            ],
+            [
+             -60.0,
+             28.0
+            ],
+            [
+             -59.0,
+             28.3
+            ],
+            [
+             -58.0,
+             28.6
+            ],
+            [
+             -57.0,
+             28.9
+            ],
+            [
+             -56.0,
+             29.2
+            ],
+            [
+             -55.0,
+             29.5
+            ],
+            [
+             -54.0,
+             29.8
+            ],
+            [
+             -53.0,
+             30.1
+            ],
+            [
+             -52.0,
+             30.4
+            ],
+            [
+             -51.0,
+             30.7
+            ],
+            [
+             -50.0,
+             31.0
+            ],
+            [
+             -49.0,
+             31.3
+            ],
+            [
+             -48.0,
+             31.6
+            ],
+            [
+             -47.0,
+             31.9
+            ],
+            [
+             -46.0,
+             32.2
+            ],
+            [
+             -45.0,
+             32.5
+            ],
+            [
+             -44.0,
+             32.8
+            ],
+            [
+             -43.0,
+             33.1
+            ],
+            [
+             -42.0,
+             33.4
+            ],
+            [
+             -41.0,
+             33.7
+            ],
+            [
+             -40.0,
+             34.0
+            ],
+            [
+             -39.0,
+             34.1
+            ],
+            [
+             -38.0,
+             34.2
+            ],
+            [
+             -37.0,
+             34.3
+            ],
+            [
+             -36.0,
+             34.4
+            ],
+            [
+             -35.0,
+             34.5
+            ],
+            [
+             -34.0,
+             34.6
+            ],
+            [
+             -33.0,
+             34.7
+            ],
+            [
+             -32.0,
+             34.8
+            ],
+            [
+             -31.0,
+             34.9
+            ],
+            [
+             -30.0,
+             35.0
+            ],
+            [
+             -29.0,
+             35.1
+            ],
+            [
+             -28.0,
+             35.2
+            ],
+            [
+             -27.0,
+             35.3
+            ],
+            [
+             -26.0,
+             35.4
+            ],
+            [
+             -25.0,
+             35.5
+            ],
+            [
+             -24.0,
+             35.6
+            ],
+            [
+             -23.0,
+             35.7
+            ],
+            [
+             -22.0,
+             35.8
+            ],
+            [
+             -21.0,
+             35.9
+            ],
+            [
+             -20.0,
+             36.0
+            ],
+            [
+             -18.95,
+             36.0
+            ],
+            [
+             -17.9,
+             36.0
+            ],
+            [
+             -16.85,
+             36.0
+            ],
+            [
+             -15.8,
+             36.0
+            ],
+            [
+             -14.75,
+             36.0
+            ],
+            [
+             -13.7,
+             36.0
+            ],
+            [
+             -12.65,
+             36.0
+            ],
+            [
+             -11.6,
+             36.0
+            ],
+            [
+             -10.55,
+             36.0
+            ],
+            [
+             -9.5,
+             36.0
+            ],
+            [
+             -8.2,
+             35.9833
+            ],
+            [
+             -6.9,
+             35.9667
+            ],
+            [
+             -5.6,
+             35.95
+            ],
+            [
+             -4.48,
+             36.2
+            ],
+            [
+             -3.36,
+             36.45
+            ],
+            [
+             -2.24,
+             36.7
+            ],
+            [
+             -1.12,
+             36.95
+            ],
+            [
+             0.0,
+             37.2
+            ],
+            [
+             1.0,
+             37.26
+            ],
+            [
+             2.0,
+             37.32
+            ],
+            [
+             3.0,
+             37.38
+            ],
+            [
+             4.0,
+             37.44
+            ],
+            [
+             5.0,
+             37.5
+            ],
+            [
+             6.1,
+             37.52
+            ],
+            [
+             7.2,
+             37.54
+            ],
+            [
+             8.3,
+             37.56
+            ],
+            [
+             9.4,
+             37.58
+            ],
+            [
+             10.5,
+             37.6
+            ],
+            [
+             12.0,
+             36.8
+            ],
+            [
+             13.1667,
+             36.5333
+            ],
+            [
+             14.3333,
+             36.2667
+            ],
+            [
+             15.5,
+             36.0
+            ],
+            [
+             16.625,
+             35.75
+            ],
+            [
+             17.75,
+             35.5
+            ],
+            [
+             18.875,
+             35.25
+            ],
+            [
+             20.0,
+             35.0
+            ],
+            [
+             21.0,
+             34.76
+            ],
+            [
+             22.0,
+             34.52
+            ],
+            [
+             23.0,
+             34.28
+            ],
+            [
+             24.0,
+             34.04
+            ],
+            [
+             25.0,
+             33.8
+            ],
+            [
+             26.2225,
+             33.15
+            ],
+            [
+             27.445,
+             32.5
+            ],
+            [
+             28.6675,
+             31.85
+            ],
+            [
+             29.89,
+             31.2
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 14,
+          "RouteId": "R14",
+          "Name": "Egyptian workers to France",
+          "What": "Workers",
+          "FromPlace": "Egypt",
+          "ToPlace": "Boulogne",
+          "WhenText": "1917",
+          "Empires": "British Empire",
+          "Summary": "Companies of the Egyptian Labour Corps worked in France in 1917, behind the British front and in the ports, unloading ships at Boulogne.",
+          "RouteNote": "A simplified sea line from Egypt to the French port where they were photographed at work; not a real voyage.",
+          "Source1": "The Long, Long Trail, Egyptian Labour Corps in France",
+          "Source1Url": "https://www.longlongtrail.co.uk/army/regiments-and-corps/the-labour-corps-of-1917-1918/egyptian-labour-corps-in-france/",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             29.89,
+             31.2
+            ],
+            [
+             28.6675,
+             31.85
+            ],
+            [
+             27.445,
+             32.5
+            ],
+            [
+             26.2225,
+             33.15
+            ],
+            [
+             25.0,
+             33.8
+            ],
+            [
+             24.0,
+             34.04
+            ],
+            [
+             23.0,
+             34.28
+            ],
+            [
+             22.0,
+             34.52
+            ],
+            [
+             21.0,
+             34.76
+            ],
+            [
+             20.0,
+             35.0
+            ],
+            [
+             18.875,
+             35.25
+            ],
+            [
+             17.75,
+             35.5
+            ],
+            [
+             16.625,
+             35.75
+            ],
+            [
+             15.5,
+             36.0
+            ],
+            [
+             14.3333,
+             36.2667
+            ],
+            [
+             13.1667,
+             36.5333
+            ],
+            [
+             12.0,
+             36.8
+            ],
+            [
+             10.5,
+             37.6
+            ],
+            [
+             9.4,
+             37.58
+            ],
+            [
+             8.3,
+             37.56
+            ],
+            [
+             7.2,
+             37.54
+            ],
+            [
+             6.1,
+             37.52
+            ],
+            [
+             5.0,
+             37.5
+            ],
+            [
+             4.0,
+             37.44
+            ],
+            [
+             3.0,
+             37.38
+            ],
+            [
+             2.0,
+             37.32
+            ],
+            [
+             1.0,
+             37.26
+            ],
+            [
+             0.0,
+             37.2
+            ],
+            [
+             -1.12,
+             36.95
+            ],
+            [
+             -2.24,
+             36.7
+            ],
+            [
+             -3.36,
+             36.45
+            ],
+            [
+             -4.48,
+             36.2
+            ],
+            [
+             -5.6,
+             35.95
+            ],
+            [
+             -6.65,
+             36.2125
+            ],
+            [
+             -7.7,
+             36.475
+            ],
+            [
+             -8.75,
+             36.7375
+            ],
+            [
+             -9.8,
+             37.0
+            ],
+            [
+             -9.8333,
+             38.0833
+            ],
+            [
+             -9.8667,
+             39.1667
+            ],
+            [
+             -9.9,
+             40.25
+            ],
+            [
+             -9.9333,
+             41.3333
+            ],
+            [
+             -9.9667,
+             42.4167
+            ],
+            [
+             -10.0,
+             43.5
+            ],
+            [
+             -8.875,
+             44.7
+            ],
+            [
+             -7.75,
+             45.9
+            ],
+            [
+             -6.625,
+             47.1
+            ],
+            [
+             -5.5,
+             48.3
+            ],
+            [
+             -4.3333,
+             48.8667
+            ],
+            [
+             -3.1667,
+             49.4333
+            ],
+            [
+             -2.0,
+             50.0
+            ],
+            [
+             -1.0,
+             50.1333
+            ],
+            [
+             0.0,
+             50.2667
+            ],
+            [
+             1.0,
+             50.4
+            ],
+            [
+             1.6,
+             50.73
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 15,
+          "RouteId": "R15",
+          "Name": "Canada's first contingent crosses the Atlantic",
+          "What": "Soldiers",
+          "FromPlace": "Quebec",
+          "ToPlace": "Plymouth",
+          "WhenText": "3 to 14 October 1914",
+          "Empires": "British Empire (Canada)",
+          "Summary": "30,617 Canadian soldiers sailed for England in a convoy of 30 liners escorted by the Royal Navy. They reached Plymouth on 14 October and trained on Salisbury Plain.",
+          "RouteNote": "Quebec, Gaspé Bay and Plymouth are documented; the sea line is drawn for the map.",
+          "Source1": "Parks Canada, Mobilizing the Canadian Expeditionary Force for War in 1914",
+          "Source1Url": "https://parks.canada.ca/culture/cseh-twih/202340",
+          "Source2": "The National Archives (UK), Canada: overview of records",
+          "Source2Url": "https://www.nationalarchives.gov.uk/north-america/canada/",
+          "Source3": "NZHistory, Dominion of Canada",
+          "Source3Url": "https://nzhistory.govt.nz/war/canada-facts",
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             -71.24561,
+             46.83997
+            ],
+            [
+             -70.8,
+             47.05
+            ],
+            [
+             -70.0,
+             47.5
+            ],
+            [
+             -69.5,
+             47.95
+            ],
+            [
+             -68.0,
+             48.9
+            ],
+            [
+             -66.5,
+             49.35
+            ],
+            [
+             -64.8,
+             49.5
+            ],
+            [
+             -64.0,
+             49.0
+            ],
+            [
+             -64.0,
+             48.75
+            ],
+            [
+             -64.3,
+             48.82
+            ],
+            [
+             -64.0,
+             48.6
+            ],
+            [
+             -63.0,
+             48.35
+            ],
+            [
+             -62.0,
+             48.1
+            ],
+            [
+             -61.0,
+             47.85
+            ],
+            [
+             -60.0,
+             47.6
+            ],
+            [
+             -59.5,
+             47.0
+            ],
+            [
+             -58.3333,
+             46.7333
+            ],
+            [
+             -57.1667,
+             46.4667
+            ],
+            [
+             -56.0,
+             46.2
+            ],
+            [
+             -54.8333,
+             46.2
+            ],
+            [
+             -53.6667,
+             46.2
+            ],
+            [
+             -52.5,
+             46.2
+            ],
+            [
+             -51.4706,
+             46.3059
+            ],
+            [
+             -50.4412,
+             46.4118
+            ],
+            [
+             -49.4118,
+             46.5176
+            ],
+            [
+             -48.3824,
+             46.6235
+            ],
+            [
+             -47.3529,
+             46.7294
+            ],
+            [
+             -46.3235,
+             46.8353
+            ],
+            [
+             -45.2941,
+             46.9412
+            ],
+            [
+             -44.2647,
+             47.0471
+            ],
+            [
+             -43.2353,
+             47.1529
+            ],
+            [
+             -42.2059,
+             47.2588
+            ],
+            [
+             -41.1765,
+             47.3647
+            ],
+            [
+             -40.1471,
+             47.4706
+            ],
+            [
+             -39.1176,
+             47.5765
+            ],
+            [
+             -38.0882,
+             47.6824
+            ],
+            [
+             -37.0588,
+             47.7882
+            ],
+            [
+             -36.0294,
+             47.8941
+            ],
+            [
+             -35.0,
+             48.0
+            ],
+            [
+             -34.0,
+             48.075
+            ],
+            [
+             -33.0,
+             48.15
+            ],
+            [
+             -32.0,
+             48.225
+            ],
+            [
+             -31.0,
+             48.3
+            ],
+            [
+             -30.0,
+             48.375
+            ],
+            [
+             -29.0,
+             48.45
+            ],
+            [
+             -28.0,
+             48.525
+            ],
+            [
+             -27.0,
+             48.6
+            ],
+            [
+             -26.0,
+             48.675
+            ],
+            [
+             -25.0,
+             48.75
+            ],
+            [
+             -24.0,
+             48.825
+            ],
+            [
+             -23.0,
+             48.9
+            ],
+            [
+             -22.0,
+             48.975
+            ],
+            [
+             -21.0,
+             49.05
+            ],
+            [
+             -20.0,
+             49.125
+            ],
+            [
+             -19.0,
+             49.2
+            ],
+            [
+             -18.0,
+             49.275
+            ],
+            [
+             -17.0,
+             49.35
+            ],
+            [
+             -16.0,
+             49.425
+            ],
+            [
+             -15.0,
+             49.5
+            ],
+            [
+             -13.9444,
+             49.5444
+            ],
+            [
+             -12.8889,
+             49.5889
+            ],
+            [
+             -11.8333,
+             49.6333
+            ],
+            [
+             -10.7778,
+             49.6778
+            ],
+            [
+             -9.7222,
+             49.7222
+            ],
+            [
+             -8.6667,
+             49.7667
+            ],
+            [
+             -7.6111,
+             49.8111
+            ],
+            [
+             -6.5556,
+             49.8556
+            ],
+            [
+             -5.5,
+             49.9
+            ],
+            [
+             -4.14,
+             50.36
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 16,
+          "RouteId": "R16",
+          "Name": "The first American troop ships",
+          "What": "Soldiers",
+          "FromPlace": "Hoboken",
+          "ToPlace": "Saint-Nazaire",
+          "WhenText": "June 1917",
+          "Empires": "United States",
+          "Summary": "The first American convoy was ordered to Brest, but German submarines off the port sent it to Saint-Nazaire instead. More than two million American soldiers followed by November 1918.",
+          "RouteNote": "Hoboken and Saint-Nazaire are documented; the sea line is drawn for the map.",
+          "Source1": "American Battle Monuments Commission, Remembering World War I: American troop ships first arrive in France",
+          "Source1Url": "https://abmc.gov/news-events/news/remembering-world-war-i-american-troop-ships-first-arrive-france",
+          "Source2": "The American Legion, First over there (March 2017)",
+          "Source2Url": "https://www.legion.org/information-center/news/magazine/2017/march/first-over-there",
+          "Source3": "1914-1918-online, Warfare 1917-1918 (USA)",
+          "Source3Url": "https://encyclopedia.1914-1918-online.net/article/warfare_1917-1918_usa",
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "paths": [
+           [
+            [
+             -73.99572,
+             40.72156
+            ],
+            [
+             -73.9,
+             40.55
+            ],
+            [
+             -73.5,
+             40.4
+            ],
+            [
+             -72.4615,
+             40.5231
+            ],
+            [
+             -71.4231,
+             40.6462
+            ],
+            [
+             -70.3846,
+             40.7692
+            ],
+            [
+             -69.3462,
+             40.8923
+            ],
+            [
+             -68.3077,
+             41.0154
+            ],
+            [
+             -67.2692,
+             41.1385
+            ],
+            [
+             -66.2308,
+             41.2615
+            ],
+            [
+             -65.1923,
+             41.3846
+            ],
+            [
+             -64.1538,
+             41.5077
+            ],
+            [
+             -63.1154,
+             41.6308
+            ],
+            [
+             -62.0769,
+             41.7538
+            ],
+            [
+             -61.0385,
+             41.8769
+            ],
+            [
+             -60.0,
+             42.0
+            ],
+            [
+             -59.0,
+             42.12
+            ],
+            [
+             -58.0,
+             42.24
+            ],
+            [
+             -57.0,
+             42.36
+            ],
+            [
+             -56.0,
+             42.48
+            ],
+            [
+             -55.0,
+             42.6
+            ],
+            [
+             -54.0,
+             42.72
+            ],
+            [
+             -53.0,
+             42.84
+            ],
+            [
+             -52.0,
+             42.96
+            ],
+            [
+             -51.0,
+             43.08
+            ],
+            [
+             -50.0,
+             43.2
+            ],
+            [
+             -49.0,
+             43.32
+            ],
+            [
+             -48.0,
+             43.44
+            ],
+            [
+             -47.0,
+             43.56
+            ],
+            [
+             -46.0,
+             43.68
+            ],
+            [
+             -45.0,
+             43.8
+            ],
+            [
+             -44.0,
+             43.92
+            ],
+            [
+             -43.0,
+             44.04
+            ],
+            [
+             -42.0,
+             44.16
+            ],
+            [
+             -41.0,
+             44.28
+            ],
+            [
+             -40.0,
+             44.4
+            ],
+            [
+             -39.0,
+             44.52
+            ],
+            [
+             -38.0,
+             44.64
+            ],
+            [
+             -37.0,
+             44.76
+            ],
+            [
+             -36.0,
+             44.88
+            ],
+            [
+             -35.0,
+             45.0
+            ],
+            [
+             -34.0,
+             45.1
+            ],
+            [
+             -33.0,
+             45.2
+            ],
+            [
+             -32.0,
+             45.3
+            ],
+            [
+             -31.0,
+             45.4
+            ],
+            [
+             -30.0,
+             45.5
+            ],
+            [
+             -29.0,
+             45.6
+            ],
+            [
+             -28.0,
+             45.7
+            ],
+            [
+             -27.0,
+             45.8
+            ],
+            [
+             -26.0,
+             45.9
+            ],
+            [
+             -25.0,
+             46.0
+            ],
+            [
+             -24.0,
+             46.1
+            ],
+            [
+             -23.0,
+             46.2
+            ],
+            [
+             -22.0,
+             46.3
+            ],
+            [
+             -21.0,
+             46.4
+            ],
+            [
+             -20.0,
+             46.5
+            ],
+            [
+             -19.0,
+             46.6
+            ],
+            [
+             -18.0,
+             46.7
+            ],
+            [
+             -17.0,
+             46.8
+            ],
+            [
+             -16.0,
+             46.9
+            ],
+            [
+             -15.0,
+             47.0
+            ],
+            [
+             -13.95,
+             47.02
+            ],
+            [
+             -12.9,
+             47.04
+            ],
+            [
+             -11.85,
+             47.06
+            ],
+            [
+             -10.8,
+             47.08
+            ],
+            [
+             -9.75,
+             47.1
+            ],
+            [
+             -8.7,
+             47.12
+            ],
+            [
+             -7.65,
+             47.14
+            ],
+            [
+             -6.6,
+             47.16
+            ],
+            [
+             -5.55,
+             47.18
+            ],
+            [
+             -4.5,
+             47.2
+            ],
+            [
+             -3.45,
+             47.2
+            ],
+            [
+             -2.4,
+             47.2
+            ],
+            [
+             -2.2,
+             47.27
+            ]
+           ]
+          ],
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        }
+       ]
+      },
+      "popupInfo": {
+       "title": "{Name}",
+       "popupElements": [
+        {
+         "type": "text",
+         "text": "<p><b>{What}: {WhenText}</b></p><p>From {FromPlace} to {ToPlace}.</p><p>{Summary}</p><p><b>Empires involved:</b> {Empires}</p><p><i>About this line: {RouteNote}</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/more}</p>"
+        }
+       ],
+       "showAttachments": false,
+       "fieldInfos": [],
+       "expressionInfos": [
+        {
+         "name": "more",
+         "title": "More sources",
+         "returnType": "string",
+         "expression": "var a = [];\nif (!IsEmpty($feature.Source2)) { Push(a, $feature.Source2); }\nif (!IsEmpty($feature.Source3)) { Push(a, $feature.Source3); }\nreturn IIf(Count(a) == 0, '', '; also ' + Concatenate(a, '; '));"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lyr8767eab2f2a",
+   "title": "Places in the war",
+   "layerType": "ArcGISFeatureLayer",
+   "visibility": true,
+   "opacity": 1,
+   "showLabels": true,
+   "featureCollection": {
+    "layers": [
+     {
+      "layerDefinition": {
+       "drawingInfo": {
+        "renderer": {
+         "type": "uniqueValue",
+         "field1": "Kind",
+         "uniqueValueInfos": [
+          {
+           "value": "Joining the war",
+           "label": "Joining the war",
+           "symbol": {
+            "type": "esriSMS",
+            "style": "esriSMSSquare",
+            "color": [
+             94,
+             60,
+             153,
+             255
+            ],
+            "size": 12,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0,
+            "outline": {
+             "type": "esriSLS",
+             "style": "esriSLSSolid",
+             "color": [
+              255,
+              255,
+              255,
+              255
+             ],
+             "width": 1.5
+            }
+           }
+          },
+          {
+           "value": "Fighting",
+           "label": "Fighting",
+           "symbol": {
+            "type": "esriSMS",
+            "style": "esriSMSCircle",
+            "color": [
+             178,
+             24,
+             43,
+             255
+            ],
+            "size": 12,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0,
+            "outline": {
+             "type": "esriSLS",
+             "style": "esriSLSSolid",
+             "color": [
+              255,
+              255,
+              255,
+              255
+             ],
+             "width": 1.5
+            }
+           }
+          },
+          {
+           "value": "Supporting the war",
+           "label": "Supporting the war: soldiers, workers, supplies, home fronts",
+           "symbol": {
+            "type": "esriSMS",
+            "style": "esriSMSDiamond",
+            "color": [
+             1,
+             102,
+             94,
+             255
+            ],
+            "size": 14,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0,
+            "outline": {
+             "type": "esriSLS",
+             "style": "esriSLSSolid",
+             "color": [
+              255,
+              255,
+              255,
+              255
+             ],
+             "width": 1.5
+            }
+           }
+          }
+         ]
+        },
+        "labelingInfo": [
+         {
+          "labelExpressionInfo": {
+           "expression": "$feature.Label"
+          },
+          "labelPlacement": "esriServerPointLabelPlacementCenterRight",
+          "symbol": {
+           "type": "esriTS",
+           "color": [
+            26,
+            26,
+            26,
+            255
+           ],
+           "font": {
+            "family": "Noto Sans",
+            "size": 9,
+            "weight": "bold"
+           },
+           "horizontalAlignment": "center",
+           "verticalAlignment": "baseline",
+           "haloColor": [
+            255,
+            255,
+            255,
+            230
+           ],
+           "haloSize": 1.5
+          },
+          "minScale": 60000000,
+          "maxScale": 0,
+          "repeatLabel": false
+         }
+        ]
+       },
+       "minScale": 0,
+       "name": "Places in the war",
+       "geometryType": "esriGeometryPoint",
+       "objectIdField": "OBJECTID",
+       "fields": [
+        {
+         "name": "OBJECTID",
+         "type": "esriFieldTypeOID",
+         "alias": "OBJECTID"
+        },
+        {
+         "name": "PlaceId",
+         "type": "esriFieldTypeString",
+         "alias": "PlaceId",
+         "length": 4000
+        },
+        {
+         "name": "Name",
+         "type": "esriFieldTypeString",
+         "alias": "Name",
+         "length": 4000
+        },
+        {
+         "name": "Label",
+         "type": "esriFieldTypeString",
+         "alias": "Label",
+         "length": 4000
+        },
+        {
+         "name": "Kind",
+         "type": "esriFieldTypeString",
+         "alias": "Kind",
+         "length": 4000
+        },
+        {
+         "name": "WhenText",
+         "type": "esriFieldTypeString",
+         "alias": "WhenText",
+         "length": 4000
+        },
+        {
+         "name": "Place1914",
+         "type": "esriFieldTypeString",
+         "alias": "Place1914",
+         "length": 4000
+        },
+        {
+         "name": "Today",
+         "type": "esriFieldTypeString",
+         "alias": "Today",
+         "length": 4000
+        },
+        {
+         "name": "Empires",
+         "type": "esriFieldTypeString",
+         "alias": "Empires",
+         "length": 4000
+        },
+        {
+         "name": "Summary",
+         "type": "esriFieldTypeString",
+         "alias": "Summary",
+         "length": 4000
+        },
+        {
+         "name": "LocationNote",
+         "type": "esriFieldTypeString",
+         "alias": "LocationNote",
+         "length": 4000
+        },
+        {
+         "name": "LocationBasis",
+         "type": "esriFieldTypeString",
+         "alias": "LocationBasis",
+         "length": 4000
+        },
+        {
+         "name": "Source1",
+         "type": "esriFieldTypeString",
+         "alias": "Source1",
+         "length": 4000
+        },
+        {
+         "name": "Source1Url",
+         "type": "esriFieldTypeString",
+         "alias": "Source1Url",
+         "length": 4000
+        },
+        {
+         "name": "Source2",
+         "type": "esriFieldTypeString",
+         "alias": "Source2",
+         "length": 4000
+        },
+        {
+         "name": "Source2Url",
+         "type": "esriFieldTypeString",
+         "alias": "Source2Url",
+         "length": 4000
+        },
+        {
+         "name": "Source3",
+         "type": "esriFieldTypeString",
+         "alias": "Source3",
+         "length": 4000
+        },
+        {
+         "name": "Source3Url",
+         "type": "esriFieldTypeString",
+         "alias": "Source3Url",
+         "length": 4000
+        },
+        {
+         "name": "DataVersion",
+         "type": "esriFieldTypeString",
+         "alias": "DataVersion",
+         "length": 4000
+        }
+       ],
+       "spatialReference": {
+        "wkid": 4326
+       },
+       "type": "Feature Layer"
+      },
+      "featureSet": {
+       "geometryType": "esriGeometryPoint",
+       "features": [
+        {
+         "attributes": {
+          "OBJECTID": 1,
+          "PlaceId": "P01",
+          "Name": "Assassination in Sarajevo",
+          "Label": "Sarajevo",
+          "Kind": "Joining the war",
+          "WhenText": "28 June 1914",
+          "Place1914": "Sarajevo, Bosnia-Herzegovina (Austria-Hungary)",
+          "Today": "Bosnia and Herzegovina",
+          "Empires": "Austria-Hungary",
+          "Summary": "Archduke Franz Ferdinand, heir to the throne of Austria-Hungary, and his wife Sophie were shot in Sarajevo. A month later Austria-Hungary declared war on Serbia, and Europe's alliances turned that war into a wider one.",
+          "LocationNote": "Centre of Sarajevo.",
+          "LocationBasis": "Natural Earth populated places (public domain): Sarajevo",
+          "Source1": "NZHistory (Ministry for Culture and Heritage), Assassination of Archduke Franz Ferdinand",
+          "Source1Url": "https://nzhistory.govt.nz/page/assassination-archduke-ferdinand",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 18.383,
+          "y": 43.85002,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 2,
+          "PlaceId": "P02",
+          "Name": "Austria-Hungary declares war on Serbia",
+          "Label": "Vienna",
+          "Kind": "Joining the war",
+          "WhenText": "28 July 1914",
+          "Place1914": "Vienna, Austria-Hungary",
+          "Today": "Austria",
+          "Empires": "Austria-Hungary",
+          "Summary": "Backed by Germany, Austria-Hungary declared war on Serbia. Russia supported Serbia, which drew in France. Germany declared war on Russia on 1 August and on France on 3 August, and Britain joined on 4 August.",
+          "LocationNote": "Vienna, the capital of Austria-Hungary, stands for the government that made the decision.",
+          "LocationBasis": "Natural Earth populated places (public domain): Vienna",
+          "Source1": "Imperial War Museums, How the world went to war in 1914",
+          "Source1Url": "https://www.iwm.org.uk/history/how-the-world-went-to-war-in-1914",
+          "Source2": "NZHistory (Ministry for Culture and Heritage), Assassination of Archduke Franz Ferdinand",
+          "Source2Url": "https://nzhistory.govt.nz/page/assassination-archduke-ferdinand",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 16.36469,
+          "y": 48.20196,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 3,
+          "PlaceId": "P03",
+          "Name": "Japan declares war on Germany",
+          "Label": "Tokyo",
+          "Kind": "Joining the war",
+          "WhenText": "23 August 1914",
+          "Place1914": "Tokyo, Japan",
+          "Today": "Japan",
+          "Empires": "Japanese Empire",
+          "Summary": "Japan, an ally of Britain, told Germany to give up its leased territory at Qingdao in China. Germany ignored the demand, and Japan declared war. The war in Europe had become a war in Asia and the Pacific too.",
+          "LocationNote": "Tokyo, Japan's capital, stands for the government that declared war.",
+          "LocationBasis": "Natural Earth populated places (public domain): Tokyo",
+          "Source1": "1914-1918-online, Qingdao, Siege of/German-Japanese War",
+          "Source1Url": "https://encyclopedia.1914-1918-online.net/article/qingdao-siege-ofgerman-japanese-war/",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 139.74946,
+          "y": 35.68696,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 4,
+          "PlaceId": "P04",
+          "Name": "The Ottoman Empire mobilizes and enters the war",
+          "Label": "Constantinople",
+          "Kind": "Joining the war",
+          "WhenText": "3 August to 29 October 1914",
+          "Place1914": "Constantinople, Ottoman Empire",
+          "Today": "Türkiye (Istanbul)",
+          "Empires": "Ottoman Empire",
+          "Summary": "The Ottoman Empire called up its men aged 20 to 45 on 3 August 1914, before it had joined the war. It entered the war at the end of October, when its warships bombarded Russian ports on the Black Sea. The fronts at Gallipoli and in Mesopotamia followed.",
+          "LocationNote": "Constantinople (today Istanbul), the Ottoman capital.",
+          "LocationBasis": "Natural Earth populated places (public domain): Istanbul",
+          "Source1": "1914-1918-online, Mobilization (Ottoman Empire/Middle East), Charalampos Minasidis",
+          "Source1Url": "https://encyclopedia.1914-1918-online.net/article/mobilization-ottoman-empiremiddle-east/",
+          "Source2": "1914-1918-online, Warfare 1914-1918 (Ottoman Empire/Middle East)",
+          "Source2Url": "https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-ottoman-empiremiddle-east/",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 28.97428,
+          "y": 41.0176,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 5,
+          "PlaceId": "P05",
+          "Name": "The United States declares war on Germany",
+          "Label": "Washington, D.C.",
+          "Kind": "Joining the war",
+          "WhenText": "6 April 1917",
+          "Place1914": "Washington, D.C., United States",
+          "Today": "United States",
+          "Empires": "United States",
+          "Summary": "President Woodrow Wilson asked Congress to declare war on Germany, and both houses voted for it. On 6 April 1917 he signed the joint resolution, and the United States entered the war.",
+          "LocationNote": "Washington, D.C.",
+          "LocationBasis": "Natural Earth populated places (public domain): Washington, D.C.",
+          "Source1": "National Archives (US), DocsTeach: Joint Resolution Declaring a State of War Between Germany and the United States",
+          "Source1Url": "https://www.docsteach.org/documents/document/declaring-war-germany",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": -77.01136,
+          "y": 38.90149,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 6,
+          "PlaceId": "P06",
+          "Name": "New Zealand takes German Samoa",
+          "Label": "Apia",
+          "Kind": "Fighting",
+          "WhenText": "29 August 1914",
+          "Place1914": "Apia, German Samoa",
+          "Today": "Samoa",
+          "Empires": "British Empire (New Zealand) against the German Empire",
+          "Summary": "About 1,400 New Zealand soldiers landed at Apia to take the German colony's radio station, which could signal to the German fleet. There was no resistance, and New Zealand ruled Samoa for many years afterward.",
+          "LocationNote": "Apia harbor.",
+          "LocationBasis": "Natural Earth populated places (public domain): Apia",
+          "Source1": "NZHistory, Capture of German Samoa",
+          "Source1Url": "https://nzhistory.govt.nz/war/capture-of-samoa",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": -171.7686,
+          "y": -13.83572,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 7,
+          "PlaceId": "P07",
+          "Name": "Siege of Qingdao (Tsingtao)",
+          "Label": "Qingdao",
+          "Kind": "Fighting",
+          "WhenText": "Autumn 1914; it fell in November",
+          "Place1914": "Qingdao, German-leased territory in China",
+          "Today": "China",
+          "Empires": "Japanese Empire and British Empire against the German Empire",
+          "Summary": "Japanese troops, with some British soldiers, besieged Germany's naval base on the coast of China. It fell in November 1914 after a two-month siege.",
+          "LocationNote": "The port of Qingdao, not the siege lines.",
+          "LocationBasis": "Natural Earth populated places (public domain): Qingdao",
+          "Source1": "National Army Museum, Siege of Tsingtao",
+          "Source1Url": "https://www.nam.ac.uk/explore/siege-tsingtao",
+          "Source2": "1914-1918-online, Qingdao, Siege of/German-Japanese War",
+          "Source2Url": "https://encyclopedia.1914-1918-online.net/article/qingdao-siege-ofgerman-japanese-war/",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 120.32806,
+          "y": 36.09193,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 8,
+          "PlaceId": "P08",
+          "Name": "Battle of Tanga",
+          "Label": "Tanga",
+          "Kind": "Fighting",
+          "WhenText": "November 1914",
+          "Place1914": "Tanga, German East Africa",
+          "Today": "Tanzania",
+          "Empires": "British Empire (Indian Army) against the German Empire (askari)",
+          "Summary": "Indian Army troops landed to capture the port of Tanga, but German colonial forces, mostly African askari soldiers, defeated them. The German commander, Paul von Lettow-Vorbeck, went on to fight in East Africa for the rest of the war.",
+          "LocationNote": "The port of Tanga, not the battlefield.",
+          "LocationBasis": "Natural Earth populated places (public domain): Tanga",
+          "Source1": "Imperial War Museums, India and the First World War",
+          "Source1Url": "https://www.iwm.org.uk/history/first-world-war/participation/india",
+          "Source2": "National Army Museum, East Africa campaign",
+          "Source2Url": "https://www.nam.ac.uk/explore/east-africa-campaign",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 39.09001,
+          "y": -5.07004,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 9,
+          "PlaceId": "P09",
+          "Name": "Battle of the Falkland Islands",
+          "Label": "Falkland Islands",
+          "Kind": "Fighting",
+          "WhenText": "8 December 1914",
+          "Place1914": "Off the Falkland Islands (British colony), South Atlantic",
+          "Today": "Falkland Islands (British Overseas Territory)",
+          "Empires": "British Empire against the German Empire",
+          "Summary": "A German squadron from the Pacific under Admiral von Spee, which had beaten a British force off Chile five weeks earlier, came to raid the islands. A British squadron under Admiral Sturdee was waiting and won.",
+          "LocationNote": "Port Stanley, which the German ships came to attack; the battle was fought at sea.",
+          "LocationBasis": "Natural Earth populated places (public domain): Stanley",
+          "Source1": "National Records of Scotland, Battle of the Falkland Islands 1914",
+          "Source1Url": "https://nrscotland.gov.uk/research/learning/first-world-war/battle-of-the-falkland-islands-1914",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": -57.84997,
+          "y": -51.70001,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 10,
+          "PlaceId": "P10",
+          "Name": "Landings at Gallipoli",
+          "Label": "Gallipoli",
+          "Kind": "Fighting",
+          "WhenText": "25 April 1915 to 9 January 1916",
+          "Place1914": "Gallipoli peninsula, Ottoman Empire",
+          "Today": "Türkiye",
+          "Empires": "British Empire and French Empire against the Ottoman Empire",
+          "Summary": "Allied troops landed on the Gallipoli peninsula in the Ottoman Empire. British, French, British Indian, Australian, Newfoundland and New Zealand units fought there. The campaign failed, and the last Allied troops left in January 1916.",
+          "LocationNote": "Anzac Cove, one of the landing places (its southern point, Hell Spit).",
+          "LocationBasis": "CWGC, Beach Cemetery, Anzac (GPS on the cemetery page), at the southern point of Anzac Cove",
+          "Source1": "Australian Department of Veterans' Affairs, Anzac Portal: Gallipoli Campaign 1915",
+          "Source1Url": "https://anzacportal.dva.gov.au/wars-and-missions/ww1/where-australians-served/gallipoli",
+          "Source2": "Imperial War Museums, What you need to know about the Gallipoli campaign",
+          "Source2Url": "https://www.iwm.org.uk/history/first-world-war/gallipoli/what-you-need-to-know-about-the-gallipoli-campaign",
+          "Source3": "Imperial War Museums, India and the First World War",
+          "Source3Url": "https://www.iwm.org.uk/history/first-world-war/participation/india",
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 26.27639,
+          "y": 40.23299,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 11,
+          "PlaceId": "P11",
+          "Name": "Indian troops at Neuve-Chapelle",
+          "Label": "Neuve-Chapelle",
+          "Kind": "Fighting",
+          "WhenText": "March 1915",
+          "Place1914": "Neuve-Chapelle, France",
+          "Today": "France",
+          "Empires": "British Empire against the German Empire",
+          "Summary": "Indian troops reached the Western Front in October 1914 and by the end of that year made up a third of the British forces there. In the attack at Neuve-Chapelle in March 1915, Indian infantry were up to half of the attacking force.",
+          "LocationNote": "The village of Neuve-Chapelle.",
+          "LocationBasis": "GeoNames 2990589 (CC BY 4.0), the same point as the battles layer",
+          "Source1": "Imperial War Museums, India and the First World War",
+          "Source1Url": "https://www.iwm.org.uk/history/first-world-war/participation/india",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 2.78196,
+          "y": 50.58582,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 12,
+          "PlaceId": "P12",
+          "Name": "Capture of Baghdad",
+          "Label": "Baghdad",
+          "Kind": "Fighting",
+          "WhenText": "11 March 1917",
+          "Place1914": "Baghdad, Ottoman Empire",
+          "Today": "Iraq",
+          "Empires": "British Empire (mostly Indian Army) against the Ottoman Empire",
+          "Summary": "Indian and British forces fought the Ottoman Empire in Mesopotamia for the whole war. After a defeat at Kut in 1916, they captured Baghdad on 11 March 1917.",
+          "LocationNote": "Centre of Baghdad.",
+          "LocationBasis": "Natural Earth populated places (public domain): Baghdad",
+          "Source1": "Imperial War Museums, India and the First World War",
+          "Source1Url": "https://www.iwm.org.uk/history/first-world-war/participation/india",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 44.39192,
+          "y": 33.34059,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 13,
+          "PlaceId": "P13",
+          "Name": "German forces in East Africa lay down their arms",
+          "Label": "Abercorn",
+          "Kind": "Fighting",
+          "WhenText": "25 November 1918",
+          "Place1914": "Abercorn, Northern Rhodesia (British)",
+          "Today": "Zambia (Mbala)",
+          "Empires": "German Empire against the British Empire",
+          "Summary": "Lettow-Vorbeck's force, by now 155 Europeans and 1,168 African askari soldiers, kept fighting until news of the Armistice reached it, and laid down its arms at Abercorn two weeks after the war ended in Europe. A memorial there remembers 1,467 carriers from Northern Rhodesia who died serving the British side.",
+          "LocationNote": "Abercorn, today Mbala.",
+          "LocationBasis": "Natural Earth populated places (public domain): Mbala",
+          "Source1": "Deutsches Historisches Museum, LeMO: Krieg in Ostafrika",
+          "Source1Url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/ostafrika",
+          "Source2": "Commonwealth War Graves Commission, Abercorn Memorial",
+          "Source2Url": "https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/4005065/",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 31.37001,
+          "y": -8.84004,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 14,
+          "PlaceId": "P14",
+          "Name": "Punjab: soldiers and supplies from India",
+          "Label": "Punjab (Lahore)",
+          "Kind": "Supporting the war",
+          "WhenText": "1914 to 1918",
+          "Place1914": "Lahore, Punjab, British India",
+          "Today": "Pakistan",
+          "Empires": "British Empire",
+          "Summary": "About 1.5 million men served in the Indian Army in the war, and just over half of Indian soldiers in 1914 came from the Punjab. India also sent iron, manganese, grain, cotton, horses and mules, and gave Britain 100 million pounds.",
+          "LocationNote": "Lahore stands for the Punjab as a whole.",
+          "LocationBasis": "Natural Earth populated places (public domain): Lahore",
+          "Source1": "Imperial War Museums, India and the First World War",
+          "Source1Url": "https://www.iwm.org.uk/history/first-world-war/participation/india",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 74.34808,
+          "y": 31.56192,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 15,
+          "PlaceId": "P15",
+          "Name": "Dar es Salaam: a supply base for the East Africa campaign",
+          "Label": "Dar es Salaam",
+          "Kind": "Supporting the war",
+          "WhenText": "1914 to 1918",
+          "Place1914": "Dar es Salaam, German East Africa",
+          "Today": "Tanzania",
+          "Empires": "British Empire",
+          "Summary": "After British forces captured Dar es Salaam in September 1916, supplies and tens of thousands of men passed through the city on their way to the campaign. Thousands of East Africans died there, many of them carriers and labourers.",
+          "LocationNote": "Dar es Salaam stands for a campaign fought across a large region.",
+          "LocationBasis": "Natural Earth populated places (public domain): Dar es Salaam",
+          "Source1": "Commonwealth War Graves Commission, Dar es Salaam African Memorial",
+          "Source1Url": "https://www.cwgc.org/find-a-cemetery/cemetery/142504",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 39.2664,
+          "y": -6.79807,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 16,
+          "PlaceId": "P16",
+          "Name": "The Mauritius Labour Battalion",
+          "Label": "Mauritius",
+          "Kind": "Supporting the war",
+          "WhenText": "During the war",
+          "Place1914": "Port Louis, Mauritius (British)",
+          "Today": "Mauritius",
+          "Empires": "British Empire",
+          "Summary": "More than 1,500 men from Mauritius served in a labour battalion in Mesopotamia, as drivers, dockworkers, carpenters and cooks. About 60 died of illness, and many are buried in Basra.",
+          "LocationNote": "Port Louis stands for the whole island.",
+          "LocationBasis": "Natural Earth populated places (public domain): Port Louis",
+          "Source1": "Mauritius Museums Council, Mauritius Labour Battalion (WWI)",
+          "Source1Url": "https://mauritiusmuseums.govmu.org/mauritiusmuseums/?page_id=4239",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 57.49999,
+          "y": -20.16664,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 17,
+          "PlaceId": "P17",
+          "Name": "The Seychelles Carrier Corps",
+          "Label": "Seychelles",
+          "Kind": "Supporting the war",
+          "WhenText": "During the war",
+          "Place1914": "Victoria, Seychelles (British)",
+          "Today": "Seychelles",
+          "Empires": "British Empire",
+          "Summary": "The Seychelles Carrier Corps was raised to carry supplies in East Africa. It lost 341 men to the enemy or to sickness. A memorial in Victoria names the 289 who have no known grave.",
+          "LocationNote": "Victoria, the capital, where the memorial stands.",
+          "LocationBasis": "Natural Earth populated places (public domain): Victoria",
+          "Source1": "Commonwealth War Graves Commission, Mont-Fleuri Memorial",
+          "Source1Url": "https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/142303",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 55.44999,
+          "y": -4.61663,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 18,
+          "PlaceId": "P18",
+          "Name": "Martinique: soldiers, rum and sugar",
+          "Label": "Martinique",
+          "Kind": "Supporting the war",
+          "WhenText": "1914 to 1918",
+          "Place1914": "Fort-de-France, Martinique (French)",
+          "Today": "France (Martinique)",
+          "Empires": "French Empire",
+          "Summary": "Martinique, a French colony in the Caribbean, sent soldiers to fight for France, and rum and sugar for the war effort.",
+          "LocationNote": "Fort-de-France stands for the whole island.",
+          "LocationBasis": "Natural Earth populated places (public domain): Fort-de-France",
+          "Source1": "Académie de la Martinique, Les deux guerres mondiales (teaching resource)",
+          "Source1Url": "https://site.ac-martinique.fr/wp-content/uploads/sites/15/2019/03/Les-deux-guerres-mondiales.pdf",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": -61.08003,
+          "y": 14.61041,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 19,
+          "PlaceId": "P19",
+          "Name": "Réunion mobilizes",
+          "Label": "Réunion",
+          "Kind": "Supporting the war",
+          "WhenText": "From 2 August 1914",
+          "Place1914": "Saint-Denis, Réunion (French)",
+          "Today": "France (Réunion)",
+          "Empires": "French Empire",
+          "Summary": "General mobilization was proclaimed on Réunion, a French island in the Indian Ocean, on 2 August 1914, as in France. About 15,000 men from the island were called up during the war.",
+          "LocationNote": "Saint-Denis stands for the whole island.",
+          "LocationBasis": "Natural Earth populated places (public domain): St.-Denis",
+          "Source1": "Archives départementales de La Réunion, Affaires militaires (1815-1947), série R",
+          "Source1Url": "https://www.departement974.fr/sites-culturels/index.php/Télécharger-document/509-R-Affaires-militaires-et-gendarmerie.html",
+          "Source2": "Ministère des Armées, Destins créoles (booklet)",
+          "Source2Url": "https://prod-site-internet-minarm-admin.cloud.defense.gouv.fr/sites/default/files/mission-liberation/LIVRET%20DESTINS%20CREOLES.pdf",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 55.44808,
+          "y": -20.87889,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 20,
+          "PlaceId": "P20",
+          "Name": "Britain's national kitchens",
+          "Label": "London",
+          "Kind": "Supporting the war",
+          "WhenText": "From May 1917",
+          "Place1914": "London, United Kingdom",
+          "Today": "United Kingdom",
+          "Empires": "British Empire",
+          "Summary": "From May 1917 the British state backed public kitchens that sold cheap meals. Queen Mary opened the first near Westminster Bridge in London. Food rationing was extended in early 1918.",
+          "LocationNote": "London; the first kitchen was on Westminster Bridge Road.",
+          "LocationBasis": "Natural Earth populated places (public domain): London",
+          "Source1": "The Gazette, National kitchens: communal dining in wartime",
+          "Source1Url": "https://www.thegazette.co.uk/all-notices/content/100292",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": -0.11867,
+          "y": 51.50194,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 21,
+          "PlaceId": "P21",
+          "Name": "Germany's turnip winter",
+          "Label": "Berlin",
+          "Kind": "Supporting the war",
+          "WhenText": "Winter 1916 to 1917",
+          "Place1914": "Berlin, Germany",
+          "Today": "Germany",
+          "Empires": "German Empire",
+          "Summary": "The British naval blockade cut Germany's food supplies, and food was rationed from 1915. In the winter of 1916 to 1917 the potato harvest was only half the usual size, and people were given turnips instead. Germans remembered it as the turnip winter.",
+          "LocationNote": "Berlin stands for German cities; the shortages were worst there.",
+          "LocationBasis": "Natural Earth populated places (public domain): Berlin",
+          "Source1": "Deutsches Historisches Museum, LeMO: Der Kohlrübenwinter 1916/17",
+          "Source1Url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/alltagsleben/kohlruebenwinter-191617.html",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 13.3996,
+          "y": 52.52376,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 22,
+          "PlaceId": "P22",
+          "Name": "Recruiting the Chinese Labour Corps",
+          "Label": "Weihaiwei",
+          "Kind": "Supporting the war",
+          "WhenText": "From October 1916",
+          "Place1914": "Weihaiwei, British-leased territory in China",
+          "Today": "China (Weihai)",
+          "Empires": "British Empire and French Empire",
+          "Summary": "Britain recruited Chinese workers at Weihaiwei from October 1916 to work behind the Western Front. By the end of 1918 about 95,500 worked for the British, building ports, unloading ships and moving stores. France had signed its own contract for 50,000 Chinese workers in 1916.",
+          "LocationNote": "Weihaiwei, the British recruiting depot.",
+          "LocationBasis": "Natural Earth populated places (public domain): Weihai",
+          "Source1": "The National Archives (UK) blog, Chinese Labour Corps on the Western Front",
+          "Source1Url": "https://blog.nationalarchives.gov.uk/chinese-labour-corps-western-front-2",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 122.09998,
+          "y": 37.49997,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 23,
+          "PlaceId": "P23",
+          "Name": "Recruiting the tirailleurs sénégalais",
+          "Label": "Dakar",
+          "Kind": "Supporting the war",
+          "WhenText": "1914 to 1918",
+          "Place1914": "Dakar, French West Africa",
+          "Today": "Senegal",
+          "Empires": "French Empire",
+          "Summary": "France recruited 161,250 West African soldiers, known as tirailleurs sénégalais, from across French West Africa. About 134,000 fought, at the Dardanelles and on the Western Front, at Verdun and the Somme in 1916 and on the Aisne in 1917.",
+          "LocationNote": "Dakar stands for recruiting across French West Africa, not only Senegal.",
+          "LocationBasis": "Natural Earth populated places (public domain): Dakar",
+          "Source1": "Chemins de mémoire (French Ministry of the Armed Forces), History of the Senegalese tirailleurs",
+          "Source1Url": "https://www.cheminsdememoire.gouv.fr/en/node/303",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": -17.47508,
+          "y": 14.71778,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 24,
+          "PlaceId": "P24",
+          "Name": "Somali tirailleurs",
+          "Label": "Djibouti",
+          "Kind": "Supporting the war",
+          "WhenText": "1916 to 1918",
+          "Place1914": "Djibouti, French Somaliland",
+          "Today": "Djibouti",
+          "Empires": "French Empire",
+          "Summary": "In 1916 French officials in Djibouti raised a battalion of Somali tirailleurs, the only unit from the Horn of Africa on the Western Front. It fought at Verdun and on the Chemin des Dames and lost 490 men.",
+          "LocationNote": "The town of Djibouti.",
+          "LocationBasis": "Natural Earth populated places (public domain): Djibouti",
+          "Source1": "1914-1918-online, Somalia, Massimo Zaccaria",
+          "Source1Url": "https://encyclopedia.1914-1918-online.net/article/somalia/",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 43.148,
+          "y": 11.59501,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 25,
+          "PlaceId": "P25",
+          "Name": "The British West Indies Regiment",
+          "Label": "Kingston",
+          "Kind": "Supporting the war",
+          "WhenText": "1915 to 1918",
+          "Place1914": "Kingston, Jamaica (British)",
+          "Today": "Jamaica",
+          "Empires": "British Empire",
+          "Summary": "More than 15,000 volunteers from Britain's Caribbean colonies formed the British West Indies Regiment. Several of its battalions served in Egypt and Palestine; others served in Europe and Africa. 185 were killed in action and 1,071 died of sickness.",
+          "LocationNote": "Kingston stands for all of Britain's Caribbean colonies.",
+          "LocationBasis": "Natural Earth populated places (public domain): Kingston",
+          "Source1": "The National Archives (UK), First World War military records relating to the Caribbean",
+          "Source1Url": "https://www.nationalarchives.gov.uk/windrush-75/first-world-war-military-records-relating-to-the-caribbean/",
+          "Source2": "Imperial War Museums, The story of the British West Indies Regiment",
+          "Source2Url": "https://www.iwm.org.uk/history/the-story-of-the-british-west-indies-regiment-in-the-first-world-war",
+          "Source3": "Imperial War Museums, British West Indies Regiment",
+          "Source3Url": "https://www.iwm.org.uk/history/first-world-war/participation/british-west-indies-regiment",
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": -76.76743,
+          "y": 17.97708,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 26,
+          "PlaceId": "P26",
+          "Name": "The Egyptian Labour Corps",
+          "Label": "Egypt",
+          "Kind": "Supporting the war",
+          "WhenText": "1914 to 1918",
+          "Place1914": "Cairo, Egypt (under British control)",
+          "Today": "Egypt",
+          "Empires": "British Empire",
+          "Summary": "Britain recruited hundreds of thousands of Egyptian workers and peasants. Between March 1917 and June 1918 alone, 237,407 men joined the Egyptian Labour Corps, working in Palestine, Mesopotamia, France and elsewhere. As volunteers ran short, local officials used force to meet the quotas.",
+          "LocationNote": "Cairo stands for recruiting across Egypt, mostly in the countryside.",
+          "LocationBasis": "Natural Earth populated places (public domain): Cairo",
+          "Source1": "Kyle J. Anderson, The Egyptian Labor Corps: Workers, Peasants, and the State in World War I, International Journal of Middle East Studies (Cambridge University Press), 2017",
+          "Source1Url": "https://www.cambridge.org/core/product/345E2D975EFD18631263DD1385EDB599",
+          "Source2": "Mario Ruiz, The Egyptian Labor Corps (NEH summer scholars project, Georgetown University)",
+          "Source2Url": "https://blogs.commons.georgetown.edu/world-war-i-in-the-middle-east/seminar-participants/neh-summer-scholars-2012/web-projects/mario-ruiz-the-egyptian-labor-corps/",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": 31.24802,
+          "y": 30.05191,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 27,
+          "PlaceId": "P27",
+          "Name": "Canada's first contingent",
+          "Label": "Quebec (Valcartier)",
+          "Kind": "Supporting the war",
+          "WhenText": "August to October 1914",
+          "Place1914": "Valcartier camp, Quebec, Canada",
+          "Today": "Canada",
+          "Empires": "British Empire (Canada)",
+          "Summary": "When Britain declared war, Canada, a dominion of the British Empire, was automatically at war too. Volunteers gathered at a new camp at Valcartier, and on 3 October 1914 30,617 of them sailed for England.",
+          "LocationNote": "Quebec City; the Valcartier camp was a few kilometres north of the city.",
+          "LocationBasis": "Natural Earth populated places (public domain): Québec",
+          "Source1": "Parks Canada, Mobilizing the Canadian Expeditionary Force for War in 1914",
+          "Source1Url": "https://parks.canada.ca/culture/cseh-twih/202340",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": -71.24561,
+          "y": 46.83997,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 28,
+          "PlaceId": "P28",
+          "Name": "The American Expeditionary Forces sail",
+          "Label": "New York (Hoboken)",
+          "Kind": "Supporting the war",
+          "WhenText": "From 14 June 1917",
+          "Place1914": "Hoboken, New Jersey, United States",
+          "Today": "United States",
+          "Empires": "United States",
+          "Summary": "The first troop ships sailed from Hoboken on 14 June 1917. By November 1918 more than two million American soldiers had been shipped to Europe.",
+          "LocationNote": "New York harbor; Hoboken, where the first ships sailed from, is on the New Jersey side of the harbor.",
+          "LocationBasis": "Natural Earth populated places (public domain): New York",
+          "Source1": "The American Legion, First over there (March 2017)",
+          "Source1Url": "https://www.legion.org/information-center/news/magazine/2017/march/first-over-there",
+          "Source2": "1914-1918-online, Warfare 1917-1918 (USA)",
+          "Source2Url": "https://encyclopedia.1914-1918-online.net/article/warfare_1917-1918_usa",
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": -73.99572,
+          "y": 40.72156,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        },
+        {
+         "attributes": {
+          "OBJECTID": 29,
+          "PlaceId": "P29",
+          "Name": "Cook Islanders volunteer",
+          "Label": "Rarotonga",
+          "Kind": "Supporting the war",
+          "WhenText": "1915 to 1918",
+          "Place1914": "Rarotonga, Cook Islands (New Zealand)",
+          "Today": "Cook Islands",
+          "Empires": "British Empire (New Zealand)",
+          "Summary": "Cook Islanders left Rarotonga in groups from October 1915 to serve in the Rarotongan Company, 280 men in all. In Sinai and Palestine they unloaded supplies from boats on the coast and carried ammunition to the front.",
+          "LocationNote": "Avarua, on Rarotonga.",
+          "LocationBasis": "Natural Earth populated places (public domain): Avarua",
+          "Source1": "NZHistory, The Rarotongan Company",
+          "Source1Url": "https://nzhistory.govt.nz/war/pacific-islanders-nzef/rarotongans",
+          "Source2": null,
+          "Source2Url": null,
+          "Source3": null,
+          "Source3Url": null,
+          "DataVersion": "0.1.0"
+         },
+         "geometry": {
+          "x": -159.78544,
+          "y": -21.19623,
+          "spatialReference": {
+           "wkid": 4326
+          }
+         }
+        }
+       ]
+      },
+      "popupInfo": {
+       "title": "{Name}",
+       "popupElements": [
+        {
+         "type": "text",
+         "text": "<p><b>{Kind}: {WhenText}</b></p><p>{Summary}</p><p><b>Empires involved:</b> {Empires}</p><p><b>In 1914:</b> {Place1914}. <b>Today:</b> {Today}.</p><p><i>The point marks {LocationNote}</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/more}</p>"
+        }
+       ],
+       "showAttachments": false,
+       "fieldInfos": [],
+       "expressionInfos": [
+        {
+         "name": "more",
+         "title": "More sources",
+         "returnType": "string",
+         "expression": "var a = [];\nif (!IsEmpty($feature.Source2)) { Push(a, $feature.Source2); }\nif (!IsEmpty($feature.Source3)) { Push(a, $feature.Source3); }\nreturn IIf(Count(a) == 0, '', '; also ' + Concatenate(a, '; '));"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "baseMap": {
+  "title": "Modern Antique",
+  "baseMapLayers": [
+   {
+    "id": "basec527aa8b",
+    "title": "World Hillshade",
+    "opacity": 1,
+    "visibility": true,
+    "layerType": "ArcGISTiledMapServiceLayer",
+    "url": "https://services.arcgisonline.com/arcgis/rest/services/Elevation/World_Hillshade/MapServer",
+    "itemId": "1b243539f4514b6ba35e7d995890db1d"
+   },
+   {
+    "id": "base6e149572",
+    "title": "Modern Antique (no Labels)",
+    "opacity": 1,
+    "visibility": true,
+    "layerType": "VectorTileLayer",
+    "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/545f2e839f624600bbb092c3ad998bb8/resources/styles/root.json",
+    "itemId": "545f2e839f624600bbb092c3ad998bb8",
+    "blendMode": "multiply"
+   }
+  ]
+ },
+ "spatialReference": {
+  "wkid": 102100,
+  "latestWkid": 3857
+ },
+ "authoringApp": "Map builder",
+ "authoringAppVersion": "1.11",
+ "version": "2.31",
+ "initialState": {
+  "viewpoint": {
+   "targetGeometry": {
+    "xmin": -16697923.6,
+    "ymin": -6982997.9,
+    "xmax": 18367716.0,
+    "ymax": 9349764.2,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  }
+ },
+ "bookmarks": [
+  {
+   "name": "The world",
+   "extent": {
+    "xmin": -16697923.6,
+    "ymin": -6982997.9,
+    "xmax": 18367716.0,
+    "ymax": 9349764.2,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "Europe and the Mediterranean",
+   "extent": {
+    "xmin": -1335833.9,
+    "ymin": 3248973.8,
+    "xmax": 5009377.1,
+    "ymax": 8859142.8,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "Africa and the Indian Ocean",
+   "extent": {
+    "xmin": -2226389.8,
+    "ymin": -4300621.4,
+    "xmax": 7347086.4,
+    "ymax": 2511525.2,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "The Middle East and India",
+   "extent": {
+    "xmin": 2671667.8,
+    "ymin": 893463.8,
+    "xmax": 9128198.2,
+    "ymax": 5465442.2,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "East Asia",
+   "extent": {
+    "xmin": 11131949.1,
+    "ymin": 1689200.1,
+    "xmax": 16697923.6,
+    "ymax": 6446275.8,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "Australia and New Zealand",
+   "extent": {
+    "xmin": 12245144.0,
+    "ymin": -6106854.8,
+    "xmax": 20037508.3,
+    "ymax": -893463.8,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "Samoa and the Cook Islands",
+   "extent": {
+    "xmin": -19592230.4,
+    "ymin": -2875744.6,
+    "xmax": -17254521.1,
+    "ymax": -1118890.0,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  },
+  {
+   "name": "The Americas and the Atlantic",
+   "extent": {
+    "xmin": -11131949.1,
+    "ymin": 557305.3,
+    "xmax": 0.0,
+    "ymax": 7558415.7,
+    "spatialReference": {
+     "wkid": 102100,
+     "latestWkid": 3857
+    }
+   }
+  }
+ ]
+}

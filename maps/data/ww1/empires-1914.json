@@ -1,0 +1,1062 @@
+{
+ "about": "1914 names and rulers for the University of Minnesota Historical National Boundaries 1914 layer, which this map uses as it is (it is not copied). The source layer has only a NAME field; some names are from after 1914 ('Russian Federation') and a few belong to a different outline ('Senegal' is the Gambia). This table gives each NAME the place's 1914 name, the empire that ruled it, and a short status, written for this map from general knowledge of the period and checked against the outlines; not yet checked by a historian. Each entry with a 'note' corrects the source layer's name.",
+ "source": {
+  "item": "85e35d64d67f425c94ebca45dad6568a",
+  "url": "https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/Historic_National_Boundaries_NEW/FeatureServer/6",
+  "name": "Jeffrey Kropelnicki, Grace Johnson, Len Kne and Mark Lindberg (2022), Historical National Boundaries, University of Minnesota, doi:10.13020/146x-1412",
+  "licence": "CC BY 3.0 US (University of Minnesota item and data repository readme)"
+ },
+ "classes": [
+  {
+   "empire": "British Empire",
+   "color": "#E69F00"
+  },
+  {
+   "empire": "French Empire",
+   "color": "#56B4E9"
+  },
+  {
+   "empire": "German Empire",
+   "color": "#CC79A7"
+  },
+  {
+   "empire": "Russian Empire",
+   "color": "#009E73"
+  },
+  {
+   "empire": "Ottoman Empire",
+   "color": "#F0E442"
+  },
+  {
+   "empire": "Austria-Hungary",
+   "color": "#D55E00"
+  },
+  {
+   "empire": "Japanese Empire",
+   "color": "#0072B2"
+  },
+  {
+   "empire": "Other empires and their colonies",
+   "color": "#9A9A9A"
+  },
+  {
+   "empire": "Independent countries",
+   "color": null
+  }
+ ],
+ "names": {
+  "United Kingdom": {
+   "name": "United Kingdom",
+   "empire": "British Empire",
+   "status": "Independent country, at the centre of the British Empire"
+  },
+  "Ireland": {
+   "name": "Ireland",
+   "empire": "British Empire",
+   "status": "Part of the United Kingdom"
+  },
+  "Isle of Man": {
+   "name": "Isle of Man",
+   "empire": "British Empire",
+   "status": "British Crown dependency"
+  },
+  "Jersey": {
+   "name": "Jersey",
+   "empire": "British Empire",
+   "status": "British Crown dependency"
+  },
+  "Guernsey": {
+   "name": "Guernsey",
+   "empire": "British Empire",
+   "status": "British Crown dependency"
+  },
+  "Gibraltar": {
+   "name": "Gibraltar",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Malta": {
+   "name": "Malta",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Cyprus": {
+   "name": "Cyprus",
+   "empire": "British Empire",
+   "status": "Run by Britain since 1878; Britain annexed it in November 1914"
+  },
+  "Egypt": {
+   "name": "Egypt",
+   "empire": "British Empire",
+   "status": "Under British control; made a British protectorate in December 1914"
+  },
+  "Anglo-Egyptian Sudan": {
+   "name": "Anglo-Egyptian Sudan",
+   "empire": "British Empire",
+   "status": "Ruled by Britain, jointly in name with Egypt"
+  },
+  "Aden": {
+   "name": "Aden and its protectorate",
+   "empire": "British Empire",
+   "status": "British"
+  },
+  "India": {
+   "name": "British India",
+   "empire": "British Empire",
+   "status": "British India, including the princely states"
+  },
+  "Ceylon": {
+   "name": "Ceylon",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "British Burma": {
+   "name": "Burma",
+   "empire": "British Empire",
+   "status": "Part of British India"
+  },
+  "British Malaya": {
+   "name": "British Malaya and North Borneo",
+   "empire": "British Empire",
+   "status": "British colonies and protectorates"
+  },
+  "Singapore": {
+   "name": "Singapore",
+   "empire": "British Empire",
+   "status": "British colony (Straits Settlements)"
+  },
+  "Hong Kong": {
+   "name": "Hong Kong",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Maldives": {
+   "name": "Maldive Islands",
+   "empire": "British Empire",
+   "status": "British protectorate"
+  },
+  "Chagos Islands": {
+   "name": "Chagos Islands",
+   "empire": "British Empire",
+   "status": "British"
+  },
+  "Cocos Islands": {
+   "name": "Cocos (Keeling) Islands",
+   "empire": "British Empire",
+   "status": "British"
+  },
+  "Christmas Island": {
+   "name": "Christmas Island",
+   "empire": "British Empire",
+   "status": "British"
+  },
+  "Australia": {
+   "name": "Australia",
+   "empire": "British Empire",
+   "status": "Dominion of the British Empire"
+  },
+  "New Zealand": {
+   "name": "New Zealand",
+   "empire": "British Empire",
+   "status": "Dominion of the British Empire"
+  },
+  "Territory of Papua": {
+   "name": "Territory of Papua",
+   "empire": "British Empire",
+   "status": "Ruled by Australia"
+  },
+  "Norfolk Island": {
+   "name": "Norfolk Island",
+   "empire": "British Empire",
+   "status": "Ruled by Australia"
+  },
+  "Fiji": {
+   "name": "Fiji",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Tonga": {
+   "name": "Tonga",
+   "empire": "British Empire",
+   "status": "British protectorate"
+  },
+  "Solomon Islands": {
+   "name": "British Solomon Islands",
+   "empire": "British Empire",
+   "status": "British protectorate"
+  },
+  "Gilbert Islands": {
+   "name": "Gilbert Islands",
+   "empire": "British Empire",
+   "status": "British (Gilbert and Ellice Islands)"
+  },
+  "Ellice Island": {
+   "name": "Ellice Islands",
+   "empire": "British Empire",
+   "status": "British (Gilbert and Ellice Islands)"
+  },
+  "Tokelau": {
+   "name": "Tokelau (Union Islands)",
+   "empire": "British Empire",
+   "status": "British"
+  },
+  "Cook Islands": {
+   "name": "Cook Islands",
+   "empire": "British Empire",
+   "status": "Ruled by New Zealand"
+  },
+  "Niue": {
+   "name": "Niue",
+   "empire": "British Empire",
+   "status": "Ruled by New Zealand"
+  },
+  "Pitcairn": {
+   "name": "Pitcairn Islands",
+   "empire": "British Empire",
+   "status": "British"
+  },
+  "Dominion of Canada": {
+   "name": "Canada",
+   "empire": "British Empire",
+   "status": "Dominion of the British Empire"
+  },
+  "Bermuda": {
+   "name": "Bermuda",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Bahamas": {
+   "name": "Bahamas",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Jamaica": {
+   "name": "Jamaica",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Cayman Islands": {
+   "name": "Cayman Islands",
+   "empire": "British Empire",
+   "status": "British (governed with Jamaica)"
+  },
+  "Barbados": {
+   "name": "Barbados",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Trinidad": {
+   "name": "Trinidad and Tobago",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Grenada": {
+   "name": "Grenada",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Saint Lucia": {
+   "name": "St Lucia",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Saint Vincent and the Grenadines": {
+   "name": "St Vincent",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Dominica": {
+   "name": "Dominica",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Anguilla": {
+   "name": "Anguilla",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "St. Christopher Islands": {
+   "name": "St Kitts, Nevis and Antigua",
+   "empire": "British Empire",
+   "status": "British colonies"
+  },
+  "British Virgin Islands": {
+   "name": "British Virgin Islands",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "British Honduras": {
+   "name": "British Honduras",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "British Guyana": {
+   "name": "British Guiana",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Falkland Islands": {
+   "name": "Falkland Islands",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "South Georgia and South Sandwich Islands": {
+   "name": "South Georgia",
+   "empire": "British Empire",
+   "status": "British (Falkland Islands Dependencies)"
+  },
+  "Ascension Island": {
+   "name": "Ascension Island",
+   "empire": "British Empire",
+   "status": "British"
+  },
+  "South Africa": {
+   "name": "Union of South Africa",
+   "empire": "British Empire",
+   "status": "Dominion of the British Empire"
+  },
+  "Bechuanaland": {
+   "name": "Bechuanaland",
+   "empire": "British Empire",
+   "status": "British protectorate"
+  },
+  "Rhodesia": {
+   "name": "Rhodesia",
+   "empire": "British Empire",
+   "status": "Run by the British South Africa Company"
+  },
+  "Nyasaland": {
+   "name": "Nyasaland",
+   "empire": "British Empire",
+   "status": "British protectorate"
+  },
+  "British East Africa": {
+   "name": "British East Africa",
+   "empire": "British Empire",
+   "status": "British protectorate"
+  },
+  "Uganda": {
+   "name": "Uganda",
+   "empire": "British Empire",
+   "status": "British protectorate"
+  },
+  "British Somaliland": {
+   "name": "British Somaliland",
+   "empire": "British Empire",
+   "status": "British protectorate"
+  },
+  "Gold Coast": {
+   "name": "Gold Coast",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Nigeria": {
+   "name": "Nigeria",
+   "empire": "British Empire",
+   "status": "British colony and protectorate"
+  },
+  "Sierra Leone": {
+   "name": "Sierra Leone",
+   "empire": "British Empire",
+   "status": "British colony and protectorate"
+  },
+  "Mauritius": {
+   "name": "Mauritius",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Seychelles": {
+   "name": "Seychelles",
+   "empire": "British Empire",
+   "status": "British colony"
+  },
+  "Senegal": {
+   "name": "The Gambia",
+   "empire": "British Empire",
+   "status": "British colony and protectorate",
+   "note": "its outline is the Gambia"
+  },
+  "France": {
+   "name": "France",
+   "empire": "French Empire",
+   "status": "Independent country, at the centre of the French Empire"
+  },
+  "Morocco": {
+   "name": "Morocco",
+   "empire": "French Empire",
+   "status": "French protectorate since 1912"
+  },
+  "Tunis": {
+   "name": "Tunisia",
+   "empire": "French Empire",
+   "status": "French protectorate"
+  },
+  "French Somaliland": {
+   "name": "French Somaliland",
+   "empire": "French Empire",
+   "status": "French colony"
+  },
+  "Madagascar": {
+   "name": "Madagascar",
+   "empire": "French Empire",
+   "status": "French colony"
+  },
+  "Comoros": {
+   "name": "Comoros",
+   "empire": "French Empire",
+   "status": "French"
+  },
+  "Mayotte": {
+   "name": "Mayotte",
+   "empire": "French Empire",
+   "status": "French"
+  },
+  "Réunion": {
+   "name": "Réunion",
+   "empire": "French Empire",
+   "status": "French colony"
+  },
+  "Glorioso Islands": {
+   "name": "Glorioso Islands",
+   "empire": "French Empire",
+   "status": "French"
+  },
+  "Juan De Nova Island": {
+   "name": "Juan de Nova Island",
+   "empire": "French Empire",
+   "status": "French"
+  },
+  "French Southern Territories": {
+   "name": "Kerguelen Islands",
+   "empire": "French Empire",
+   "status": "French"
+  },
+  "French Indo China": {
+   "name": "French Indochina",
+   "empire": "French Empire",
+   "status": "French colony and protectorates"
+  },
+  "New Caledonia": {
+   "name": "New Caledonia",
+   "empire": "French Empire",
+   "status": "French colony"
+  },
+  "Wallis and Futuna": {
+   "name": "Wallis and Futuna",
+   "empire": "French Empire",
+   "status": "French protectorate"
+  },
+  "Tuamotu Archipelago": {
+   "name": "French Polynesia (Tuamotu Islands)",
+   "empire": "French Empire",
+   "status": "French colony"
+  },
+  "Martinique": {
+   "name": "Martinique",
+   "empire": "French Empire",
+   "status": "French colony"
+  },
+  "Guadeloupe": {
+   "name": "Guadeloupe",
+   "empire": "French Empire",
+   "status": "French colony"
+  },
+  "French Guiana": {
+   "name": "French Guiana",
+   "empire": "French Empire",
+   "status": "French colony"
+  },
+  "Sydney Miquelon Island": {
+   "name": "Saint-Pierre and Miquelon",
+   "empire": "French Empire",
+   "status": "French colony"
+  },
+  "French equatorial Africa": {
+   "name": "French Equatorial Africa (part)",
+   "empire": "French Empire",
+   "status": "French colonies"
+  },
+  "French Sudan": {
+   "name": "French North and West Africa",
+   "empire": "French Empire",
+   "status": "French: Algeria, French West Africa and the Sahara, drawn as one area",
+   "note": "its outline covers Algeria and most of French West Africa"
+  },
+  "Germany": {
+   "name": "Germany",
+   "empire": "German Empire",
+   "status": "Independent country, at the centre of the German Empire"
+  },
+  "German East Africa": {
+   "name": "German East Africa",
+   "empire": "German Empire",
+   "status": "German colony"
+  },
+  "German South west Africa": {
+   "name": "German South West Africa",
+   "empire": "German Empire",
+   "status": "German colony"
+  },
+  "Cameroons": {
+   "name": "Kamerun",
+   "empire": "German Empire",
+   "status": "German colony"
+  },
+  "Togo": {
+   "name": "Togoland",
+   "empire": "German Empire",
+   "status": "German colony"
+  },
+  "German New Guinea": {
+   "name": "German New Guinea",
+   "empire": "German Empire",
+   "status": "German colony"
+  },
+  "Caroline Islands": {
+   "name": "Caroline Islands",
+   "empire": "German Empire",
+   "status": "German (part of German New Guinea)"
+  },
+  "Marshall Islands": {
+   "name": "Marshall Islands",
+   "empire": "German Empire",
+   "status": "German (part of German New Guinea)"
+  },
+  "Northern Mariana Islands": {
+   "name": "Mariana Islands",
+   "empire": "German Empire",
+   "status": "German (part of German New Guinea)"
+  },
+  "Pelew": {
+   "name": "Palau",
+   "empire": "German Empire",
+   "status": "German (part of German New Guinea)"
+  },
+  "Nauru": {
+   "name": "Nauru",
+   "empire": "German Empire",
+   "status": "German (part of German New Guinea)"
+  },
+  "Samoa": {
+   "name": "German Samoa",
+   "empire": "German Empire",
+   "status": "German colony",
+   "note": "its outline is the western islands (Upolu and Savai’i), which were German Samoa"
+  },
+  "Russian Federation": {
+   "name": "Russian Empire",
+   "empire": "Russian Empire",
+   "status": "Independent country, at the centre of the Russian Empire",
+   "note": "that name dates from after 1991"
+  },
+  "Finland": {
+   "name": "Finland",
+   "empire": "Russian Empire",
+   "status": "Grand Duchy of Finland, part of the Russian Empire"
+  },
+  "Turkey": {
+   "name": "Ottoman Empire",
+   "empire": "Ottoman Empire",
+   "status": "Independent country; its lands stretched from Constantinople to Mesopotamia, Syria, Palestine and the Red Sea coast",
+   "note": "in 1914 this was the Ottoman Empire"
+  },
+  "Austria - Hungary": {
+   "name": "Austria-Hungary",
+   "empire": "Austria-Hungary",
+   "status": "Independent country, made up of the Austrian Empire and the Kingdom of Hungary"
+  },
+  "Japan": {
+   "name": "Japan",
+   "empire": "Japanese Empire",
+   "status": "Independent country, at the centre of the Japanese Empire"
+  },
+  "Chosen (Korea)": {
+   "name": "Korea (Chosen)",
+   "empire": "Japanese Empire",
+   "status": "Japanese colony since 1910"
+  },
+  "Formosa (Japan)": {
+   "name": "Taiwan (Formosa)",
+   "empire": "Japanese Empire",
+   "status": "Japanese colony since 1895"
+  },
+  "Italy": {
+   "name": "Italy",
+   "empire": "Other empires and their colonies",
+   "status": "Independent country with colonies; neutral until it joined the war in May 1915"
+  },
+  "Tripoli": {
+   "name": "Libya",
+   "empire": "Other empires and their colonies",
+   "status": "Italian colony since 1912"
+  },
+  "Eritrea": {
+   "name": "Eritrea",
+   "empire": "Other empires and their colonies",
+   "status": "Italian colony"
+  },
+  "Italian Somaliland": {
+   "name": "Italian Somaliland",
+   "empire": "Other empires and their colonies",
+   "status": "Italian colony"
+  },
+  "Belgium": {
+   "name": "Belgium",
+   "empire": "Other empires and their colonies",
+   "status": "Independent country with a colony"
+  },
+  "Belgian Congo": {
+   "name": "Belgian Congo",
+   "empire": "Other empires and their colonies",
+   "status": "Belgian colony"
+  },
+  "Netherlands": {
+   "name": "Netherlands",
+   "empire": "Other empires and their colonies",
+   "status": "Independent country with colonies; neutral in the war"
+  },
+  "Dutch East Indies": {
+   "name": "Dutch East Indies",
+   "empire": "Other empires and their colonies",
+   "status": "Dutch colony"
+  },
+  "Dutch Guiana": {
+   "name": "Dutch Guiana (Suriname)",
+   "empire": "Other empires and their colonies",
+   "status": "Dutch colony"
+  },
+  "Curacao": {
+   "name": "Curaçao",
+   "empire": "Other empires and their colonies",
+   "status": "Dutch colony"
+  },
+  "Aruba": {
+   "name": "Aruba",
+   "empire": "Other empires and their colonies",
+   "status": "Dutch colony"
+  },
+  "Bonaire": {
+   "name": "Bonaire",
+   "empire": "Other empires and their colonies",
+   "status": "Dutch colony"
+  },
+  "Saba": {
+   "name": "Saba",
+   "empire": "Other empires and their colonies",
+   "status": "Dutch colony"
+  },
+  "Portugal": {
+   "name": "Portugal",
+   "empire": "Other empires and their colonies",
+   "status": "Independent country with colonies; joined the war in 1916"
+  },
+  "Azores": {
+   "name": "Azores",
+   "empire": "Other empires and their colonies",
+   "status": "Part of Portugal"
+  },
+  "Madeira": {
+   "name": "Madeira",
+   "empire": "Other empires and their colonies",
+   "status": "Part of Portugal"
+  },
+  "Cabo Verde": {
+   "name": "Cape Verde",
+   "empire": "Other empires and their colonies",
+   "status": "Portuguese colony"
+  },
+  "St. Thomas Island": {
+   "name": "São Tomé and Príncipe",
+   "empire": "Other empires and their colonies",
+   "status": "Portuguese colony"
+  },
+  "Portuguese West Africa": {
+   "name": "Angola (Portuguese West Africa)",
+   "empire": "Other empires and their colonies",
+   "status": "Portuguese colony"
+  },
+  "Portuguese East Africa": {
+   "name": "Mozambique (Portuguese East Africa)",
+   "empire": "Other empires and their colonies",
+   "status": "Portuguese colony"
+  },
+  "Portuguese Timor": {
+   "name": "Portuguese Timor",
+   "empire": "Other empires and their colonies",
+   "status": "Portuguese colony"
+  },
+  "Macao": {
+   "name": "Macau",
+   "empire": "Other empires and their colonies",
+   "status": "Portuguese colony"
+  },
+  "Spain": {
+   "name": "Spain",
+   "empire": "Other empires and their colonies",
+   "status": "Independent country with colonies; neutral in the war"
+  },
+  "Canary Island": {
+   "name": "Canary Islands",
+   "empire": "Other empires and their colonies",
+   "status": "Part of Spain"
+  },
+  "Spanish  Morocco": {
+   "name": "Spanish Morocco and Ifni",
+   "empire": "Other empires and their colonies",
+   "status": "Spanish"
+  },
+  "Rio De Oro": {
+   "name": "Río de Oro (Spanish Sahara)",
+   "empire": "Other empires and their colonies",
+   "status": "Spanish colony"
+  },
+  "Rio Muni": {
+   "name": "Río Muni (Spanish Guinea)",
+   "empire": "Other empires and their colonies",
+   "status": "Spanish colony"
+  },
+  "Denmark": {
+   "name": "Denmark",
+   "empire": "Other empires and their colonies",
+   "status": "Independent country with colonies; neutral in the war"
+  },
+  "Faroe Islands": {
+   "name": "Faroe Islands",
+   "empire": "Other empires and their colonies",
+   "status": "Danish"
+  },
+  "Iceland": {
+   "name": "Iceland",
+   "empire": "Other empires and their colonies",
+   "status": "Danish (Iceland had home rule)"
+  },
+  "Greenland": {
+   "name": "Greenland",
+   "empire": "Other empires and their colonies",
+   "status": "Danish colony"
+  },
+  "United States": {
+   "name": "United States",
+   "empire": "Other empires and their colonies",
+   "status": "Independent country with overseas territories; neutral until April 1917"
+  },
+  "Territory Of Alaska": {
+   "name": "Alaska",
+   "empire": "Other empires and their colonies",
+   "status": "U.S. territory"
+  },
+  "Territory of Hawaii": {
+   "name": "Hawaii",
+   "empire": "Other empires and their colonies",
+   "status": "U.S. territory"
+  },
+  "Puerto Rico": {
+   "name": "Puerto Rico",
+   "empire": "Other empires and their colonies",
+   "status": "U.S. territory"
+  },
+  "Philippines": {
+   "name": "Philippines",
+   "empire": "Other empires and their colonies",
+   "status": "U.S. territory"
+  },
+  "Guam": {
+   "name": "Guam",
+   "empire": "Other empires and their colonies",
+   "status": "U.S. territory"
+  },
+  "Midway Islands": {
+   "name": "Midway Islands",
+   "empire": "Other empires and their colonies",
+   "status": "U.S."
+  },
+  "Wake Island": {
+   "name": "Wake Island",
+   "empire": "Other empires and their colonies",
+   "status": "U.S."
+  },
+  "Baker Island": {
+   "name": "Baker Island",
+   "empire": "Other empires and their colonies",
+   "status": "U.S."
+  },
+  "Howland Island": {
+   "name": "Howland Island",
+   "empire": "Other empires and their colonies",
+   "status": "U.S."
+  },
+  "Jarvis Island": {
+   "name": "Jarvis Island",
+   "empire": "Other empires and their colonies",
+   "status": "U.S."
+  },
+  "New Hebrides Island": {
+   "name": "New Hebrides",
+   "empire": "Other empires and their colonies",
+   "status": "Ruled jointly by Britain and France"
+  },
+  "French Guinea": {
+   "name": "Portuguese Guinea",
+   "empire": "Other empires and their colonies",
+   "status": "Portuguese colony",
+   "note": "its outline is Portuguese Guinea (today Guinea-Bissau)"
+  },
+  "US Virgin Islands": {
+   "name": "Danish West Indies",
+   "empire": "Other empires and their colonies",
+   "status": "Danish colony; sold to the United States in 1917",
+   "note": "that name dates from after 1917"
+  },
+  "German Samoa Island": {
+   "name": "Tutuila, American Samoa",
+   "empire": "Other empires and their colonies",
+   "status": "U.S. territory",
+   "note": "its outline is Tutuila, which was American Samoa"
+  },
+  "Andorra": {
+   "name": "Andorra",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "San Marino": {
+   "name": "San Marino",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Liechtenstein": {
+   "name": "Liechtenstein",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Luxembourg": {
+   "name": "Luxembourg",
+   "empire": "Independent countries",
+   "status": "Independent; occupied by Germany from August 1914"
+  },
+  "Switzerland": {
+   "name": "Switzerland",
+   "empire": "Independent countries",
+   "status": "Independent; neutral in the war"
+  },
+  "Monaco": {
+   "name": "Monaco",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Sweden": {
+   "name": "Sweden",
+   "empire": "Independent countries",
+   "status": "Independent; neutral in the war"
+  },
+  "Norway": {
+   "name": "Norway",
+   "empire": "Independent countries",
+   "status": "Independent; neutral in the war"
+  },
+  "Serbia": {
+   "name": "Serbia",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Montenegro": {
+   "name": "Montenegro",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Albania": {
+   "name": "Albania",
+   "empire": "Independent countries",
+   "status": "Independent since 1912"
+  },
+  "Greece": {
+   "name": "Greece",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Bulgaria": {
+   "name": "Bulgaria",
+   "empire": "Independent countries",
+   "status": "Independent; joined the Central Powers in 1915"
+  },
+  "Rumania": {
+   "name": "Romania",
+   "empire": "Independent countries",
+   "status": "Independent; joined the Allies in 1916"
+  },
+  "Persia": {
+   "name": "Persia",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Afghanistan": {
+   "name": "Afghanistan",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Nepal": {
+   "name": "Nepal",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Bhutan": {
+   "name": "Bhutan",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Siam": {
+   "name": "Siam",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "China": {
+   "name": "China",
+   "empire": "Independent countries",
+   "status": "Independent republic; Germany, Britain and other powers held leased ports such as Qingdao and Weihaiwei"
+  },
+  "Oman": {
+   "name": "Muscat and Oman",
+   "empire": "Independent countries",
+   "status": "Independent sultanate"
+  },
+  "Arabia": {
+   "name": "Central Arabia",
+   "empire": "Independent countries",
+   "status": "Ruled by independent Arab rulers; this layer does not show their borders"
+  },
+  "Abyssinia": {
+   "name": "Abyssinia (Ethiopia)",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Liberia": {
+   "name": "Liberia",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Mexico": {
+   "name": "Mexico",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Guatemala": {
+   "name": "Guatemala",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Honduras": {
+   "name": "Honduras",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "El Salvador": {
+   "name": "El Salvador",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Nicaragua": {
+   "name": "Nicaragua",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Costa Rica": {
+   "name": "Costa Rica",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Panama": {
+   "name": "Panama",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Cuba": {
+   "name": "Cuba",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Haiti": {
+   "name": "Haiti",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Dominican Republic": {
+   "name": "Dominican Republic",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Colombia": {
+   "name": "Colombia",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Venezuela": {
+   "name": "Venezuela",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Ecuador": {
+   "name": "Ecuador",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Peru": {
+   "name": "Peru",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Bolivia": {
+   "name": "Bolivia",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Brazil": {
+   "name": "Brazil",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Paraguay": {
+   "name": "Paraguay",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Uruguay": {
+   "name": "Uruguay",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Argentina": {
+   "name": "Argentina",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Chile": {
+   "name": "Chile",
+   "empire": "Independent countries",
+   "status": "Independent"
+  },
+  "Svalbard": {
+   "name": "Svalbard",
+   "empire": "Independent countries",
+   "status": "Not ruled by any country in 1914"
+  },
+  "Jan Mayen": {
+   "name": "Jan Mayen",
+   "empire": "Independent countries",
+   "status": "Uninhabited island"
+  },
+  "Bouvet Island": {
+   "name": "Bouvet Island",
+   "empire": "Independent countries",
+   "status": "Uninhabited island"
+  },
+  "Heard Island and McDonald Islands": {
+   "name": "Heard Island",
+   "empire": "Independent countries",
+   "status": "Uninhabited island"
+  },
+  "Antarctica": {
+   "name": "Antarctica",
+   "empire": "Independent countries",
+   "status": "Not part of the map: hidden"
+  }
+ }
+}

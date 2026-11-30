@@ -1,0 +1,893 @@
+{
+ "format": "Map spec 1.0",
+ "id": "ww1-empires-mobilization-lab",
+ "version": "0.1.0",
+ "why": "LAB map. Rebuilds the experimental map 'World War I: Empires, fronts and mobilization, 1914-1918' (GIS-4-Schools item ff65a32c, made with another AI model) through the pipeline: the empires are coloured, the 1914 names are corrected, every story is re-checked against a named source, and stories from the West Indies, West Africa, the Horn of Africa, Egypt, China, Canada, the United States and the Central Powers are added. For AP World History Topic 7.3 (KC-6.2.IV.A.i) and California HSS-10.5.4. Not for MapMaker until the open checks in maps/data/ww1/SOURCES.md and a persona review are done.",
+ "test": {
+  "sdk": "5.2"
+ },
+ "basemap": {
+  "title": "Modern Antique",
+  "layers": [
+   {
+    "type": "tile",
+    "title": "World Hillshade",
+    "itemId": "1b243539f4514b6ba35e7d995890db1d",
+    "url": "https://services.arcgisonline.com/arcgis/rest/services/Elevation/World_Hillshade/MapServer"
+   },
+   {
+    "type": "vectorTile",
+    "title": "Modern Antique (no Labels)",
+    "itemId": "545f2e839f624600bbb092c3ad998bb8",
+    "blendMode": "multiply",
+    "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/545f2e839f624600bbb092c3ad998bb8/resources/styles/root.json"
+   }
+  ],
+  "why": "The same basemap as the other GIS for Schools First World War maps. No reference labels, so today's names don't sit on the 1914 borders."
+ },
+ "view": {
+  "extent": [
+   -150.0,
+   -53.0,
+   165.0,
+   64.0
+  ]
+ },
+ "bookmarks": [
+  {
+   "name": "The world",
+   "extent": [
+    -150.0,
+    -53.0,
+    165.0,
+    64.0
+   ]
+  },
+  {
+   "name": "Europe and the Mediterranean",
+   "extent": [
+    -12.0,
+    28.0,
+    45.0,
+    62.0
+   ]
+  },
+  {
+   "name": "Africa and the Indian Ocean",
+   "extent": [
+    -20.0,
+    -36.0,
+    66.0,
+    22.0
+   ]
+  },
+  {
+   "name": "The Middle East and India",
+   "extent": [
+    24.0,
+    8.0,
+    82.0,
+    44.0
+   ]
+  },
+  {
+   "name": "East Asia",
+   "extent": [
+    100.0,
+    15.0,
+    150.0,
+    50.0
+   ]
+  },
+  {
+   "name": "Australia and New Zealand",
+   "extent": [
+    110.0,
+    -48.0,
+    180.0,
+    -8.0
+   ]
+  },
+  {
+   "name": "Samoa and the Cook Islands",
+   "extent": [
+    -176.0,
+    -25.0,
+    -155.0,
+    -10.0
+   ]
+  },
+  {
+   "name": "The Americas and the Atlantic",
+   "extent": [
+    -100.0,
+    5.0,
+    0.0,
+    56.0
+   ]
+  }
+ ],
+ "publish": {
+  "org": "HNLEA4GfnbCFQZGa",
+  "orgLabel": "GIS for Schools",
+  "folder": "Map builds"
+ },
+ "item": {
+  "title": "LAB: World War I: Empires and mobilization, 1914 to 1918 v0.1",
+  "snippet": "Test map: how the First World War spread beyond Europe, and how empires drew soldiers, workers and supplies into it from Asia, Africa, the Pacific and the Americas. Draft.",
+  "description": "<p><b>Test map.</b> The world in 1914, coloured by the empire that ruled each place, with 29 places and 16 routes that show how the First World War spread and how empires drew people and supplies into it.</p><p><b>Colours</b> show who ruled each place in 1914: the British, French, German, Russian, Ottoman, Austro-Hungarian and Japanese empires; grey for other empires and their colonies (Italian, Belgian, Dutch, Portuguese, Spanish, Danish and U.S.); no colour for independent countries. Click a place to see its 1914 name and who ruled it; names are shown when you zoom in.</p><p><b>Places</b>: squares are countries joining the war, circles are fighting, diamonds are people and places supporting the war. <b>Routes</b>: solid lines are soldiers, dashed lines workers, dash-dot lines supplies, each with an arrow at the end. Routes are simplified: they join named places and are not ships' tracks.</p><p><b>Questions students could explore:</b> Which empires drew the most people into the war, and from where? Why did a war that began in the Balkans reach Samoa, Qingdao and the Falkland Islands within months? What different kinds of work did people from the colonies do? Why are almost all the long routes on this map Allied ones?</p><p><b>Limits:</b> the 1914 borders are a simplified snapshot from two atlases of 1914, not the fronts of the war. Points stand for wider places (Lahore for the Punjab, Dakar for French West Africa); each pop-up says what its point stands for. The map shows examples, not every contribution: Senegal, India and Canada each sent far more people than one line can show.</p><p><b>Sources:</b> each place and route names its own sources: Imperial War Museums, National Army Museum, Commonwealth War Graves Commission, The National Archives (UK), National Archives (US), American Battle Monuments Commission, NZHistory, Australian Department of Veterans' Affairs, Parks Canada, Chemins de mémoire, Deutsches Historisches Museum, 1914-1918-online and others. 1914 borders: University of Minnesota, Historical National Boundaries (CC BY 3.0 US), used as published, with names corrected for this map where the source uses a later or wrong name.</p><p><i>Map version 0.1.0 (30 November 2026), lab draft. Replaces the experimental map made with another AI model.</i></p>",
+  "tags": [
+   "First World War",
+   "World War I",
+   "empires",
+   "mobilization",
+   "colonies",
+   "world history",
+   "AP World History",
+   "lab"
+  ],
+  "credits": "Places and routes: Imperial War Museums; National Army Museum; Commonwealth War Graves Commission; The National Archives (UK); National Archives (US); American Battle Monuments Commission; NZHistory; Australian Department of Veterans' Affairs; Parks Canada; Chemins de mémoire; Deutsches Historisches Museum; 1914-1918-online; others named in each record. Positions: Natural Earth; GeoNames (CC BY 4.0); CWGC. 1914 borders: Jeffrey Kropelnicki, Grace Johnson, Len Kne and Mark Lindberg (2022), Historical National Boundaries, University of Minnesota (CC BY 3.0 US). Esri.",
+  "license": "Facts from the sources named in each record; summaries, routes and 1914 names written for this map. 1914 borders: University of Minnesota, CC BY 3.0 US, used from the University's own service. Positions: Natural Earth (public domain), GeoNames (CC BY 4.0)."
+ },
+ "layers": [
+  {
+   "title": "Places in the war",
+   "source": {
+    "itemId": "PENDING",
+    "url": "PENDING",
+    "pending": "maps/data/ww1/ww1-mobilization-places.data.json"
+   },
+   "visible": true,
+   "symbol": {
+    "type": "raw",
+    "renderer": {
+     "type": "uniqueValue",
+     "field1": "Kind",
+     "uniqueValueInfos": [
+      {
+       "value": "Joining the war",
+       "label": "Joining the war",
+       "symbol": {
+        "type": "esriSMS",
+        "style": "esriSMSSquare",
+        "color": [
+         94,
+         60,
+         153,
+         255
+        ],
+        "size": 12,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          255,
+          255,
+          255,
+          255
+         ],
+         "width": 1.5
+        }
+       }
+      },
+      {
+       "value": "Fighting",
+       "label": "Fighting",
+       "symbol": {
+        "type": "esriSMS",
+        "style": "esriSMSCircle",
+        "color": [
+         178,
+         24,
+         43,
+         255
+        ],
+        "size": 12,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          255,
+          255,
+          255,
+          255
+         ],
+         "width": 1.5
+        }
+       }
+      },
+      {
+       "value": "Supporting the war",
+       "label": "Supporting the war: soldiers, workers, supplies, home fronts",
+       "symbol": {
+        "type": "esriSMS",
+        "style": "esriSMSDiamond",
+        "color": [
+         1,
+         102,
+         94,
+         255
+        ],
+        "size": 14,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          255,
+          255,
+          255,
+          255
+         ],
+         "width": 1.5
+        }
+       }
+      }
+     ]
+    },
+    "why": "Shape and colour both show the kind of place, so colour is not the only clue; white outlines keep the points clear on any empire colour."
+   },
+   "popup": {
+    "title": "{Name}",
+    "html": "<p><b>{Kind}: {WhenText}</b></p><p>{Summary}</p><p><b>Empires involved:</b> {Empires}</p><p><b>In 1914:</b> {Place1914}. <b>Today:</b> {Today}.</p><p><i>The point marks {LocationNote}</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/more}</p>",
+    "expressions": {
+     "more": {
+      "title": "More sources",
+      "arcade": "var a = [];\nif (!IsEmpty($feature.Source2)) { Push(a, $feature.Source2); }\nif (!IsEmpty($feature.Source3)) { Push(a, $feature.Source3); }\nreturn IIf(Count(a) == 0, '', '; also ' + Concatenate(a, '; '));"
+     }
+    }
+   },
+   "labels": {
+    "expression": "$feature.Label",
+    "placement": "right",
+    "color": "#1A1A1A",
+    "font": {
+     "size": 9,
+     "weight": "bold"
+    },
+    "halo": {
+     "color": "#FFFFFFE6",
+     "size": 1.5
+    },
+    "minScale": 60000000,
+    "why": "Names show when zoomed to a region; at the whole-world view 29 names would cover the map."
+   },
+   "visibleRange": {
+    "minScale": 0,
+    "why": "Shown at every scale, whatever range ArcGIS Online sets on the service when it is published."
+   }
+  },
+  {
+   "title": "Routes: soldiers, workers and supplies (simplified)",
+   "source": {
+    "itemId": "PENDING",
+    "url": "PENDING",
+    "pending": "maps/data/ww1/ww1-mobilization-routes.data.json"
+   },
+   "visible": true,
+   "symbol": {
+    "type": "raw",
+    "renderer": {
+     "type": "uniqueValue",
+     "field1": "What",
+     "uniqueValueInfos": [
+      {
+       "value": "Soldiers",
+       "label": "Soldiers",
+       "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+         8,
+         48,
+         107,
+         255
+        ],
+        "width": 2.5,
+        "marker": {
+         "style": "arrow",
+         "placement": "end"
+        }
+       }
+      },
+      {
+       "value": "Workers",
+       "label": "Workers",
+       "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDash",
+        "color": [
+         127,
+         59,
+         8,
+         255
+        ],
+        "width": 2.5,
+        "marker": {
+         "style": "arrow",
+         "placement": "end"
+        }
+       }
+      },
+      {
+       "value": "Supplies",
+       "label": "Supplies",
+       "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+         0,
+         68,
+         27,
+         255
+        ],
+        "width": 2.5,
+        "marker": {
+         "style": "arrow",
+         "placement": "end"
+        }
+       }
+      }
+     ]
+    },
+    "why": "Line pattern and colour both show what moved (solid soldiers, dashed workers, dash-dot supplies), so the difference doesn't depend on colour. Dark colours and 2.5 point lines stay visible on the empire colours; an arrow shows the direction."
+   },
+   "popup": {
+    "title": "{Name}",
+    "html": "<p><b>{What}: {WhenText}</b></p><p>From {FromPlace} to {ToPlace}.</p><p>{Summary}</p><p><b>Empires involved:</b> {Empires}</p><p><i>About this line: {RouteNote}</i></p><p>Source: <a href='{Source1Url}' target='_blank' rel='nofollow ugc noopener noreferrer'>{Source1}</a>{expression/more}</p>",
+    "expressions": {
+     "more": {
+      "title": "More sources",
+      "arcade": "var a = [];\nif (!IsEmpty($feature.Source2)) { Push(a, $feature.Source2); }\nif (!IsEmpty($feature.Source3)) { Push(a, $feature.Source3); }\nreturn IIf(Count(a) == 0, '', '; also ' + Concatenate(a, '; '));"
+     }
+    }
+   },
+   "visibleRange": {
+    "minScale": 0,
+    "why": "Shown at every scale."
+   }
+  },
+  {
+   "title": "Countries and colonies in 1914",
+   "source": {
+    "itemId": "85e35d64d67f425c94ebca45dad6568a",
+    "url": "https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/Historic_National_Boundaries_NEW/FeatureServer/6"
+   },
+   "visible": true,
+   "filter": "NAME <> 'Antarctica'",
+   "symbol": {
+    "type": "raw",
+    "renderer": {
+     "type": "uniqueValue",
+     "valueExpression": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'Aden', 'British Empire',\n  'Anglo-Egyptian Sudan', 'British Empire',\n  'Anguilla', 'British Empire',\n  'Aruba', 'Other empires and their colonies',\n  'Ascension Island', 'British Empire',\n  'Australia', 'British Empire',\n  'Austria - Hungary', 'Austria-Hungary',\n  'Azores', 'Other empires and their colonies',\n  'Bahamas', 'British Empire',\n  'Baker Island', 'Other empires and their colonies',\n  'Barbados', 'British Empire',\n  'Bechuanaland', 'British Empire',\n  'Belgian Congo', 'Other empires and their colonies',\n  'Belgium', 'Other empires and their colonies',\n  'Bermuda', 'British Empire',\n  'Bonaire', 'Other empires and their colonies',\n  'British Burma', 'British Empire',\n  'British East Africa', 'British Empire',\n  'British Guyana', 'British Empire',\n  'British Honduras', 'British Empire',\n  'British Malaya', 'British Empire',\n  'British Somaliland', 'British Empire',\n  'British Virgin Islands', 'British Empire',\n  'Cabo Verde', 'Other empires and their colonies',\n  'Cameroons', 'German Empire',\n  'Canary Island', 'Other empires and their colonies',\n  'Caroline Islands', 'German Empire',\n  'Cayman Islands', 'British Empire',\n  'Ceylon', 'British Empire',\n  'Chagos Islands', 'British Empire',\n  'Chosen (Korea)', 'Japanese Empire',\n  'Christmas Island', 'British Empire',\n  'Cocos Islands', 'British Empire',\n  'Comoros', 'French Empire',\n  'Cook Islands', 'British Empire',\n  'Curacao', 'Other empires and their colonies',\n  'Cyprus', 'British Empire',\n  'Denmark', 'Other empires and their colonies',\n  'Dominica', 'British Empire',\n  'Dominion of Canada', 'British Empire',\n  'Dutch East Indies', 'Other empires and their colonies',\n  'Dutch Guiana', 'Other empires and their colonies',\n  'Egypt', 'British Empire',\n  'Ellice Island', 'British Empire',\n  'Eritrea', 'Other empires and their colonies',\n  'Falkland Islands', 'British Empire',\n  'Faroe Islands', 'Other empires and their colonies',\n  'Fiji', 'British Empire',\n  'Finland', 'Russian Empire',\n  'Formosa (Japan)', 'Japanese Empire',\n  'France', 'French Empire',\n  'French Guiana', 'French Empire',\n  'French Guinea', 'Other empires and their colonies',\n  'French Indo China', 'French Empire',\n  'French Somaliland', 'French Empire',\n  'French Southern Territories', 'French Empire',\n  'French Sudan', 'French Empire',\n  'French equatorial Africa', 'French Empire',\n  'German East Africa', 'German Empire',\n  'German New Guinea', 'German Empire',\n  'German Samoa Island', 'Other empires and their colonies',\n  'German South west Africa', 'German Empire',\n  'Germany', 'German Empire',\n  'Gibraltar', 'British Empire',\n  'Gilbert Islands', 'British Empire',\n  'Glorioso Islands', 'French Empire',\n  'Gold Coast', 'British Empire',\n  'Greenland', 'Other empires and their colonies',\n  'Grenada', 'British Empire',\n  'Guadeloupe', 'French Empire',\n  'Guam', 'Other empires and their colonies',\n  'Guernsey', 'British Empire',\n  'Hong Kong', 'British Empire',\n  'Howland Island', 'Other empires and their colonies',\n  'Iceland', 'Other empires and their colonies',\n  'India', 'British Empire',\n  'Ireland', 'British Empire',\n  'Isle of Man', 'British Empire',\n  'Italian Somaliland', 'Other empires and their colonies',\n  'Italy', 'Other empires and their colonies',\n  'Jamaica', 'British Empire',\n  'Japan', 'Japanese Empire',\n  'Jarvis Island', 'Other empires and their colonies',\n  'Jersey', 'British Empire',\n  'Juan De Nova Island', 'French Empire',\n  'Macao', 'Other empires and their colonies',\n  'Madagascar', 'French Empire',\n  'Madeira', 'Other empires and their colonies',\n  'Maldives', 'British Empire',\n  'Malta', 'British Empire',\n  'Marshall Islands', 'German Empire',\n  'Martinique', 'French Empire',\n  'Mauritius', 'British Empire',\n  'Mayotte', 'French Empire',\n  'Midway Islands', 'Other empires and their colonies',\n  'Morocco', 'French Empire',\n  'Nauru', 'German Empire',\n  'Netherlands', 'Other empires and their colonies',\n  'New Caledonia', 'French Empire',\n  'New Hebrides Island', 'Other empires and their colonies',\n  'New Zealand', 'British Empire',\n  'Nigeria', 'British Empire',\n  'Niue', 'British Empire',\n  'Norfolk Island', 'British Empire',\n  'Northern Mariana Islands', 'German Empire',\n  'Nyasaland', 'British Empire',\n  'Pelew', 'German Empire',\n  'Philippines', 'Other empires and their colonies',\n  'Pitcairn', 'British Empire',\n  'Portugal', 'Other empires and their colonies',\n  'Portuguese East Africa', 'Other empires and their colonies',\n  'Portuguese Timor', 'Other empires and their colonies',\n  'Portuguese West Africa', 'Other empires and their colonies',\n  'Puerto Rico', 'Other empires and their colonies',\n  'Rhodesia', 'British Empire',\n  'Rio De Oro', 'Other empires and their colonies',\n  'Rio Muni', 'Other empires and their colonies',\n  'Russian Federation', 'Russian Empire',\n  'Réunion', 'French Empire',\n  'Saba', 'Other empires and their colonies',\n  'Saint Lucia', 'British Empire',\n  'Saint Vincent and the Grenadines', 'British Empire',\n  'Samoa', 'German Empire',\n  'Senegal', 'British Empire',\n  'Seychelles', 'British Empire',\n  'Sierra Leone', 'British Empire',\n  'Singapore', 'British Empire',\n  'Solomon Islands', 'British Empire',\n  'South Africa', 'British Empire',\n  'South Georgia and South Sandwich Islands', 'British Empire',\n  'Spain', 'Other empires and their colonies',\n  'Spanish  Morocco', 'Other empires and their colonies',\n  'St. Christopher Islands', 'British Empire',\n  'St. Thomas Island', 'Other empires and their colonies',\n  'Sydney Miquelon Island', 'French Empire',\n  'Territory Of Alaska', 'Other empires and their colonies',\n  'Territory of Hawaii', 'Other empires and their colonies',\n  'Territory of Papua', 'British Empire',\n  'Togo', 'German Empire',\n  'Tokelau', 'British Empire',\n  'Tonga', 'British Empire',\n  'Trinidad', 'British Empire',\n  'Tripoli', 'Other empires and their colonies',\n  'Tuamotu Archipelago', 'French Empire',\n  'Tunis', 'French Empire',\n  'Turkey', 'Ottoman Empire',\n  'US Virgin Islands', 'Other empires and their colonies',\n  'Uganda', 'British Empire',\n  'United Kingdom', 'British Empire',\n  'United States', 'Other empires and their colonies',\n  'Wake Island', 'Other empires and their colonies',\n  'Wallis and Futuna', 'French Empire',\n  'Independent countries');",
+     "valueExpressionTitle": "Ruled by in 1914",
+     "uniqueValueInfos": [
+      {
+       "value": "British Empire",
+       "label": "British Empire",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         230,
+         159,
+         0,
+         120
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          170
+         ],
+         "width": 0.6
+        }
+       }
+      },
+      {
+       "value": "French Empire",
+       "label": "French Empire",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         86,
+         180,
+         233,
+         120
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          170
+         ],
+         "width": 0.6
+        }
+       }
+      },
+      {
+       "value": "German Empire",
+       "label": "German Empire",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         204,
+         121,
+         167,
+         120
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          170
+         ],
+         "width": 0.6
+        }
+       }
+      },
+      {
+       "value": "Russian Empire",
+       "label": "Russian Empire",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         0,
+         158,
+         115,
+         120
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          170
+         ],
+         "width": 0.6
+        }
+       }
+      },
+      {
+       "value": "Ottoman Empire",
+       "label": "Ottoman Empire",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         240,
+         228,
+         66,
+         120
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          170
+         ],
+         "width": 0.6
+        }
+       }
+      },
+      {
+       "value": "Austria-Hungary",
+       "label": "Austria-Hungary",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         213,
+         94,
+         0,
+         120
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          170
+         ],
+         "width": 0.6
+        }
+       }
+      },
+      {
+       "value": "Japanese Empire",
+       "label": "Japanese Empire",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         0,
+         114,
+         178,
+         120
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          170
+         ],
+         "width": 0.6
+        }
+       }
+      },
+      {
+       "value": "Other empires and their colonies",
+       "label": "Other empires and their colonies",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         154,
+         154,
+         154,
+         120
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          170
+         ],
+         "width": 0.6
+        }
+       }
+      },
+      {
+       "value": "Independent countries",
+       "label": "Independent countries, or not ruled by any country",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          170
+         ],
+         "width": 0.6
+        }
+       }
+      }
+     ]
+    },
+    "why": "Colour is the empire that ruled each place in 1914 (Okabe-Ito colours, which stay apart with colour vision deficiency), at about half strength so the places and routes stay readable. The name in each label and pop-up also names the ruler, so colour is not the only clue. Grey groups the smaller empires; no colour means independent."
+   },
+   "labels": {
+    "expression": "var n = Trim($feature.NAME);\nvar s = Decode(n,\n  'Abyssinia', 'Abyssinia (Ethiopia)',\n  'Aden', 'Aden and its protectorate|British',\n  'Anglo-Egyptian Sudan', 'Anglo-Egyptian Sudan|British',\n  'Anguilla', 'Anguilla|British',\n  'Arabia', 'Central Arabia',\n  'Aruba', 'Aruba|Dutch',\n  'Ascension Island', 'Ascension Island|British',\n  'Australia', 'Australia|British',\n  'Austria - Hungary', 'Austria-Hungary',\n  'Azores', 'Azores|Portuguese',\n  'Bahamas', 'Bahamas|British',\n  'Baker Island', 'Baker Island|U.S.',\n  'Barbados', 'Barbados|British',\n  'Bechuanaland', 'Bechuanaland|British',\n  'Belgian Congo', 'Belgian Congo|Belgian',\n  'Bermuda', 'Bermuda|British',\n  'Bonaire', 'Bonaire|Dutch',\n  'British Burma', 'Burma|British',\n  'British East Africa', 'British East Africa|British',\n  'British Guyana', 'British Guiana|British',\n  'British Honduras', 'British Honduras|British',\n  'British Malaya', 'British Malaya and North Borneo|British',\n  'British Somaliland', 'British Somaliland|British',\n  'British Virgin Islands', 'British Virgin Islands|British',\n  'Cabo Verde', 'Cape Verde|Portuguese',\n  'Cameroons', 'Kamerun|German',\n  'Canary Island', 'Canary Islands|Spanish',\n  'Caroline Islands', 'Caroline Islands|German',\n  'Cayman Islands', 'Cayman Islands|British',\n  'Ceylon', 'Ceylon|British',\n  'Chagos Islands', 'Chagos Islands|British',\n  'Chosen (Korea)', 'Korea (Chosen)|Japanese',\n  'Christmas Island', 'Christmas Island|British',\n  'Cocos Islands', 'Cocos (Keeling) Islands|British',\n  'Comoros', 'Comoros|French',\n  'Cook Islands', 'Cook Islands|British',\n  'Curacao', 'Curaçao|Dutch',\n  'Cyprus', 'Cyprus|British',\n  'Dominica', 'Dominica|British',\n  'Dominion of Canada', 'Canada|British',\n  'Dutch East Indies', 'Dutch East Indies|Dutch',\n  'Dutch Guiana', 'Dutch Guiana (Suriname)|Dutch',\n  'Egypt', 'Egypt|British',\n  'Ellice Island', 'Ellice Islands|British',\n  'Eritrea', 'Eritrea|Italian',\n  'Falkland Islands', 'Falkland Islands|British',\n  'Faroe Islands', 'Faroe Islands|Danish',\n  'Fiji', 'Fiji|British',\n  'Finland', 'Finland|Russian',\n  'Formosa (Japan)', 'Taiwan (Formosa)|Japanese',\n  'French Guiana', 'French Guiana|French',\n  'French Guinea', 'Portuguese Guinea|Portuguese',\n  'French Indo China', 'French Indochina|French',\n  'French Somaliland', 'French Somaliland|French',\n  'French Southern Territories', 'Kerguelen Islands|French',\n  'French Sudan', 'French North and West Africa|French',\n  'French equatorial Africa', 'French Equatorial Africa (part)|French',\n  'German East Africa', 'German East Africa|German',\n  'German New Guinea', 'German New Guinea|German',\n  'German Samoa Island', 'Tutuila, American Samoa|U.S.',\n  'German South west Africa', 'German South West Africa|German',\n  'Gibraltar', 'Gibraltar|British',\n  'Gilbert Islands', 'Gilbert Islands|British',\n  'Glorioso Islands', 'Glorioso Islands|French',\n  'Gold Coast', 'Gold Coast|British',\n  'Greenland', 'Greenland|Danish',\n  'Grenada', 'Grenada|British',\n  'Guadeloupe', 'Guadeloupe|French',\n  'Guam', 'Guam|U.S.',\n  'Guernsey', 'Guernsey|British',\n  'Heard Island and McDonald Islands', 'Heard Island',\n  'Hong Kong', 'Hong Kong|British',\n  'Howland Island', 'Howland Island|U.S.',\n  'Iceland', 'Iceland|Danish',\n  'India', 'British India|British',\n  'Ireland', 'Ireland|British',\n  'Isle of Man', 'Isle of Man|British',\n  'Italian Somaliland', 'Italian Somaliland|Italian',\n  'Jamaica', 'Jamaica|British',\n  'Jarvis Island', 'Jarvis Island|U.S.',\n  'Jersey', 'Jersey|British',\n  'Juan De Nova Island', 'Juan de Nova Island|French',\n  'Macao', 'Macau|Portuguese',\n  'Madagascar', 'Madagascar|French',\n  'Madeira', 'Madeira|Portuguese',\n  'Maldives', 'Maldive Islands|British',\n  'Malta', 'Malta|British',\n  'Marshall Islands', 'Marshall Islands|German',\n  'Martinique', 'Martinique|French',\n  'Mauritius', 'Mauritius|British',\n  'Mayotte', 'Mayotte|French',\n  'Midway Islands', 'Midway Islands|U.S.',\n  'Morocco', 'Morocco|French',\n  'Nauru', 'Nauru|German',\n  'New Caledonia', 'New Caledonia|French',\n  'New Hebrides Island', 'New Hebrides|British and French',\n  'New Zealand', 'New Zealand|British',\n  'Nigeria', 'Nigeria|British',\n  'Niue', 'Niue|British',\n  'Norfolk Island', 'Norfolk Island|British',\n  'Northern Mariana Islands', 'Mariana Islands|German',\n  'Nyasaland', 'Nyasaland|British',\n  'Oman', 'Muscat and Oman',\n  'Pelew', 'Palau|German',\n  'Philippines', 'Philippines|U.S.',\n  'Pitcairn', 'Pitcairn Islands|British',\n  'Portuguese East Africa', 'Mozambique (Portuguese East Africa)|Portuguese',\n  'Portuguese Timor', 'Portuguese Timor|Portuguese',\n  'Portuguese West Africa', 'Angola (Portuguese West Africa)|Portuguese',\n  'Puerto Rico', 'Puerto Rico|U.S.',\n  'Rhodesia', 'Rhodesia|British',\n  'Rio De Oro', 'Río de Oro (Spanish Sahara)|Spanish',\n  'Rio Muni', 'Río Muni (Spanish Guinea)|Spanish',\n  'Rumania', 'Romania',\n  'Russian Federation', 'Russian Empire',\n  'Réunion', 'Réunion|French',\n  'Saba', 'Saba|Dutch',\n  'Saint Lucia', 'St Lucia|British',\n  'Saint Vincent and the Grenadines', 'St Vincent|British',\n  'Samoa', 'German Samoa|German',\n  'Senegal', 'The Gambia|British',\n  'Seychelles', 'Seychelles|British',\n  'Sierra Leone', 'Sierra Leone|British',\n  'Singapore', 'Singapore|British',\n  'Solomon Islands', 'British Solomon Islands|British',\n  'South Africa', 'Union of South Africa|British',\n  'South Georgia and South Sandwich Islands', 'South Georgia|British',\n  'Spanish  Morocco', 'Spanish Morocco and Ifni|Spanish',\n  'St. Christopher Islands', 'St Kitts, Nevis and Antigua|British',\n  'St. Thomas Island', 'São Tomé and Príncipe|Portuguese',\n  'Sydney Miquelon Island', 'Saint-Pierre and Miquelon|French',\n  'Territory Of Alaska', 'Alaska|U.S.',\n  'Territory of Hawaii', 'Hawaii|U.S.',\n  'Territory of Papua', 'Territory of Papua|British',\n  'Togo', 'Togoland|German',\n  'Tokelau', 'Tokelau (Union Islands)|British',\n  'Tonga', 'Tonga|British',\n  'Trinidad', 'Trinidad and Tobago|British',\n  'Tripoli', 'Libya|Italian',\n  'Tuamotu Archipelago', 'French Polynesia (Tuamotu Islands)|French',\n  'Tunis', 'Tunisia|French',\n  'Turkey', 'Ottoman Empire',\n  'US Virgin Islands', 'Danish West Indies|Danish',\n  'Uganda', 'Uganda|British',\n  'Wake Island', 'Wake Island|U.S.',\n  'Wallis and Futuna', 'Wallis and Futuna|French',\n  n);\nvar p = Split(s, '|');\nreturn IIf(Count(p) > 1, p[0] + TextFormatting.NewLine + '(' + p[1] + ')', s);",
+    "placement": "polygon",
+    "color": "#3C3C3C",
+    "font": {
+     "size": 8,
+     "weight": "normal"
+    },
+    "halo": {
+     "color": "#FFFFFFB3",
+     "size": 1
+    },
+    "minScale": 25000000,
+    "why": "1914 names, with the ruler of each colony on a second line (for example 'Kamerun' over '(German)'), shown when zoomed in."
+   },
+   "popup": {
+    "title": "{expression/name}",
+    "html": "<p><b>In 1914:</b> {expression/status}.</p><p><i>{expression/note}</i></p><p><i>Borders simplified, from the University of Minnesota's Historical National Boundaries (1914), which draws on two atlases of 1914.</i></p>",
+    "expressions": {
+     "name": {
+      "title": "Name in 1914",
+      "arcade": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'Abyssinia', 'Abyssinia (Ethiopia)',\n  'Aden', 'Aden and its protectorate',\n  'Arabia', 'Central Arabia',\n  'Austria - Hungary', 'Austria-Hungary',\n  'British Burma', 'Burma',\n  'British Guyana', 'British Guiana',\n  'British Malaya', 'British Malaya and North Borneo',\n  'Cabo Verde', 'Cape Verde',\n  'Cameroons', 'Kamerun',\n  'Canary Island', 'Canary Islands',\n  'Chosen (Korea)', 'Korea (Chosen)',\n  'Cocos Islands', 'Cocos (Keeling) Islands',\n  'Curacao', 'Curaçao',\n  'Dominion of Canada', 'Canada',\n  'Dutch Guiana', 'Dutch Guiana (Suriname)',\n  'Ellice Island', 'Ellice Islands',\n  'Formosa (Japan)', 'Taiwan (Formosa)',\n  'French Guinea', 'Portuguese Guinea',\n  'French Indo China', 'French Indochina',\n  'French Southern Territories', 'Kerguelen Islands',\n  'French Sudan', 'French North and West Africa',\n  'French equatorial Africa', 'French Equatorial Africa (part)',\n  'German Samoa Island', 'Tutuila, American Samoa',\n  'German South west Africa', 'German South West Africa',\n  'Heard Island and McDonald Islands', 'Heard Island',\n  'India', 'British India',\n  'Juan De Nova Island', 'Juan de Nova Island',\n  'Macao', 'Macau',\n  'Maldives', 'Maldive Islands',\n  'New Hebrides Island', 'New Hebrides',\n  'Northern Mariana Islands', 'Mariana Islands',\n  'Oman', 'Muscat and Oman',\n  'Pelew', 'Palau',\n  'Pitcairn', 'Pitcairn Islands',\n  'Portuguese East Africa', 'Mozambique (Portuguese East Africa)',\n  'Portuguese West Africa', 'Angola (Portuguese West Africa)',\n  'Rio De Oro', 'Río de Oro (Spanish Sahara)',\n  'Rio Muni', 'Río Muni (Spanish Guinea)',\n  'Rumania', 'Romania',\n  'Russian Federation', 'Russian Empire',\n  'Saint Lucia', 'St Lucia',\n  'Saint Vincent and the Grenadines', 'St Vincent',\n  'Samoa', 'German Samoa',\n  'Senegal', 'The Gambia',\n  'Solomon Islands', 'British Solomon Islands',\n  'South Africa', 'Union of South Africa',\n  'South Georgia and South Sandwich Islands', 'South Georgia',\n  'Spanish  Morocco', 'Spanish Morocco and Ifni',\n  'St. Christopher Islands', 'St Kitts, Nevis and Antigua',\n  'St. Thomas Island', 'São Tomé and Príncipe',\n  'Sydney Miquelon Island', 'Saint-Pierre and Miquelon',\n  'Territory Of Alaska', 'Alaska',\n  'Territory of Hawaii', 'Hawaii',\n  'Togo', 'Togoland',\n  'Tokelau', 'Tokelau (Union Islands)',\n  'Trinidad', 'Trinidad and Tobago',\n  'Tripoli', 'Libya',\n  'Tuamotu Archipelago', 'French Polynesia (Tuamotu Islands)',\n  'Tunis', 'Tunisia',\n  'Turkey', 'Ottoman Empire',\n  'US Virgin Islands', 'Danish West Indies',\n  n);"
+     },
+     "status": {
+      "title": "Who ruled it",
+      "arcade": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'Abyssinia', 'Independent',\n  'Aden', 'British',\n  'Afghanistan', 'Independent',\n  'Albania', 'Independent since 1912',\n  'Andorra', 'Independent',\n  'Anglo-Egyptian Sudan', 'Ruled by Britain, jointly in name with Egypt',\n  'Anguilla', 'British colony',\n  'Antarctica', 'Not part of the map: hidden',\n  'Arabia', 'Ruled by independent Arab rulers; this layer does not show their borders',\n  'Argentina', 'Independent',\n  'Aruba', 'Dutch colony',\n  'Ascension Island', 'British',\n  'Australia', 'Dominion of the British Empire',\n  'Austria - Hungary', 'Independent country, made up of the Austrian Empire and the Kingdom of Hungary',\n  'Azores', 'Part of Portugal',\n  'Bahamas', 'British colony',\n  'Baker Island', 'U.S.',\n  'Barbados', 'British colony',\n  'Bechuanaland', 'British protectorate',\n  'Belgian Congo', 'Belgian colony',\n  'Belgium', 'Independent country with a colony',\n  'Bermuda', 'British colony',\n  'Bhutan', 'Independent',\n  'Bolivia', 'Independent',\n  'Bonaire', 'Dutch colony',\n  'Bouvet Island', 'Uninhabited island',\n  'Brazil', 'Independent',\n  'British Burma', 'Part of British India',\n  'British East Africa', 'British protectorate',\n  'British Guyana', 'British colony',\n  'British Honduras', 'British colony',\n  'British Malaya', 'British colonies and protectorates',\n  'British Somaliland', 'British protectorate',\n  'British Virgin Islands', 'British colony',\n  'Bulgaria', 'Independent; joined the Central Powers in 1915',\n  'Cabo Verde', 'Portuguese colony',\n  'Cameroons', 'German colony',\n  'Canary Island', 'Part of Spain',\n  'Caroline Islands', 'German (part of German New Guinea)',\n  'Cayman Islands', 'British (governed with Jamaica)',\n  'Ceylon', 'British colony',\n  'Chagos Islands', 'British',\n  'Chile', 'Independent',\n  'China', 'Independent republic; Germany, Britain and other powers held leased ports such as Qingdao and Weihaiwei',\n  'Chosen (Korea)', 'Japanese colony since 1910',\n  'Christmas Island', 'British',\n  'Cocos Islands', 'British',\n  'Colombia', 'Independent',\n  'Comoros', 'French',\n  'Cook Islands', 'Ruled by New Zealand',\n  'Costa Rica', 'Independent',\n  'Cuba', 'Independent',\n  'Curacao', 'Dutch colony',\n  'Cyprus', 'Run by Britain since 1878; Britain annexed it in November 1914',\n  'Denmark', 'Independent country with colonies; neutral in the war',\n  'Dominica', 'British colony',\n  'Dominican Republic', 'Independent',\n  'Dominion of Canada', 'Dominion of the British Empire',\n  'Dutch East Indies', 'Dutch colony',\n  'Dutch Guiana', 'Dutch colony',\n  'Ecuador', 'Independent',\n  'Egypt', 'Under British control; made a British protectorate in December 1914',\n  'El Salvador', 'Independent',\n  'Ellice Island', 'British (Gilbert and Ellice Islands)',\n  'Eritrea', 'Italian colony',\n  'Falkland Islands', 'British colony',\n  'Faroe Islands', 'Danish',\n  'Fiji', 'British colony',\n  'Finland', 'Grand Duchy of Finland, part of the Russian Empire',\n  'Formosa (Japan)', 'Japanese colony since 1895',\n  'France', 'Independent country, at the centre of the French Empire',\n  'French Guiana', 'French colony',\n  'French Guinea', 'Portuguese colony',\n  'French Indo China', 'French colony and protectorates',\n  'French Somaliland', 'French colony',\n  'French Southern Territories', 'French',\n  'French Sudan', 'French: Algeria, French West Africa and the Sahara, drawn as one area',\n  'French equatorial Africa', 'French colonies',\n  'German East Africa', 'German colony',\n  'German New Guinea', 'German colony',\n  'German Samoa Island', 'U.S. territory',\n  'German South west Africa', 'German colony',\n  'Germany', 'Independent country, at the centre of the German Empire',\n  'Gibraltar', 'British colony',\n  'Gilbert Islands', 'British (Gilbert and Ellice Islands)',\n  'Glorioso Islands', 'French',\n  'Gold Coast', 'British colony',\n  'Greece', 'Independent',\n  'Greenland', 'Danish colony',\n  'Grenada', 'British colony',\n  'Guadeloupe', 'French colony',\n  'Guam', 'U.S. territory',\n  'Guatemala', 'Independent',\n  'Guernsey', 'British Crown dependency',\n  'Haiti', 'Independent',\n  'Heard Island and McDonald Islands', 'Uninhabited island',\n  'Honduras', 'Independent',\n  'Hong Kong', 'British colony',\n  'Howland Island', 'U.S.',\n  'Iceland', 'Danish (Iceland had home rule)',\n  'India', 'British India, including the princely states',\n  'Ireland', 'Part of the United Kingdom',\n  'Isle of Man', 'British Crown dependency',\n  'Italian Somaliland', 'Italian colony',\n  'Italy', 'Independent country with colonies; neutral until it joined the war in May 1915',\n  'Jamaica', 'British colony',\n  'Jan Mayen', 'Uninhabited island',\n  'Japan', 'Independent country, at the centre of the Japanese Empire',\n  'Jarvis Island', 'U.S.',\n  'Jersey', 'British Crown dependency',\n  'Juan De Nova Island', 'French',\n  'Liberia', 'Independent',\n  'Liechtenstein', 'Independent',\n  'Luxembourg', 'Independent; occupied by Germany from August 1914',\n  'Macao', 'Portuguese colony',\n  'Madagascar', 'French colony',\n  'Madeira', 'Part of Portugal',\n  'Maldives', 'British protectorate',\n  'Malta', 'British colony',\n  'Marshall Islands', 'German (part of German New Guinea)',\n  'Martinique', 'French colony',\n  'Mauritius', 'British colony',\n  'Mayotte', 'French',\n  'Mexico', 'Independent',\n  'Midway Islands', 'U.S.',\n  'Monaco', 'Independent',\n  'Montenegro', 'Independent',\n  'Morocco', 'French protectorate since 1912',\n  'Nauru', 'German (part of German New Guinea)',\n  'Nepal', 'Independent',\n  'Netherlands', 'Independent country with colonies; neutral in the war',\n  'New Caledonia', 'French colony',\n  'New Hebrides Island', 'Ruled jointly by Britain and France',\n  'New Zealand', 'Dominion of the British Empire',\n  'Nicaragua', 'Independent',\n  'Nigeria', 'British colony and protectorate',\n  'Niue', 'Ruled by New Zealand',\n  'Norfolk Island', 'Ruled by Australia',\n  'Northern Mariana Islands', 'German (part of German New Guinea)',\n  'Norway', 'Independent; neutral in the war',\n  'Nyasaland', 'British protectorate',\n  'Oman', 'Independent sultanate',\n  'Panama', 'Independent',\n  'Paraguay', 'Independent',\n  'Pelew', 'German (part of German New Guinea)',\n  'Persia', 'Independent',\n  'Peru', 'Independent',\n  'Philippines', 'U.S. territory',\n  'Pitcairn', 'British',\n  'Portugal', 'Independent country with colonies; joined the war in 1916',\n  'Portuguese East Africa', 'Portuguese colony',\n  'Portuguese Timor', 'Portuguese colony',\n  'Portuguese West Africa', 'Portuguese colony',\n  'Puerto Rico', 'U.S. territory',\n  'Rhodesia', 'Run by the British South Africa Company',\n  'Rio De Oro', 'Spanish colony',\n  'Rio Muni', 'Spanish colony',\n  'Rumania', 'Independent; joined the Allies in 1916',\n  'Russian Federation', 'Independent country, at the centre of the Russian Empire',\n  'Réunion', 'French colony',\n  'Saba', 'Dutch colony',\n  'Saint Lucia', 'British colony',\n  'Saint Vincent and the Grenadines', 'British colony',\n  'Samoa', 'German colony',\n  'San Marino', 'Independent',\n  'Senegal', 'British colony and protectorate',\n  'Serbia', 'Independent',\n  'Seychelles', 'British colony',\n  'Siam', 'Independent',\n  'Sierra Leone', 'British colony and protectorate',\n  'Singapore', 'British colony (Straits Settlements)',\n  'Solomon Islands', 'British protectorate',\n  'South Africa', 'Dominion of the British Empire',\n  'South Georgia and South Sandwich Islands', 'British (Falkland Islands Dependencies)',\n  'Spain', 'Independent country with colonies; neutral in the war',\n  'Spanish  Morocco', 'Spanish',\n  'St. Christopher Islands', 'British colonies',\n  'St. Thomas Island', 'Portuguese colony',\n  'Svalbard', 'Not ruled by any country in 1914',\n  'Sweden', 'Independent; neutral in the war',\n  'Switzerland', 'Independent; neutral in the war',\n  'Sydney Miquelon Island', 'French colony',\n  'Territory Of Alaska', 'U.S. territory',\n  'Territory of Hawaii', 'U.S. territory',\n  'Territory of Papua', 'Ruled by Australia',\n  'Togo', 'German colony',\n  'Tokelau', 'British',\n  'Tonga', 'British protectorate',\n  'Trinidad', 'British colony',\n  'Tripoli', 'Italian colony since 1912',\n  'Tuamotu Archipelago', 'French colony',\n  'Tunis', 'French protectorate',\n  'Turkey', 'Independent country; its lands stretched from Constantinople to Mesopotamia, Syria, Palestine and the Red Sea coast',\n  'US Virgin Islands', 'Danish colony; sold to the United States in 1917',\n  'Uganda', 'British protectorate',\n  'United Kingdom', 'Independent country, at the centre of the British Empire',\n  'United States', 'Independent country with overseas territories; neutral until April 1917',\n  'Uruguay', 'Independent',\n  'Venezuela', 'Independent',\n  'Wake Island', 'U.S.',\n  'Wallis and Futuna', 'French protectorate',\n  '');"
+     },
+     "note": {
+      "title": "Name corrected",
+      "arcade": "var n = Trim($feature.NAME);\nreturn Decode(n,\n  'French Guinea', 'The source layer calls this “French Guinea”, but its outline is Portuguese Guinea (today Guinea-Bissau).',\n  'French Sudan', 'The source layer calls this “French Sudan”, but its outline covers Algeria and most of French West Africa.',\n  'German Samoa Island', 'The source layer calls this “German Samoa Island”, but its outline is Tutuila, which was American Samoa.',\n  'Russian Federation', 'The source layer calls this “Russian Federation”, but that name dates from after 1991.',\n  'Samoa', 'The source layer calls this “Samoa”, but its outline is the western islands (Upolu and Savai’i), which were German Samoa.',\n  'Senegal', 'The source layer calls this “Senegal”, but its outline is the Gambia.',\n  'Turkey', 'The source layer calls this “Turkey”, but in 1914 this was the Ottoman Empire.',\n  'US Virgin Islands', 'The source layer calls this “US Virgin Islands”, but that name dates from after 1917.',\n  '');"
+     }
+    }
+   },
+   "visibleRange": {
+    "minScale": 0,
+    "maxScale": 0,
+    "why": "Shown at every scale."
+   },
+   "lookup": "Written by Empires 1914 lookup 1.0 from maps/data/ww1/empires-1914.json (201 names)."
+  }
+ ],
+ "checks": [
+  {
+   "name": "world",
+   "question": "The opening view: the whole world",
+   "do": {
+    "bookmark": "The world"
+   },
+   "expect": {
+    "namesHave": {
+     "Places in the war": [
+      "Assassination in Sarajevo",
+      "Siege of Qingdao (Tsingtao)",
+      "Cook Islanders volunteer",
+      "Recruiting the Chinese Labour Corps"
+     ],
+     "Routes: soldiers, workers and supplies (simplified)": [
+      "The Chinese Labour Corps crosses Canada",
+      "The first Australian and New Zealand convoy"
+     ]
+    },
+    "legendHas": [
+     "Joining the war",
+     "Fighting",
+     "Supporting the war",
+     "Soldiers",
+     "Workers",
+     "Supplies",
+     "Ruled by in 1914",
+     "British Empire",
+     "Ottoman Empire",
+     "Other empires and their colonies"
+    ]
+   }
+  },
+  {
+   "name": "europe",
+   "question": "Europe and the Mediterranean",
+   "do": {
+    "bookmark": "Europe and the Mediterranean"
+   },
+   "expect": {
+    "namesHave": {
+     "Places in the war": [
+      "Assassination in Sarajevo",
+      "Germany's turnip winter",
+      "Britain's national kitchens",
+      "Landings at Gallipoli"
+     ]
+    }
+   }
+  },
+  {
+   "name": "africa",
+   "question": "Africa and the Indian Ocean",
+   "do": {
+    "bookmark": "Africa and the Indian Ocean"
+   },
+   "expect": {
+    "namesHave": {
+     "Places in the war": [
+      "Battle of Tanga",
+      "The Seychelles Carrier Corps",
+      "Recruiting the tirailleurs sénégalais",
+      "German forces in East Africa lay down their arms"
+     ]
+    }
+   }
+  },
+  {
+   "name": "pacific",
+   "question": "Samoa and the Cook Islands",
+   "do": {
+    "bookmark": "Samoa and the Cook Islands"
+   },
+   "expect": {
+    "namesHave": {
+     "Places in the war": [
+      "New Zealand takes German Samoa",
+      "Cook Islanders volunteer"
+     ]
+    }
+   }
+  },
+  {
+   "name": "clc-popup",
+   "question": "Open the Chinese Labour Corps at Weihaiwei",
+   "do": {
+    "bookmark": "East Asia",
+    "open": {
+     "layer": "Places in the war",
+     "where": "PlaceId='P22'"
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "Recruiting the Chinese Labour Corps",
+     "95,500",
+     "The National Archives (UK) blog",
+     "Weihaiwei, the British recruiting depot"
+    ]
+   }
+  },
+  {
+   "name": "route-popup",
+   "question": "Open the Chinese Labour Corps route",
+   "do": {
+    "bookmark": "The world",
+    "open": {
+     "layer": "Routes: soldiers, workers and supplies (simplified)",
+     "where": "RouteId='R12'"
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "Workers: 1917 to 1918",
+     "William Head",
+     "Halifax",
+     "The stops are documented"
+    ]
+   }
+  },
+  {
+   "name": "gambia-popup",
+   "question": "Open the outline the source layer calls Senegal",
+   "do": {
+    "bookmark": "Africa and the Indian Ocean",
+    "open": {
+     "layer": "Countries and colonies in 1914",
+     "where": "NAME='Senegal'"
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "The Gambia",
+     "British colony and protectorate",
+     "The source layer calls this “Senegal”, but its outline is the Gambia."
+    ]
+   }
+  },
+  {
+   "name": "russia-popup",
+   "question": "Open Russia",
+   "do": {
+    "bookmark": "Europe and the Mediterranean",
+    "open": {
+     "layer": "Countries and colonies in 1914",
+     "where": "NAME='Russian Federation'",
+     "at": [
+      37.6,
+      55.75
+     ]
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "Russian Empire",
+     "Independent country, at the centre of the Russian Empire"
+    ]
+   }
+  },
+  {
+   "name": "ottoman-popup",
+   "question": "Open the Ottoman Empire at Baghdad",
+   "do": {
+    "bookmark": "The Middle East and India",
+    "open": {
+     "layer": "Countries and colonies in 1914",
+     "where": "NAME='Turkey'",
+     "at": [
+      44.39,
+      33.34
+     ]
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "Ottoman Empire",
+     "Mesopotamia"
+    ]
+   }
+  },
+  {
+   "name": "tanga-popup",
+   "question": "Open Tanga",
+   "do": {
+    "bookmark": "Africa and the Indian Ocean",
+    "open": {
+     "layer": "Places in the war",
+     "where": "PlaceId='P08'"
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "Battle of Tanga",
+     "Fighting: November 1914",
+     "askari",
+     "Imperial War Museums"
+    ]
+   }
+  },
+  {
+   "name": "labels-west-africa",
+   "question": "Zoom in on West Africa: colony names with their rulers",
+   "do": {
+    "goTo": [
+     0.0,
+     8.0,
+     10000000
+    ]
+   },
+   "expect": {
+    "drawnAtScale": [
+     "Countries and colonies in 1914",
+     "Places in the war"
+    ]
+   }
+  },
+  {
+   "name": "east-asia",
+   "question": "East Asia, Australia and New Zealand",
+   "do": {
+    "bookmark": "East Asia"
+   },
+   "expect": {
+    "namesHave": {
+     "Places in the war": [
+      "Japan declares war on Germany",
+      "Siege of Qingdao (Tsingtao)",
+      "Recruiting the Chinese Labour Corps"
+     ]
+    }
+   }
+  },
+  {
+   "name": "anzac",
+   "question": "Australia and New Zealand: the first convoys",
+   "do": {
+    "bookmark": "Australia and New Zealand"
+   },
+   "expect": {
+    "namesHave": {
+     "Routes: soldiers, workers and supplies (simplified)": [
+      "New Zealand's Main Body sails to war",
+      "The first Australian and New Zealand convoy",
+      "Cook Islanders to Egypt"
+     ]
+    }
+   }
+  }
+ ]
+}
