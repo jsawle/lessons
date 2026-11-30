@@ -2,7 +2,7 @@
  "$schema": "../schema/lesson.schema.json",
  "formatVersion": "1.10",
  "id": "first-world-war-in-africa",
- "contentVersion": "0.3.0",
+ "contentVersion": "0.3.1",
  "status": "draft",
  "updated": "2026-11-30",
  "reviewed": null,
@@ -78,10 +78,10 @@
   },
   {
    "where": "Pop-ups for the Chilembwe Rising and the Siege of Agadez",
-   "note": "Battles data 0.5.0 gives the Chilembwe Rising and the Siege of Agadez pop-ups their link to the war (The National Archives (UK) and Rotberg 2005; the ProQuest article on Agadez), and the Egba point is checked (Abeokuta, GeoNames). Question 5 now quotes Chilembwe's 1914 letter. Fixed once data 0.5.0 is published and both WWI maps point to it; until then the two pop-ups lack the link and question 5(b) relies on the teacher.",
-   "status": "open",
+   "note": "Battles data 0.5.0 (aac6d825..., public) gives the Chilembwe Rising and the Siege of Agadez pop-ups their link to the war (The National Archives (UK) and Rotberg 2005; the ProQuest article on Agadez); the Egba point is checked (Abeokuta, GeoNames). Used by the all-dates map from 0.4.0. Question 5 quotes Chilembwe's 1914 letter.",
+   "status": "fixed",
    "date": "2026-11-30",
-   "studentVisible": true
+   "studentVisible": false
   },
   {
    "where": "Pop-up text",
