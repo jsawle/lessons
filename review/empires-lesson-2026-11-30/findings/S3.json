@@ -1,0 +1,20 @@
+[
+ {
+  "lesson": "empires-and-mobilization-1914-1918",
+  "where": "Whole sheet",
+  "what": "No step names a thing by color only: places are squares, circles and diamonds, and lines are solid, dashed or dash-dot.",
+  "why": "I can follow every step.",
+  "severity": "works",
+  "suggest": "Keep it.",
+  "needsLiveMap": false
+ },
+ {
+  "lesson": "empires-and-mobilization-1914-1918",
+  "where": "Question 1 (a)",
+  "what": "'Which two empires ruled the most land outside Europe?' depends on telling the empire colors apart at The world view, where names may not show.",
+  "why": "Pink, brown and green can look alike to me.",
+  "severity": "minor",
+  "suggest": "Have students click to check, or answer from the region bookmarks where names show.",
+  "needsLiveMap": true
+ }
+]

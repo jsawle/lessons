@@ -2,7 +2,7 @@
  "$schema": "../schema/lesson.schema.json",
  "formatVersion": "1.10",
  "id": "empires-and-mobilization-1914-1918",
- "contentVersion": "0.1.0",
+ "contentVersion": "0.1.1",
  "status": "draft",
  "updated": "2026-11-30",
  "reviewed": null,
@@ -93,6 +93,13 @@
    "status": "open",
    "date": "2026-11-30",
    "studentVisible": false
+  },
+  {
+   "where": "Standards",
+   "note": "Persona review, 30 November 2026: no Texas standard is listed. TEKS 113.42(b)(10)(A), identify the importance of imperialism, nationalism, militarism, and the alliance system in causing World War I, fits questions 1 and 2; its wording was found on two standards websites and will be added once read on the Texas Education Agency's own copy.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": false
   }
  ],
  "inquiry": {
@@ -115,7 +122,7 @@
     "minutes": 8,
     "frontOfClass": [
      "Open The world bookmark and the legend. Read the list under Who ruled it in 1914.",
-     "Click British India, Kamerun, French North and West Africa and Korea, and read the first line of each pop-up.",
+     "Open Africa and the Indian Ocean and click Kamerun and French North and West Africa; open The Middle East and India and click British India; open East Asia and click Korea.",
      "Ask: which empires reached furthest outside Europe?"
     ],
     "steps": [
@@ -123,7 +130,10 @@
       "en": "Open The world bookmark and the legend. Read the list under Who ruled it in 1914."
      },
      {
-      "en": "Click British India, Kamerun, French North and West Africa and Korea. Read the first line of each pop-up."
+      "en": "Open the Africa and the Indian Ocean bookmark and click Kamerun and French North and West Africa. Read the first line of each pop-up."
+     },
+     {
+      "en": "Open The Middle East and India bookmark and click British India. Then open East Asia and click Korea, the peninsula between China and Japan."
      }
     ],
     "ask": {
@@ -162,7 +172,7 @@
       "en": "Open the East Asia bookmark. Click Tokyo and Qingdao."
      },
      {
-      "en": "Open the Samoa and the Cook Islands bookmark and click Apia. Then open The world and click the circle near the Falkland Islands."
+      "en": "Open the Samoa and the Cook Islands bookmark and click Apia. Then open The world bookmark and click the circle off the southern tip of South America, at the Falkland Islands."
      }
     ],
     "ask": {
@@ -203,7 +213,7 @@
       "en": "Click the diamonds at Punjab (Lahore), Dakar, Quebec (Valcartier) and Kingston. Then click the solid line that starts at Albany in Australia."
      },
      {
-      "en": "Use Measure to find the straight-line distance in miles from Punjab (Lahore) to Neuve-Chapelle in France."
+      "en": "Open The world bookmark. Use Measure: click Neuve-Chapelle, the circle in northern France where the solid line from the Punjab ends, then double-click Punjab (Lahore). Read the distance in miles."
      }
     ],
     "ask": {
@@ -309,13 +319,13 @@
     "core": false,
     "minutes": 8,
     "frontOfClass": [
-     "Open Africa and the Indian Ocean and click the small British colony on the Gambia River. Read the last lines.",
+     "Open Africa and the Indian Ocean, zoom in on the small British colony along the Gambia River south-east of Dakar, and click it. Read the last lines.",
      "Click any route and read About this line.",
      "Ask: almost all the long routes on this map are Allied ones. What might explain that, and what is missing?"
     ],
     "steps": [
      {
-      "en": "Open the Africa and the Indian Ocean bookmark. Zoom in on West Africa and click The Gambia. Read the whole pop-up."
+      "en": "Open the Africa and the Indian Ocean bookmark. Zoom in on the small British colony along the Gambia River, just south-east of Dakar, and click it. Read the whole pop-up."
      },
      {
       "en": "Click any route and read the line that starts About this line."
@@ -356,7 +366,7 @@
  "discussion": [
   "Canada was automatically at war when Britain declared war. What does that tell you about what it meant to be part of an empire in 1914?",
   "More than 1.5 million men served in the Indian Army. Why do you think the First World War is often told as a European war?",
-  "The Egyptian Labour Corps pop-up says officials used force to meet quotas. How was working for the war different for people in the colonies and people in Britain or France?",
+  "The Egyptian Labour Corps pop-up says officials used force to meet quotas. What sources would you want to read to check that, and why might records of it be hard to find?",
   "What would this map look like if it were made in 1918 by one of the empires? What might it leave out or add?"
  ],
  "differentiation": {
@@ -386,7 +396,7 @@
  },
  "studentSupport": {
   "beforeYouStart": {
-   "en": "In 1914 a few empires ruled much of the world. A colony or protectorate was ruled by another country; a dominion, like Canada or Australia, ran its own affairs but was at war when Britain was. Mobilization means gathering soldiers, workers and supplies for war. The war was fought between the Allies (Britain, France, Russia, and later Japan, Italy and the United States, among others) and the Central Powers (Germany, Austria-Hungary, the Ottoman Empire and Bulgaria)."
+   "en": "In 1914 a few empires ruled much of the world. A colony or protectorate was ruled by another country; a dominion, like Canada or Australia, ran its own affairs but was at war when Britain was. Mobilization means gathering soldiers, workers and supplies for war. The war was fought between the Allies (Britain, France and Russia, joined by Japan in 1914, Italy in 1915 and the United States in 1917, among others) and the Central Powers (Germany, Austria-Hungary, the Ottoman Empire and Bulgaria)."
   },
   "readingTheMap": {
    "en": "The colors show who ruled each place in 1914, and the legend names them under Who ruled it in 1914. Squares are countries joining the war, circles are fighting, and diamonds are people and places supporting the war. Solid lines are soldiers, dashed lines are workers, and the dash-dot line is supplies; the arrow shows where they went. Each point stands for a wider place, and its pop-up says which. Names show when you zoom in."
@@ -457,7 +467,7 @@
  "languages": {
   "en": {
    "status": "draft",
-   "note": "English first draft 0.1.0 (30 November 2026)."
+   "note": "English first draft 0.1.0 (30 November 2026); 0.1.1 after a persona review the same day."
   }
  }
 }

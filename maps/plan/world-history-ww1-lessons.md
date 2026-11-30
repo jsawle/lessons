@@ -39,7 +39,7 @@ Taught in order they make a short unit: where the war was fought (Western Front,
 
 ## Map for a fifth lesson: empires and mobilization (30 November 2026)
 
-`maps/specs/ww1-empires-mobilization-lab.json` 0.1.0 rebuilds the experimental map made with another AI model (`ff65a32c`). It covers the standards the four lessons only reach through Africa: AP World History Topic 7.3 (KC-6.2.IV.A.i, mobilizing the colonies), California HSS-10.5.4 (how colonial peoples contributed) and 10.5.2 (theaters beyond Europe), New York 10.5a (imperialism), and Virginia WHII.8.c (Gallipoli, as a point and a route). The empires are coloured; the stories include the Central Powers (German askari, the Ottoman mobilization, Germany's turnip winter) as well as the Allies. It has no lesson yet. Sources and open checks: `maps/data/ww1/SOURCES.md`.
+`maps/specs/ww1-empires-mobilization-lab.json` 0.1.0 rebuilds the experimental map made with another AI model (`ff65a32c`). It covers the standards the four lessons only reach through Africa: AP World History Topic 7.3 (KC-6.2.IV.A.i, mobilizing the colonies), California HSS-10.5.4 (how colonial peoples contributed) and 10.5.2 (theaters beyond Europe), New York 10.5a (imperialism), and Virginia WHII.8.c (Gallipoli, as a point and a route). The empires are coloured; the stories include the Central Powers (German askari, the Ottoman mobilization, Germany's turnip winter) as well as the Allies. Lesson: Empires at War: Mobilizing the World, 1914–1918 (`empires-and-mobilization-1914-1918`), draft 0.1.1, 30 Nov, persona-reviewed (`review/empires-lesson-2026-11-30.md`). Sources and open checks: `maps/data/ww1/SOURCES.md`.
 
 ## Not covered yet (would need new data)
 

@@ -1,0 +1,29 @@
+[
+ {
+  "lesson": "empires-and-mobilization-1914-1918",
+  "where": "Standards",
+  "what": "No Texas standard is listed.",
+  "why": "I have to show which TEKS a lesson serves before I use it.",
+  "severity": "slows it down",
+  "suggest": "Add TEKS 113.42(b)(10)(A) on the causes of the war, checked against TEA's own text.",
+  "needsLiveMap": false
+ },
+ {
+  "lesson": "empires-and-mobilization-1914-1918",
+  "where": "Discussion question 3",
+  "what": "It takes the claim that officials used force to recruit Egyptian workers as settled, and the answer page says the source is still being checked.",
+  "why": "If a parent or administrator asks, I need the claim and its evidence to be solid; framed as a question about evidence it is easier to defend.",
+  "severity": "slows it down",
+  "suggest": "Ask students what sources would check the claim.",
+  "needsLiveMap": false
+ },
+ {
+  "lesson": "empires-and-mobilization-1914-1918",
+  "where": "Every pop-up and the resources list",
+  "what": "Each fact names a museum, archive or government source.",
+  "why": "I can point to the source for anything that is questioned.",
+  "severity": "works",
+  "suggest": "Keep it.",
+  "needsLiveMap": false
+ }
+]
