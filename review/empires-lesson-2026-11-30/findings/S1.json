@@ -1,0 +1,29 @@
+[
+ {
+  "lesson": "empires-and-mobilization-1914-1918",
+  "where": "Question 1, step 2",
+  "what": "Click British India, Kamerun, French North and West Africa and Korea from The world view, but the names aren't shown there on my Chromebook.",
+  "why": "I can't find places that have no name on the map.",
+  "severity": "slows it down",
+  "suggest": "Give the bookmark for each place.",
+  "needsLiveMap": true
+ },
+ {
+  "lesson": "empires-and-mobilization-1914-1918",
+  "where": "Question 2 step 3, question 3 step 3, question 6 step 1",
+  "what": "'the circle near the Falkland Islands', 'Measure from Punjab to Neuve-Chapelle' and 'click The Gambia' don't say where on the map to look.",
+  "why": "Small unnamed places are hard to find; I'd give up on the measure.",
+  "severity": "slows it down",
+  "suggest": "Say where to look (the southern tip of South America; the circle in northern France where the line from the Punjab ends; the colony along the Gambia River south-east of Dakar).",
+  "needsLiveMap": true
+ },
+ {
+  "lesson": "empires-and-mobilization-1914-1918",
+  "where": "Before you start",
+  "what": "Explains colony, dominion and mobilization in short sentences.",
+  "why": "I know the words before I need them.",
+  "severity": "works",
+  "suggest": "Keep it.",
+  "needsLiveMap": false
+ }
+]

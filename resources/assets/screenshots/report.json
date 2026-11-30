@@ -3,11 +3,11 @@
  "width": 1200,
  "height": 675,
  "lessons": {
-  "western-front-1914-1918": {
-   "webmapId": "7f2606600450480d87a34d1ac6b26b74",
-   "file": "western-front-1914-1918.jpg",
+  "empires-and-mobilization-1914-1918": {
+   "webmapId": "b05e59619e574d0aa56fc6106daa85fc",
+   "file": "empires-and-mobilization-1914-1918.jpg",
    "state": "ready",
-   "title": "LAB: First World War fighting, Western Front and Africa, 1914 to 1918 v0.10",
+   "title": "LAB: World War I: Empires and mobilization, 1914 to 1918 v0.3",
    "layers": [
     {
      "title": "World Hillshade",
@@ -24,110 +24,22 @@
      "error": null
     },
     {
-     "title": "Countries and colonies, August 1914",
+     "title": "Countries and colonies in 1914",
      "type": "feature",
      "visible": true,
      "loadStatus": "loaded",
      "error": null
     },
     {
-     "title": "Fighting in earlier months",
+     "title": "Routes: soldiers, workers and supplies (simplified)",
      "type": "feature",
      "visible": true,
      "loadStatus": "loaded",
      "error": null
     },
     {
-     "title": "Western Front",
+     "title": "Places in the war",
      "type": "feature",
-     "visible": true,
-     "loadStatus": "loaded",
-     "error": null
-    },
-    {
-     "title": "Fighting this month",
-     "type": "feature",
-     "visible": true,
-     "loadStatus": "loaded",
-     "error": null
-    }
-   ],
-   "consoleErrors": []
-  },
-  "first-world-war-in-africa": {
-   "webmapId": "c3a661fa52a24cd189ebc7d0227815c7",
-   "file": "first-world-war-in-africa.jpg",
-   "state": "ready",
-   "title": "LAB: First World War fronts and fighting by date, Western Front and Africa, 1914 to 1918 v0.2",
-   "layers": [
-    {
-     "title": "World Hillshade",
-     "type": "tile",
-     "visible": true,
-     "loadStatus": "loaded",
-     "error": null
-    },
-    {
-     "title": "Modern Antique (no Labels)",
-     "type": "vector-tile",
-     "visible": true,
-     "loadStatus": "loaded",
-     "error": null
-    },
-    {
-     "title": "Countries and colonies, August 1914",
-     "type": "feature",
-     "visible": true,
-     "loadStatus": "loaded",
-     "error": null
-    },
-    {
-     "title": "Western Front",
-     "type": "feature",
-     "visible": true,
-     "loadStatus": "loaded",
-     "error": null
-    },
-    {
-     "title": "Battles, sieges, raids and captures",
-     "type": "feature",
-     "visible": true,
-     "loadStatus": "loaded",
-     "error": null
-    },
-    {
-     "title": "Risings against colonial rule",
-     "type": "feature",
-     "visible": true,
-     "loadStatus": "loaded",
-     "error": null
-    }
-   ],
-   "consoleErrors": []
-  },
-  "somme-1916-trench-map": {
-   "webmapId": "2808d5c634f040d0b1336a2e9ce63c4d",
-   "file": "somme-1916-trench-map.jpg",
-   "state": "ready",
-   "title": "Somme Battlefield map",
-   "layers": [
-    {
-     "title": "World Hillshade",
-     "type": "tile",
-     "visible": true,
-     "loadStatus": "loaded",
-     "error": null
-    },
-    {
-     "title": "World Topographic Map",
-     "type": "vector-tile",
-     "visible": true,
-     "loadStatus": "loaded",
-     "error": null
-    },
-    {
-     "title": "somme_101723165_highres_auto_lambert93",
-     "type": "imagery-tile",
      "visible": true,
      "loadStatus": "loaded",
      "error": null

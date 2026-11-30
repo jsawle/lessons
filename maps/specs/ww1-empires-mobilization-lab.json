@@ -1,7 +1,7 @@
 {
  "format": "Map spec 1.0",
  "id": "ww1-empires-mobilization-lab",
- "version": "0.3.0",
+ "version": "0.4.0",
  "why": "LAB map. Rebuilds the experimental map 'World War I: Empires, fronts and mobilization, 1914-1918' (GIS-4-Schools item ff65a32c, made with another AI model) through the pipeline: the empires are coloured, the 1914 names are corrected, every story is re-checked against a named source, and stories from the West Indies, West Africa, the Horn of Africa, Egypt, China, Canada, the United States and the Central Powers are added. For AP World History Topic 7.3 (KC-6.2.IV.A.i) and California HSS-10.5.4. Not for MapMaker until the open checks in maps/data/ww1/SOURCES.md and a persona review are done.",
  "test": {
   "sdk": "5.2"
@@ -113,9 +113,9 @@
   "folder": "Map builds"
  },
  "item": {
-  "title": "LAB: World War I: Empires and mobilization, 1914 to 1918 v0.3",
+  "title": "LAB: World War I: Empires and mobilization, 1914 to 1918 v0.4",
   "snippet": "Test map: how the First World War spread beyond Europe, and how empires drew soldiers, workers and supplies into it from Asia, Africa, the Pacific and the Americas. Draft.",
-  "description": "<p><b>Test map.</b> Mobilization means gathering soldiers, workers and supplies for war. The world in 1914, coloured by the empire that ruled each place, with 29 places and 16 routes that show how the First World War spread and how empires drew people and supplies into it.</p><p><b>Colours</b> show who ruled each place in 1914, in the colours old atlases used: the British Empire pink, the French blue, the German brown, the Russian green, the Ottoman yellow, Austria-Hungary orange and the Japanese purple; grey for other empires and their colonies (Italian, Belgian, Dutch, Portuguese, Spanish, Danish and U.S.); no colour for independent countries. Click a place to see its 1914 name and who ruled it. The names of large places show at the region bookmarks, and smaller ones when you zoom in, so the colours never have to be told apart on their own.</p><p><b>Places</b>: squares are countries joining the war, circles are fighting, diamonds are people and places supporting the war. <b>Routes</b>: solid lines are soldiers, dashed lines workers, dash-dot lines supplies, each with an arrow at the end. Routes are simplified: they join named places and are not ships' tracks.</p><p><b>Questions students could explore:</b> Which empires drew the most people into the war, and from where? Why did a war that began in the Balkans reach Samoa, Qingdao and the Falkland Islands within months? What different kinds of work did people from the colonies do? Almost all the long routes on this map are Allied ones: what might explain that, and what would you want to find out about the Central Powers' side?</p><p><b>Limits:</b> the 1914 borders are a simplified snapshot from two atlases of 1914, not the fronts of the war. Points stand for wider places (Lahore for the Punjab, Dakar for French West Africa); each pop-up says what its point stands for. The map shows examples, not every contribution: Senegal, India and Canada each sent far more people than one line can show, and it has no stories yet for Russia, Italy or South Africa.</p><p><b>Sources:</b> each place and route names its own sources: Imperial War Museums, National Army Museum, Commonwealth War Graves Commission, The National Archives (UK), National Archives (US), American Battle Monuments Commission, NZHistory, Australian Department of Veterans' Affairs, Parks Canada, Chemins de mémoire, Deutsches Historisches Museum, 1914-1918-online and others. 1914 borders: University of Minnesota, Historical National Boundaries (CC BY 3.0 US), used as published, with names corrected for this map where the source uses a later or wrong name.</p><p><i>Map version 0.3.0 (30 November 2026; 0.2.0: traditional atlas colours; 0.3.0: after a persona review, names shown at the region views, colours that differ in lightness, plain words in pop-ups), lab draft. Replaces the experimental map made with another AI model.</i></p>",
+  "description": "<p><b>Test map.</b> Mobilization means gathering soldiers, workers and supplies for war. The world in 1914, coloured by the empire that ruled each place, with 35 places and 19 routes that show how the First World War spread and how empires drew people and supplies into it.</p><p><b>Colours</b> show who ruled each place in 1914, in the colours old atlases used: the British Empire pink, the French blue, the German brown, the Russian green, the Ottoman yellow, Austria-Hungary orange and the Japanese purple; grey for other empires and their colonies (Italian, Belgian, Dutch, Portuguese, Spanish, Danish and U.S.); no colour for independent countries. Click a place to see its 1914 name and who ruled it. The names of large places show at the region bookmarks, and smaller ones when you zoom in, so the colours never have to be told apart on their own.</p><p><b>Places</b>: squares are countries joining the war, circles are fighting, diamonds are people and places supporting the war. <b>Routes</b>: solid lines are soldiers, dashed lines workers, dash-dot lines supplies, each with an arrow at the end. Routes are simplified: they join named places and are not ships' tracks.</p><p><b>Questions students could explore:</b> Which empires drew the most people into the war, and from where? Why did a war that began in the Balkans reach Samoa, Qingdao, the Falkland Islands and German South West Africa within months? What different kinds of work did people from the colonies do? Almost all the long routes on this map are Allied ones: what might explain that, and what would you want to find out about the Central Powers' side?</p><p><b>Limits:</b> the 1914 borders are a simplified snapshot from two atlases of 1914, not the fronts of the war. Points stand for wider places (Lahore for the Punjab, Dakar for French West Africa); each pop-up says what its point stands for. The map shows examples, not every contribution: Senegal, India and Canada each sent far more people than one line can show, and Russia, the largest army of the war, has only three stories.</p><p><b>Sources:</b> each place and route names its own sources: Imperial War Museums, National Army Museum, Commonwealth War Graves Commission, The National Archives (UK), National Archives (US), American Battle Monuments Commission, US Naval History and Heritage Command, National WWI Museum and Memorial, NZHistory, Australian Department of Veterans' Affairs, Parks Canada, Chemins de mémoire, Deutsches Historisches Museum, 1914-1918-online and others. 1914 borders: University of Minnesota, Historical National Boundaries (CC BY 3.0 US), used as published, with names corrected for this map where the source uses a later or wrong name.</p><p><i>Map version 0.4.0 (30 November 2026; 0.2.0: traditional atlas colours; 0.3.0: after a persona review, names shown at the region views, colours that differ in lightness, plain words in pop-ups; 0.4.0: data 0.2.0, with stories for South Africa, Russia and Italy and stronger sources for the Egyptian Labour Corps and the first American convoy), lab draft. Replaces the experimental map made with another AI model.</i></p>",
   "tags": [
    "First World War",
    "World War I",
@@ -126,15 +126,16 @@
    "AP World History",
    "lab"
   ],
-  "credits": "Places and routes: Imperial War Museums; National Army Museum; Commonwealth War Graves Commission; The National Archives (UK); National Archives (US); American Battle Monuments Commission; NZHistory; Australian Department of Veterans' Affairs; Parks Canada; Chemins de mémoire; Deutsches Historisches Museum; 1914-1918-online; others named in each record. Positions: Natural Earth; GeoNames (CC BY 4.0); CWGC. 1914 borders: Jeffrey Kropelnicki, Grace Johnson, Len Kne and Mark Lindberg (2022), Historical National Boundaries, University of Minnesota (CC BY 3.0 US). Esri.",
+  "credits": "Places and routes: Imperial War Museums; National Army Museum; Commonwealth War Graves Commission; The National Archives (UK); National Archives (US); American Battle Monuments Commission; US Naval History and Heritage Command; National WWI Museum and Memorial; NZHistory; Australian Department of Veterans' Affairs; Parks Canada; Chemins de mémoire; Deutsches Historisches Museum; 1914-1918-online; others named in each record. Positions: Natural Earth; GeoNames (CC BY 4.0); CWGC. 1914 borders: Jeffrey Kropelnicki, Grace Johnson, Len Kne and Mark Lindberg (2022), Historical National Boundaries, University of Minnesota (CC BY 3.0 US). Esri.",
   "license": "Facts from the sources named in each record; summaries, routes and 1914 names written for this map. 1914 borders: University of Minnesota, CC BY 3.0 US, used from the University's own service. Positions: Natural Earth (public domain), GeoNames (CC BY 4.0)."
  },
  "layers": [
   {
    "title": "Places in the war",
    "source": {
-    "itemId": "da4a22f29a4b408fb5f371c98a6a1e26",
-    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_mobilization_places_v0_1_0/FeatureServer/0"
+    "itemId": "PENDING",
+    "url": "PENDING",
+    "pending": "maps/data/ww1/ww1-mobilization-places.data.json"
    },
    "visible": true,
    "symbol": {
@@ -258,8 +259,8 @@
       "size": 1.5
      },
      "minScale": 60000000,
-     "where": "PlaceId NOT IN ('P10','P19','P20')",
-     "why": "Names show when zoomed to a region; at the whole-world view 29 names would cover the map. Gallipoli, Réunion and London are labelled on the left, so their names don't land next to their neighbours (Constantinople, Mauritius, Neuve-Chapelle)."
+     "where": "PlaceId NOT IN ('P10','P19','P20','P32')",
+     "why": "Names show when zoomed to a region; at the whole-world view 35 names would cover the map. Gallipoli, Réunion and London are labelled on the left, so their names don't land next to their neighbours (Constantinople, Mauritius, Neuve-Chapelle), and the SS Mendi below its point, between London and Neuve-Chapelle."
     },
     {
      "expression": "$feature.Label",
@@ -275,6 +276,21 @@
      },
      "minScale": 60000000,
      "where": "PlaceId IN ('P10','P19','P20')"
+    },
+    {
+     "expression": "$feature.Label",
+     "placement": "below",
+     "color": "#1A1A1A",
+     "font": {
+      "size": 9,
+      "weight": "bold"
+     },
+     "halo": {
+      "color": "#FFFFFFE6",
+      "size": 1.5
+     },
+     "minScale": 60000000,
+     "where": "PlaceId IN ('P32')"
     }
    ],
    "visibleRange": {
@@ -285,8 +301,9 @@
   {
    "title": "Routes: soldiers, workers and supplies (simplified)",
    "source": {
-    "itemId": "68c02e7a4fec4bb5b085c49712236ed5",
-    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_mobilization_routes_v0_1_0/FeatureServer/0"
+    "itemId": "PENDING",
+    "url": "PENDING",
+    "pending": "maps/data/ww1/ww1-mobilization-routes.data.json"
    },
    "visible": true,
    "symbol": {
@@ -933,6 +950,97 @@
    "expect": {
     "drawnAtScale": [
      "Countries and colonies in 1914"
+    ]
+   }
+  },
+  {
+   "name": "south-africa",
+   "question": "Africa: South Africa's stories",
+   "do": {
+    "bookmark": "Africa and the Indian Ocean"
+   },
+   "expect": {
+    "namesHave": {
+     "Places in the war": [
+      "South Africa invades German South West Africa",
+      "The South African Native Labour Corps"
+     ],
+     "Routes: soldiers, workers and supplies (simplified)": [
+      "South African troops to Lüderitz",
+      "The SS Mendi's last voyage"
+     ]
+    }
+   }
+  },
+  {
+   "name": "mendi-popup",
+   "question": "Open the SS Mendi",
+   "do": {
+    "bookmark": "Europe and the Mediterranean",
+    "open": {
+     "layer": "Places in the war",
+     "where": "PlaceId='P32'"
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "The sinking of the SS Mendi",
+     "21 February 1917",
+     "Hollybrook Memorial",
+     "Commonwealth War Graves Commission"
+    ]
+   }
+  },
+  {
+   "name": "russia-italy",
+   "question": "Europe: Russia and Italy join the war",
+   "do": {
+    "bookmark": "Europe and the Mediterranean"
+   },
+   "expect": {
+    "namesHave": {
+     "Places in the war": [
+      "Russia mobilizes",
+      "Italy joins the Allies"
+     ],
+     "Routes: soldiers, workers and supplies (simplified)": [
+      "Workers from Turkestan to European Russia"
+     ]
+    }
+   }
+  },
+  {
+   "name": "turkestan-popup",
+   "question": "Open the 1916 revolt in Central Asia",
+   "do": {
+    "bookmark": "The Middle East and India",
+    "open": {
+     "layer": "Places in the war",
+     "where": "PlaceId='P34'"
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "Revolt against labour conscription in Central Asia",
+     "Jizzakh",
+     "Alexander Morrison"
+    ]
+   }
+  },
+  {
+   "name": "convoy-popup",
+   "question": "Open the first American convoy",
+   "do": {
+    "bookmark": "The Americas and the Atlantic",
+    "open": {
+     "layer": "Places in the war",
+     "where": "PlaceId='P28'"
+    }
+   },
+   "expect": {
+    "popupHas": [
+     "14,000 soldiers and Marines",
+     "Naval History and Heritage Command"
     ]
    }
   }

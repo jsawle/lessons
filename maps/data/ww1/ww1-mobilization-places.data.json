@@ -1,10 +1,10 @@
 {
  "format": "Data publish 1.0",
  "id": "ww1-mobilization-places",
- "version": "0.1.0",
- "file": "maps/data/build/ww1/ww1-mobilization-places-v0_1_0.geojson",
- "expectFeatures": 29,
- "note": "LAB layer. Built by maps/data/ww1/mobilization.py (1.0) from mobilization.json. Replaces the places embedded in the experimental map ff65a32c (made with another AI model), with every fact re-checked against a named source and new stories added (30 November 2026).",
+ "version": "0.2.0",
+ "file": "maps/data/build/ww1/ww1-mobilization-places-v0_2_0.geojson",
+ "expectFeatures": 35,
+ "note": "LAB layer. Built by maps/data/ww1/mobilization.py (1.0) from mobilization.json. Replaces the places embedded in the experimental map ff65a32c (made with another AI model), with every fact re-checked against a named source and new stories added (30 November 2026). 0.2.0 (30 November 2026): three source checks closed (Egyptian Labour Corps, first American convoy) and six places added for South Africa, Russia and Italy.",
  "checks": [
   {
    "name": "The Sarajevo assassination is a way into the war, in Austria-Hungary in 1914",
@@ -44,12 +44,80 @@
     "Kind": "Fighting",
     "Today": "Zambia (Mbala)"
    }
+  },
+  {
+   "name": "The Egyptian Labour Corps rests on the IJMES article, read in full",
+   "where": {
+    "PlaceId": "P26"
+   },
+   "expect": {
+    "Source1": "Kyle J. Anderson, The Egyptian Labor Corps: Workers, Peasants, and the State in World War I, International Journal of Middle East Studies (Cambridge University Press), 2017",
+    "Source2": null
+   }
+  },
+  {
+   "name": "The first American convoy sailed from New York, on the US Navy's account",
+   "where": {
+    "PlaceId": "P28"
+   },
+   "expect": {
+    "Label": "New York",
+    "Source1": "Naval History and Heritage Command (US Navy), H-Gram 008: First U.S. troop convoy to Europe"
+   }
+  },
+  {
+   "name": "South Africa's campaign in German South West Africa",
+   "where": {
+    "PlaceId": "P30"
+   },
+   "expect": {
+    "Kind": "Fighting",
+    "Today": "Namibia",
+    "WhenText": "September 1914 to July 1915"
+   }
+  },
+  {
+   "name": "The SS Mendi sank on 21 February 1917",
+   "where": {
+    "PlaceId": "P32"
+   },
+   "expect": {
+    "WhenText": "21 February 1917"
+   }
+  },
+  {
+   "name": "Russia joins the war",
+   "where": {
+    "PlaceId": "P33"
+   },
+   "expect": {
+    "Kind": "Joining the war",
+    "Empires": "Russian Empire"
+   }
+  },
+  {
+   "name": "The 1916 revolt in Central Asia is at Jizzakh, today Uzbekistan",
+   "where": {
+    "PlaceId": "P34"
+   },
+   "expect": {
+    "Today": "Uzbekistan"
+   }
+  },
+  {
+   "name": "Italy declared war on 23 May 1915",
+   "where": {
+    "PlaceId": "P35"
+   },
+   "expect": {
+    "WhenText": "23 May 1915"
+   }
   }
  ],
  "item": {
-  "title": "LAB: First World War empires and mobilization, places (data for lessons) v0.1",
-  "snippet": "Test layer: 29 places that show how the First World War spread and how empires drew people and supplies into it, from Sarajevo to Samoa. Draft.",
-  "description": "<p><b>Test layer.</b> 29 places in the First World War, each with a short summary and its sources: how countries joined the war (Sarajevo, Vienna, Tokyo, Constantinople, Washington), fighting outside Europe and by soldiers from the empires (Samoa, Qingdao, Tanga, the Falklands, Gallipoli, Neuve-Chapelle, Baghdad, Abercorn), and how people and supplies were drawn in (India, East Africa, Mauritius, the Seychelles, Martinique, Réunion, the Chinese Labour Corps, West African and Somali tirailleurs, the British West Indies Regiment, the Egyptian Labour Corps, Canada, the United States, the Cook Islands, and the home fronts in London and Berlin).</p><p><b>Positions</b> are town or harbour centres that stand for a wider place; each record says what its point stands for.</p><p><b>Sources:</b> named in each record. Summaries are written for this layer.</p><p><i>Data version 0.1 (30 November 2026), lab draft.</i></p>",
+  "title": "LAB: First World War empires and mobilization, places (data for lessons) v0.2",
+  "snippet": "Test layer: 35 places that show how the First World War spread and how empires drew people and supplies into it, from Sarajevo to Samoa. Draft.",
+  "description": "<p><b>Test layer.</b> 35 places in the First World War, each with a short summary and its sources: how countries joined the war (Sarajevo, Vienna, St Petersburg, Tokyo, Constantinople, Rome, Washington), fighting outside Europe and by soldiers from the empires (Samoa, Qingdao, Tanga, the Falklands, Gallipoli, Neuve-Chapelle, Baghdad, Abercorn, Lüderitz in German South West Africa, and the 1916 revolt in Central Asia), and how people and supplies were drawn in (India, East Africa, Mauritius, the Seychelles, Martinique, Réunion, the Chinese Labour Corps, West African and Somali tirailleurs, the British West Indies Regiment, the Egyptian Labour Corps, the South African Native Labour Corps and the SS Mendi, Canada, the United States, the Cook Islands, and the home fronts in London and Berlin).</p><p><b>Positions</b> are town or harbour centres that stand for a wider place; each record says what its point stands for.</p><p><b>Sources:</b> named in each record. Summaries are written for this layer.</p><p><i>Data version 0.2.0 (30 November 2026; 0.2.0: stronger sources for the Egyptian Labour Corps and the first American convoy, and places for South Africa, Russia and Italy), lab draft.</i></p>",
   "tags": [
    "First World War",
    "World War I",
@@ -59,8 +127,8 @@
    "world history",
    "lab"
   ],
-  "credits": "Facts: Imperial War Museums; National Army Museum; Commonwealth War Graves Commission; The National Archives (UK); National Archives (US) DocsTeach; American Battle Monuments Commission; NZHistory; Australian Department of Veterans' Affairs; Parks Canada; Chemins de mémoire (French Ministry of the Armed Forces); Deutsches Historisches Museum; 1914-1918-online; others named in each record. Positions: Natural Earth; GeoNames (CC BY 4.0); CWGC.",
-  "license": "Facts from the sources named in each record; the summaries are original text. Positions: Natural Earth (public domain); one GeoNames point (CC BY 4.0, credit GeoNames); one CWGC cemetery position."
+  "credits": "Facts: Imperial War Museums; National Army Museum; Commonwealth War Graves Commission; The National Archives (UK); National Archives (US) DocsTeach; American Battle Monuments Commission; NZHistory; US Naval History and Heritage Command; National WWI Museum and Memorial; Australian Department of Veterans' Affairs; Parks Canada; Chemins de mémoire (French Ministry of the Armed Forces); Deutsches Historisches Museum; 1914-1918-online; Alexander Morrison (Oxford University Research Archive); others named in each record. Positions: Natural Earth; GeoNames (CC BY 4.0); CWGC.",
+  "license": "Facts from the sources named in each record; the summaries are original text. Positions: Natural Earth (public domain); one GeoNames point (CC BY 4.0, credit GeoNames); one CWGC cemetery position; one point placed by hand from a CWGC description (the SS Mendi)."
  },
  "publish": {
   "org": "HNLEA4GfnbCFQZGa",

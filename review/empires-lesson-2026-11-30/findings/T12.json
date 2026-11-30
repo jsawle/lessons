@@ -1,0 +1,29 @@
+[
+ {
+  "lesson": "empires-and-mobilization-1914-1918",
+  "where": "Student sheet, Before you start",
+  "what": "Lists the United States among the Allies 'later'.",
+  "why": "The US joined in 1917 as an associated power; my students will see the dates matter for question 2.",
+  "severity": "minor",
+  "suggest": "Give the year each joined.",
+  "needsLiveMap": false
+ },
+ {
+  "lesson": "empires-and-mobilization-1914-1918",
+  "where": "Question 2 and the answer page",
+  "what": "Puts declarations and the first fights far from Europe on one timeline from the pop-ups.",
+  "why": "That is the 'how did it become a world war' argument AP 7.3 asks for, built from evidence.",
+  "severity": "works",
+  "suggest": "Keep it.",
+  "needsLiveMap": false
+ },
+ {
+  "lesson": "empires-and-mobilization-1914-1918",
+  "where": "Question 6",
+  "what": "Students question a corrected name, a simplified line and the map's selection.",
+  "why": "Sourcing and limits of evidence, the C3 His.10 skill, done with the map itself.",
+  "severity": "works",
+  "suggest": "Keep it.",
+  "needsLiveMap": false
+ }
+]

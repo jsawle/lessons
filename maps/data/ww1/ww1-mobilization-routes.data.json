@@ -1,10 +1,10 @@
 {
  "format": "Data publish 1.0",
  "id": "ww1-mobilization-routes",
- "version": "0.1.0",
- "file": "maps/data/build/ww1/ww1-mobilization-routes-v0_1_0.geojson",
- "expectFeatures": 16,
- "note": "LAB layer. Built by maps/data/ww1/mobilization.py (1.0) from mobilization.json. Routes are simplified lines through named places; each record's RouteNote says which stops are documented.",
+ "version": "0.2.0",
+ "file": "maps/data/build/ww1/ww1-mobilization-routes-v0_2_0.geojson",
+ "expectFeatures": 19,
+ "note": "LAB layer. Built by maps/data/ww1/mobilization.py (1.0) from mobilization.json. Routes are simplified lines through named places; each record's RouteNote says which stops are documented. 0.2.0 (30 November 2026): stronger sources for the Egyptian workers' and first American routes, and three routes added for South Africa and Russia.",
  "checks": [
   {
    "name": "The first convoy reached Alexandria on 3 December",
@@ -34,12 +34,49 @@
    "expect": {
     "What": "Supplies"
    }
+  },
+  {
+   "name": "The first American convoy route starts in New York",
+   "where": {
+    "RouteId": "R16"
+   },
+   "expect": {
+    "FromPlace": "New York",
+    "ToPlace": "Saint-Nazaire"
+   }
+  },
+  {
+   "name": "The Egyptian workers' route rests on the IJMES article and an IWM film",
+   "where": {
+    "RouteId": "R14"
+   },
+   "expect": {
+    "Source2": "Imperial War Museums film archive, An Egyptian Labour Contingent (War Office Cinema Committee, 1917)"
+   }
+  },
+  {
+   "name": "The Mendi's route is a workers' route",
+   "where": {
+    "RouteId": "R18"
+   },
+   "expect": {
+    "What": "Workers"
+   }
+  },
+  {
+   "name": "The Turkestan route ends behind the front at Orsha",
+   "where": {
+    "RouteId": "R19"
+   },
+   "expect": {
+    "ToPlace": "Behind the front (Orsha)"
+   }
   }
  ],
  "item": {
-  "title": "LAB: First World War empires and mobilization, routes (data for lessons) v0.1",
-  "snippet": "Test layer: 16 simplified routes that soldiers, workers and supplies took to the First World War, from the Pacific, Asia, Africa and the Americas. Draft.",
-  "description": "<p><b>Test layer.</b> 16 routes that soldiers, workers and supplies took in the First World War: the New Zealand and Australian convoys to Egypt and Gallipoli, Indian soldiers to France and Mesopotamia, Mauritian and Seychellois workers, rum and sugar from Martinique, Cook Islanders to Egypt, Somali and West African tirailleurs to France, the Chinese Labour Corps across Canada, the British West Indies Regiment, the Egyptian Labour Corps, Canada's first contingent and the first American troop ships.</p><p><b>Lines are simplified.</b> They join named places and are not ships' tracks or measures of how many people travelled. Each record's route note says which stops are documented.</p><p><b>Sources:</b> named in each record. Summaries are written for this layer.</p><p><i>Data version 0.1 (30 November 2026), lab draft.</i></p>",
+  "title": "LAB: First World War empires and mobilization, routes (data for lessons) v0.2",
+  "snippet": "Test layer: 19 simplified routes that soldiers, workers and supplies took to the First World War, from the Pacific, Asia, Africa and the Americas. Draft.",
+  "description": "<p><b>Test layer.</b> 19 routes that soldiers, workers and supplies took in the First World War: the New Zealand and Australian convoys to Egypt and Gallipoli, Indian soldiers to France and Mesopotamia, Mauritian and Seychellois workers, rum and sugar from Martinique, Cook Islanders to Egypt, Somali and West African tirailleurs to France, the Chinese Labour Corps across Canada, the British West Indies Regiment, the Egyptian Labour Corps, Canada's first contingent, the first American troop ships, South African troops to Lüderitz, the SS Mendi's last voyage, and workers from Turkestan sent behind the Russian front.</p><p><b>Lines are simplified.</b> They join named places and are not ships' tracks or measures of how many people travelled. Each record's route note says which stops are documented.</p><p><b>Sources:</b> named in each record. Summaries are written for this layer.</p><p><i>Data version 0.2.0 (30 November 2026; 0.2.0: stronger sources for two routes, and routes for South Africa and Russia), lab draft.</i></p>",
   "tags": [
    "First World War",
    "World War I",
@@ -49,7 +86,7 @@
    "world history",
    "lab"
   ],
-  "credits": "Facts: Imperial War Museums; National Army Museum; Commonwealth War Graves Commission; The National Archives (UK); National Archives (US) DocsTeach; American Battle Monuments Commission; NZHistory; Australian Department of Veterans' Affairs; Parks Canada; Chemins de mémoire (French Ministry of the Armed Forces); Deutsches Historisches Museum; 1914-1918-online; others named in each record.",
+  "credits": "Facts: Imperial War Museums; National Army Museum; Commonwealth War Graves Commission; The National Archives (UK); National Archives (US) DocsTeach; American Battle Monuments Commission; US Naval History and Heritage Command; NZHistory; Australian Department of Veterans' Affairs; Parks Canada; Chemins de mémoire (French Ministry of the Armed Forces); Deutsches Historisches Museum; 1914-1918-online; others named in each record.",
   "license": "Facts from the sources named in each record; the summaries and the simplified lines are original."
  },
  "publish": {

@@ -2,7 +2,7 @@
  "tool": "Map test 1.3",
  "timeZone": "America/Chicago",
  "sdk": "ArcGIS Maps SDK for JavaScript 5.2",
- "webmapFingerprint": "7314751cc880ca586d3d2365dc739d5baa180305",
+ "webmapFingerprint": "7d67052fa772c2b060143a44ce1ec9fa45016020",
  "results": [
   {
    "name": "world",
@@ -10,7 +10,7 @@
    "pass": true,
    "failures": [],
    "popup": null,
-   "legend": "Places in the war\n\tJoining the war\n\n\tFighting\n\n\tSupporting the war: soldiers, workers, supplies, home fronts\nRoutes: soldiers, workers and supplies (simplified)\n\tSoldiers\n\n\tWorkers\n\n\tSupplies\nCountries and colonies in 1914\nRuled by in 1914\n\tBritish Empire\n\n\tFrench Empire\n\n\tGerman Empire\n\n\tRussian Empire\n\n\tOttoman Empire\n\n\tAustria-Hungary\n\n\tJapanese Empire\n\n\tOther empires and their colonies\n\n\tIndependent countries, or not ruled by any country"
+   "legend": "Places in the war\n\tJoining the war\n\n\tFighting\n\n\tSupporting the war: soldiers, workers, supplies, home fronts\nRoutes: soldiers, workers and supplies (simplified)\n\tSoldiers\n\n\tWorkers\n\n\tSupplies\nCountries and colonies in 1914\nWho ruled it in 1914\n\tBritish Empire\n\n\tFrench Empire\n\n\tGerman Empire\n\n\tRussian Empire\n\n\tOttoman Empire\n\n\tAustria-Hungary\n\n\tJapanese Empire\n\n\tOther empires and their colonies\n\n\tIndependent countries, or not ruled by any country"
   },
   {
    "name": "europe",
@@ -41,7 +41,7 @@
    "question": "Open the Chinese Labour Corps at Weihaiwei",
    "pass": true,
    "failures": [],
-   "popup": "Recruiting the Chinese Labour Corps\n\nSupporting the war: From October 1916\n\nBritain recruited Chinese workers at Weihaiwei from October 1916 to work behind the Western Front. By the end of 1918 about 95,500 worked for the British, building ports, unloading ships and moving stores. France had signed its own contract for 50,000 Chinese workers in 1916.\n\nEmpires involved: British Empire and French Empire\n\nIn 1914: Weihaiwei, British-leased territory in China. Today: China (Weihai).\n\nThe point marks Weihaiwei, the British recruiting depot.\n\nSource: The National Archives (UK) blog, Chinese Labour Corps on the Western Front",
+   "popup": "Recruiting the Chinese Labour Corps\n\nSupporting the war: From October 1916\n\nBritain recruited Chinese workers at Weihaiwei from October 1916 to work behind the Western Front. By the end of 1918 about 95,500 worked for the British, building ports, unloading ships and moving stores. France had signed its own contract for 50,000 Chinese workers in 1916.\n\nEmpires involved: British Empire and French Empire\n\nIn 1914: Weihaiwei, British-leased territory in China. Today: China (Weihai).\n\nWhere the point is: Weihaiwei, the British recruiting depot.\n\nSource: The National Archives (UK) blog, Chinese Labour Corps on the Western Front",
    "legend": null
   },
   {
@@ -65,7 +65,7 @@
    "question": "Open Russia",
    "pass": true,
    "failures": [],
-   "popup": "Russian Empire\n\nIn 1914: Independent country, at the centre of the Russian Empire.\n\nThe source layer calls this “Russian Federation”, but that name dates from after 1991.\n\nBorders simplified, from the University of Minnesota's Historical National Boundaries (1914), which draws on two atlases of 1914.",
+   "popup": "Russian Empire\n\nIn 1914: The country at the centre of the Russian Empire.\n\nThe source layer calls this “Russian Federation”, but that name dates from after 1991.\n\nBorders simplified, from the University of Minnesota's Historical National Boundaries (1914), which draws on two atlases of 1914.",
    "legend": null
   },
   {
@@ -73,7 +73,7 @@
    "question": "Open the Ottoman Empire at Baghdad",
    "pass": true,
    "failures": [],
-   "popup": "Ottoman Empire\n\nIn 1914: Independent country; its lands stretched from Constantinople to Mesopotamia, Syria, Palestine and the Red Sea coast.\n\nThe source layer calls this “Turkey”, but in 1914 this was the Ottoman Empire.\n\nBorders simplified, from the University of Minnesota's Historical National Boundaries (1914), which draws on two atlases of 1914.",
+   "popup": "Ottoman Empire\n\nIn 1914: The Ottoman Empire: its lands stretched from Constantinople to Mesopotamia, Syria, Palestine and the Red Sea coast.\n\nThe source layer calls this “Turkey”, but in 1914 this was the Ottoman Empire.\n\nBorders simplified, from the University of Minnesota's Historical National Boundaries (1914), which draws on two atlases of 1914.",
    "legend": null
   },
   {
@@ -81,7 +81,7 @@
    "question": "Open Tanga",
    "pass": true,
    "failures": [],
-   "popup": "Battle of Tanga\n\nFighting: November 1914\n\nIndian Army troops landed to capture the port of Tanga, but German colonial forces, mostly African askari soldiers, defeated them. The German commander, Paul von Lettow-Vorbeck, went on to fight in East Africa for the rest of the war.\n\nEmpires involved: British Empire (Indian Army) against the German Empire (askari)\n\nIn 1914: Tanga, German East Africa. Today: Tanzania.\n\nThe point marks The port of Tanga, not the battlefield.\n\nSource: Imperial War Museums, India and the First World War; also National Army Museum, East Africa campaign",
+   "popup": "Battle of Tanga\n\nFighting: November 1914\n\nIndian Army troops landed to capture the port of Tanga, but German colonial forces, mostly African askari soldiers, defeated them. The German commander, Paul von Lettow-Vorbeck, went on to fight in East Africa for the rest of the war.\n\nEmpires involved: British Empire (Indian Army) against the German Empire (askari)\n\nIn 1914: Tanga, German East Africa. Today: Tanzania.\n\nWhere the point is: The port of Tanga, not the battlefield.\n\nSource: Imperial War Museums, India and the First World War; also National Army Museum, East Africa campaign",
    "legend": null
   },
   {
@@ -106,6 +106,54 @@
    "pass": true,
    "failures": [],
    "popup": null,
+   "legend": null
+  },
+  {
+   "name": "africa-names",
+   "question": "Africa: empire names show at the region view",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": null
+  },
+  {
+   "name": "south-africa",
+   "question": "Africa: South Africa's stories",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": null
+  },
+  {
+   "name": "mendi-popup",
+   "question": "Open the SS Mendi",
+   "pass": true,
+   "failures": [],
+   "popup": "The sinking of the SS Mendi\n\nSupporting the war: 21 February 1917\n\nThe troopship Mendi, carrying over 800 men of the South African Native Labour Corps to France, sank in fog after another ship hit it. More than 600 men of the Corps died. Most have no known grave and are named on the Hollybrook Memorial in Southampton.\n\nEmpires involved: British Empire (South Africa)\n\nIn 1914: English Channel, off the Isle of Wight. Today: United Kingdom (sea).\n\nWhere the point is: Approximate: about 11 nautical miles south of the southern tip of the Isle of Wight.\n\nSource: Commonwealth War Graves Commission, 'Let us die like brothers': remembering the Mendi; also The National Archives (UK) blog, The sinking of SS Mendi: an avoidable tragedy",
+   "legend": null
+  },
+  {
+   "name": "russia-italy",
+   "question": "Europe: Russia and Italy join the war",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": null
+  },
+  {
+   "name": "turkestan-popup",
+   "question": "Open the 1916 revolt in Central Asia",
+   "pass": true,
+   "failures": [],
+   "popup": "Revolt against labour conscription in Central Asia\n\nFighting: July 1916 to 1917\n\nIn June 1916 the Tsar ordered men from Central Asia, until then free of military service, to be drafted to work behind the front. Revolts broke out across the region, among the largest at Jizzakh in July. They were crushed: in Semirechye more than 100,000 Kazakhs and Kyrgyz died, and many fled to China.\n\nEmpires involved: Russian Empire\n\nIn 1914: Jizzakh, Samarkand province, Turkestan (Russian Empire). Today: Uzbekistan.\n\nWhere the point is: Jizzakh, one of the largest uprisings; the revolts spread across Russian Central Asia.\n\nSource: Alexander Morrison, Russian Turkestan and the First World War (Oxford University Research Archive); also Tatiana Kotyukova (introduction), The 1916 uprising in Turkestan: a collection of primary sources",
+   "legend": null
+  },
+  {
+   "name": "convoy-popup",
+   "question": "Open the first American convoy",
+   "pass": true,
+   "failures": [],
+   "popup": "The American Expeditionary Forces sail\n\nSupporting the war: From 14 June 1917\n\nThe first convoy, about 14,000 soldiers and Marines, sailed from New York on 14 June 1917 and began arriving at Saint-Nazaire in France on 26 June. By November 1918 more than two million American soldiers had been shipped to Europe.\n\nEmpires involved: United States\n\nIn 1914: New York harbor, United States. Today: United States.\n\nWhere the point is: New York harbor, where the first convoy sailed from.\n\nSource: Naval History and Heritage Command (US Navy), H-Gram 008: First U.S. troop convoy to Europe; also 1914-1918-online, Warfare 1917-1918 (USA)",
    "legend": null
   }
  ]
