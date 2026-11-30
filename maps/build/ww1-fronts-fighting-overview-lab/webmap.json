@@ -466,8 +466,8 @@
   {
    "id": "lyr1603f2b72aa",
    "title": "Battles, sieges, raids and captures",
-   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_4_0/FeatureServer/0",
-   "itemId": "fb2cd72ce28e44b0ab69c773b0149c10",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_5_0/FeatureServer/0",
+   "itemId": "aac6d8256496454fb1e3fd7503f61882",
    "layerType": "ArcGISFeatureLayer",
    "visibility": true,
    "opacity": 1,
@@ -678,8 +678,8 @@
   {
    "id": "lyre56c9be52af",
    "title": "Risings against colonial rule",
-   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_4_0/FeatureServer/0",
-   "itemId": "fb2cd72ce28e44b0ab69c773b0149c10",
+   "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_battles_v0_5_0/FeatureServer/0",
+   "itemId": "aac6d8256496454fb1e3fd7503f61882",
    "layerType": "ArcGISFeatureLayer",
    "visibility": true,
    "opacity": 1,
