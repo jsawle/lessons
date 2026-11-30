@@ -614,7 +614,7 @@
      "labelingInfo": [
       {
        "labelExpressionInfo": {
-        "expression": "$feature.Name"
+        "expression": "var d = $feature.StartDate; var y = IIf(TypeOf(d) == 'Date' || TypeOf(d) == 'DateOnly', Text(Year(d)), Left(d, 4)); return $feature.Name + ', ' + y;"
        },
        "labelPlacement": "esriServerPointLabelPlacementCenterLeft",
        "symbol": {
@@ -774,7 +774,7 @@
      "labelingInfo": [
       {
        "labelExpressionInfo": {
-        "expression": "$feature.Name"
+        "expression": "var d = $feature.StartDate; var y = IIf(TypeOf(d) == 'Date' || TypeOf(d) == 'DateOnly', Text(Year(d)), Left(d, 4)); return $feature.Name + ', ' + y;"
        },
        "labelPlacement": "esriServerPointLabelPlacementCenterLeft",
        "symbol": {

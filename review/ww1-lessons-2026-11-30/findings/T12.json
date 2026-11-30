@@ -1,0 +1,173 @@
+[
+  {
+    "lesson": "western-front-1914-1918",
+    "where": "Lesson page, Inquiry: questions 1, 2, 4, 5 (measure to Paris; point out Saint-Quentin; measure toward Amiens); pictures timemap-sep-1914.jpg, timemap-jul-1916-front.jpg, timemap-apr-1918.jpg, timemap-jun-1918.jpg",
+    "what": "Five of the six questions depend on finding Paris, and question 4 depends on Saint-Quentin and Amiens. In none of the pictures can I see Paris, Saint-Quentin or Amiens labeled; at the zoom the test pictures use, the basemap names only countries (France, Belgium, German Empire). The front-line and battle labels are there; the cities the measuring hangs on are not.",
+    "why": "The Paris distances are the evidence for the compelling question and the rubric. If my students can't find Paris, they guess where to end the Measure line, the five distances go wrong, and the whole 'pattern' answer is built on bad numbers. Most of my ninth graders could not put a finger on Saint-Quentin on a blank map.",
+    "severity": "slows it down",
+    "suggest": "Check the Atlas app at the Western Front bookmark. If the antique basemap does not label them, add a small reference point layer (Paris, Amiens, Saint-Quentin, Mons, Verdun, Ypres) that is always on, or have each question name a landmark students can see.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "western-front-1914-1918",
+    "where": "Atlas app, Bookmarks panel and title bar (atlas-bookmarks-panel.jpg); Teacher notes, Before class",
+    "what": "The bookmarks panel students open shows the six place bookmarks and then dated ones: 'September 1914: the Marne 9/11/1914 12:00:00 AM', 'November 1914: Tanga, East Africa', 'July 1916: the Somme and Verdun', 'April 1918: German spring attacks', 'August 1918: the Allies push back'. The packet says these move the map but never the slider. Only the teacher notes say to ignore them. The title bar reads 'LAB: First World War fighting, Western Front and Africa, 1914 to 1918 v0.10', not the lesson's title.",
+    "why": "Students click the bookmark that matches the question. 'July 1916: the Somme and Verdun' is the obvious click for question 2, but they then read whatever month the slider is on and copy the wrong front line. I would lose ten minutes untangling that across a room of 30. A 'LAB ... v0.10' title also makes the resource look unfinished.",
+    "severity": "slows it down",
+    "suggest": "Remove the dated bookmarks from the published map (or make them set the time), and give the map the lesson's title without 'LAB' or a version number.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "western-front-1914-1918",
+    "where": "Student sheet, Reading the map, and every question's 'step forward' instruction; atlas-time-map-narrow-nov-1914.jpg",
+    "what": "In a narrow window (about 1000 px) the step back and step forward buttons are hidden and only play and the slider handle show. The packet says arrow keys still step a month once the handle has focus. The student sheet never says this: every question says 'press step forward'.",
+    "why": "My students work on Chromebooks, often with the sheet and the map side by side, so the window is narrow. They will look for a button that isn't there, press play, and the slider will run off to 1918.",
+    "severity": "slows it down",
+    "suggest": "Add one line to Reading the map: 'No step buttons? Click the slider's circle, then use the left and right arrow keys: one press is one month.' Put the same line in Before class for the teacher.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "western-front-1914-1918",
+    "where": "Compelling question; Answering the compelling question; Answer page rubric line and model answer; Student sheet, Before you start",
+    "what": "The question asks why the front hardly moved from 1914 to 1918, but nothing on the map or in Before you start gives a reason for the stalemate (trenches, machine guns, artillery, barbed wire, railways bringing reserves), so students can only describe it. For 1918, the accepted explanation is only 'Russia's peace and the arrival of American soldiers'. The Allied advance from July/August 1918 is required in the accepted pattern, but no question stops between June and November 1918. The Armistice picture shows the Meuse-Argonne Offensive as the only bold battle, and the map already has an 'August 1918: the Allies push back' bookmark.",
+    "why": "A 'why' question students can answer only with 'what' is a description task. Crediting the 1918 shift to Russia and the Americans alone, with the Hundred Days skipped, gives my students a US-centred story. Historians also point to German infiltration tactics in the spring, the Allied counter-offensive from Amiens (8 August) led largely by British Empire and French armies, and German exhaustion and the blockade.",
+    "severity": "slows it down",
+    "suggest": "Add a short question at August or September 1918 (Amiens, and who fought there, from the pop-ups). In Before you start add one or two sentences on why defence was stronger than attack. Widen the accept line to 'any two of: Russia's peace, fresh American troops, new attack tactics, the Allied counter-offensive, German exhaustion'.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "western-front-1914-1918",
+    "where": "Student sheet, Before you start, first sentence",
+    "what": "'The First World War began in August 1914.' Austria-Hungary declared war on Serbia on July 28, 1914; Germany declared war on Russia on August 1 and invaded Belgium on August 4.",
+    "why": "My students will have just studied the July Crisis. Starting the war in August starts it at the moment it reached Western Europe, which is the Eurocentric framing I try to avoid, and it is simply the wrong date for the start of the war.",
+    "severity": "minor",
+    "suggest": "'The First World War began in late July 1914, when Austria-Hungary declared war on Serbia. In August German armies invaded Belgium and France...'",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "western-front-1914-1918",
+    "where": "Header 'Time' on all three lesson and answer pages",
+    "what": "Each lesson says 'About 65 minutes over two class periods' (Somme: 'About 60 minutes ... or two shorter periods'). The question times add up to 55 minutes plus the big question (Western Front), 54 plus the big question (Africa) and 50 plus the big question (Somme).",
+    "why": "On a 90-minute block each lesson fits one period, with about 20 to 25 minutes left for opening the map, a warm-up and the discussion questions. 'Two class periods' makes it look twice as costly as it is, and coverage is my biggest constraint.",
+    "severity": "minor",
+    "suggest": "Add a block-schedule line: 'Fits one 90-minute block: about 10 minutes to open the map and model the time bar, the questions, then 15 minutes for the big question and one discussion question.'",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "western-front-1914-1918",
+    "where": "Whole lesson; the time slider",
+    "what": "This is the change over time my textbook can't show. Students see the 1914 rush, a single line labeled 'late 1914 to March 1917' sitting still while Verdun and the Somme are labeled on top of it, the step back to the Hindenburg Line, and the 1918 bulges. The front-line pop-ups give their dates and source ('Shown on the map: 16 March 1917 to 20 March 1918', traced from 1918 maps), and the 1914 country layer lets students see that the Armistice line was still mostly in Belgium and France. The dates I checked (Marne 5 to 12 September 1914, Verdun 21 February to 18 December 1916, Somme 1 July to 18 November 1916, Brest-Litovsk March 3, 1918, US declaration April 6, 1917, Cantigny May 28, 1918, Belleau Wood June 1918, Mons August 23, 1914) are right. The discussion question about how Germans at home saw the end of the war sets up the interwar unit well.",
+    "why": "It earns its time: one map, one block, and students measure the stalemate instead of being told about it.",
+    "severity": "works",
+    "suggest": "Keep the structure; fix the city labels and the dated bookmarks first.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "first-world-war-in-africa",
+    "where": "Question 5, Risings against colonial rule, part (b); Answer page, question 5 'Accept answers that (b)'; Discussion question 3; overview-rising-popup.jpg",
+    "what": "The key says only two risings connect to the war: Volta-Bani (conscription) and Egba (put down by troops back from East Africa). The Chilembwe pop-up (picture) mentions only British rule and the Magomero estate. Historians generally tie Chilembwe's rising to the war: in late 1914 he wrote a protest letter against Africans being sent to fight and die in a European war, after the fighting at Karonga. Kaocen's revolt at Agadez is generally linked to the Senussi and the Ottoman call to arms. Both are on this map: the Senussi at Agagia, and the Ottoman attack on the Suez Canal.",
+    "why": "The answer key would mark down a student who correctly links Chilembwe or Kaocen to the war, and it teaches that two of the four risings had nothing to do with it. That is the wrong conclusion for a lesson whose point is that the war reached Africa.",
+    "severity": "slows it down",
+    "suggest": "Add the war link to the Chilembwe and Kaocen pop-ups (recruitment and carrier demands; Senussi and Ottoman support) and change (b) to 'Which pop-ups connect each rising to the war, and how?', accepting all four with reasons.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "first-world-war-in-africa",
+    "where": "Question 6 and Further reading; Answering the compelling question",
+    "what": "Every fact students use comes from pop-ups compiled from British and European institutions. Further reading is the National Army Museum and the British High Commission, and the carrier figures are 'the British government estimates'. There is no African voice or primary source anywhere in the lesson, and students mostly look up dates and sides.",
+    "why": "A lesson about who did the fighting in Africa that tells it entirely through the colonial powers' records repeats the problem it sets out to fix. My standards (and the C3 D2.His.10 claimed here) ask students to judge sources, not just read them.",
+    "severity": "slows it down",
+    "suggest": "Add one short African primary source to Before you start or question 5, for example an excerpt from Chilembwe's 1914 letter. Then ask students to compare it with the carrier estimate: who counted, who wasn't counted, and why the figures vary.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "first-world-war-in-africa",
+    "where": "Question 2, steps 2 and 3 (Togoland and Kamerun bookmark); Question 5 part (a); overview-togo-borders.jpg",
+    "what": "In the Togoland view one dark-blue circle sits in southern Togoland, and the label 'Egba (Adubi) uprising' is drawn across it. No 'Action at Chra' or 'Surrender of Kamina wireless station' label shows. The Egba diamond appears to sit on or near the Dahomey and Nigeria border, though Egba (Abeokuta) is inside Nigeria.",
+    "why": "Students told to 'click the Action at Chra' won't find a label with that name, and some will click the Egba label instead. If the diamond sits in Dahomey, a student who clicks the colony under it for 5(a) will write 'French' rather than 'British'.",
+    "severity": "slows it down",
+    "suggest": "Check the Togoland and Kamerun bookmark in the Atlas app. Zoom it in further or move the Egba label, tell students Chra and Kamina may open as '1 of 2', and check the Egba point's position.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "first-world-war-in-africa",
+    "where": "Question 4 step 3 ('Follow the colors from 1914 to 1918'); legend; overview-east-africa.jpg",
+    "what": "The year colors don't run in an order: 1914 is dark blue, 1915 light blue, 1916 gold, 1917 dark gray, 1918 red (worked out from Tanga, Chilembwe, Tabora, Mahiwa and Abercorn). The two blues are close together, and dark gray reads like 'old' or 'inactive'. The label 'Battle of Mahiwa' sits beside the dark-blue Karonga circle rather than its own gray circle.",
+    "why": "Question 4 is the 'If you only do one' question, and it asks students to read movement over time from these colors. With no visible order, they will keep going back to the legend, and students with weaker color vision may not separate 1914 from 1915.",
+    "severity": "minor",
+    "suggest": "Use a sequential ramp (light to dark, or yellow to red) for 1914 to 1918, check it for color-blind contrast, and nudge the Mahiwa label onto its own symbol.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "first-world-war-in-africa",
+    "where": "Answer page question 4 Notes; Answering the compelling question accept line",
+    "what": "The notes say Lettow-Vorbeck 'surrendered after learning of the Armistice and was never defeated in the field'. That repeats the heroic-commander story without its cost: his long retreat through Mozambique and Northern Rhodesia relied on carriers and requisitioning that left famine and disease among Africans. Separately, 'who did the fighting' counts Africans only inside Africa. Nothing mentions the West African tirailleurs sent to France, or the South African Native Labour Corps and Egyptian Labour Corps in Europe and the Middle East.",
+    "why": "The 'undefeated general' line is the sort of thing students remember and repeat in essays. And by stopping at the coast, the lesson misses that African soldiers also fought on the Western Front, which would connect it to the other two lessons.",
+    "severity": "minor",
+    "suggest": "Rephrase the note: 'His force was never forced to surrender in battle, but its campaign cost tens of thousands of African lives among carriers and civilians.' Add one sentence to Before you start, or a discussion question, on Africans who served in Europe.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "first-world-war-in-africa",
+    "where": "Whole lesson",
+    "what": "This is the resource I don't have. The 1914 colony layer is right ('Kamerun (German)', 'Nyasaland (British protectorate)'), every pop-up has a 'Today it is in' line, and the sides name who actually fought ('Indian Expeditionary Force B: mostly Indian soldiers', 'Schutztruppe: mostly African askari'). The surrender at Abercorn on November 25, 1918 breaks the idea that the war ended everywhere on November 11. The dates I checked (Chra August 22, 1914; Sandfontein September 26, 1914; Windhoek May 12, 1915; Khorab July 9, 1915; Mora February 18, 1916; Chilembwe January to February 1915) are right, and question 6 asks students what a map of battles leaves out.",
+    "why": "It answers my Eurocentrism check head on, it fits one block, and it doubles as an imperialism lesson.",
+    "severity": "works",
+    "suggest": "Keep it; fix the risings key and add an African voice.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "somme-1916-trench-map",
+    "where": "Every question's 'Open the bookmark ...' step; Question 1 (title and sellers); atlas-somme-map.jpg",
+    "what": "The packet says the live map still has the layer named 'somme_101723165_highres_auto_lambert93', a click shows 'Pixel Value', and there are no bookmarks. All six questions start from a bookmark ('The map's title', 'Who made and sold the map', 'Albert to Bapaume road', 'Longueval and Delville Wood'). The Atlas picture shows the whole sheet small, with a black scanner border and the title bar 'Somme Battlefield map'.",
+    "why": "Without the bookmarks, students have to find a tiny sales imprint and a single road on an unkeyed 1:40,000 scan. Students who click get 'Pixel Value', which means nothing to them. I couldn't run this lesson today.",
+    "severity": "stops the lesson",
+    "suggest": "Apply the planned fix (rename the layer, turn off the pixel pop-up, add the five bookmarks), set the map title to match the lesson, and recheck every step on a Chromebook before publishing.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "somme-1916-trench-map",
+    "where": "Question 1 part (c) ('shops in four cities'); Hub summary ('printed in December 1916 and sold to the public'); Question 6 (b); somme-sellers.jpg",
+    "what": "The imprint lists sellers in London (three), Edinburgh, Liverpool and 'China' (Kelly & Walsh), so it names three cities and a country, not four cities. The lesson also states as fact that this sheet was sold to the public. The only evidence on the sheet is the standard 'Agents for the sale of maps published by the Geographical Section, General Staff' block and 'Price 1/- net'. '1/-' is explained only on the answer page.",
+    "why": "My students will notice that China isn't a city. More important, question 6 builds a propaganda argument on 'sold to the public'. If that's an inference from a sales imprint, it should be a claim students test, not a premise. That is exactly the D2.His.11 skill the lesson claims.",
+    "severity": "minor",
+    "suggest": "Change (c) to 'The map lists sellers in three British cities and in China, and a price'. Explain '1/- = one shilling' on the student sheet. Reword the summary and question 6 as 'The sheet carries a sales list and a price. What does that suggest about who could buy it, and what can't we tell?'",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "somme-1916-trench-map",
+    "where": "Compelling question; Student sheet, Before you start; Answer page, question 6",
+    "what": "The lesson is framed only as 'How far did the British advance'. Casualties are given only for the British first day. The French Sixth Army appears only as a line in Common misunderstandings, though the blue lines near the river include the French sector. Nothing shows the German side (their casualties, or why they held). The Empire list leaves out Newfoundland (Beaumont-Hamel, July 1), which my students tie to Canada.",
+    "why": "This is the third Western Front story told from London. A world history Somme should at least make students ask whose map this is and whose battle it was. Otherwise 'over a million on both sides' is just a number.",
+    "severity": "slows it down",
+    "suggest": "Add one sentence on the French attack south of the British (and that it gained more ground on July 1), one on German losses, and Newfoundland to the Empire list. Add a part to question 6: 'Whose front lines does this map show, and how might a German map of the same ground differ?'",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "somme-1916-trench-map",
+    "where": "Question 4, Delville Wood, parts (a) and (b); Answer page question 4; somme-delville-grid.jpg",
+    "what": "The key says the dashed July 17 line runs 'through' Bois Delville and the solid September 13 line runs 'around' it. In the full-detail close-up, the dashed line seems to follow the wood's north-west, north, east and south edges, making a loop or salient around most of the wood just inside the solid line. Students could reasonably say both lines run around it.",
+    "why": "If students read the map honestly and still get it 'wrong', they stop trusting their own evidence. It's also a missed chance: a salient with the enemy on three sides is the history of Delville Wood, and 'salient' is already a key word in the first lesson.",
+    "severity": "slows it down",
+    "suggest": "Check the wood at the bookmark's zoom. If it loops, change the key to 'On July 17 the line bulges around most of the wood (a salient); by September 13 it lies beyond the wood.' Ask students what it would be like to hold a wood with the enemy on three sides.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "somme-1916-trench-map",
+    "where": "The three lessons as a unit (Western Front, Africa, Somme)",
+    "what": "Two of the three lessons are the Western Front, and the Somme lesson goes over trench stalemate again, which the first lesson already covers with Verdun and the Somme on the slider. There is nothing on the Eastern Front, Italy, the Ottoman fronts (Gallipoli, the Middle East, the Armenian genocide) or Asia and the Pacific, though the Virginia standard cited (WHII.8.c) names Gallipoli.",
+    "why": "My course covers about 550 years and every region. I can give the First World War two blocks at most, and this set would spend both in France.",
+    "severity": "minor",
+    "suggest": "Keep the Somme lesson as a source-analysis option, and make the next lesson a slider map of the Eastern or Ottoman fronts using the same pattern as the Western Front map.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "somme-1916-trench-map",
+    "where": "Whole lesson; somme-whole-sheet.jpg, somme-pozieres-lines.jpg, somme-le-sars.jpg",
+    "what": "It treats a real 1916 map as a source. Students read the maker, date and audience, work out what red means without a key, and measure the result (about 6 miles along the Albert to Bapaume road in four and a half months, with Bapaume still beyond the November line). Then they turn the scan off and see the same villages today. The labels are legible at full detail ('FRONT LINE 17 JULY 1916', 'Regina Trench', 'Bayonet Trench'), and the dates and figures I checked are right: July 1 to November 18, 1916; 57,470 casualties and 19,240 killed on the first day; tanks on September 15 near Courcelette; the South Africans at Delville Wood in mid-July. Courcelette does lie between the September 13 and November 30 lines, which fits the tank date.",
+    "why": "This is evidence work, not lookup. Students reach 'attrition' themselves from their own measurement, and it fits easily in one block.",
+    "severity": "works",
+    "suggest": "Keep it once the bookmarks exist; widen the national perspectives.",
+    "needsLiveMap": false
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914-1918",
+    "where": "Reading the map (time bar paragraph), and every 'Press step forward' step (Notice step 2, Pulling back step 1, Breakthrough steps 1-2, The Americans steps 1-2)",
+    "what": "I'm on a school Chromebook. In the narrow picture (atlas-time-map-narrow-nov-1914.jpg) the time bar only has a play button. There are no step forward or step back buttons, so I can't do 'press step forward'. The sheet doesn't say I can click the circle and use the arrow keys instead.",
+    "why": "Nearly every section says 'step forward'. If the button isn't there I'm stuck at the start and have to put my hand up.",
+    "severity": "stops the lesson",
+    "suggest": "Add one line under Reading the map: 'No step buttons? Click the circle on the time bar, then press the right arrow key to go forward one month and the left arrow key to go back.' Show a small picture of the circle.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914-1918",
+    "where": "Reading the map, first sentence",
+    "what": "This is one very long sentence: 'The time bar at the bottom steps one month at a time, August 1914 to November 1918, but does not show its date: drag its circle to a month mark (Jan 1915, Jul 1915 and so on), then use step forward and step back.' By the end I've forgotten the start. It also says the bar doesn't show the date, which made me think the map was broken.",
+    "why": "I give up when instructions are long. This is the part that tells me how the whole map works, so if I skip it I'm lost for the rest of the lesson.",
+    "severity": "slows it down",
+    "suggest": "Split it into short numbered lines: '1. The time bar is at the bottom. 2. Each step is one month. 3. It does not show the month, so count your steps. 4. Use the Check line in each question to make sure you're on the right month.'",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914-1918",
+    "where": "Notice step 4, Stuck step 3, Pulling back step 2, The Americans step 3 (all say 'measure ... to Paris')",
+    "what": "I couldn't find Paris. None of the pictures has a Paris label. The map near the front only says 'France'. I know Paris is in France, but not where.",
+    "why": "Four of the six sections ask me to measure to Paris, and the final answer needs three distances. If I can't find Paris I can't do most of the measuring.",
+    "severity": "stops the lesson",
+    "suggest": "Put a Paris point and label on the map, or add 'Paris is the black star south-west of the front' to Reading the map. Check that Paris shows at the zoom level of The Western Front bookmark.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914-1918",
+    "where": "Notice step 4 (first time Measure is used)",
+    "what": "The sheet just says 'Measure from the closest part of the dashed line to Paris'. It never tells me how to use Measure: where the button is, whether I click twice or double-click, or how to stop. I also don't know what 'closest part' looks like or how exact I have to be.",
+    "why": "I've never used Measure. Without help I'll draw a line, get a number with lots of decimals, and not know if it's right.",
+    "severity": "slows it down",
+    "suggest": "The first time, add a mini how-to: 'Click Measure (ruler, bottom bar). Click once at the start, double-click at the end. Round to the nearest 5 miles.' Give an example answer, e.g. 'about 25 miles'.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914-1918",
+    "where": "Breakthrough: spring 1918, steps 1 and 4",
+    "what": "'Find Saint-Quentin on the front line' and 'measure ... near Amiens': there are no Saint-Quentin or Amiens labels in the April 1918 picture. Also, the two dashed-line labels ('Furthest German advance on the Lys' and 'on the Somme') sit on top of each other, so I couldn't tell which dashed line was which.",
+    "why": "I can't measure between two places I can't find. Question (b) needs this number.",
+    "severity": "stops the lesson",
+    "suggest": "Label Saint-Quentin and Amiens on the map (or describe them: 'the gray dot where the front line bends'). Move the two dashed-line labels apart, or say 'the lower dashed line'.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914-1918",
+    "where": "Pulling back step 2, front line pop-up (timemap-front-popup.jpg)",
+    "what": "The pop-up starts in easy words ('the Germans pulled back to a new, stronger line, the Hindenburg Line'). Then comes a long 'About this line' paragraph about the 'source map', 'withdrawal' and 'up to about 10 km' that runs off the bottom. It says km, but the Measure tool gives miles.",
+    "why": "The first sentence was enough for question (a), but I kept reading and got confused. km vs miles made me think my measuring was wrong.",
+    "severity": "slows it down",
+    "suggest": "On the sheet: 'Read the first two lines of the pop-up.' In the pop-up, give miles (or both), or move the 'About this line' part below a 'More' link.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914-1918",
+    "where": "November 11, 1918, step 2",
+    "what": "'Click the gray dots near the line in Belgium to find the Battle of Mons.' Gray dots have no names, and there are lots of them near the line. At the far-right end the picture (timemap-armistice.jpg) is zoomed out to the whole world, so the line is tiny, and the step doesn't say to open The Western Front bookmark first.",
+    "why": "I'd click dot after dot and probably give up before finding Mons.",
+    "severity": "slows it down",
+    "suggest": "Add 'Open The Western Front bookmark' to step 1. Say where Mons is, e.g. 'the gray dot just inside Belgium, closest to the France border'.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914-1918",
+    "where": "Title, Big question, November 11 section and Your answer",
+    "what": "Words that stopped me: 'stalemate' (in the title and never explained), 'breakthrough', 'offensive', 'Armistice' (used in the pop-up check and Africa question but never explained; Before you start says the fighting stopped but not that this is called the Armistice), 'siege', 'advance'.",
+    "why": "If I don't know what 'stalemate' means, I don't understand the big question I'm meant to answer at the end.",
+    "severity": "slows it down",
+    "suggest": "Add a short word box to Before you start: stalemate = neither side can win or move; offensive = a big attack; Armistice = the deal to stop fighting on November 11, 1918; advance = move forward.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914-1918",
+    "where": "Your answer and the whole sheet (time)",
+    "what": "There are six sections with 2-3 answers each, five measurements, then a big answer 'using at least three distances you measured and at least two pop-ups'. I don't know how long the big answer should be or what 'using a pop-up' means (copy it? name it?).",
+    "why": "I don't think I can finish this in one class, and I don't know when my big answer is long enough.",
+    "severity": "slows it down",
+    "suggest": "Give a size: 'Write 4-5 sentences.' Give a starter: 'From 1914 to 1918 the front was about ___ miles from Paris because ___. In 1918 it moved because ___.' Mark one or two sections as optional if time is short.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "A World War: Fighting in Africa, 1914-1918",
+    "where": "Notice: who ruled Africa in 1914, steps 2 and 3",
+    "what": "I'm told to click German East Africa and then 'each colony that borders German East Africa'. In the East Africa picture (overview-east-africa.jpg) I can see Kamerun (German) and German South West Africa (German), but I can't see a 'German East Africa' label. Only the Tanga pop-up told me that's where Tanga was. I also wasn't sure what 'borders' means here.",
+    "why": "If I can't find German East Africa, I can't do step 3 or answer (b) and (c).",
+    "severity": "slows it down",
+    "suggest": "Make sure German East Africa is labeled like the others. Add 'German East Africa is where Tanzania is today, on the east coast' and 'borders = touches it'.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "A World War: Fighting in Africa, 1914-1918",
+    "where": "The first weeks: Togoland and Kamerun, step 2",
+    "what": "'Click the Action at Chra and the Surrender of Kamina wireless station.' In the Togoland picture (overview-togo-borders.jpg) neither name shows. There's one blue dot in Togoland with no name, and its label seems to be squashed by 'Egba (Adubi) uprising'.",
+    "why": "The sheet tells me to find things by name, but the names aren't there. I'd have to guess which dot to click.",
+    "severity": "slows it down",
+    "suggest": "Say 'Click the blue dot(s) in Togoland. Use the arrows in the pop-up if it says 1 of 2.' Or fix the labels so both names show at that bookmark.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "A World War: Fighting in Africa, 1914-1918",
+    "where": "East Africa: the longest campaign, steps 1 and 3, and Answer (b)",
+    "what": "The year colors are hard for me to tell apart: dark blue and light blue look almost the same, and the dark gray dots look like 'nothing' rather than a year. In the last lesson red meant 'battle', and now red means 1918. Near 'Battle of Tanga' there's a yellow dot right by the name and a blue dot on the coast, so I wasn't sure which was Tanga.",
+    "why": "Answer (b) is all about using the colors to see where the fighting moved. If I mix up 1914 and 1915, my answer is wrong.",
+    "severity": "slows it down",
+    "suggest": "Use five colors that are easy to tell apart (no two blues). Put the years on the sheet next to the colors, e.g. '1914 dark blue, 1915 light blue ...'. In step 2, say 'the dark blue dot on the coast'.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "A World War: Fighting in Africa, 1914-1918",
+    "where": "Before you start, South West Africa heading and step 3, pop-ups",
+    "what": "Hard words: 'dominion' (in the heading, never explained), 'status', 'askari', 'carriers', 'laborers', 'estimates', 'wireless', and in pop-ups 'protectorate', 'Schutztruppe', 'Indian Expeditionary Force B'. Question (b) 'What was its status in 1914?' Unless the pop-up says 'dominion', I don't know what kind of answer you want.",
+    "why": "I can read the Tanga pop-up's 'Fought between' line fine, but these words stop me, and I can't ask the map what 'dominion' means.",
+    "severity": "slows it down",
+    "suggest": "Add a word box: dominion = a country in the British Empire that mostly ran itself; colony = ruled by another country; askari = African soldiers in the German army; carriers = men who carried supplies on foot. Reword (b): 'Was it a colony or a dominion?'",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "A World War: Fighting in Africa, 1914-1918",
+    "where": "Risings against colonial rule, Answer (b)",
+    "what": "'Which two pop-ups connect the rising to the war itself, and how?' I'd have to read four pop-ups and work out which ones talk about the war. The Chilembwe pop-up I saw doesn't say 'war' at all. I wasn't sure what 'connect' means here.",
+    "why": "I can do (a), because 'Fought between' tells me who rose against whom, but (b) is the kind of question I leave blank.",
+    "severity": "minor",
+    "suggest": "Make it more direct: 'Find a pop-up that mentions the war. Copy the words that show the war helped start the rising.'",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "Reading the map ('Blue lines are the British and French front line') and Read the lines step 2",
+    "what": "The rivers on the old map are blue too (the Somme river at the bottom and the Ancre on the left, in somme-whole-sheet.jpg), and they wiggle like the front lines. The 'before 1 July' and '17 July' lines are both dashed. Near Longueval and Delville Wood the close-up only shows '1916', so I had to follow the line a long way back to find its date.",
+    "why": "The Delville Wood and Courcelette questions depend on knowing which line is which. I could easily pick a river or the wrong dashed line.",
+    "severity": "slows it down",
+    "suggest": "Add: 'Rivers are also blue but have no FRONT LINE writing.' Add a tiny key on the sheet showing the four line styles (dashed, dashed, solid, dash-dot) with their dates.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "Who made this map, and for whom?, step 2 and Answer (b), (c)",
+    "what": "The bottom of the map (somme-sellers.jpg) is tiny old-fashioned writing. 'Price 1/- net' means nothing to me. The sheet says 'shops in four cities', but I see London (three times), Edinburgh, Liverpool and China, and China is a country, so I counted wrong. For 'Who printed it' I couldn't tell if the answer is 'Geographical Section, General Staff' or 'Ordnance Survey'.",
+    "why": "This is the first question, and getting stuck on it makes me feel the lesson is too hard for me.",
+    "severity": "slows it down",
+    "suggest": "Explain '1/- = one shilling, about the price of ___ in 1916'. Change 'four cities' to 'four places'. Say 'Look on the right for the name and date in italics' for who printed it.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "Whole lesson: bookmarks, layer list and pop-ups (packet says the fix isn't applied yet)",
+    "what": "Every section starts with 'Open the bookmark ...', but the map has no bookmarks yet. The sheet says 'the old map has no pop-ups', but a click shows 'Pixel Value'. 'Turn the 1916 map off in the layer list' won't match a layer called 'somme_101723165_highres_auto_lambert93'.",
+    "why": "If the fix isn't done before class, I can't do step 1 of any question.",
+    "severity": "stops the lesson",
+    "suggest": "Don't give out this sheet until the five bookmarks, the layer name and the pop-up fix are live. Then check each bookmark name matches the sheet exactly.",
+    "needsLiveMap": true
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "How far did they get?, steps 1-3 and Answer (b); Then and now, Answer (c)",
+    "what": "'The straight road running north-east from Albert': there are lots of roads, and I had to think hard about which way north-east is. Answer (b) asks for distance 'per month', which is a math step (the battle is about four and a half months). Then and now (c), 'How does the map fit that date?', is unclear: I don't know what I'm supposed to say.",
+    "why": "Measuring along the road is a good idea, but I'd probably measure the wrong road, and I wouldn't know what to write for (c).",
+    "severity": "slows it down",
+    "suggest": "Say 'the straight road from Albert that goes up and to the right, through La Boisselle and Pozières'. For (b), give the months: 'The battle lasted about 4.5 months. Divide your distance by 4.5.' Reword (c): 'Courcelette is between the 13 September and 30 November lines. Does that fit tanks being used there on 15 September? Why?'",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914-1918",
+    "where": "Top of the student sheet (Name / Date line), same on all three sheets",
+    "what": "In my copy there's computer code before 'Name:' ('<w:tab w:val=\"left\" ... w:leader=\"underscore\"/>'). It may just be this copy, but if it prints like that it looks broken.",
+    "why": "It's the first thing I see, and it makes the sheet look like it doesn't work.",
+    "severity": "minor",
+    "suggest": "Check the printed and Word versions of all three sheets show a clean 'Name: ____ Date: ____' line.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "Stalemate and Breakthrough: The Western Front, 1914-1918",
+    "where": "'Check:' lines in each section; Before you start",
+    "what": "The 'Check: First Battle of the Marne is in bold' and 'Check: the pop-up says ...' lines are really helpful. They tell me I'm on the right month even though the time bar doesn't show the date. The Before you start paragraph is short and the dates are clear, and question (c) in The Americans makes me use my earlier distances, which makes sense.",
+    "why": "When I can check myself, I don't need to ask the teacher every step.",
+    "severity": "works",
+    "suggest": "Keep the Check lines and use them in every step that moves the slider.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "A World War: Fighting in Africa, 1914-1918",
+    "where": "Pop-ups (Tanga, Chilembwe) and Question the map",
+    "what": "The pop-ups are easy to use. The date is at the top, 'Fought between X and Y' answers 'who fought', and 'In 1914 this was in ... Today it is in ...' answers the colony questions straight away. Question the map step 1 (read 'Today it is in' for four fights) is something I can definitely do. The carriers question made me think.",
+    "why": "When the pop-up has the same words as the question, I know exactly what to write.",
+    "severity": "works",
+    "suggest": "Write the other questions the same way, using the same words the pop-up uses.",
+    "needsLiveMap": false
+  },
+  {
+    "lesson": "The Somme, 1916: Reading a Trench Map",
+    "where": "Before you start; Delville Wood (c); Then and now (a)",
+    "what": "Before you start explains 'casualties' in brackets, which helped. Delville Wood (c) and Then and now (a) are questions I can answer: turning the old map off and on to see the same villages today is cool. The close-ups show the trench names (Regina Trench, Bayonet Trench) clearly enough to copy.",
+    "why": "These parts give me an easy win, so I keep going.",
+    "severity": "works",
+    "suggest": "Keep these. Explain other hard words in brackets the same way.",
+    "needsLiveMap": false
+  }
+]

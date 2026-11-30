@@ -1,0 +1,465 @@
+{
+ "$schema": "../schema/lesson.schema.json",
+ "formatVersion": "1.10",
+ "id": "first-world-war-in-africa",
+ "contentVersion": "0.2.0",
+ "status": "draft",
+ "updated": "2026-11-30",
+ "reviewed": null,
+ "title": "A World War: Fighting in Africa, 1914–1918",
+ "summary": "Most maps of the First World War stop at Europe. This one doesn't. Students read who ruled each part of Africa in 1914, follow the fighting from Togoland in August 1914 to a German surrender in Northern Rhodesia two weeks after the Armistice, and find four risings against colonial rule.",
+ "subject": "History",
+ "course": "World History",
+ "unit": "The First World War and the peace",
+ "alsoFits": [
+  "Industrialization and imperialism"
+ ],
+ "grade": "9-10",
+ "subjects": [
+  "World History",
+  "Geography"
+ ],
+ "time": "About 65 minutes over two class periods: questions 1 to 3, then 4 to 6 and the big question",
+ "studentLogin": "Not needed to explore the map",
+ "map": {
+  "webmapId": "c3a661fa52a24cd189ebc7d0227815c7",
+  "image": {
+   "url": "https://jsawle.github.io/lessons/resources/assets/screenshots/first-world-war-in-africa.jpg",
+   "alt": "The map as it opens: Europe and Africa with countries and colonies named as they were in 1914, a cluster of colored circles on the Western Front, and colored circles and diamonds across West, South West and East Africa.",
+   "width": 1200,
+   "height": 675
+  },
+  "about": "This map shows all the fighting of the First World War on one map, from August 1914 to November 1918, in Africa and on the Western Front in France and Belgium. There is no time slider: the color of each symbol gives the year the fighting began. Four risings against colonial rule have their own symbol. Countries and colonies are named and outlined as they were in August 1914. Every layer is on when the map opens, at the whole map.",
+  "bookmarks": [
+   "Europe and Africa",
+   "The Western Front",
+   "Togoland and Kamerun",
+   "German South West Africa",
+   "East and Central Africa",
+   "North and West Africa"
+  ],
+  "layers": [
+   {
+    "name": "Risings against colonial rule",
+    "shows": "Four risings against British or French rule during the war, as diamonds colored by the year they began. Names show when zoomed in to a region. The pop-up gives the dates, a summary, who rose against whom, the colony in 1914, the country today and the source.",
+    "source": "Compiled for this map from museum, archive and history sources named in each pop-up."
+   },
+   {
+    "name": "Battles, sieges, raids and captures",
+    "shows": "61 battles, sieges, raids, captures and surrenders as circles colored by the year they began, 1914 to 1918. Names show when zoomed in to a region. Same pop-up as the risings.",
+    "source": "Compiled for this map from the National Army Museum's First World War timeline and other museum and archive sources named in each pop-up."
+   },
+   {
+    "name": "Western Front",
+    "shows": "Six lines on the Western Front, each in its own color: the furthest German advances of 1914 and spring 1918, the front of late 1914 to March 1917, of March 1917 to March 1918, of June 28, 1918, and at the Armistice.",
+    "source": "Traced from front-line maps of 1918 in the Harry S. Truman Library & Museum and the Library of Congress."
+   },
+   {
+    "name": "Countries and colonies, August 1914",
+    "shows": "Countries and colonies with the names and borders of August 1914; colonies show the ruling country in brackets. The pop-up gives the status in 1914 and the country or countries there today.",
+    "source": "CShapes 2.0 (Schvitz, Girardin, Rüegger, Weidmann, Cederman and Gleditsch, 2022), ETH Zurich, simplified."
+   }
+  ]
+ },
+ "knownIssues": [
+  {
+   "where": "Map and layers",
+   "note": "Test map in the GIS for Schools sandbox, titled LAB. The borders layer is CShapes 2.0 (CC BY-NC-SA 4.0); ETH Zurich's permission is still pending. Not for a branded Atlas until it arrives.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": false
+  },
+  {
+   "where": "Year colors and labels",
+   "note": "Persona review, 30 November 2026: the five year colors include two blues and a dark gray that are hard to tell apart, for color-blind students and on a projector. Map 0.3.0 adds the year to each name label (for example Battle of Tanga, 1914); the year is also in every pop-up. Until it is published, students check the year in the pop-up.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": true
+  },
+  {
+   "where": "Pop-ups for the Chilembwe Rising and the Siege of Agadez",
+   "note": "Historians link both to the war (Chilembwe protested at Africans being sent to fight; Kaocen's revolt had Senussi and Ottoman support), but the pop-ups don't say so. Needs sourced wording in battles.json before question 5(b) can rely on it. Also check the Egba point's position (Abeokuta) and add one African primary source (for example Chilembwe's 1914 letter) from a checked source.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": false
+  },
+  {
+   "where": "Pop-up text",
+   "note": "Pop-ups write dates day first (25 November 1918), with some British spelling.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": true
+  },
+  {
+   "where": "Coverage",
+   "note": "The map holds 39 events in Africa chosen from museum and archive sources; it is not every action of the war in Africa, and it has none outside Africa and the Western Front (Gallipoli, the Middle East, Italy and the Eastern Front are not on it). The teacher notes say so.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": false
+  },
+  {
+   "where": "Lesson as a whole",
+   "note": "First draft 0.1.0: answers read from the published layers (battles 0.4.0, borders 0.2.0) on 30 November 2026 and persona-reviewed; no independent fact check or classroom test yet.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": false
+  }
+ ],
+ "inquiry": {
+  "compellingQuestion": {
+   "en": "Why was the First World War fought in Africa, and who did the fighting?"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "title": {
+     "en": "Notice: who ruled Africa in 1914"
+    },
+    "task": "Find the four German colonies and the European countries that ruled the land around German East Africa.",
+    "tools": [
+     "bookmarks",
+     "popups",
+     "legend"
+    ],
+    "core": false,
+    "minutes": 8,
+    "frontOfClass": [
+     "Open the Europe and Africa bookmark and the legend. Ask: where is there fighting outside Europe?",
+     "Click Togoland, Kamerun, German South West Africa and German East Africa. Each pop-up says German colony.",
+     "Click the colonies around German East Africa and read who ruled them.",
+     "Ask: why might Germany's colonies become battlefields?"
+    ],
+    "steps": [
+     {
+      "en": "Open the Europe and Africa bookmark and the legend. Look for fighting outside Europe."
+     },
+     {
+      "en": "Click Togoland, Kamerun, German South West Africa and German East Africa (today mainland Tanzania), and read who ruled each."
+     },
+     {
+      "en": "Click each colony that borders German East Africa."
+     }
+    ],
+    "ask": {
+     "en": "(a) In which parts of Africa was there fighting? (b) Who ruled the four colonies you clicked? (c) Which European countries ruled the colonies around German East Africa?"
+    },
+    "lines": 3,
+    "answer": {
+     "where": "Countries and colonies, August 1914 pop-ups: Togoland, Kamerun, German South West Africa and German East Africa are each a German colony. Around German East Africa: British East Africa (British protectorate), Uganda (British protectorate), Northern Rhodesia (run by the British South Africa Company), Nyasaland (British protectorate), Belgian Congo (Belgian colony) and Mozambique (Portuguese colony).",
+     "accept": "(a) West Africa, south-west Africa, East and Central Africa, and the north (Egypt, Sudan and Morocco). (b) Germany. (c) Britain, Belgium and Portugal.",
+     "text": "Most of the fighting in Africa is in or next to a German colony; the north is different (question 5 and the Ottoman attack on the Suez Canal)."
+    }
+   },
+   {
+    "id": "q2",
+    "title": {
+     "en": "The first weeks: Togoland and Kamerun"
+    },
+    "task": "Read the first fighting in Togoland and the end of the fighting in Kamerun, and think about why a radio station mattered.",
+    "tools": [
+     "bookmarks",
+     "popups"
+    ],
+    "core": false,
+    "minutes": 8,
+    "frontOfClass": [
+     "Open the Togoland and Kamerun bookmark.",
+     "Click the Action at Chra and the Surrender of Kamina wireless station. Read the dates and the sides.",
+     "Click the Surrender of Mora, in northern Kamerun.",
+     "Ask: why would armies race to a radio station in August 1914?"
+    ],
+    "steps": [
+     {
+      "en": "Open the Togoland and Kamerun bookmark."
+     },
+     {
+      "en": "Click the circles in Togoland: the Action at Chra and the Surrender of Kamina wireless station. They are close together, so use the pop-up arrows."
+     },
+     {
+      "en": "Click the Surrender of Mora, in the north of Kamerun."
+     }
+    ],
+    "ask": {
+     "en": "(a) When was the Action at Chra, and who fought? (b) How did the war in Togoland end, and when? (c) When did the fighting in Kamerun end? (d) Why might a wireless (radio) station matter in a world war?"
+    },
+    "lines": 4,
+    "answer": {
+     "where": "Action at Chra (Khra), 22 August 1914: Britain (Gold Coast Regiment) and France against Germany (Togo police force). Surrender of Kamina wireless station, 25 to 27 August 1914: \"Germans destroy the Kamina wireless station and offer terms; Allied troops enter on 27 August, ending the war in Togoland.\" Surrender of Mora, 18 February 1916: \"the end of fighting in Kamerun.\"",
+     "accept": "(a) August 22, 1914; Britain (the Gold Coast Regiment) and France against Germany (the Togo police force). (b) The Germans destroyed the wireless station and gave up; Allied troops entered on August 27, 1914. (c) February 18, 1916, at Mora. (d) Any reasoned answer: it let Germany send messages to its ships and colonies, so taking it cut them off.",
+     "text": "The Gold Coast Regiment and the Nigeria Regiment (Garua) are named after British colonies: their soldiers were recruited in West Africa. Students who notice the regiment names have found who did much of the fighting."
+    }
+   },
+   {
+    "id": "q3",
+    "title": {
+     "en": "South West Africa: a dominion at war"
+    },
+    "task": "Find which country fought Germany in German South West Africa and what its status was in 1914.",
+    "tools": [
+     "bookmarks",
+     "popups"
+    ],
+    "core": false,
+    "minutes": 7,
+    "frontOfClass": [
+     "Open the German South West Africa bookmark.",
+     "Click the Battle of Sandfontein, the Capture of Windhoek and the German surrender at Khorab.",
+     "Click the Union of South Africa and read its status.",
+     "Ask: why would South Africa fight in this war?"
+    ],
+    "steps": [
+     {
+      "en": "Open the German South West Africa bookmark."
+     },
+     {
+      "en": "Click the Battle of Sandfontein, the Capture of Windhoek and the German surrender at Khorab."
+     },
+     {
+      "en": "Click the Union of South Africa and read its status in 1914."
+     }
+    ],
+    "ask": {
+     "en": "(a) Which country fought Germany here? (b) What was its status in 1914? (c) When did the German forces here surrender?"
+    },
+    "lines": 3,
+    "answer": {
+     "where": "Battle of Sandfontein, 26 September 1914, Germany against the Union of South Africa; Capture of Windhoek, 12 May 1915, \"South African troops occupy the colonial capital\"; German surrender at Khorab, 9 July 1915. Union of South Africa pop-up: Self-governing dominion of the British Empire.",
+     "accept": "(a) The Union of South Africa. (b) A self-governing dominion of the British Empire. (c) July 9, 1915.",
+     "text": "Sandfontein was a German victory over the first South African column. The Battle of Naulila, in Angola, was a German attack on Portugal's colony in December 1914."
+    }
+   },
+   {
+    "id": "q4",
+    "title": {
+     "en": "East Africa: the longest campaign"
+    },
+    "task": "Read who fought at Tanga, follow the years in the legend from 1914 to 1918, and find where and when the German force surrendered.",
+    "tools": [
+     "bookmarks",
+     "popups",
+     "legend"
+    ],
+    "core": true,
+    "minutes": 14,
+    "frontOfClass": [
+     "Open the East and Central Africa bookmark and the legend: the color of each circle is the year the fighting began.",
+     "Click the Battle of Tanga and read both sides.",
+     "Follow the colors from 1914 to 1918 and name the colonies the fighting moved into.",
+     "Click the German surrender at Abercorn.",
+     "Ask: why was there still fighting here after November 11, 1918?"
+    ],
+    "steps": [
+     {
+      "en": "Open the East and Central Africa bookmark and the legend. The color of each circle is the year the fighting began."
+     },
+     {
+      "en": "Click the Battle of Tanga and read who fought on each side."
+     },
+     {
+      "en": "Find the circles for 1916, 1917 and 1918 and click some of each. Note the colony each was in in 1914."
+     },
+     {
+      "en": "Click the German surrender at Abercorn."
+     }
+    ],
+    "ask": {
+     "en": "(a) Who fought on each side at Tanga? (b) Using the colors, describe where the fighting moved from 1914 to 1918, naming 1914 colonies. (c) When and where did the German force surrender, and how does that date compare with the Armistice of November 11, 1918?"
+    },
+    "lines": 5,
+    "answer": {
+     "where": "Battle of Tanga, 3 to 5 November 1914: Britain (Indian Expeditionary Force B: mostly Indian soldiers, with British troops) against Germany (Schutztruppe: mostly African askari soldiers, with German officers and settler volunteers). 1914: Tanga, Longido, Abercorn, Karonga, on the borders of German East Africa. 1916: Salaita Hill, Latema Nek, Kondoa Irangi, Tabora, Kibata, inside German East Africa. 1917: Mahiwa, then Ngomano in Mozambique. 1918: Namacurra (Mozambique), Kasama and Abercorn (Northern Rhodesia). German surrender at Abercorn, 25 November 1918: \"two weeks after the Armistice in Europe.\"",
+     "accept": "(a) Britain, with mostly Indian soldiers, against Germany, with mostly African askari soldiers and German officers. (b) From the borders of German East Africa in 1914, inland in 1916, south and into Mozambique in 1917, and through Mozambique into Northern Rhodesia in 1918. (c) November 25, 1918, at Abercorn in Northern Rhodesia (Zambia today), two weeks after the Armistice.",
+     "text": "The National Army Museum says the German commander, Lettow-Vorbeck, surrendered after learning of the Armistice and was never defeated in the field. His long retreat depended on carriers and on taking food from villages, and the British estimate of about 95,000 carriers and laborers dead in East Africa is part of its cost. The pop-up for Kasama (November 9 to 13, 1918) says the fighting went on after the Armistice in Europe."
+    }
+   },
+   {
+    "id": "q5",
+    "title": {
+     "en": "Risings against colonial rule"
+    },
+    "task": "Find the four diamonds, read who rose against whom, and find the pop-ups that connect a rising to the war.",
+    "tools": [
+     "bookmarks",
+     "popups",
+     "legend"
+    ],
+    "core": false,
+    "minutes": 10,
+    "frontOfClass": [
+     "Open the legend: diamonds are risings against colonial rule.",
+     "Open the North and West Africa bookmark and click the Volta-Bani War, the Siege of Agadez and the Egba uprising.",
+     "Open the East and Central Africa bookmark and click the Chilembwe Rising.",
+     "Ask: which pop-ups connect the rising to the war itself?"
+    ],
+    "steps": [
+     {
+      "en": "Open the legend and find the symbol for a rising against colonial rule."
+     },
+     {
+      "en": "Open the North and West Africa bookmark. Click the three diamonds."
+     },
+     {
+      "en": "Open the East and Central Africa bookmark. Click the Chilembwe Rising."
+     }
+    ],
+    "ask": {
+     "en": "(a) For each rising, who rose against whom, and in which 1914 colony? (b) Which pop-ups connect a rising to the war itself, and how? (c) Why might a war be a time when people rise against colonial rule?"
+    },
+    "lines": 5,
+    "answer": {
+     "where": "Chilembwe Rising, 23 January to 3 February 1915: followers of John Chilembwe against Britain (Nyasaland government), Nyasaland. Volta-Bani War, 1 November 1915 to 31 December 1916: a coalition of villages (Marka, Bwa and others) against France, Upper Senegal and Niger; \"against French rule and wartime conscription\". Siege of Agadez (Kaocen revolt), 13 December 1916 to 3 March 1917: Tuareg forces led by Kaocen against France, Military Territory of Niger. Egba (Adubi) uprising, June to July 1918: Egba rebels against Britain (Nigeria government), Nigeria; \"defeated in July by troops returned from East Africa\".",
+     "accept": "(a) The four rows as above. (b) The Volta-Bani War (against wartime conscription) and the Egba uprising (put down by troops back from the East Africa campaign) say so in the pop-up. Accept the Chilembwe Rising and the Siege of Agadez too where a student gives a reason from other reading. (c) Any reasoned answer, for example: colonial armies were busy elsewhere, or the war brought new demands such as conscription and carriers.",
+     "text": "Historians also link the Chilembwe Rising and Kaocen's revolt to the war, though their pop-ups do not say so; those pop-ups are being reviewed. Two battles on the map were also fought by African peoples or states against a colonial power, though they are not shown as risings: El Herri (the Zaian Confederation against France, in Morocco) and Beringia (the Sultanate of Darfur against Britain and Egypt)."
+    }
+   },
+   {
+    "id": "q6",
+    "title": {
+     "en": "Question the map"
+    },
+    "task": "List countries today where the fighting happened, then ask what a map of battles leaves out, using the carriers in Before you start.",
+    "tools": [
+     "popups"
+    ],
+    "core": false,
+    "minutes": 7,
+    "frontOfClass": [
+     "Click four of the fights you have opened and read the Today line.",
+     "Read the carriers sentences in Before you start aloud.",
+     "Ask: why are the carriers not on this map, and what else is missing?"
+    ],
+    "steps": [
+     {
+      "en": "Click four fights in Africa and read the line Today it is in."
+     },
+     {
+      "en": "Read Before you start again, about the carriers."
+     }
+    ],
+    "ask": {
+     "en": "(a) Name four countries today where fighting on this map happened. (b) The map shows battles. Why aren't the carriers on it? Name two other things about the war in Africa that a map of battles leaves out."
+    },
+    "lines": 3,
+    "answer": {
+     "where": "The Today line in the pop-ups: Togo, Cameroon, Namibia, Angola, Tanzania, Kenya, Malawi, Zambia, Mozambique, Egypt, Sudan, Morocco, Burkina Faso, Niger and Nigeria.",
+     "accept": "(a) Any four of those. (b) The carriers did not fight battles, so a map of battles has no place for them. Any two of: people who died of disease or hunger, villages and farms destroyed, forced recruitment, civilians, the soldiers' own stories, what happened to the colonies after the war.",
+     "text": "Before you start gives the British estimate that over a million men served as carriers and laborers in East Africa and that about 95,000 died; estimates vary because some armies kept no records."
+    }
+   }
+  ],
+  "final": {
+   "teacher": "Students answer the compelling question with evidence from at least three regions of Africa on the map. Accept answers that explain why (Germany had four colonies, and Britain, France, Belgium and Portugal ruled the land around them), who fought (African soldiers on both sides, Indian and South African troops, European officers, and carriers), and give dates and places from the pop-ups, including the surrender two weeks after the Armistice. Strong answers mention the risings and say what the map leaves out.",
+   "student": {
+    "en": "Answer the big question, Why was the First World War fought in Africa, and who did the fighting?, using pop-ups from at least three regions of Africa and the 1914 colonies layer."
+   },
+   "tools": [
+    "popups",
+    "legend"
+   ]
+  }
+ },
+ "objectives": [
+  "Identify which European countries ruled Africa in 1914, using a layer of 1914 borders.",
+  "Read pop-ups for the dates, places and sides of fighting in Africa.",
+  "Use the color for each year to describe how the war in East Africa moved from 1914 to 1918.",
+  "Explain who did the fighting in Africa, including African soldiers and carriers.",
+  "Evaluate what a map of battles leaves out."
+ ],
+ "discussion": [
+  "The war in East Africa ended two weeks after the Armistice. What does that tell you about how news traveled in 1918, and about how Europe thought of the war in Africa?",
+  "Most soldiers on both sides at Tanga came from Africa or India. Why do you think the First World War is usually told as a European war?",
+  "Two risings were linked to the war's demands on colonial people. What would you want to read to find out what those demands were?",
+  "Africans also served outside Africa, for example in the French army in Europe. Why might that be left off a map of fighting in Africa?"
+ ],
+ "differentiation": {
+  "support": "Give students a table with the four German colonies and the columns Ruled by, First fighting and Last fighting, and do question 1 together from the front.",
+  "stretch": "Measure the distance from Tanga to Abercorn, then from Mahiwa to Namacurra. What does that tell you about the carriers' work?"
+ },
+ "resources": [
+  {
+   "title": "East Africa campaign",
+   "url": "https://www.nam.ac.uk/explore/east-africa-campaign",
+   "source": "National Army Museum"
+  },
+  {
+   "title": "When two bulls clash, the grass suffers: World War 1 in East Africa",
+   "url": "https://www.gov.uk/government/news/when-two-bulls-clash-the-grass-suffers-world-war-1-in-east-africa",
+   "source": "British High Commission, Dar es Salaam"
+  }
+ ],
+ "assessment": {
+  "evidence": "Strong answers use the 1914 colonies layer (the four German colonies and the British, French, Belgian and Portuguese colonies around them), pop-ups from at least three regions (for example Chra, August 22, 1914; Khorab, July 9, 1915; Tanga, November 1914), the sides named in them, the surrender at Abercorn on November 25, 1918, and at least one rising.",
+  "exemplar": "The war was fought in Africa because Germany had four colonies there, Togoland, Kamerun, German South West Africa and German East Africa, and Britain, France, Belgium and Portugal ruled the land around them. Fighting started fast: on August 22, 1914, the British Gold Coast Regiment and the French fought the German police force in Togoland, and the war there ended five days later. The Union of South Africa, a dominion of the British Empire, took German South West Africa by July 1915. East Africa lasted longest. At Tanga in November 1914 mostly Indian soldiers fought German askari, who were mostly Africans. The colors show the fighting moving south into Mozambique in 1917 and into Northern Rhodesia in 1918, where the Germans surrendered on November 25, two weeks after the Armistice. Africans also rose against colonial rule, as in the Volta-Bani War against French conscription."
+ },
+ "studentSupport": {
+  "beforeYouStart": {
+   "en": "In August 1914 almost all of Africa was ruled by European countries: a colony or protectorate was ruled by another country, and a dominion, like South Africa, ran itself inside the British Empire. Germany had four colonies. When the war began, Britain, France, Belgium and Portugal fought German forces in Africa too. Many soldiers on both sides were Africans; the Germans called theirs askari. Armies also used African carriers, who carried supplies on foot. The British government estimates over a million men served as carriers and laborers in East Africa, and about 95,000 died."
+  },
+  "readingTheMap": {
+   "en": "Circles are battles, sieges, raids, captures and surrenders; diamonds are risings against colonial rule. Their color is the year the fighting began, and the year is also in the name label and the pop-up date. Gray borders and names show countries and colonies in August 1914, with the ruling country in brackets, for example Kamerun (German). Names of the fighting appear when you zoom in to a region. If a pop-up says 1 of 2, use its arrows to see the other."
+  },
+  "tips": [
+   "popups"
+  ],
+  "reflection": {
+   "en": "Before this lesson, where would you have said the First World War was fought? What would you add now?"
+  }
+ },
+ "teacherNotes": {
+  "beforeClass": "The map opens on the whole of Europe and Africa with every layer on; the names of the fighting appear only when zoomed in, so the questions start from a bookmark. There is no time slider: the legend's colors for 1914 to 1918 carry the time. The map holds 39 events in Africa chosen from museum and archive sources, not every action, and it leaves out the war outside Africa and the Western Front. Chra and Kamina are close together in Togoland: students may need the pop-up arrows. The lesson fits one 90-minute block or two shorter periods.",
+  "misconceptions": [
+   {
+    "claim": "The war in Africa was fought by Europeans.",
+    "response": "The pop-ups name the Gold Coast Regiment, the Nigeria Regiment, the King's African Rifles, Belgian-Congolese troops, Indian soldiers and German askari. Many of the soldiers on both sides were African or Indian, often led by European officers."
+   },
+   {
+    "claim": "The fighting everywhere stopped on November 11, 1918.",
+    "response": "The pop-ups for Kasama and Abercorn show fighting and a surrender after the Armistice."
+   },
+   {
+    "claim": "Every African fight on the map was between European empires.",
+    "response": "Four diamonds are risings against British or French rule, and El Herri and Beringia were fought by African peoples and states against colonial powers."
+   },
+   {
+    "claim": "The countries on the map are the countries of today.",
+    "response": "The borders and names are those of 1914. Each pop-up's Today line says what is there now; one 1914 colony can be several countries today."
+   }
+  ],
+  "keyWords": [
+   "colony",
+   "protectorate",
+   "dominion",
+   "askari",
+   "carrier",
+   "conscription"
+  ]
+ },
+ "standards": [
+  {
+   "code": "C3 D2.His.1.9-12",
+   "text": "Evaluate how historical events and developments were shaped by unique circumstances of time and place as well as broader historical contexts."
+  },
+  {
+   "code": "C3 D2.His.10.9-12",
+   "text": "Detect possible limitations in various kinds of historical evidence and differing secondary interpretations."
+  },
+  {
+   "code": "CA HSS-10.5.4",
+   "text": "Understand the nature of the war and its human costs (military and civilian) on all sides of the conflict, including how colonial peoples contributed to the war effort."
+  },
+  {
+   "code": "CA HSS-10.5.2",
+   "text": "Examine the principal theaters of battle, major turning points, and the importance of geographic factors in military decisions and outcomes (e.g., topography, waterways, distance, climate) (partial: the African theaters)."
+  },
+  {
+   "code": "NY 10.5a",
+   "text": "International competition, fueled by nationalism, imperialism, and militarism along with shifts in the balance of power and alliances, led to world wars (partial: imperialism)."
+  }
+ ],
+ "languages": {
+  "en": {
+   "status": "draft",
+   "note": "English first draft 0.1.0 (30 November 2026)."
+  }
+ }
+}
