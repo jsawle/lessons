@@ -490,7 +490,7 @@ How to use this file: each lesson below has its own MapMaker map. When a teacher
 **Standards:** C3 D2.His.2.9-12; C3 D2.His.1.9-12; TX 113.42(b)(10)(B); FL SS.912.W.7.2; CA HSS-10.5.2; CA HSS-10.5.3; VA WHII.8.c.
 **How-to pages for the tools this lesson uses:** [Navigating MapMaker](https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/navigating-mapmaker); [Explore Layers and Data](https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/explore-layers-and-data); [Measure with MapMaker](https://mapmaker-support-hub-mpmkr.hub.arcgis.com/pages/measure-with-mapmaker).
 **Languages:** student sheets in English.
-**Lesson content version:** 0.2.0, updated 2026-11-30.
+**Lesson content version:** 0.2.1, updated 2026-11-30.
 
 ### A World War: Fighting in Africa, 1914–1918
 **Lesson ID:** first-world-war-in-africa
