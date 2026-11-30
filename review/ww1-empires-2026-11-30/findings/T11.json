@@ -1,0 +1,29 @@
+[
+ {
+  "map": "map",
+  "where": "africa view; Places in the war",
+  "what": "South Africa is coloured British but has no story. South Africa invaded German South West Africa in 1914 to 1915, and the South African Native Labour Corps worked in France (the SS Mendi sank in 1917).",
+  "why": "These are the First World War stories my learners are taught; without them the map treats South Africa as background.",
+  "severity": "slows it down",
+  "suggest": "Add South Africa's campaign in German South West Africa and the South African Native Labour Corps (with the Mendi), with sources.",
+  "needsLiveMap": false
+ },
+ {
+  "map": "map",
+  "where": "Scale bar in the live map (seen in the teacher's screenshot); route pop-ups",
+  "what": "The scale shows kilometres and miles, and no pop-up uses miles.",
+  "why": "I teach in metric; nothing here assumes the US.",
+  "severity": "works",
+  "suggest": "Keep it.",
+  "needsLiveMap": false
+ },
+ {
+  "map": "map",
+  "where": "Countries and colonies in 1914 (whole map)",
+  "what": "The borders come from a university service and every place is named by a long calculation in the map; I can't tell how fast it loads on a slow school connection.",
+  "why": "Our school's internet drops out; if the colours take a long time to appear, the lesson stalls.",
+  "severity": "minor",
+  "suggest": "Time it on a slow connection (for example the browser's slow 3G setting).",
+  "needsLiveMap": true
+ }
+]
