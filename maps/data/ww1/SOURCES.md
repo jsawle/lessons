@@ -28,11 +28,12 @@ Settled 29 Nov 2026 (data 0.3.0):
 - East Africa: the German side is now "Germany (Schutztruppe, mostly African askari soldiers)"; Tanga names Indian Expeditionary Force B and the askari (NAM; 1914-1918-online).
 - Where1914 and Today: each point's 1914 country or colony comes from the WWI borders 1914 layer by position; one exception set by hand: AF24 Latema Nek falls just inside Kenya on the simplified border but was in German East Africa (now Tanzania). Today names the one country a point is in now where the 1914 area is split today (Togoland points are in Togo, Kamerun points in Cameroon, German East Africa points in Tanzania, Dédougou in Burkina Faso).
 
-## Countries and colonies, August 1914 (`borders-1914.json`, layer ww1-borders-1914 0.1.0)
+## Countries and colonies, August 1914 (`borders-1914.json`, layer ww1-borders-1914 0.2.0)
 
 - **Borders:** CShapes 2.0 (ETH Zurich), the same source as the Europe borders layers, on 4 August 1914; licence CC BY-NC-SA 4.0. Same position as those layers (`maps/data/europe-borders/LICENCE.md`): permission for MapMaker not confirmed, so lab use only.
 - **Names in 1914, who ruled each place, today's countries:** written for this layer (CShapes uses today's names), from general knowledge of the period; not yet checked by a historian. Simplified to about 2 km for drawing.
-- `borders_1914.py` 1.0 builds it; it refuses an area without an entry and an entry without an area.
+- 0.2.0: every area that reaches into the map's extent is kept whole (0.1.0 cut them at the edge, which drew straight lines across Russia and the Arctic in Map Viewer); Norway and Iceland added.
+- `borders_1914.py` 1.1 builds it; it refuses an area without an entry and an entry without an area.
 
 ## Western Front lines (`western-front-lines.json`, data 0.7.0)
 
