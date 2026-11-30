@@ -1,12 +1,12 @@
 {
  "format": "WWI borders 1914 names 1.0",
  "date": "1914-08-04",
- "why": "The day Britain joined the war, so every country and colony is as it was at the start of the war in Africa.",
+ "why": "The day Britain joined the war, so every country and colony is as it was at the start of the war in Africa. Every country or colony that reaches into the extent is kept whole (0.2.0), so no straight cut-off edges are drawn across Russia or the Arctic.",
  "extent": [
-  -23,
+  -25,
   -37,
   57,
-  57
+  72
  ],
  "simplifyDegrees": 0.02,
  "source": {
@@ -470,6 +470,19 @@
    "ruler": "Portuguese",
    "status": "Portuguese colony",
    "today": "Cabo Verde"
+  },
+  "Norway": {
+   "name": "Norway",
+   "ruler": null,
+   "status": "Independent country (neutral in the war)",
+   "today": "Norway"
+  },
+  "Iceland": {
+   "name": "Iceland",
+   "ruler": "Danish",
+   "status": "Part of the Kingdom of Denmark",
+   "today": "Iceland"
   }
- }
+ },
+ "clip": false
 }

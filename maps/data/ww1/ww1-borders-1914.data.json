@@ -1,10 +1,10 @@
 {
  "format": "Data publish 1.0",
  "id": "ww1-borders-1914",
- "version": "0.1.0",
- "file": "maps/data/build/ww1/ww1-borders-1914-v0_1_0.geojson",
- "expectFeatures": 76,
- "note": "LAB layer. Built by maps/data/ww1/borders_1914.py (1.0) from CShapes 2.0 and borders-1914.json. Not kept in the repository: run the builder first. Same licence position as the Europe borders layers (maps/data/europe-borders/LICENCE.md): not for MapMaker until ETH Zurich confirms permission.",
+ "version": "0.2.0",
+ "file": "maps/data/build/ww1/ww1-borders-1914-v0_2_0.geojson",
+ "expectFeatures": 78,
+ "note": "LAB layer. Built by maps/data/ww1/borders_1914.py (1.1) from CShapes 2.0 and borders-1914.json. Not kept in the repository: run the builder first. Same licence position as the Europe borders layers (maps/data/europe-borders/LICENCE.md): not for MapMaker until ETH Zurich confirms permission. 0.2.0: areas kept whole (no straight cut-off edges); Norway and Iceland added.",
  "checks": [
   {
    "name": "German South West Africa named as in 1914",
@@ -35,12 +35,21 @@
    "expect": {
     "RuledBy": ""
    }
+  },
+  {
+   "name": "Russian Empire kept whole",
+   "where": {
+    "Name1914": "Russian Empire"
+   },
+   "expect": {
+    "RuledBy": ""
+   }
   }
  ],
  "item": {
-  "title": "LAB: Countries and colonies, August 1914, Europe, Africa and the Middle East (data for lessons) v0.1",
+  "title": "LAB: Countries and colonies, August 1914, Europe, Africa and the Middle East (data for lessons) v0.2",
   "snippet": "Test layer: the borders of countries and colonies in Europe, Africa and the Middle East on 4 August 1914, named as they were then, with who ruled each and the countries there today. Draft.",
-  "description": "<p><b>Test layer.</b> Countries and colonies in Europe, Africa and the Middle East on 4 August 1914, the day Britain joined the First World War: 76 areas, each with its name at the time (for example Gold Coast, Kamerun, Nyasaland), who ruled it, its status, and the countries there today.</p><p><b>For:</b> the First World War lab maps, so that places named in the pop-ups can be found on the map.</p><p><b>Limits:</b> borders are simplified for drawing at Europe or Africa scale. Some borders in Africa were not settled on the ground in 1914. The smallest states (Andorra, Monaco, San Marino, Liechtenstein) are not included. Names, rulers and today's countries were written for this layer and have not yet been checked by a historian.</p><p><b>Source:</b> borders from CShapes 2.0: Schvitz, Girardin, Ruegger, Weidmann, Cederman and Gleditsch (2022), Mapping the International System, 1886-2019, Journal of Conflict Resolution 66(1); ETH Zurich.</p><p><i>Data version 0.1 (29 November 2026), lab draft.</i></p>",
+  "description": "<p><b>Test layer.</b> Countries and colonies in Europe, Africa and the Middle East on 4 August 1914, the day Britain joined the First World War: 78 areas, each with its name at the time (for example Gold Coast, Kamerun, Nyasaland), who ruled it, its status, and the countries there today.</p><p><b>For:</b> the First World War lab maps, so that places named in the pop-ups can be found on the map.</p><p><b>Limits:</b> countries that reach beyond Europe and Africa, such as the Russian Empire, are shown whole. borders are simplified for drawing at Europe or Africa scale. Some borders in Africa were not settled on the ground in 1914. The smallest states (Andorra, Monaco, San Marino, Liechtenstein) are not included. Names, rulers and today's countries were written for this layer and have not yet been checked by a historian.</p><p><b>Source:</b> borders from CShapes 2.0: Schvitz, Girardin, Ruegger, Weidmann, Cederman and Gleditsch (2022), Mapping the International System, 1886-2019, Journal of Conflict Resolution 66(1); ETH Zurich.</p><p><i>Data version 0.2 (30 November 2026), lab draft.</i></p>",
   "tags": [
    "First World War",
    "World War I",
