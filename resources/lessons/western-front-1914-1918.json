@@ -1,0 +1,478 @@
+{
+ "$schema": "../schema/lesson.schema.json",
+ "formatVersion": "1.10",
+ "id": "western-front-1914-1918",
+ "contentVersion": "0.1.0",
+ "status": "draft",
+ "updated": "2026-11-30",
+ "reviewed": null,
+ "title": "Stalemate and Breakthrough: The Western Front, 1914–1918",
+ "summary": "Step a time slider month by month through the First World War and watch the Western Front: fast-moving in 1914, almost still for three years, then breaking open in 1918. Students measure how close the front came to Paris at five dates and explain what changed.",
+ "subject": "History",
+ "course": "World History",
+ "unit": "The First World War and the peace",
+ "grade": "9-10",
+ "subjects": [
+  "World History",
+  "Geography"
+ ],
+ "time": "About 65 minutes over two class periods: questions 1 to 3, then 4 to 6 and the big question",
+ "studentLogin": "Not needed to explore the map",
+ "map": {
+  "webmapId": "7f2606600450480d87a34d1ac6b26b74",
+  "about": "This map shows the First World War month by month, from August 1914 to November 11, 1918, on the Western Front in France and Belgium and in Africa. A time slider moves one month at a time. The Western Front line changes as the slider moves; large labeled symbols mark fighting in the slider's month and small gray dots mark fighting in earlier months. Countries and colonies are named as they were in August 1914. Every layer is on when the map opens, at August 1914.",
+  "bookmarks": [
+   "Europe and Africa",
+   "The Western Front",
+   "Togoland and Kamerun",
+   "German South West Africa",
+   "East and Central Africa",
+   "North and West Africa"
+  ],
+  "layers": [
+   {
+    "name": "Fighting this month",
+    "shows": "Battles, sieges, raids, captures and risings that happened in the slider's month, as large red symbols labeled with their names. The pop-up gives the dates, a one-line summary, the two sides, the country or colony the place was in in 1914 and the country it is in today, and the source.",
+    "source": "Compiled for this map from the National Army Museum's First World War timeline and other museum and archive sources named in each pop-up."
+   },
+   {
+    "name": "Western Front",
+    "shows": "The front line, or the furthest an attack reached, for the slider's date, labeled with its name. The pop-up gives the dates the line is shown, a summary, what the line is based on and how accurate it is.",
+    "source": "Traced from front-line maps of 1918 in the Harry S. Truman Library & Museum (M1236, M550 to M571) and the Library of Congress (g5701s.ct004277)."
+   },
+   {
+    "name": "Fighting in earlier months",
+    "shows": "Fighting from every month before the slider's date, as small gray symbols. Same pop-up as Fighting this month.",
+    "source": "As Fighting this month."
+   },
+   {
+    "name": "Countries and colonies, August 1914",
+    "shows": "Countries and colonies with the names and borders of August 1914; colonies show the ruling country in brackets. The pop-up gives the status in 1914 and the country or countries there today. It does not change with the slider.",
+    "source": "CShapes 2.0 (Schvitz, Girardin, Rüegger, Weidmann, Cederman and Gleditsch, 2022), ETH Zurich, simplified."
+   }
+  ]
+ },
+ "knownIssues": [
+  {
+   "where": "Map and layers",
+   "note": "Test map in the GIS for Schools sandbox, titled LAB. The borders layer is CShapes 2.0 (CC BY-NC-SA 4.0); ETH Zurich's permission is still pending. Not for a branded Atlas until it arrives.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": false
+  },
+  {
+   "where": "Time slider in the Atlas app",
+   "note": "Checked in the Atlas app on 30 November 2026: the time bar shows its start and end dates (8/11/1914 and 11/11/1918) but not the date it is on, so the steps tell students to drag to a month mark and count steps, and give a check (a label or a pop-up) for each stop. Screen readers do read the date. At narrow widths the step buttons are hidden; the arrow keys still step. When the time bar is closed with the clock button, every month shows at once.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": false
+  },
+  {
+   "where": "Bookmarks",
+   "note": "The Atlas app ignores the date saved in a bookmark: opening the six dated bookmarks (for example April 1918: German spring attacks) moves the map but not the slider. Map 0.11.0 removes them; until it is published they are in the map and should not be used. The lesson uses only the six place bookmarks.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": true
+  },
+  {
+   "where": "Fighting this month",
+   "note": "A battle shows as this month's for the whole month it starts in, so at the March 1918 stop (March 11) Operation Michael is already shown, though it began on March 21.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": false
+  },
+  {
+   "where": "Pop-up text",
+   "note": "Pop-ups write dates day first (21 March 1918) and the line pop-ups give accuracy in kilometers, spelled the British way. The lesson's questions use miles from the Measure tool.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": true
+  },
+  {
+   "where": "Lesson as a whole",
+   "note": "First draft 0.1.0: answers measured against the published layers (lines 0.7.0, battles 0.4.0) on 30 November 2026 and persona-reviewed; no independent fact check or classroom test yet.",
+   "status": "open",
+   "date": "2026-11-30",
+   "studentVisible": false
+  }
+ ],
+ "inquiry": {
+  "compellingQuestion": {
+   "en": "Why did the Western Front hardly move from late 1914 to early 1918, and what made it move in 1918?"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "title": {
+     "en": "Notice: September 1914"
+    },
+    "task": "Step the slider from August to September 1914, read the Marne and the furthest German advance, and measure how close to Paris the German armies came.",
+    "tools": [
+     "bookmarks",
+     "time",
+     "popups",
+     "measure"
+    ],
+    "core": false,
+    "minutes": 8,
+    "frontOfClass": [
+     "Open The Western Front bookmark. If there is no time bar along the bottom, click the clock button at the bottom right.",
+     "Press step forward once: August to September 1914. The First Battle of the Marne is labeled in bold.",
+     "Click the Marne's red dot, then the dashed line labeled Furthest German advance, September 1914.",
+     "Measure from the closest part of the dashed line to Paris.",
+     "Ask: who stopped the German advance, and how close did it get to Paris?"
+    ],
+    "steps": [
+     {
+      "en": "Open The Western Front bookmark. If the time bar is missing, click the clock button (bottom right)."
+     },
+     {
+      "en": "Press step forward once, to September 1914. Check: First Battle of the Marne is in bold."
+     },
+     {
+      "en": "Click the Marne's red dot, then the dashed line, Furthest German advance, September 1914."
+     },
+     {
+      "en": "Measure from the closest part of the dashed line to Paris."
+     }
+    ],
+    "ask": {
+     "en": "(a) Who fought at the Marne, and what happened? (b) About how far from Paris did the German armies get?"
+    },
+    "lines": 3,
+    "answer": {
+     "where": "Fighting this month: First Battle of the Marne, 5 September 1914 to 12 September 1914, France and Britain against Germany: \"French and British counter-attack halts the German advance on Paris.\" Western Front: Furthest German advance, September 1914. Its closest point is about 13 miles from Paris.",
+     "accept": "(a) France and Britain against Germany; the French and British counter-attack stopped the German advance on Paris. (b) About 10 to 20 miles.",
+     "text": "The line's pop-up says its source map stops north-east of Paris, so the line ends there. Students measuring to the edge of the city rather than the label get the lower figures."
+    }
+   },
+   {
+    "id": "q2",
+    "title": {
+     "en": "Stuck: 1915 to early 1917"
+    },
+    "task": "Move to July 1916, read the front line's dates and the Somme and Verdun pop-ups, and measure the front's distance from Paris.",
+    "tools": [
+     "time",
+     "popups",
+     "measure"
+    ],
+    "core": false,
+    "minutes": 10,
+    "frontOfClass": [
+     "Drag the slider's circle to the Jul 1916 mark. The Battle of the Somme and the Battle of Verdun are labeled in bold.",
+     "Click the front line and read Shown on the map: the dates this line is used.",
+     "Click Verdun and the Somme and read their dates.",
+     "Measure from the closest part of the front line to Paris.",
+     "Ask: two huge battles, and the line on the map stays the same. What does that tell us?"
+    ],
+    "steps": [
+     {
+      "en": "Drag the slider's circle to the Jul 1916 mark. Check: the Somme and Verdun are in bold."
+     },
+     {
+      "en": "Click the front line and read the dates after Shown on the map."
+     },
+     {
+      "en": "Click the Verdun and Somme dots. Then measure from the front line's closest part to Paris."
+     }
+    ],
+    "ask": {
+     "en": "(a) From when to when is this same front line shown? (b) About how many months did Verdun and the Somme each last? (c) About how far was the front from Paris?"
+    },
+    "lines": 3,
+    "answer": {
+     "where": "Western Front: Western Front, late 1914 to March 1917, Shown on the map: 14 September 1914 to 15 March 1917; summary: \"This line hardly moved for over two years.\" Fighting this month: Battle of Verdun, 21 February 1916 to 18 December 1916; Battle of the Somme, 1 July 1916 to 18 November 1916. The line's closest point is about 52 miles from Paris.",
+     "accept": "(a) September 14, 1914 to March 15, 1917, about two and a half years. (b) Verdun about 10 months, the Somme about four and a half months. (c) About 45 to 60 miles.",
+     "text": "The line's pop-up says the battles at Ypres, Verdun and the Somme moved parts of it by a few kilometers. On a map of the whole front those moves are too small to show, which is the point: months of fighting for a few miles."
+    }
+   },
+   {
+    "id": "q3",
+    "title": {
+     "en": "Pulling back: spring 1917"
+    },
+    "task": "Step from January to April 1917, watch the front line change, read why, and measure the new distance to Paris.",
+    "tools": [
+     "time",
+     "popups",
+     "measure"
+    ],
+    "core": false,
+    "minutes": 7,
+    "frontOfClass": [
+     "Drag the slider to the Jan 1917 mark, then step forward three times to April 1917. Vimy Ridge and Arras are labeled.",
+     "Watch the front line between March and April: it changes.",
+     "Click the new line and read its summary.",
+     "Measure from its closest point to Paris.",
+     "Ask: why would an army give up land it had held for two years?"
+    ],
+    "steps": [
+     {
+      "en": "Drag the circle to the Jan 1917 mark. Press step forward three times, watching the front line. Check: Battle of Vimy Ridge is in bold."
+     },
+     {
+      "en": "Click the new front line and read it. Measure from its closest part to Paris."
+     }
+    ],
+    "ask": {
+     "en": "(a) What does the pop-up say the Germans did in March 1917? (b) Did the front move toward Paris or away from it, and how far is it from Paris now? (c) Why might an army choose to move back?"
+    },
+    "lines": 3,
+    "answer": {
+     "where": "Western Front: Western Front, March 1917 to March 1918; summary: \"In March 1917 the Germans pulled back to a new, stronger line, the Hindenburg Line.\" Its closest point is about 68 miles from Paris, against about 52 for the old line.",
+     "accept": "(a) They pulled back to a new, stronger line, the Hindenburg Line. (b) Away from Paris, to about 60 to 75 miles away. (c) Any reasoned answer: a stronger line is easier to hold, or a shorter line needs fewer soldiers.",
+     "text": "The pop-up gives the stronger line; a shorter line is a reasonable inference that students can check by comparing the two lines' shapes, not a fact the map states."
+    }
+   },
+   {
+    "id": "q4",
+    "title": {
+     "en": "Breakthrough: spring 1918"
+    },
+    "task": "Find where the front crossed Saint-Quentin in March 1918, step to April, read Operation Michael and measure how far the German attack pushed the front.",
+    "tools": [
+     "time",
+     "popups",
+     "measure"
+    ],
+    "core": true,
+    "minutes": 12,
+    "frontOfClass": [
+     "Drag the slider to the Jan 1918 mark, then step forward twice to March 1918. The front line's pop-up says March 1917 to March 1918.",
+     "Point out Saint-Quentin, on the front line.",
+     "Step forward once to April 1918. The front line's pop-up says Shown on the map: 10 April 1918 to 19 April 1918.",
+     "Click Operation Michael's red dot, then measure from Saint-Quentin to the tip of the line labeled Furthest German advance on the Somme, near Amiens.",
+     "Ask: why could Germany attack like this in 1918 and not before?"
+    ],
+    "steps": [
+     {
+      "en": "Drag the circle to the Jan 1918 mark and press step forward twice, to March 1918. Find Saint-Quentin on the front line."
+     },
+     {
+      "en": "Step forward once more. Check: the front line's pop-up says Shown on the map: 10 April 1918 to 19 April 1918."
+     },
+     {
+      "en": "Click German Spring Offensive (Operation Michael)."
+     },
+     {
+      "en": "Measure from Saint-Quentin to the tip of the line Furthest German advance on the Somme, near Amiens."
+     }
+    ],
+    "ask": {
+     "en": "(a) Who attacked whom, and how far does the pop-up say the attack got? (b) What distance did you measure? (c) Use Before you start: why could Germany attack with so many soldiers in spring 1918, and why not wait?"
+    },
+    "lines": 4,
+    "answer": {
+     "where": "March 1918 stop: Western Front, March 1917 to March 1918 runs through Saint-Quentin. April 1918 stop: Fighting this month: German Spring Offensive (Operation Michael), 21 March 1918 to 5 April 1918, Germany against Britain and France: \"advances up to about 37 miles before being stopped short of Amiens.\" Western Front: Furthest German advance on the Somme, March to April 1918. Saint-Quentin to the tip of the bulge nearest Amiens is about 32 miles; the furthest the new line runs from the old one is about 35 miles.",
+     "accept": "(a) Germany attacked Britain and France; up to about 37 miles, stopped short of Amiens. (b) About 30 to 40 miles. (c) Russia had made peace on March 3, 1918, so German soldiers from the east could go west; American soldiers were arriving, so Germany needed to win before there were many of them.",
+     "text": "Compare with question 2: in 1918 the front moved more in two weeks than in the two and a half years before. The April stop also shows a second bulge in Flanders (the Lys); the source maps for April leave parts of the front out, as the line's pop-up says."
+    }
+   },
+   {
+    "id": "q5",
+    "title": {
+     "en": "The Americans: summer 1918"
+    },
+    "task": "Step to May and then June 1918, read the first American battles, and measure how close the front was to Paris.",
+    "tools": [
+     "time",
+     "popups",
+     "measure"
+    ],
+    "core": false,
+    "minutes": 8,
+    "frontOfClass": [
+     "From April 1918, step forward once to May 1918 and click the Battle of Cantigny.",
+     "Step forward again to June 1918. The front line's pop-up says 10 June 1918 to 19 June 1918. Click the Battle of Belleau Wood.",
+     "Measure from the closest part of the front to Paris.",
+     "Ask: how does this compare with 1914 and 1916?"
+    ],
+    "steps": [
+     {
+      "en": "Step forward once, to May 1918, and click the Battle of Cantigny."
+     },
+     {
+      "en": "Step forward again, to June 1918 (the front line's pop-up says 10 June 1918 to 19 June 1918). Click the Battle of Belleau Wood."
+     },
+     {
+      "en": "Measure from the front line's closest part to Paris."
+     }
+    ],
+    "ask": {
+     "en": "(a) Who fought at Cantigny and at Belleau Wood? (b) About how far was the front from Paris in June 1918? (c) Was that closer or farther than in 1914 and in 1916?"
+    },
+    "lines": 3,
+    "answer": {
+     "where": "May 1918 stop, Fighting this month: Battle of Cantigny, 28 May 1918, United States against Germany: \"First American offensive of the war captures the village of Cantigny.\" June 1918 stop, Fighting this month: Battle of Belleau Wood, 1 June 1918 to 26 June 1918, United States against Germany, near Château-Thierry. Western Front, 10 June 1918: its closest point is about 43 miles from Paris.",
+     "accept": "(a) The United States against Germany at both. (b) About 38 to 50 miles. (c) Closer than in 1916 (about 52 miles) but not as close as September 1914 (about 13 miles).",
+     "text": "Château-Thierry is where the German attack of late May reached the Marne. Students who read the Third Battle of the Aisne (gray) find that story."
+    }
+   },
+   {
+    "id": "q6",
+    "title": {
+     "en": "November 11, 1918"
+    },
+    "task": "Move to the last stop, read the Armistice line, measure from Mons, and name the 1914 countries the line runs through.",
+    "tools": [
+     "time",
+     "popups",
+     "measure",
+     "layers"
+    ],
+    "core": false,
+    "minutes": 10,
+    "frontOfClass": [
+     "Drag the slider to its end. The front line's pop-up says Western Front at the Armistice.",
+     "Click the gray dots near the line in Belgium to find the Battle of Mons, from August 1914.",
+     "Measure from Mons to the Armistice line.",
+     "Click the countries the line runs through: their 1914 names.",
+     "Ask: when the fighting stopped, where was it?"
+    ],
+    "steps": [
+     {
+      "en": "Drag the circle to the far right end. Check: the front line's pop-up says Western Front at the Armistice."
+     },
+     {
+      "en": "Click the gray dots near the line in Belgium to find the Battle of Mons. Measure from Mons to the line."
+     },
+     {
+      "en": "Follow the line from north to south and click the countries it runs through."
+     }
+    ],
+    "ask": {
+     "en": "(a) When was the Battle of Mons, and about how far is Mons from the Armistice line? (b) Through which countries, as named in 1914, does the line run? (c) When the fighting stopped, was most of the front in Germany?"
+    },
+    "lines": 3,
+    "answer": {
+     "where": "Western Front at the Armistice: \"Front line at 11 a.m. on 11 November 1918.\" Fighting in earlier months: Battle of Mons, 23 August 1914, Britain against Germany. Mons is about 3 miles from the line. Countries and colonies, August 1914: the line runs through Belgium (about 100 miles of it), France (about 180) and, in the south, the German Empire (about 65).",
+     "accept": "(a) August 23, 1914; about 1 to 6 miles. (b) Belgium, France and, in the south, the German Empire. (c) No: most of it was in Belgium and France.",
+     "text": "The southern stretch in the German Empire is Alsace-Lorraine, German from 1871 and returned to France after the war. The front ended near where British troops first fought in 1914; most of the fighting in the west had been on French and Belgian land."
+    }
+   }
+  ],
+  "final": {
+   "teacher": "Students answer the compelling question with the distances they measured at five dates and at least two pop-ups. Accept answers that describe the pattern (fast movement in 1914; one line for two and a half years; a pull-back in 1917; big German advances in spring 1918; the Allied push back from July), give at least three of their measurements, and explain the 1918 change with Russia's peace and the arrival of American soldiers. Strong answers say what the map can't show: the trenches, the soldiers and the cost.",
+   "student": {
+    "en": "Answer the big question, Why did the Western Front hardly move from late 1914 to early 1918, and what made it move in 1918?, using at least three distances you measured and at least two pop-ups."
+   },
+   "tools": [
+    "time",
+    "popups",
+    "measure"
+   ]
+  }
+ },
+ "objectives": [
+  "Use a time slider to follow the Western Front month by month from 1914 to 1918.",
+  "Measure the distance from the front to Paris at five dates and describe the pattern.",
+  "Read pop-ups for the dates, sides and results of battles, and for what a front line is based on.",
+  "Explain why the front moved in 1918 using Russia's peace and the arrival of American soldiers.",
+  "Evaluate what a map of front lines shows and leaves out."
+ ],
+ "discussion": [
+  "Verdun and the Somme lasted for months, but the line on the map hardly moves. What does that tell you about fighting on the Western Front?",
+  "In 1918 the front moved more in two weeks than in the two and a half years before. What had changed?",
+  "On November 11, 1918, most of the front was still in Belgium and France. How might Germans at home have seen the end of the war, and why might that matter later?"
+ ],
+ "differentiation": {
+  "support": "Move the slider from the front for each question and have students do only the clicks and the measuring; give the five Paris distances as a table for them to complete.",
+  "stretch": "Step through every month of 1918 and record the closest distance to Paris each time. Make a line graph and mark the battles on it."
+ },
+ "resources": [
+  {
+   "title": "1918: Year of victory",
+   "url": "https://www.nam.ac.uk/explore/1918-victory",
+   "source": "National Army Museum"
+  },
+  {
+   "title": "Battle of the Somme",
+   "url": "https://www.nam.ac.uk/explore/battle-somme",
+   "source": "National Army Museum"
+  }
+ ],
+ "assessment": {
+  "evidence": "Strong answers give at least three distances from the front to Paris (about 13 miles in September 1914, about 52 in 1916, about 68 after March 1917, about 43 in June 1918), the dates of the front-line pop-ups, the Operation Michael pop-up, and the Armistice line's countries.",
+  "exemplar": "In September 1914 the war moved fast: the German armies got within about 13 miles of Paris before the Battle of the Marne stopped them. Then the front hardly moved. One line is shown from September 1914 to March 1917, about 52 miles from Paris, even while Verdun and the Somme each lasted for months. In March 1917 the Germans pulled back to the stronger Hindenburg Line, about 68 miles away. In spring 1918 everything changed. Russia had made peace in March, so Germany could move soldiers west, and it attacked before the Americans arrived in large numbers. Operation Michael pushed the front about 35 miles. By June the front was about 43 miles from Paris, and American troops were fighting at Cantigny and Belleau Wood. After July the Allies pushed back, and at the Armistice the front was near Mons in Belgium."
+ },
+ "studentSupport": {
+  "beforeYouStart": {
+   "en": "The First World War began in August 1914. German armies invaded Belgium and France, and the Western Front was where they met the French, British and Belgian armies. Then two things changed. The United States declared war on Germany on April 6, 1917, and its soldiers began to arrive in France. Russia had a revolution and made peace with Germany on March 3, 1918, so Germany could move soldiers from east to west. The fighting stopped at 11 a.m. on November 11, 1918."
+  },
+  "readingTheMap": {
+   "en": "The time bar at the bottom steps one month at a time, August 1914 to November 1918, but does not show its date: drag its circle to a month mark (Jan 1915, Jul 1915 and so on), then use step forward and step back. Fighting in that month has a large symbol and a bold name; small gray dots are earlier months. The dark red line is the Western Front; dashed lines show the furthest an attack got. Click anything for its pop-up."
+  },
+  "tips": [
+   "popups"
+  ],
+  "reflection": {
+   "en": "What did stepping through the months show you about the Western Front that a single map of the war would not?"
+  }
+ },
+ "teacherNotes": {
+  "beforeClass": "The map opens on August 1914 with every layer on. The time bar shows its start and end dates but not the date it is on, so each question gives a mark to drag to, a number of steps and a check. If students close the time bar (the clock button), every month shows at once; tell them to open it again. Use only the place bookmarks: the dated bookmarks in this version of the map move the view but not the slider. Distances in the answers were measured on the published layers; students' figures will vary by a few miles.",
+  "misconceptions": [
+   {
+    "claim": "Nothing happened on the Western Front between 1915 and 1917.",
+    "response": "The small gray dots for 1915 to 1917 include some of the biggest battles in history. The line hardly moved because neither side could break through, not because there was no fighting."
+   },
+   {
+    "claim": "The line on the map is one trench.",
+    "response": "Each side had several lines of trenches, miles deep. The map's line is where the two sides met, traced from maps of 1918 and accurate to about a mile or two."
+   },
+   {
+    "claim": "Germany was invaded and beaten at home in 1918.",
+    "response": "At the Armistice the front was still in Belgium and France, apart from Alsace-Lorraine, which was German in 1914."
+   },
+   {
+    "claim": "The Americans won the war on their own.",
+    "response": "American soldiers fought from May 1918 alongside French, British and Empire armies. The pop-ups for the battles of 1918 list who fought."
+   }
+  ],
+  "keyWords": [
+   "front line",
+   "stalemate",
+   "trench",
+   "offensive",
+   "salient",
+   "armistice"
+  ]
+ },
+ "standards": [
+  {
+   "code": "C3 D2.His.2.9-12",
+   "text": "Analyze change and continuity in historical eras."
+  },
+  {
+   "code": "C3 D2.His.1.9-12",
+   "text": "Evaluate how historical events and developments were shaped by unique circumstances of time and place as well as broader historical contexts."
+  },
+  {
+   "code": "TX 113.42(b)(10)(B)",
+   "text": "Identify major characteristics of World War I, including total war, trench warfare, modern military technology, and high casualty rates (partial: trench warfare)."
+  },
+  {
+   "code": "FL SS.912.W.7.2",
+   "text": "Describe the changing nature of warfare during World War I (partial: trench warfare)."
+  },
+  {
+   "code": "CA HSS-10.5.2",
+   "text": "Examine the principal theaters of battle, major turning points, and the importance of geographic factors in military decisions and outcomes (e.g., topography, waterways, distance, climate)."
+  },
+  {
+   "code": "CA HSS-10.5.3",
+   "text": "Explain how the Russian Revolution and the entry of the United States affected the course and outcome of the war."
+  },
+  {
+   "code": "VA WHII.8.c",
+   "text": "Describing major battles, including, but not limited to Gallipoli, Marne, Meuse-Argonne, Somme, and Verdun (partial: Marne, Somme and Verdun)."
+  }
+ ],
+ "languages": {
+  "en": {
+   "status": "draft",
+   "note": "English first draft 0.1.0 (30 November 2026)."
+  }
+ }
+}

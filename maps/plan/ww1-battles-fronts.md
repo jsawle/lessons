@@ -24,6 +24,7 @@ Each run prints the item id and layer URL and writes them to `maps/data/build/ww
 1. Delete the superseded data items: lines 0.1.0 (`5669cf738dd24d6d9f4184e84c3516ad`) and battles 0.1.0 (`6599fa5ceb624192bfb255f1175f2b8a`).
 2. **Publish lab map 0.9.0** with `--update`, and **the all-dates map** (`ww1-fronts-fighting-overview-lab` 0.1.0) as a new item; share it publicly. Delete the seven superseded data items with `maps/tools/delete_items.py maps/data/ww1/superseded.json`. Delete lines 0.2 to 0.4 (`7d675f82…`, `6f328de6…`, `fc8634c5…`).
 3. **Persona review done 29 Nov** (`review/ww1-maps-2026-11-29.md`); its "Still open" list is next: 1914 borders and place names, present-day countries in Africa pop-ups, Tanga's sides, shorter line pop-ups, teacher entry points. Then the Map checker.
-4. **Look at the lab map** (`7f2606600450480d87a34d1ac6b26b74`, public) in Map Viewer and the Atlas app, then run the Map checker and persona review.
-5. Settle the remaining open checks in SOURCES.md (AF31 Kasama, partly verified days).
-6. Later: other fronts (Eastern, Italian, Gallipoli, Middle East), and the Asia-Pacific colonies (Tsingtao, German New Guinea, Samoa).
+4. **Checked in the Atlas app, 30 Nov:** bookmark time is ignored (the dated bookmarks move only the map), and the time bar shows its start and end dates but not the date it is on. Map 0.11.0 removes the dated bookmarks; publish it with `--update`. Three lessons now use these maps: `western-front-1914-1918` (time map), `first-world-war-in-africa` (all-dates map) and `somme-1916-trench-map` (the GIS-4-Schools Somme scan, after `maps/fixes/somme_trench_map.py`).
+5. **Look at the lab map** (`7f2606600450480d87a34d1ac6b26b74`, public) in Map Viewer and the Atlas app, then run the Map checker and persona review.
+6. Settle the remaining open checks in SOURCES.md (AF31 Kasama, partly verified days).
+7. Later: other fronts (Eastern, Italian, Gallipoli, Middle East), and the Asia-Pacific colonies (Tsingtao, German New Guinea, Samoa).
