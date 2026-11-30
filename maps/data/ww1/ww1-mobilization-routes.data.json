@@ -1,0 +1,60 @@
+{
+ "format": "Data publish 1.0",
+ "id": "ww1-mobilization-routes",
+ "version": "0.1.0",
+ "file": "maps/data/build/ww1/ww1-mobilization-routes-v0_1_0.geojson",
+ "expectFeatures": 16,
+ "note": "LAB layer. Built by maps/data/ww1/mobilization.py (1.0) from mobilization.json. Routes are simplified lines through named places; each record's RouteNote says which stops are documented.",
+ "checks": [
+  {
+   "name": "The first convoy reached Alexandria on 3 December",
+   "where": {
+    "RouteId": "R02"
+   },
+   "expect": {
+    "What": "Soldiers",
+    "WhenText": "1 November to 3 December 1914"
+   }
+  },
+  {
+   "name": "The Chinese Labour Corps route is a workers' route via Canada",
+   "where": {
+    "RouteId": "R12"
+   },
+   "expect": {
+    "What": "Workers",
+    "ToPlace": "Noyelles-sur-Mer, via Canada and Britain"
+   }
+  },
+  {
+   "name": "Martinique's route carries supplies",
+   "where": {
+    "RouteId": "R08"
+   },
+   "expect": {
+    "What": "Supplies"
+   }
+  }
+ ],
+ "item": {
+  "title": "LAB: First World War empires and mobilization, routes (data for lessons) v0.1",
+  "snippet": "Test layer: 16 simplified routes that soldiers, workers and supplies took to the First World War, from the Pacific, Asia, Africa and the Americas. Draft.",
+  "description": "<p><b>Test layer.</b> 16 routes that soldiers, workers and supplies took in the First World War: the New Zealand and Australian convoys to Egypt and Gallipoli, Indian soldiers to France and Mesopotamia, Mauritian and Seychellois workers, rum and sugar from Martinique, Cook Islanders to Egypt, Somali and West African tirailleurs to France, the Chinese Labour Corps across Canada, the British West Indies Regiment, the Egyptian Labour Corps, Canada's first contingent and the first American troop ships.</p><p><b>Lines are simplified.</b> They join named places and are not ships' tracks or measures of how many people travelled. Each record's route note says which stops are documented.</p><p><b>Sources:</b> named in each record. Summaries are written for this layer.</p><p><i>Data version 0.1 (30 November 2026), lab draft.</i></p>",
+  "tags": [
+   "First World War",
+   "World War I",
+   "empires",
+   "mobilization",
+   "troop convoys",
+   "world history",
+   "lab"
+  ],
+  "credits": "Facts: Imperial War Museums; National Army Museum; Commonwealth War Graves Commission; The National Archives (UK); National Archives (US) DocsTeach; American Battle Monuments Commission; NZHistory; Australian Department of Veterans' Affairs; Parks Canada; Chemins de mémoire (French Ministry of the Armed Forces); Deutsches Historisches Museum; 1914-1918-online; others named in each record.",
+  "license": "Facts from the sources named in each record; the summaries and the simplified lines are original."
+ },
+ "publish": {
+  "org": "HNLEA4GfnbCFQZGa",
+  "orgLabel": "GIS for Schools",
+  "folder": "Map data"
+ }
+}

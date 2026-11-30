@@ -1,0 +1,70 @@
+{
+ "format": "Data publish 1.0",
+ "id": "ww1-mobilization-places",
+ "version": "0.1.0",
+ "file": "maps/data/build/ww1/ww1-mobilization-places-v0_1_0.geojson",
+ "expectFeatures": 29,
+ "note": "LAB layer. Built by maps/data/ww1/mobilization.py (1.0) from mobilization.json. Replaces the places embedded in the experimental map ff65a32c (made with another AI model), with every fact re-checked against a named source and new stories added (30 November 2026).",
+ "checks": [
+  {
+   "name": "The Sarajevo assassination is a way into the war, in Austria-Hungary in 1914",
+   "where": {
+    "PlaceId": "P01"
+   },
+   "expect": {
+    "Kind": "Joining the war",
+    "Place1914": "Sarajevo, Bosnia-Herzegovina (Austria-Hungary)"
+   }
+  },
+  {
+   "name": "Baghdad was captured on 11 March 1917",
+   "where": {
+    "PlaceId": "P12"
+   },
+   "expect": {
+    "WhenText": "11 March 1917",
+    "Today": "Iraq"
+   }
+  },
+  {
+   "name": "The Chinese Labour Corps number is the National Archives figure",
+   "where": {
+    "PlaceId": "P22"
+   },
+   "expect": {
+    "Source1": "The National Archives (UK) blog, Chinese Labour Corps on the Western Front"
+   }
+  },
+  {
+   "name": "The German side has its own story: the askari at Abercorn",
+   "where": {
+    "PlaceId": "P13"
+   },
+   "expect": {
+    "Kind": "Fighting",
+    "Today": "Zambia (Mbala)"
+   }
+  }
+ ],
+ "item": {
+  "title": "LAB: First World War empires and mobilization, places (data for lessons) v0.1",
+  "snippet": "Test layer: 29 places that show how the First World War spread and how empires drew people and supplies into it, from Sarajevo to Samoa. Draft.",
+  "description": "<p><b>Test layer.</b> 29 places in the First World War, each with a short summary and its sources: how countries joined the war (Sarajevo, Vienna, Tokyo, Constantinople, Washington), fighting outside Europe and by soldiers from the empires (Samoa, Qingdao, Tanga, the Falklands, Gallipoli, Neuve-Chapelle, Baghdad, Abercorn), and how people and supplies were drawn in (India, East Africa, Mauritius, the Seychelles, Martinique, Réunion, the Chinese Labour Corps, West African and Somali tirailleurs, the British West Indies Regiment, the Egyptian Labour Corps, Canada, the United States, the Cook Islands, and the home fronts in London and Berlin).</p><p><b>Positions</b> are town or harbour centres that stand for a wider place; each record says what its point stands for.</p><p><b>Sources:</b> named in each record. Summaries are written for this layer.</p><p><i>Data version 0.1 (30 November 2026), lab draft.</i></p>",
+  "tags": [
+   "First World War",
+   "World War I",
+   "empires",
+   "mobilization",
+   "colonies",
+   "world history",
+   "lab"
+  ],
+  "credits": "Facts: Imperial War Museums; National Army Museum; Commonwealth War Graves Commission; The National Archives (UK); National Archives (US) DocsTeach; American Battle Monuments Commission; NZHistory; Australian Department of Veterans' Affairs; Parks Canada; Chemins de mémoire (French Ministry of the Armed Forces); Deutsches Historisches Museum; 1914-1918-online; others named in each record. Positions: Natural Earth; GeoNames (CC BY 4.0); CWGC.",
+  "license": "Facts from the sources named in each record; the summaries are original text. Positions: Natural Earth (public domain); one GeoNames point (CC BY 4.0, credit GeoNames); one CWGC cemetery position."
+ },
+ "publish": {
+  "org": "HNLEA4GfnbCFQZGa",
+  "orgLabel": "GIS for Schools",
+  "folder": "Map data"
+ }
+}

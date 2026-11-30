@@ -1,0 +1,90 @@
+{
+ "tool": "Map preview 1.0 (Map builder 1.11)",
+ "preview": true,
+ "spec": "maps/specs/ww1-empires-mobilization-lab.json",
+ "specId": "ww1-empires-mobilization-lab",
+ "specVersion": "0.1.0",
+ "webmapFingerprint": "7314751cc880ca586d3d2365dc739d5baa180305",
+ "itemFingerprint": "75260aa9fa16e9b371b861a704337d9f474b98b7",
+ "checked": [
+  "basemap is public and not CARTO",
+  "every source layer is readable and every field the spec uses exists"
+ ],
+ "warnings": [],
+ "tested": {
+  "tool": "Map test 1.3",
+  "sdk": "5.2",
+  "when": "2026-11-30T17:04:57Z",
+  "timeZone": "America/Chicago",
+  "webmapFingerprint": "7314751cc880ca586d3d2365dc739d5baa180305",
+  "pass": true,
+  "checks": [
+   {
+    "name": "world",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "europe",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "africa",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "pacific",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "clc-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "route-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "gambia-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "russia-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "ottoman-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "tanga-popup",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "labels-west-africa",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "east-asia",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "anzac",
+    "pass": true,
+    "failures": []
+   }
+  ],
+  "checker": null
+ }
+}
