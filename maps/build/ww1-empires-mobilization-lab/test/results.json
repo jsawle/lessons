@@ -1,0 +1,112 @@
+{
+ "tool": "Map test 1.3",
+ "timeZone": "America/Chicago",
+ "sdk": "ArcGIS Maps SDK for JavaScript 5.2",
+ "webmapFingerprint": "393cc5b5a9219c297eea00df94ae7b2c56e09512",
+ "results": [
+  {
+   "name": "world",
+   "question": "The opening view: the whole world",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": "Places in the war\n\tJoining the war\n\n\tFighting\n\n\tSupporting the war: soldiers, workers, supplies, home fronts\nRoutes: soldiers, workers and supplies (simplified)\n\tSoldiers\n\n\tWorkers\n\n\tSupplies\nCountries and colonies in 1914\nRuled by in 1914\n\tBritish Empire\n\n\tFrench Empire\n\n\tGerman Empire\n\n\tRussian Empire\n\n\tOttoman Empire\n\n\tAustria-Hungary\n\n\tJapanese Empire\n\n\tOther empires and their colonies\n\n\tIndependent countries, or not ruled by any country"
+  },
+  {
+   "name": "europe",
+   "question": "Europe and the Mediterranean",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": null
+  },
+  {
+   "name": "africa",
+   "question": "Africa and the Indian Ocean",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": null
+  },
+  {
+   "name": "pacific",
+   "question": "Samoa and the Cook Islands",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": null
+  },
+  {
+   "name": "clc-popup",
+   "question": "Open the Chinese Labour Corps at Weihaiwei",
+   "pass": true,
+   "failures": [],
+   "popup": "Recruiting the Chinese Labour Corps\n\nSupporting the war: From October 1916\n\nBritain recruited Chinese workers at Weihaiwei from October 1916 to work behind the Western Front. By the end of 1918 about 95,500 worked for the British, building ports, unloading ships and moving stores. France had signed its own contract for 50,000 Chinese workers in 1916.\n\nEmpires involved: British Empire and French Empire\n\nIn 1914: Weihaiwei, British-leased territory in China. Today: China (Weihai).\n\nThe point marks Weihaiwei, the British recruiting depot.\n\nSource: The National Archives (UK) blog, Chinese Labour Corps on the Western Front",
+   "legend": null
+  },
+  {
+   "name": "route-popup",
+   "question": "Open the Chinese Labour Corps route",
+   "pass": true,
+   "failures": [],
+   "popup": "The Chinese Labour Corps crosses Canada\n\nWorkers: 1917 to 1918\n\nFrom Weihaiwei to Noyelles-sur-Mer, via Canada and Britain.\n\nAfter Germany restarted unrestricted submarine warfare in 1917, later groups of Chinese workers crossed the Pacific to William Head on Vancouver Island, went by train across Canada to Halifax, by ship to Liverpool or Plymouth, and on to the Chinese Labour Corps depot at Noyelles-sur-Mer in France.\n\nEmpires involved: British Empire\n\nAbout this line: The stops are documented; the lines between them are drawn for the map. The rail line across Canada is simplified.\n\nSource: The National Archives (UK) blog, Chinese Labour Corps on the Western Front",
+   "legend": null
+  },
+  {
+   "name": "gambia-popup",
+   "question": "Open the outline the source layer calls Senegal",
+   "pass": true,
+   "failures": [],
+   "popup": "The Gambia\n\nIn 1914: British colony and protectorate.\n\nThe source layer calls this “Senegal”, but its outline is the Gambia.\n\nBorders simplified, from the University of Minnesota's Historical National Boundaries (1914), which draws on two atlases of 1914.",
+   "legend": null
+  },
+  {
+   "name": "russia-popup",
+   "question": "Open Russia",
+   "pass": true,
+   "failures": [],
+   "popup": "Russian Empire\n\nIn 1914: Independent country, at the centre of the Russian Empire.\n\nThe source layer calls this “Russian Federation”, but that name dates from after 1991.\n\nBorders simplified, from the University of Minnesota's Historical National Boundaries (1914), which draws on two atlases of 1914.",
+   "legend": null
+  },
+  {
+   "name": "ottoman-popup",
+   "question": "Open the Ottoman Empire at Baghdad",
+   "pass": true,
+   "failures": [],
+   "popup": "Ottoman Empire\n\nIn 1914: Independent country; its lands stretched from Constantinople to Mesopotamia, Syria, Palestine and the Red Sea coast.\n\nThe source layer calls this “Turkey”, but in 1914 this was the Ottoman Empire.\n\nBorders simplified, from the University of Minnesota's Historical National Boundaries (1914), which draws on two atlases of 1914.",
+   "legend": null
+  },
+  {
+   "name": "tanga-popup",
+   "question": "Open Tanga",
+   "pass": true,
+   "failures": [],
+   "popup": "Battle of Tanga\n\nFighting: November 1914\n\nIndian Army troops landed to capture the port of Tanga, but German colonial forces, mostly African askari soldiers, defeated them. The German commander, Paul von Lettow-Vorbeck, went on to fight in East Africa for the rest of the war.\n\nEmpires involved: British Empire (Indian Army) against the German Empire (askari)\n\nIn 1914: Tanga, German East Africa. Today: Tanzania.\n\nThe point marks The port of Tanga, not the battlefield.\n\nSource: Imperial War Museums, India and the First World War; also National Army Museum, East Africa campaign",
+   "legend": null
+  },
+  {
+   "name": "labels-west-africa",
+   "question": "Zoom in on West Africa: colony names with their rulers",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": null
+  },
+  {
+   "name": "east-asia",
+   "question": "East Asia, Australia and New Zealand",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": null
+  },
+  {
+   "name": "anzac",
+   "question": "Australia and New Zealand: the first convoys",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": null
+  }
+ ]
+}

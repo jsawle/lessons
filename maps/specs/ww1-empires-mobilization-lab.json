@@ -133,9 +133,8 @@
   {
    "title": "Places in the war",
    "source": {
-    "itemId": "PENDING",
-    "url": "PENDING",
-    "pending": "maps/data/ww1/ww1-mobilization-places.data.json"
+    "itemId": "da4a22f29a4b408fb5f371c98a6a1e26",
+    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_mobilization_places_v0_1_0/FeatureServer/0"
    },
    "visible": true,
    "symbol": {
@@ -245,21 +244,39 @@
      }
     }
    },
-   "labels": {
-    "expression": "$feature.Label",
-    "placement": "right",
-    "color": "#1A1A1A",
-    "font": {
-     "size": 9,
-     "weight": "bold"
+   "labels": [
+    {
+     "expression": "$feature.Label",
+     "placement": "right",
+     "color": "#1A1A1A",
+     "font": {
+      "size": 9,
+      "weight": "bold"
+     },
+     "halo": {
+      "color": "#FFFFFFE6",
+      "size": 1.5
+     },
+     "minScale": 60000000,
+     "where": "PlaceId NOT IN ('P10','P19','P20')",
+     "why": "Names show when zoomed to a region; at the whole-world view 29 names would cover the map. Gallipoli, Réunion and London are labelled on the left, so their names don't land next to their neighbours (Constantinople, Mauritius, Neuve-Chapelle)."
     },
-    "halo": {
-     "color": "#FFFFFFE6",
-     "size": 1.5
-    },
-    "minScale": 60000000,
-    "why": "Names show when zoomed to a region; at the whole-world view 29 names would cover the map."
-   },
+    {
+     "expression": "$feature.Label",
+     "placement": "left",
+     "color": "#1A1A1A",
+     "font": {
+      "size": 9,
+      "weight": "bold"
+     },
+     "halo": {
+      "color": "#FFFFFFE6",
+      "size": 1.5
+     },
+     "minScale": 60000000,
+     "where": "PlaceId IN ('P10','P19','P20')"
+    }
+   ],
    "visibleRange": {
     "minScale": 0,
     "why": "Shown at every scale, whatever range ArcGIS Online sets on the service when it is published."
@@ -268,9 +285,8 @@
   {
    "title": "Routes: soldiers, workers and supplies (simplified)",
    "source": {
-    "itemId": "PENDING",
-    "url": "PENDING",
-    "pending": "maps/data/ww1/ww1-mobilization-routes.data.json"
+    "itemId": "68c02e7a4fec4bb5b085c49712236ed5",
+    "url": "https://services4.arcgis.com/HNLEA4GfnbCFQZGa/arcgis/rest/services/ww1_mobilization_routes_v0_1_0/FeatureServer/0"
    },
    "visible": true,
    "symbol": {
