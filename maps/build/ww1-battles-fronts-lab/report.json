@@ -2,10 +2,10 @@
  "tool": "Map builder 1.11",
  "spec": "maps/specs/ww1-battles-fronts-lab.json",
  "specId": "ww1-battles-fronts-lab",
- "specVersion": "0.13.0",
- "built": "2026-11-30T13:42:33Z",
- "webmapFingerprint": "c8796acec786a77aeb5d890b6376c391596d0700",
- "itemFingerprint": "ae9463e311b4cdd75efb6ec2c4ba1cb6ed277be3",
+ "specVersion": "0.14.0",
+ "built": "2026-12-04T21:28:47Z",
+ "webmapFingerprint": "e6ca93f3085a476cb5977508715f882f06d08bc5",
+ "itemFingerprint": "ddfc859275c46bb6621b8ae8ecb523d2edbf934a",
  "checked": [
   "basemap is public and not CARTO",
   "every source layer is readable and every field the spec uses exists",
@@ -15,9 +15,9 @@
  "tested": {
   "tool": "Map test 1.3",
   "sdk": "5.2",
-  "when": "2026-11-30T13:49:20Z",
+  "when": "2026-12-04T21:36:30Z",
   "timeZone": "America/Chicago",
-  "webmapFingerprint": "c8796acec786a77aeb5d890b6376c391596d0700",
+  "webmapFingerprint": "e6ca93f3085a476cb5977508715f882f06d08bc5",
   "pass": true,
   "checks": [
    {
@@ -107,6 +107,11 @@
    },
    {
     "name": "towns-western-front",
+    "pass": true,
+    "failures": []
+   },
+   {
+    "name": "empires-legend",
     "pass": true,
     "failures": []
    }
