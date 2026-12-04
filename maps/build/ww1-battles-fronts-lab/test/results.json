@@ -2,7 +2,7 @@
  "tool": "Map test 1.3",
  "timeZone": "America/Chicago",
  "sdk": "ArcGIS Maps SDK for JavaScript 5.2",
- "webmapFingerprint": "c8796acec786a77aeb5d890b6376c391596d0700",
+ "webmapFingerprint": "e6ca93f3085a476cb5977508715f882f06d08bc5",
  "results": [
   {
    "name": "aug-1914",
@@ -106,7 +106,7 @@
    "pass": true,
    "failures": [],
    "popup": null,
-   "legend": "Fighting this month\n\tBattle, siege or raid\n\n\tCapture or surrender\n\n\tRising against colonial rule\nWestern Front\n\tFront line\n\n\tFurthest German advance\nFighting in earlier months\n\tFighting in an earlier month\nCountries and colonies, August 1914\n\tBorder in August 1914"
+   "legend": "Fighting this month\n\tBattle, siege or raid\n\n\tCapture or surrender\n\n\tRising against colonial rule\nWestern Front\n\tFront line\n\n\tFurthest German advance\nFighting in earlier months\n\tFighting in an earlier month\nCountries and colonies in 1914\nWho ruled it in 1914\n\tBritish Empire\n\n\tFrench Empire\n\n\tGerman Empire\n\n\tRussian Empire\n\n\tOttoman Empire\n\n\tAustria-Hungary\n\n\tJapanese Empire\n\n\tOther empires and their colonies\n\n\tIndependent countries, or not ruled by any country"
   },
   {
    "name": "tanga-popup",
@@ -137,7 +137,7 @@
    "question": "Click German East Africa",
    "pass": true,
    "failures": [],
-   "popup": "German East Africa\n\nIn August 1914: German colony.\n\nToday: Tanzania (mainland), Rwanda and Burundi.\n\nBorders simplified, from CShapes 2.0 (ETH Zurich).",
+   "popup": "German East Africa\n\nIn 1914: German colony.\n\nBorders simplified, from the University of Minnesota's Historical National Boundaries (1914), which draws on two atlases of 1914.",
    "legend": null
   },
   {
@@ -147,6 +147,14 @@
    "failures": [],
    "popup": null,
    "legend": null
+  },
+  {
+   "name": "empires-legend",
+   "question": "The legend shows who ruled each place in 1914",
+   "pass": true,
+   "failures": [],
+   "popup": null,
+   "legend": "Fighting this month\n\tBattle, siege or raid\n\n\tCapture or surrender\n\n\tRising against colonial rule\nWestern Front\n\tFront line\n\n\tFurthest German advance\nFighting in earlier months\n\tFighting in an earlier month\nCountries and colonies in 1914\nWho ruled it in 1914\n\tBritish Empire\n\n\tFrench Empire\n\n\tGerman Empire\n\n\tRussian Empire\n\n\tOttoman Empire\n\n\tAustria-Hungary\n\n\tJapanese Empire\n\n\tOther empires and their colonies\n\n\tIndependent countries, or not ruled by any country"
   }
  ]
 }

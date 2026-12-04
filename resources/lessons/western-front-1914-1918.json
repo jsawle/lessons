@@ -2,7 +2,7 @@
  "$schema": "../schema/lesson.schema.json",
  "formatVersion": "1.10",
  "id": "western-front-1914-1918",
- "contentVersion": "0.2.2",
+ "contentVersion": "0.2.3",
  "status": "draft",
  "updated": "2026-11-30",
  "reviewed": null,
@@ -26,7 +26,7 @@
    "width": 1200,
    "height": 800
   },
-  "about": "This map shows the First World War month by month, from August 1914 to November 11, 1918, on the Western Front in France and Belgium and in Africa. A time slider moves one month at a time. The Western Front line changes as the slider moves; large labeled symbols mark fighting in the slider's month and small gray dots mark fighting in earlier months. Countries and colonies are named as they were in August 1914. Every layer is on when the map opens, at August 1914.",
+  "about": "This map shows the First World War month by month, from August 1914 to November 11, 1918, on the Western Front in France and Belgium and in Africa. A time slider moves one month at a time. The Western Front line changes as the slider moves; large labeled symbols mark fighting in the slider's month and small gray dots mark fighting in earlier months. Countries and colonies are named as they were in 1914 and colored by who ruled them. Every layer is on when the map opens, at August 1914.",
   "bookmarks": [
    "Europe and Africa",
    "The Western Front",
@@ -57,9 +57,9 @@
     "source": "Natural Earth (public domain) and GeoNames (CC BY 4.0)."
    },
    {
-    "name": "Countries and colonies, August 1914",
-    "shows": "Countries and colonies with the names and borders of August 1914; colonies show the ruling country in brackets. The pop-up gives the status in 1914 and the country or countries there today. It does not change with the slider.",
-    "source": "CShapes 2.0 (Schvitz, Girardin, Rüegger, Weidmann, Cederman and Gleditsch, 2022), ETH Zurich, simplified."
+    "name": "Countries and colonies in 1914",
+    "shows": "Countries and colonies as they were in 1914, colored by who ruled them (the same layer as the empires and mobilization map); colonies show the ruling country in brackets. The pop-up gives the 1914 name and status. It does not change with the slider.",
+    "source": "Historical National Boundaries (1914), University of Minnesota (CC BY 3.0 US), used from the University's own service; 1914 names and rulers written for these maps."
    }
   ]
  },
@@ -73,9 +73,9 @@
   },
   {
    "where": "Map and layers",
-   "note": "Test map in the GIS for Schools sandbox, titled LAB. The borders layer is CShapes 2.0 (CC BY-NC-SA 4.0); ETH Zurich's permission is still pending. Not for a branded Atlas until it arrives.",
+   "note": "Test map in the GIS for Schools sandbox, titled LAB. From map 0.14.0 (4 December 2026) the 1914 countries and colonies come from the University of Minnesota's Historical National Boundaries (CC BY 3.0 US), used from the University's own service, in place of CShapes 2.0, so this map no longer waits for ETH Zurich's permission. The 1914 names and rulers were written for these maps and are not yet checked by a historian.",
    "status": "open",
-   "date": "2026-11-30",
+   "date": "2026-12-04",
    "studentVisible": false
   },
   {
@@ -361,7 +361,7 @@
     },
     "lines": 3,
     "answer": {
-     "where": "Western Front at the Armistice: \"Front line at 11 a.m. on 11 November 1918.\" Fighting in earlier months: Battle of Mons, 23 August 1914, Britain against Germany. Mons is about 3 miles from the line. Countries and colonies, August 1914: the line runs through Belgium (about 100 miles of it), France (about 180) and, in the south, the German Empire (about 65).",
+     "where": "Western Front at the Armistice: \"Front line at 11 a.m. on 11 November 1918.\" Fighting in earlier months: Battle of Mons, 23 August 1914, Britain against Germany. Mons is about 3 miles from the line. Countries and colonies in 1914: the line runs through Belgium (about 100 miles of it), France (about 185) and, in the south, Germany, the center of the German Empire (about 55; measured on the 1914 borders in map 0.14.0).",
      "accept": "(a) August 23, 1914; about 1 to 6 miles. (b) Belgium, France and, in the south, the German Empire. (c) No: most of it was in Belgium and France.",
      "text": "The southern stretch in the German Empire is Alsace-Lorraine, German from 1871 and returned to France after the war. The front ended near where British troops first fought in 1914; most of the fighting in the west had been on French and Belgian land."
     }
