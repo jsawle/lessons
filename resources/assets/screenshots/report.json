@@ -7,7 +7,7 @@
    "webmapId": "b05e59619e574d0aa56fc6106daa85fc",
    "file": "empires-and-mobilization-1914-1918.jpg",
    "state": "ready",
-   "title": "LAB: World War I: Empires and mobilization, 1914 to 1918 v0.3",
+   "title": "LAB: World War I: Empires and mobilization, 1914 to 1918 v0.4",
    "layers": [
     {
      "title": "World Hillshade",
@@ -39,6 +39,64 @@
     },
     {
      "title": "Places in the war",
+     "type": "feature",
+     "visible": true,
+     "loadStatus": "loaded",
+     "error": null
+    }
+   ],
+   "consoleErrors": []
+  },
+  "western-front-1914-1918": {
+   "webmapId": "7f2606600450480d87a34d1ac6b26b74",
+   "file": "western-front-1914-1918.jpg",
+   "state": "ready",
+   "title": "LAB: First World War fighting, Western Front and Africa, 1914 to 1918 v0.14",
+   "layers": [
+    {
+     "title": "World Hillshade",
+     "type": "tile",
+     "visible": true,
+     "loadStatus": "loaded",
+     "error": null
+    },
+    {
+     "title": "Modern Antique (no Labels)",
+     "type": "vector-tile",
+     "visible": true,
+     "loadStatus": "loaded",
+     "error": null
+    },
+    {
+     "title": "Countries and colonies in 1914",
+     "type": "feature",
+     "visible": true,
+     "loadStatus": "loaded",
+     "error": null
+    },
+    {
+     "title": "Towns",
+     "type": "feature",
+     "visible": true,
+     "loadStatus": "loaded",
+     "error": null
+    },
+    {
+     "title": "Fighting in earlier months",
+     "type": "feature",
+     "visible": true,
+     "loadStatus": "loaded",
+     "error": null
+    },
+    {
+     "title": "Western Front",
+     "type": "feature",
+     "visible": true,
+     "loadStatus": "loaded",
+     "error": null
+    },
+    {
+     "title": "Fighting this month",
      "type": "feature",
      "visible": true,
      "loadStatus": "loaded",
